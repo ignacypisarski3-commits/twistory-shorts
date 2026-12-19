@@ -1,0 +1,107 @@
+{
+ "slug": "03_snow_falls_on_liars",
+ "title": "In This Town, Snow Only Falls on Liars",
+ "desc": "In Bramblecott, snow only falls on people who lie. Then one morning, the whole town woke up buried.\n\nAn original fictional story from Bramblecott, a village with very strange rules. Narrated by Wren. Visuals and voice made with AI.",
+ "tags": [
+  "#shorts",
+  "#inthistown",
+  "#scarystories",
+  "#storytime",
+  "#creepy"
+ ],
+ "hook_motion": "snow falls gently from a small cloud onto just one villager while the rest of the street stays dry, lanterns flicker, camera slowly pushes in",
+ "beats": [
+  {
+   "text": "In this town, snow only falls on liars.",
+   "label": "RULE #3",
+   "fx": null
+  },
+  {
+   "text": "Tell a little lie, and a few flakes land on your head. Tell a big one, and you get your own blizzard.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "It's how we know. My aunt says she loves my drawings. Light flurries.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "The mayor? He hasn't seen the sun in eleven years.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Me? I've never had a single snowflake. I never lie.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "But this morning, the whole town was buried. Every roof. Every street. Every single grown-up.",
+   "label": null,
+   "fx": "boom"
+  },
+  {
+   "text": "What lie could the whole town tell at once?",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Then I remembered what every grown-up in Bramblecott says to their kids at bedtime.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "'Don't worry, sweetheart. There's nothing in the woods.'",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Snow catches liars. But it also catches footprints. Fresh ones. Huge ones. Coming from the woods...",
+   "label": null,
+   "fx": "shake"
+  },
+  {
+   "text": "...and stopping right under my window.",
+   "label": null,
+   "fx": null
+  }
+ ],
+ "prompts": [
+  [
+   "a cozy crooked village street at dusk where snow falls only on one single man from a tiny personal grey cloud above his head, the rest of the street dry, lanterns"
+  ],
+  [
+   "one single man with a small grey cloud above his head dropping a few snowflakes on him, sheepish guilty expression",
+   "one single woman caught in her own tiny personal blizzard on a dry village street while people stare"
+  ],
+  [
+   "one single smiling aunt holding a child's crayon drawing while light snow flurries fall from a small cloud over her head, a 12-year-old girl with two long dark brown braids and a mustard yellow raincoat watching suspiciously"
+  ],
+  [
+   "one single pompous village mayor in a top hat and red sash buried in his own constant blizzard, giving a speech in the town square"
+  ],
+  [
+   "a 12-year-old girl with two long dark brown braids and a mustard yellow raincoat standing on a dry sunny street smiling with no cloud above her, villagers with little snow clouds behind her"
+  ],
+  [
+   "a 12-year-old girl with two long dark brown braids and a mustard yellow raincoat at her bedroom window at dawn looking out at a whole village completely buried in deep snow"
+  ],
+  [
+   "the entire snow-buried village seen from above at dawn, only chimneys and rooftops poking out, eerie silence"
+  ],
+  [
+   "one single mother tucking her child into bed by candlelight, snow quietly falling on her from a small cloud above her head"
+  ],
+  [
+   "close up of a mother's gentle smile in candlelight with snowflakes falling on her hair, unsettling"
+  ],
+  [
+   "enormous strange footprints in fresh snow leading out of a dark pine forest toward the village, moonlight"
+  ],
+  [
+   "huge footprints in the snow ending right below a glowing child's bedroom window, seen from above, night, ominous"
+  ]
+ ],
+ "status": "draft"
+}

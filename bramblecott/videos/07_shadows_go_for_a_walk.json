@@ -1,0 +1,99 @@
+{
+ "slug": "07_shadows_go_for_a_walk",
+ "title": "In This Town, Our Shadows Go for a Walk",
+ "desc": "In Bramblecott, on the night of the first frost, shadows leave their owners and dance in the square. Wren's came back wrong.\n\nAn original fictional story from Bramblecott, a village with very strange rules. Narrated by Wren. Visuals and voice made with AI.",
+ "tags": [
+  "#shorts",
+  "#inthistown",
+  "#scarystories",
+  "#storytime",
+  "#creepy"
+ ],
+ "hook_motion": "shadows dance and swirl across the frosty moonlit square, frost sparkles on the cobblestones, camera slowly pushes in",
+ "beats": [
+  {
+   "text": "In this town, on the night of the first frost, our shadows go for a walk.",
+   "label": "RULE #7",
+   "fx": null
+  },
+  {
+   "text": "You have to stay inside, lights off, until they come back at sunrise.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Last year, I peeked through the curtains. Thousands of shadows were dancing in the square, with nobody to cast them.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "At sunrise, they all slid back under the doors. Mine too.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "But something was wrong. My shadow was slow. Half a second behind me.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Then, one day, it moved first. I raised my hand... after it did.",
+   "label": null,
+   "fx": "shake"
+  },
+  {
+   "text": "It waves at people when I'm not waving. It points at doors. It's leading me somewhere.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Tonight is the first frost again. Everyone's lights are off.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "And my shadow is standing by the front door, holding the handle.",
+   "label": null,
+   "fx": "boom"
+  },
+  {
+   "text": "I think this time, it doesn't want to go for a walk alone.",
+   "label": null,
+   "fx": null
+  }
+ ],
+ "prompts": [
+  [
+   "a frosty village square at night under a full moon, dozens of dark human shadows dancing on the cobblestones with nobody casting them"
+  ],
+  [
+   "a family sitting together in a dark cottage room with all the lights off on a frosty night, frost on the windows, moonlight"
+  ],
+  [
+   "a 12-year-old girl with two long dark brown braids in striped pajamas peeking through a gap in heavy curtains at night, frost on the glass, blue moonlight on her face",
+   "thousands of dark shadows dancing in a moonlit frosty village square, seen from an upstairs window"
+  ],
+  [
+   "dark shadows sliding back under cottage doors at sunrise, golden dawn light, frost melting"
+  ],
+  [
+   "a 12-year-old girl with two long dark brown braids and a mustard yellow raincoat walking along a sunny cottage hallway, her shadow on the wall slightly lagging behind her pose"
+  ],
+  [
+   "a 12-year-old girl with two long dark brown braids and a mustard yellow raincoat standing still in front of a white wall while her shadow on the wall raises its hand on its own, unsettling"
+  ],
+  [
+   "the shadow of a 12-year-old girl with two long dark brown braids and a mustard yellow raincoat on a village wall pointing toward a dark alley while she looks the other way, villagers staring"
+  ],
+  [
+   "a frosty village at night with every single window dark, frost forming on the rooftops, moonlight"
+  ],
+  [
+   "a dark cottage hallway at night, the shadow of a girl with two braids standing by the front door with its hand on the handle, a 12-year-old girl with two long dark brown braids in striped pajamas watching from the stairs in terror"
+  ],
+  [
+   "close up of the frightened face of a 12-year-old girl with two long dark brown braids in striped pajamas in the dark, a tall shadow looming behind her on the wall, moonlight"
+  ]
+ ],
+ "status": "draft"
+}

@@ -1,0 +1,98 @@
+{
+ "slug": "12_taller_than_the_mayor",
+ "title": "In This Town, Nobody Can Be Taller Than the Mayor",
+ "desc": "In Bramblecott, nobody may grow taller than the mayor. Kids who do 'move away'. This year, Wren grew one centimeter too much.\n\nAn original fictional story from Bramblecott, a village with very strange rules. Narrated by Wren. Visuals and voice made with AI.",
+ "tags": [
+  "#shorts",
+  "#inthistown",
+  "#scarystories",
+  "#storytime",
+  "#creepy"
+ ],
+ "hook_motion": "spring blossoms drift through the air, the children shuffle in line, the mayor taps his measuring stick, camera slowly pushes in",
+ "beats": [
+  {
+   "text": "In this town, nobody is allowed to grow taller than the mayor.",
+   "label": "RULE #12",
+   "fx": null
+  },
+  {
+   "text": "Every spring, he measures every kid against the old town gate.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Kids who grow too tall... move away. That's what they tell us.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "This year, I grew a lot. So I slouched. I wore flat shoes. I practiced looking short.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "But on measuring day, the mark said I was one centimeter taller than him.",
+   "label": "+1 CM",
+   "fx": "boom"
+  },
+  {
+   "text": "The mayor didn't look angry. He looked... relieved.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "He took off his hat and his sash and put them on me. 'Congratulations,' he said. 'You're the new mayor.'",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Then he walked out the town gate, laughing, and started to get old. Really old. Really fast.",
+   "label": null,
+   "fx": "shake"
+  },
+  {
+   "text": "Turns out, the mayor never ages. Never leaves. Not until a kid outgrows him.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "He was mayor for three hundred years. I've been mayor for one week. So if you're tall for your age, please, come visit Bramblecott.",
+   "label": null,
+   "fx": null
+  }
+ ],
+ "prompts": [
+  [
+   "one single pompous village mayor in a tall top hat and red sash measuring a line of children against an old stone town gate carved with height marks, spring blossoms"
+  ],
+  [
+   "children lining up against an old carved stone gate covered in height marks, one single mayor holding a long measuring stick, spring"
+  ],
+  [
+   "an empty child's bedroom with packed suitcases and an open window, faded curtains blowing, eerie"
+  ],
+  [
+   "a 12-year-old girl with two long dark brown braids and a mustard yellow raincoat slouching awkwardly in flat shoes in front of a tall mirror, practicing looking shorter, funny"
+  ],
+  [
+   "close up of a fresh chalk mark on an old stone gate just above a top hat, a 12-year-old girl with two long dark brown braids and a mustard yellow raincoat standing against the gate nervously"
+  ],
+  [
+   "one single village mayor in a top hat with a strange relieved smile and tears of joy, spring light"
+  ],
+  [
+   "one single mayor placing his tall top hat and red sash onto a 12-year-old girl with two long dark brown braids and a mustard yellow raincoat in the town square, villagers watching silently"
+  ],
+  [
+   "one single old man walking out of a stone village gate into a sunny meadow, his hair turning white as he ages rapidly, laughing with joy"
+  ],
+  [
+   "a gallery of old oil portraits in a town hall showing the same mayor in top hat painted in many different centuries"
+  ],
+  [
+   "a 12-year-old girl with two long dark brown braids and a mustard yellow raincoat sitting alone on a giant ornate chair in a grand town hall, wearing an oversized top hat and red sash, looking at the viewer with a sly smile"
+  ]
+ ],
+ "status": "draft"
+}

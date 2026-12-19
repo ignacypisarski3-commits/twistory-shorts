@@ -1,0 +1,106 @@
+{
+ "slug": "02_everyone_wears_a_bell",
+ "title": "In This Town, Everyone Must Wear a Bell",
+ "desc": "In Bramblecott, everyone wears a bell, because the Quiet Ones can't make a sound. Then Wren's little brother's bell stopped ringing.\n\nAn original fictional story from Bramblecott, a village with very strange rules. Narrated by Wren. Visuals and voice made with AI.",
+ "tags": [
+  "#shorts",
+  "#inthistown",
+  "#scarystories",
+  "#storytime",
+  "#creepy"
+ ],
+ "hook_motion": "fog drifts slowly through the lantern-lit street, small brass bells sway gently on the villagers, camera slowly glides forward",
+ "beats": [
+  {
+   "text": "In this town, everyone wears a little bell. All day, every day. Because the Quiet Ones can't make a sound.",
+   "label": "RULE #2",
+   "fx": null
+  },
+  {
+   "text": "They look like us. They walk like us. But they never, ever jingle.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "So the rule is simple. If someone next to you is silent... you run.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Last night, I walked my little brother Theo home through the fog, holding his hand.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Jingle, jingle, all around us. Then I noticed something. His bell had stopped.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "I didn't look down. I just said, 'Theo, jump.' He didn't jump.",
+   "label": null,
+   "fx": "shake"
+  },
+  {
+   "text": "Then, far behind us, I heard a tiny bell, and Theo crying my name.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "I let go of the hand. Slowly. And ran toward the sound.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Theo screamed when he saw me. He backed away, shaking, pointing at my chest.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "I looked down. My bell was there. But it wasn't making a sound.",
+   "label": null,
+   "fx": "boom"
+  },
+  {
+   "text": "So now I'm asking you. Can you hear it? Can you hear my bell?",
+   "label": null,
+   "fx": null
+  }
+ ],
+ "prompts": [
+  [
+   "a foggy cobblestone village street at night, villagers each wearing a small brass bell on a string around the neck, glowing lanterns"
+  ],
+  [
+   "one single pale silent figure standing in the fog who looks like an ordinary villager but wears no bell, calm blank smile, eerie"
+  ],
+  [
+   "close up of a small brass bell on a string around a child's neck, warm lantern light, fog"
+  ],
+  [
+   "a 12-year-old girl with two long dark brown braids and a mustard yellow raincoat walking hand in hand with her little brother, a 6-year-old boy in a green knit hat, through thick fog at night, lanterns"
+  ],
+  [
+   "close up of a small brass bell hanging perfectly still on a little boy's green sweater, fog, ominous"
+  ],
+  [
+   "a 12-year-old girl with two long dark brown braids and a mustard yellow raincoat staring straight ahead with wide frightened eyes while holding a small hand, fog swirling"
+  ],
+  [
+   "far away in the fog, one single small 6-year-old boy in a green knit hat standing alone crying, holding up a brass bell"
+  ],
+  [
+   "a 12-year-old girl with two long dark brown braids and a mustard yellow raincoat slowly letting go of a pale small hand, the figure beside her hidden in shadow and fog"
+  ],
+  [
+   "one single 6-year-old boy in a green knit hat backing away in terror and pointing, fog, lantern light"
+  ],
+  [
+   "close up of a small brass bell on the front of a mustard yellow raincoat, perfectly still, dramatic shadows"
+  ],
+  [
+   "a 12-year-old girl with two long dark brown braids and a mustard yellow raincoat standing alone in the foggy street at night, looking straight at the viewer with an unsettling calm"
+  ]
+ ],
+ "status": "draft"
+}

@@ -1,0 +1,101 @@
+{
+ "slug": "01_library_memories",
+ "title": "In This Town, the Library Takes Memories as Late Fees",
+ "desc": "In Bramblecott, overdue books cost memories. Then Wren found a book under her bed that was due back in 1994.\n\nAn original fictional story from Bramblecott, a village with very strange rules. Narrated by Wren. Visuals and voice made with AI.",
+ "tags": [
+  "#shorts",
+  "#inthistown",
+  "#scarystories",
+  "#storytime",
+  "#creepy"
+ ],
+ "hook_motion": "glowing wisps of light drift slowly out of the old books into the air, candle flames flicker, camera slowly pushes in",
+ "beats": [
+  {
+   "text": "In this town, the library never charges money for late books. It takes memories. One day late, one memory.",
+   "label": "RULE #1",
+   "fx": null
+  },
+  {
+   "text": "My grandpa returned a book thirty years late. Now he can't remember my grandma's face.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "So I'm careful. I always return my books on time. Always.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Then last night, I found a library book under my bed, stamped: due back in 1994.",
+   "label": "DUE: 1994",
+   "fx": "boom"
+  },
+  {
+   "text": "I'm twelve. I've never seen this book. But the card inside had my name on it, in my handwriting.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "I ran it back to the library. The librarian smiled and opened a drawer full of tiny glowing jars.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "In one jar, a little girl was blowing out birthday candles. It was me.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "'Don't worry, Wren,' she said. 'You've been paying for years. You just don't remember.'",
+   "label": null,
+   "fx": "boom"
+  },
+  {
+   "text": "That's when I realized I can't remember anything from before my tenth birthday.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "So tonight, check under your bed. Somewhere in Bramblecott, there's a book with your name in it.",
+   "label": null,
+   "fx": null
+  }
+ ],
+ "prompts": [
+  [
+   "the inside of an old crooked village library at night, a tall stack of dusty overdue books on a wooden desk, glowing wisps of light drifting out of the pages, candles",
+   "a 12-year-old girl with two long dark brown braids and a mustard yellow raincoat returning a book at a tall wooden library counter to one single old librarian woman with half-moon glasses"
+  ],
+  [
+   "one single kind old grandfather sitting in an armchair by the fire holding a faded photograph, looking lost and confused"
+  ],
+  [
+   "a 12-year-old girl with two long dark brown braids and a mustard yellow raincoat carefully sliding a book into a brass library return slot in the morning fog"
+  ],
+  [
+   "a 12-year-old girl with two long dark brown braids in striped pajamas kneeling on her bedroom floor at night pulling a dusty old leather book out from under her bed, flashlight beam",
+   "close up of an old dusty library book with a faded paper checkout card tucked inside, red ink stamps, dramatic flashlight lighting"
+  ],
+  [
+   "close up of the frightened face of a 12-year-old girl with two long dark brown braids in striped pajamas lit by a flashlight, holding an old paper card"
+  ],
+  [
+   "a 12-year-old girl with two long dark brown braids and a mustard yellow raincoat running through a foggy cobblestone street at night clutching a book, lanterns glowing",
+   "one single old librarian woman with half-moon glasses smiling and opening a wooden drawer full of tiny glowing glass jars"
+  ],
+  [
+   "a tiny glass jar glowing warmly, inside it a miniature scene of a little girl with braids blowing out birthday candles"
+  ],
+  [
+   "one single old librarian woman with half-moon glasses leaning close and whispering with a sinister kind smile, candlelight, long shadows"
+  ],
+  [
+   "a 12-year-old girl with two long dark brown braids and a mustard yellow raincoat standing alone among towering dark library shelves, faded ghostly memories floating around her like old photographs"
+  ],
+  [
+   "a dark child's bedroom at night, a faint eerie glow coming from under the bed, the corner of an old book peeking out"
+  ]
+ ],
+ "status": "draft"
+}

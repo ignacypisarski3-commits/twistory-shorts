@@ -1,0 +1,98 @@
+{
+ "slug": "04_call_from_future_self",
+ "title": "In This Town, Your Future Self Calls on Your 13th Birthday",
+ "desc": "In Bramblecott, at midnight on your thirteenth birthday, your future self calls you. Wren's told her one thing: don't answer the second call.\n\nAn original fictional story from Bramblecott, a village with very strange rules. Narrated by Wren. Visuals and voice made with AI.",
+ "tags": [
+  "#shorts",
+  "#inthistown",
+  "#scarystories",
+  "#storytime",
+  "#creepy"
+ ],
+ "hook_motion": "the old telephone rattles as it rings, candle flames flicker on the birthday cake, moonlight shifts, camera slowly pushes in",
+ "beats": [
+  {
+   "text": "In this town, on your thirteenth birthday, your phone rings at midnight. It's you, calling from ten years in the future.",
+   "label": "RULE #4",
+   "fx": null
+  },
+  {
+   "text": "Everyone gets advice. My cousin was told, 'Don't eat the shrimp.' She didn't. She's fine.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Last night was my birthday. At midnight, the phone rang. It was me. Older. Whispering.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "'Listen carefully. Do not answer the second call.'",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Then she hung up. At twelve oh one, it rang again. The screen said: Wren, sixty years from now.",
+   "label": "WREN, +60 YEARS",
+   "fx": "boom"
+  },
+  {
+   "text": "I didn't answer. It rang all night.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "In the morning, there was an old woman at our kitchen table. Mom said it was my great-aunt, visiting.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "But she had my eyes. My freckles. The scar on my chin from when I fell off my bike.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "She's been living with us for a week now. Tonight, she leaned over my bed and whispered...",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "'Only one of us gets to grow up, sweetheart. You should have answered.'",
+   "label": null,
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "an old rotary telephone ringing on a wooden nightstand at midnight in a child's bedroom, moonlight, a small birthday cake with candles beside it"
+  ],
+  [
+   "one single teenage girl on a telephone at midnight, grimacing and pushing away a plate of shrimp, cozy bedroom"
+  ],
+  [
+   "a 12-year-old girl with two long dark brown braids in striped pajamas holding a telephone to her ear at midnight in her dark bedroom, eyes wide, moonlight"
+  ],
+  [
+   "close up of the face of a 12-year-old girl with two long dark brown braids in striped pajamas listening to a telephone in fear, blue moonlight"
+  ],
+  [
+   "an old telephone ringing again on a nightstand in a dark bedroom, eerie green glow lighting the room"
+  ],
+  [
+   "a girl hiding under her blanket in bed while a telephone keeps ringing on the nightstand, dark room, clock showing three"
+  ],
+  [
+   "one single sweet old woman with long grey braids sitting at a cozy kitchen table in the morning sipping tea, a 12-year-old girl with two long dark brown braids and a mustard yellow raincoat staring at her from the doorway"
+  ],
+  [
+   "extreme close up of one single old woman's face with freckles and a small scar on her chin, a familiar knowing smile"
+  ],
+  [
+   "one single old woman with long grey braids leaning over a sleeping girl's bed at night, candlelight, long shadows on the wall"
+  ],
+  [
+   "close up of one single old woman's face in the dark, whispering with a sad sinister smile, candlelight"
+  ]
+ ],
+ "status": "draft"
+}

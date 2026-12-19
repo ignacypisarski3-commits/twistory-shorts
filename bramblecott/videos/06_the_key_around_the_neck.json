@@ -1,0 +1,99 @@
+{
+ "slug": "06_the_key_around_the_neck",
+ "title": "In This Town, Every Grown-Up Wears a Secret Key",
+ "desc": "In Bramblecott, every grown-up wears a key around their neck, and nobody says what it opens. Wren found out.\n\nAn original fictional story from Bramblecott, a village with very strange rules. Narrated by Wren. Visuals and voice made with AI.",
+ "tags": [
+  "#shorts",
+  "#inthistown",
+  "#scarystories",
+  "#storytime",
+  "#creepy"
+ ],
+ "hook_motion": "villagers walk slowly through the lantern-lit street, old iron keys sway on their necks, fog drifts, camera slowly pushes in",
+ "beats": [
+  {
+   "text": "In this town, every grown-up wears a key around their neck. And nobody will tell you what it opens.",
+   "label": "RULE #6",
+   "fx": null
+  },
+  {
+   "text": "You get yours on your eighteenth birthday. Until then, you don't ask.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "But last night, Dad fell asleep on the couch, and his key slipped off.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "I tried every door in our house. Nothing. Then I found a tiny door in the cellar wall, hidden behind the jam jars.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "The key fit. Click.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Inside was a little room. A little bed. Toys. And a girl, fast asleep.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "She had my braids. My face. She was me.",
+   "label": null,
+   "fx": "boom"
+  },
+  {
+   "text": "Then Dad's voice, right behind me. 'Every child in Bramblecott has a spare. Just in case.'",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "'In case of what?' I asked. He didn't answer.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "But the girl in the little room opened her eyes, smiled at Dad, and asked, 'Is it my turn now?'",
+   "label": null,
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "villagers walking along a crooked foggy village street at night, each wearing an old iron key on a string around the neck, lantern light"
+  ],
+  [
+   "close up of an ornate old iron key on a string hanging against a man's woollen sweater, warm firelight"
+  ],
+  [
+   "one single tired father asleep on a worn couch by a dying fireplace, an iron key slipping from his neck, a 12-year-old girl with two long dark brown braids and a mustard yellow raincoat tiptoeing closer"
+  ],
+  [
+   "a 12-year-old girl with two long dark brown braids and a mustard yellow raincoat holding an iron key and a candle in a dusty stone cellar, shelves of jam jars, a tiny wooden door hidden in the wall",
+   "close up of a tiny old wooden door in a stone cellar wall half hidden behind jam jars, candlelight"
+  ],
+  [
+   "extreme close up of an old iron key turning in the keyhole of a tiny wooden door, candlelight"
+  ],
+  [
+   "a tiny secret room behind a small door with a little bed, old toys and one single sleeping girl, warm candlelight"
+  ],
+  [
+   "one single sleeping 12-year-old girl with two long dark brown braids in a tiny bed, peaceful, eerie candlelight"
+  ],
+  [
+   "one single father standing in the dark cellar behind a 12-year-old girl with two long dark brown braids and a mustard yellow raincoat, his face half in shadow, calm and serious"
+  ],
+  [
+   "a 12-year-old girl with two long dark brown braids and a mustard yellow raincoat looking up at her father in the candlelit cellar, confused and scared"
+  ],
+  [
+   "one single girl with two long dark brown braids sitting up in a tiny bed with her eyes open, smiling sweetly, eerie candlelight"
+  ]
+ ],
+ "status": "draft"
+}

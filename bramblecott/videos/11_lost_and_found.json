@@ -1,0 +1,98 @@
+{
+ "slug": "11_lost_and_found",
+ "title": "In This Town, the Lost and Found Works Backwards",
+ "desc": "In Bramblecott, the lost and found returns things before you lose them. This morning, Wren found a tag with her mom's name on it.\n\nAn original fictional story from Bramblecott, a village with very strange rules. Narrated by Wren. Visuals and voice made with AI.",
+ "tags": [
+  "#shorts",
+  "#inthistown",
+  "#scarystories",
+  "#storytime",
+  "#creepy"
+ ],
+ "hook_motion": "dust motes float in the morning light above the lost and found box, a paper name tag sways gently on its string, camera slowly pushes in",
+ "beats": [
+  {
+   "text": "In this town, the lost and found returns things before you lose them.",
+   "label": "RULE #11",
+   "fx": null
+  },
+  {
+   "text": "Every morning, the box at town hall fills up. Wallets. Keys. A dog's collar. Each with a name tag.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "If your name is on something, you get it back, before it's gone.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "I check every day. Once it saved my cat. Once, my grandma's ring.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "But this morning, there was a tag with my mom's name on it.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "And the tag wasn't tied to anything in the box. The clerk tied it around my wrist.",
+   "label": null,
+   "fx": "boom"
+  },
+  {
+   "text": "'Tomorrow,' she said, 'your mom is going to lose you.'",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "So tonight, I'm not going anywhere. Mom's holding my hand. The doors are locked.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "But someone just knocked. It's the clerk from town hall, holding an empty box.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "And she's smiling. 'Lost and found,' she says. 'I'm here to collect.'",
+   "label": null,
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "an old wooden lost and found box overflowing with odd items on a dusty village town hall counter, morning light, mysterious glow"
+  ],
+  [
+   "close up of a leather wallet, old keys and a dog collar, each with a small paper tag tied on with string, inside a wooden box"
+  ],
+  [
+   "one single happy villager taking a tagged pocket watch out of the lost and found box at the town hall counter"
+  ],
+  [
+   "a 12-year-old girl with two long dark brown braids and a mustard yellow raincoat hugging a fluffy orange cat at the town hall counter, smiling"
+  ],
+  [
+   "a 12-year-old girl with two long dark brown braids and a mustard yellow raincoat holding up a small paper tag on a string at the lost and found box, worried face"
+  ],
+  [
+   "one single thin old town hall clerk woman tying a paper tag around the wrist of a 12-year-old girl with two long dark brown braids and a mustard yellow raincoat, creepy kind smile"
+  ],
+  [
+   "close up of one single thin old clerk woman's face whispering, dusty light, unsettling"
+  ],
+  [
+   "a 12-year-old girl with two long dark brown braids and a mustard yellow raincoat and her mother sitting close together on a couch holding hands tightly at night, candlelight, door bolted"
+  ],
+  [
+   "one single thin old clerk woman standing on a cottage doorstep at night in the rain holding an empty wooden box, lantern light"
+  ],
+  [
+   "close up of one single thin old clerk woman smiling far too widely at a door at night, rain, lantern light, sinister"
+  ]
+ ],
+ "status": "draft"
+}
