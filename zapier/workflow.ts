@@ -4,11 +4,12 @@ import { z } from "zod";
 
 const sdk = createZapierSdk();
 
-// Twistory: post the next queued Short from the "Twistory queue" sheet to YouTube, then mark the row posted.
+// Twistory: post the next "ready" Short from the queue tab of the "Twistory queue" sheet to YouTube, then log it in the posted tab.
 const SHEETS_APP_KEY = "GoogleSheetsV2CLIAPI";
 const SHEETS_CONNECTION = "sheets_main";
 const SPREADSHEET_ID = "18jrEmoiStvZ-m8zQ0j9JjrKOCo8LpuJRRqUIreGTAZA";
-const WORKSHEET_ID = "0";
+const QUEUE_WS = "1627638403";   // "queue" tab: IMPORTDATA of queue.csv + status formula
+const POSTED_WS = "647595335";   // "posted" tab: log written by this workflow
 const YOUTUBE_APP_KEY = "YouTubeV4CLIAPI";
 const YOUTUBE_CONNECTION = "youtube_channel";
 
@@ -27,7 +28,7 @@ const workflow = defineDurable({
         actionType: "search",
         actionKey: "lookup_row",
         connection: SHEETS_CONNECTION,
-        inputs: { spreadsheet: SPREADSHEET_ID, worksheet: WORKSHEET_ID, lookup_key: "COL$E", lookup_value: "ready" },
+        inputs: { spreadsheet: SPREADSHEET_ID, worksheet: QUEUE_WS, lookup_key: "COL$E", lookup_value: "ready" },
       }),
     );
 
@@ -38,7 +39,7 @@ const workflow = defineDurable({
     const rowId = String(row["id"] ?? row["row"]);
     const slug = String(row["COL$A"] ?? "");
     const title = String(row["COL$B"] ?? "").trim();
-    const description = String(row["COL$C"] ?? "").trim();
+    const description = String(row["COL$C"] ?? "").split("\\n").join("\n").trim();
     const videoUrl = String(row["COL$D"] ?? "").trim();
 
     if (input.dry_run) {
@@ -46,13 +47,13 @@ const workflow = defineDurable({
     }
 
     if (!title || !videoUrl.startsWith("https://")) {
-      await ctx.step("mark-row-invalid", async () =>
+      await ctx.step("log-row-invalid", async () =>
         sdk.runAction({
           appKey: SHEETS_APP_KEY,
           actionType: "write",
-          actionKey: "update_row",
+          actionKey: "add_row",
           connection: SHEETS_CONNECTION,
-          inputs: { spreadsheet: SPREADSHEET_ID, worksheet: WORKSHEET_ID, row: rowId, "COL$E": "failed: missing title or video_url" },
+          inputs: { spreadsheet: SPREADSHEET_ID, worksheet: POSTED_WS, "COL$A": slug, "COL$B": "failed: missing title or video_url" },
         }),
       );
       return { skipped: true, reason: "invalid-row", rowId };
@@ -84,19 +85,18 @@ const workflow = defineDurable({
     const shortsUrl = videoId ? `https://www.youtube.com/shorts/${videoId}` : "";
     const publishedAt = String(video?.["publishedAt"] ?? "");
 
-    await ctx.step("mark-row-posted", async () =>
+    await ctx.step("log-posted-video", async () =>
       sdk.runAction({
         appKey: SHEETS_APP_KEY,
         actionType: "write",
-        actionKey: "update_row",
+        actionKey: "add_row",
         connection: SHEETS_CONNECTION,
         inputs: {
           spreadsheet: SPREADSHEET_ID,
-          worksheet: WORKSHEET_ID,
-          row: rowId,
-          "COL$E": videoId ? "posted" : "check: upload returned no id",
-          "COL$F": shortsUrl,
-          "COL$G": publishedAt,
+          worksheet: POSTED_WS,
+          "COL$A": slug,
+          "COL$B": shortsUrl || "check: upload returned no id",
+          "COL$C": publishedAt,
         },
       }),
     );
