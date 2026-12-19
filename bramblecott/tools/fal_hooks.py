@@ -1,5 +1,5 @@
 """Animate each video's opening image into a 5 s hook clip with Kling (image-to-video) on fal.ai."""
-import os, sys, json, base64, time, urllib.request, concurrent.futures as cf
+import os, sys, json, base64, time, urllib.request, urllib.error, concurrent.futures as cf
 MODEL = "fal-ai/kling-video/v2.1/standard/image-to-video"
 import glob
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -15,7 +15,16 @@ def run(slug):
     body = json.dumps({"prompt": MOTION[slug] + HOOK_STYLE[slug], "image_url": "data:image/jpeg;base64," + img,
                        "duration": "5", "negative_prompt": "blur, distort, low quality, morphing faces, extra limbs"}).encode()
     t = time.time()
-    r = json.load(urllib.request.urlopen(urllib.request.Request(f"https://fal.run/{MODEL}", data=body, headers={"Content-Type": "application/json"}), timeout=1200))
+    for attempt in range(3):   # long requests can drop (connection reset); retry those, never credit refusals
+        try:
+            r = json.load(urllib.request.urlopen(urllib.request.Request(f"https://fal.run/{MODEL}", data=body, headers={"Content-Type": "application/json"}), timeout=1200))
+            break
+        except urllib.error.HTTPError:
+            raise
+        except Exception as e:
+            print(f"retry {slug} after: {e}", flush=True)
+            if attempt == 2: raise
+            time.sleep(20)
     urllib.request.urlretrieve(r["video"]["url"], out)
     sp = json.load(open(LOG)); sp["clip_calls"] += 1; sp["est_usd"] = round(sp["est_usd"] + 0.5, 2); json.dump(sp, open(LOG, "w"), indent=1)
     return slug, f"{round(time.time() - t)}s"

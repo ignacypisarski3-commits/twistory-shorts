@@ -22,6 +22,8 @@ def call(slug, bi, k, p):
                 except Exception: pass
             if "401" in err or "403" in err or "402" in err: print("FAL REFUSED:", err, flush=True)
             if "401" in err or "403" in err or "402" in err: raise
+            if "content_policy_violation" in err:
+                print(f"BLOCKED by content checker: {slug} beat {bi} image {k}. Reword that prompt.", flush=True); return None
             time.sleep(5 * (attempt + 1))
     raise RuntimeError(f"failed {slug} {bi} {k}: {err}")
 only = sys.argv[1:]
