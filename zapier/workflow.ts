@@ -43,7 +43,7 @@ const workflow = defineDurable({
     const videoUrl = String(row["COL$D"] ?? "").trim();
 
     if (input.dry_run) {
-      return { dry_run: true, would_post: { rowId, slug, title, videoUrl } };
+      return { dry_run: true, would_post: { rowId, slug, title, videoUrl, description } };
     }
 
     if (!title || !videoUrl.startsWith("https://")) {
