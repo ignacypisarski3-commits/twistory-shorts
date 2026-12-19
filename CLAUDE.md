@@ -35,15 +35,17 @@ fal.ai calls (`https://fal.run/...`) need no key in code: the environment's netw
    - Only post if all checks print OK and you saw no visual problems. If it can't be fixed in 2 attempts, **don't post**; set `"status": "failed"` with a note.
 6. **Queue it for posting.** Posting is done by a **Zap workflow**, not by this session: it reads the next `ready` row
    from the Google Sheet **"Twistory queue"** twice a day and uploads it to YouTube.
-   - Upload the file as a GitHub release asset (a public download URL Zapier can fetch):
-     `gh release create <slug> output/<slug>.mp4 --repo ignacypisarski3-commits/twistory-shorts --title "<title>" --notes "<desc>"`.
-     The asset URL is `https://github.com/ignacypisarski3-commits/twistory-shorts/releases/download/<slug>/<slug>.mp4`.
+   - Publish the web copy: `python3 tools/publish.py <slug>` writes `media/<slug>.mp4` and prints its public URL
+     (`https://raw.githubusercontent.com/ignacypisarski3-commits/twistory-shorts/main/media/<slug>.mp4`).
+     Commit and push it to `main` **before** adding the sheet row, so the URL works when Zapier fetches it.
+     (GitHub releases are not allowed from these sessions; don't use `gh release`.)
    - Add a row to the sheet with the Zapier connector (Google Sheets "Create Spreadsheet Row"): slug, title (`<title> #shorts`),
      description (`<desc>` + blank line + tags), video_url, status `ready`.
    - Set `"status": "queued"` in the spec. The Zap workflow fills in youtube_url and status `posted` in the sheet.
 7. **Budget guard.** `spend.json` tracks estimated fal.ai spend (images ~$0.03, hook clip ~$0.50, about $1 per new video).
    Don't start a new video if `est_usd` would exceed `budget_usd` in `config.json`. If fal returns 402/403 (out of credit), stop and don't post.
-8. **Commit and push** the spec, `spend.json` and any tool fixes to the default branch with a short message.
+8. **Commit and push** the spec, `spend.json`, `media/` and any tool fixes to `main` with a short message.
+   To keep the repo small, delete `media/<slug>.mp4` for videos the sheet shows as `posted` more than 3 days ago.
 
 ## Rules
 - Never post a video that failed a check, a duplicate topic, or unverified facts.
