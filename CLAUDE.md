@@ -11,8 +11,8 @@ bash setup.sh                                                       # packages +
 fal.ai calls (`https://fal.run/...`) need no key in code: the environment's network proxy adds it.
 
 ## One run = keep the posting queue stocked
-1. **Check the queue.** Read the Google Sheet "Twistory queue" with the Zapier connector. If it has 4 or more rows with
-   status `ready`, stop: nothing to do. Otherwise make new videos (steps 2-6), at most 2 per run.
+1. **Check the queue.** Run `python3 tools/queue_status.py`. It estimates unposted videos from `queue.csv` and the fixed
+   posting schedule and prints `make_now`. If `make_now` is 0, stop: nothing to do. Otherwise make that many new videos (steps 2-6).
 2. **Choose a new story.**
    - It must be true, checkable and surprising, with a twist. It can't repeat any `title`/topic already in `videos/`,
      and it must not copy another channel's video. Mix eras and fields (history, science, inventions, crime, nature).
@@ -33,19 +33,17 @@ fal.ai calls (`https://fal.run/...`) need no key in code: the environment's netw
    - Reject images with duplicated or merged people, extra limbs, wrong era, garbled text, or anything off-story: rename to
      `fal_BB_K.rejected.jpg`, improve that prompt in the spec, rerun `make.py` (it only regenerates what's missing).
    - Only post if all checks print OK and you saw no visual problems. If it can't be fixed in 2 attempts, **don't post**; set `"status": "failed"` with a note.
-6. **Queue it for posting.** Posting is done by a **Zap workflow**, not by this session: it reads the next `ready` row
-   from the Google Sheet **"Twistory queue"** twice a day and uploads it to YouTube.
-   - Publish the web copy: `python3 tools/publish.py <slug>` writes `media/<slug>.mp4` and prints its public URL
-     (`https://raw.githubusercontent.com/ignacypisarski3-commits/twistory-shorts/main/media/<slug>.mp4`).
-     Commit and push it to `main` **before** adding the sheet row, so the URL works when Zapier fetches it.
-     (GitHub releases are not allowed from these sessions; don't use `gh release`.)
-   - Add a row to the sheet with the Zapier connector (Google Sheets "Create Spreadsheet Row"): slug, title (`<title> #shorts`),
-     description (`<desc>` + blank line + tags), video_url, status `ready`.
-   - Set `"status": "queued"` in the spec. The Zap workflow fills in youtube_url and status `posted` in the sheet.
+6. **Queue it for posting.** Posting is done by **Zap workflows**, not by this session. The Google Sheet "Twistory queue"
+   has a `queue` tab that imports `queue.csv` from this repo (IMPORTDATA, refreshed about hourly). Its status column turns
+   `posted` once a slug appears in the `posted` tab, which the workflows write.
+   - `python3 tools/publish.py <slug>` writes the web copy `media/<slug>.mp4` and prints its public URL.
+   - Set `"status": "queued"` in the spec, then `python3 tools/queue_csv.py` to rebuild `queue.csv`.
+   - Commit and push `media/`, the spec, `queue.csv` and `spend.json` to `main`. Check the printed URL returns HTTP 200.
+   - That's all: no Zapier access is needed from this session, and never upload to YouTube from here.
 7. **Budget guard.** `spend.json` tracks estimated fal.ai spend (images ~$0.03, hook clip ~$0.50, about $1 per new video).
    Don't start a new video if `est_usd` would exceed `budget_usd` in `config.json`. If fal returns 402/403 (out of credit), stop and don't post.
 8. **Commit and push** the spec, `spend.json`, `media/` and any tool fixes to `main` with a short message.
-   To keep the repo small, delete `media/<slug>.mp4` for videos the sheet shows as `posted` more than 3 days ago.
+   Keep `media/` files for at least 7 days after they are queued; never delete one that is still unposted.
 
 ## Rules
 - Never post a video that failed a check, a duplicate topic, or unverified facts.
@@ -56,4 +54,4 @@ fal.ai calls (`https://fal.run/...`) need no key in code: the environment's netw
 Two Zap workflows post the next `ready` row from the "Twistory queue" sheet at 5:00 PM and 11:00 PM Europe/Berlin
 (Warsaw time): `https://zapier.com/workflow/01a28efa-4e65-7580-bcec-e3fe8e6bb76c` and
 `https://zapier.com/workflow/01a28f00-e983-75de-8752-857c68fb344d`. Their code is in `zapier/workflow.ts`.
-They mark rows `posted` (with the Shorts URL), or `failed: …` / `check: …` if something is wrong. Never post directly from a session.
+They take the first `ready` row of the `queue` tab and log each posted slug in the `posted` tab (or `failed: …` there). Never post directly from a session.

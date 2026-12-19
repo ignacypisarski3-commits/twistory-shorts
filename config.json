@@ -1,1 +1,9 @@
-{"budget_usd": 20, "posts_per_day": 2, "note": "budget_usd is the cumulative estimated fal.ai spend cap (see spend.json). Raise it after adding credit."}
+{
+ "budget_usd": 20,
+ "posts_per_day": 2,
+ "note": "budget_usd is the cumulative estimated fal.ai spend cap (see spend.json). Raise it after adding credit.",
+ "posting_schedule": "Zapier posts 2/day at 17:00 and 23:00 Europe/Warsaw",
+ "posted_before_2026_12_20": 3,
+ "min_unposted_buffer": 4,
+ "max_new_per_run": 2
+}
