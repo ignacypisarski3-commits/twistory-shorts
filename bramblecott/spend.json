@@ -1,1 +1,7 @@
-{"image_calls": 209, "clip_calls": 8, "est_usd": 11.074, "note": "Bramblecott estimates: FLUX.2 Pro ~$0.03/image, Kling 5s clip ~$0.50 upper estimate. Real numbers: fal.ai dashboard Usage.", "tts_chars": 6067}
+{
+ "image_calls": 209,
+ "clip_calls": 10,
+ "est_usd": 12.15,
+ "note": "Bramblecott estimates: FLUX.2 Pro ~$0.03/image, Kling 5s clip ~$0.50 upper estimate. Real numbers: fal.ai dashboard Usage.",
+ "tts_chars": 6902
+}

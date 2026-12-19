@@ -13,7 +13,16 @@ PRICE_PER_1K_CHARS = 0.10                           # estimate for spend.json
 SR = 24000
 CACHE = f"{ROOT}/build/tts_cache"; os.makedirs(CACHE, exist_ok=True)
 
+ENGINE = os.environ.get("TTS_ENGINE", "eleven")
+if ENGINE == "kokoro":
+    from kokoro_onnx import Kokoro
+    _k = Kokoro(f"{ROOT}/models/kokoro-v1.0.onnx", f"{ROOT}/models/voices-v1.0.bin")
+    KVOICE = os.environ.get("KVOICE", "bm_george"); KSPEED = float(os.environ.get("KSPEED", "1.0"))
+
 def synth(text):
+    if ENGINE == "kokoro":
+        a, sr = _k.create(text, voice=KVOICE, speed=KSPEED, lang="en-gb" if KVOICE.startswith("b") else "en-us"); assert sr == SR
+        return a.astype("float32")
     """One sentence -> mono float32 at SR. Cached by text+voice+speed so re-runs cost nothing."""
     key = hashlib.sha1(f"{MODEL}|{VOICE}|{SPEED}|{text}".encode()).hexdigest()[:16]
     mp3, wav = f"{CACHE}/{key}.mp3", f"{CACHE}/{key}.wav"
