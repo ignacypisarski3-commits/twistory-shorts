@@ -2,8 +2,9 @@
 
 **Name:** Bramblecott
 **Handle (suggested):** @BramblecottTown (fallbacks: @BramblecottRules, @WrenOfBramblecott)
-**Format:** "In this town…" Shorts. Each video is one rule of a fictional village, told by Wren, a 12-year-old girl
-in a mustard-yellow raincoat, and what happens when someone breaks the rule. Creepy storybook look, twist endings.
+**Format:** "In this town…" Shorts. Each video is one rule of a fictional village and what happens when someone breaks it,
+told by a male storyteller about Wren (12, mustard-yellow raincoat) and her rival Brooke (blonde ponytail, pink puffer jacket).
+Short #1 is in the 2D storybook look; #2 onward use a blocky 3D game look. Twist endings, hook in the first 5 seconds.
 
 ## Description (paste into YouTube Studio → Customization → Basic info)
 
@@ -11,7 +12,7 @@ Welcome to Bramblecott, a little village with very strange rules.
 
 Hum when you walk past the lake. Never whistle after dark. And whatever you do, don't grow taller than the mayor.
 
-I'm Wren. I've lived here my whole life. Every Short is one of our town's rules, and what happens when someone breaks it.
+Meet Wren, and her rival Brooke. Every Short is one of the town's rules, and what happens when someone breaks it.
 
 Follow so you don't miss a rule. You never know which one will matter.
 

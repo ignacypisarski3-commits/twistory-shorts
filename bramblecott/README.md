@@ -1,8 +1,15 @@
 # Bramblecott: "In this town…" Shorts (second channel)
 
 A separate channel from Twistory. Each Short is one rule of the fictional village of Bramblecott, told by Wren
-(12, two long dark-brown braids, mustard-yellow raincoat), with a twist ending. Hand-drawn 2D storybook look
-(`tools/style.txt`), af_heart voice at speed 1.0, eerie music-box music, amber captions.
+(12, braids, mustard-yellow raincoat) and her rival Brooke (blonde ponytail, pink puffer jacket), told by a male
+storyteller, with a twist ending and the rule plus the stakes in the first 5 seconds. Look per spec `"style"`:
+`storybook` (#1, 2D) or `roblox` (#2-#12; the prompts and style text never use the brand name, the image checker blocks it),
+`blockyfree` (#13+, free mode). Voice: ElevenLabs "Bill" via fal.ai (#1-#9); Kokoro bm_george locally (#10+).
+
+## Free mode (no fal.ai credit)
+`FREE=1 KSPEED=1.15 python3 tools/make.py <slug>`: local SDXL-Turbo images (`tools/local_gen.py`, CPU, ~15 s each;
+use `GW=576 GH=1024` and short prompts, max ~70 tokens, one character per shot, or it duplicates people), Kokoro voice,
+no hook clip. Never load the image model twice at once (out of memory). `tools/run_queue.sh` builds several in a row.
 
 Channel kit (name, description, profile picture, banner): `channel/CHANNEL_KIT.md`.
 

@@ -20,7 +20,7 @@ for bi, ps in enumerate(PROMPTS[slug]):
         if os.path.exists(out): continue
         os.makedirs(os.path.dirname(out), exist_ok=True)
         seed = int(os.environ.get("SEED_OFFSET", "0")) + 1000 + bi * 10 + k
-        im = pipe(prompt=f"{STYLES.get(slug, STYLE)}, {p}", width=768, height=1344, num_inference_steps=int(os.environ.get("STEPS", "4")), guidance_scale=0.0,
+        im = pipe(prompt=f"{STYLES.get(slug, STYLE)}, {p}", width=int(os.environ.get("GW", "768")), height=int(os.environ.get("GH", "1344")), num_inference_steps=int(os.environ.get("STEPS", "4")), guidance_scale=0.0,
                   generator=torch.Generator().manual_seed(seed)).images[0]
         im.convert("RGB").save(out, quality=95); n += 1
         print(f"[{n}] {slug} beat {bi} img {k} ({round(time.time() - t0)}s)", flush=True)
