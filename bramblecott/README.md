@@ -1,6 +1,6 @@
 # Bramblecott: "In this town…" Shorts (second channel)
 
-A separate channel from Twistory. Each Short is one rule of the fictional village of Bramblecott, told by Wren
+A separate channel from Twistory. Each Short is one rule of the fictional village of Bramblecott, about Wren
 (12, braids, mustard-yellow raincoat) and her rival Brooke (blonde ponytail, pink puffer jacket), told by a male
 storyteller, with a twist ending and the rule plus the stakes in the first 5 seconds. Look per spec `"style"`:
 `storybook` (#1, 2D) or `roblox` (#2-#12; the prompts and style text never use the brand name, the image checker blocks it),
