@@ -1,0 +1,108 @@
+import { defineDurable } from "@zapier/zapier-durable";
+import { createZapierSdk } from "@zapier/zapier-sdk";
+import { z } from "zod";
+
+const sdk = createZapierSdk();
+
+// Twistory: post the next queued Short from the "Twistory queue" sheet to YouTube, then mark the row posted.
+const SHEETS_APP_KEY = "GoogleSheetsV2CLIAPI";
+const SHEETS_CONNECTION = "sheets_main";
+const SPREADSHEET_ID = "18jrEmoiStvZ-m8zQ0j9JjrKOCo8LpuJRRqUIreGTAZA";
+const WORKSHEET_ID = "0";
+const YOUTUBE_APP_KEY = "YouTubeV4CLIAPI";
+const YOUTUBE_CONNECTION = "youtube_channel";
+
+// Optional input, used only for testing: dry_run=true finds the next row but posts nothing.
+const InputSchema = z.object({ dry_run: z.boolean().nullable().optional() }).loose();
+
+const workflow = defineDurable({
+  name: "twistory-post-next-short",
+  inputSchema: InputSchema,
+  run: async (ctx, rawInput) => {
+    const input = InputSchema.parse(rawInput ?? {});
+
+    const found = await ctx.step("find-next-ready-row", async () =>
+      sdk.runAction({
+        appKey: SHEETS_APP_KEY,
+        actionType: "search",
+        actionKey: "lookup_row",
+        connection: SHEETS_CONNECTION,
+        inputs: { spreadsheet: SPREADSHEET_ID, worksheet: WORKSHEET_ID, lookup_key: "COL$E", lookup_value: "ready" },
+      }),
+    );
+
+    const row = found.data[0] as Record<string, unknown> | undefined;
+    if (!row || row["COL$E"] !== "ready") {
+      return { skipped: true, reason: "queue-empty" };
+    }
+    const rowId = String(row["id"] ?? row["row"]);
+    const slug = String(row["COL$A"] ?? "");
+    const title = String(row["COL$B"] ?? "").trim();
+    const description = String(row["COL$C"] ?? "").trim();
+    const videoUrl = String(row["COL$D"] ?? "").trim();
+
+    if (input.dry_run) {
+      return { dry_run: true, would_post: { rowId, slug, title, videoUrl } };
+    }
+
+    if (!title || !videoUrl.startsWith("https://")) {
+      await ctx.step("mark-row-invalid", async () =>
+        sdk.runAction({
+          appKey: SHEETS_APP_KEY,
+          actionType: "write",
+          actionKey: "update_row",
+          connection: SHEETS_CONNECTION,
+          inputs: { spreadsheet: SPREADSHEET_ID, worksheet: WORKSHEET_ID, row: rowId, "COL$E": "failed: missing title or video_url" },
+        }),
+      );
+      return { skipped: true, reason: "invalid-row", rowId };
+    }
+
+    const tags = Array.from(new Set((description.match(/#(\w+)/g) ?? []).map((t) => t.slice(1)))).slice(0, 10);
+
+    const upload = await ctx.step("upload-short-to-youtube", async () =>
+      sdk.runAction({
+        appKey: YOUTUBE_APP_KEY,
+        actionType: "write",
+        actionKey: "upload_video",
+        connection: YOUTUBE_CONNECTION,
+        inputs: {
+          title,
+          description,
+          video: videoUrl,
+          privacy_status: "public",
+          made_for_kids: "false",
+          tags,
+          default_language: "en",
+          default_audio_language: "en",
+        },
+      }),
+    );
+
+    const video = upload.data[0] as Record<string, unknown> | undefined;
+    const videoId = String(video?.["id"] ?? "");
+    const shortsUrl = videoId ? `https://www.youtube.com/shorts/${videoId}` : "";
+    const publishedAt = String(video?.["publishedAt"] ?? "");
+
+    await ctx.step("mark-row-posted", async () =>
+      sdk.runAction({
+        appKey: SHEETS_APP_KEY,
+        actionType: "write",
+        actionKey: "update_row",
+        connection: SHEETS_CONNECTION,
+        inputs: {
+          spreadsheet: SPREADSHEET_ID,
+          worksheet: WORKSHEET_ID,
+          row: rowId,
+          "COL$E": videoId ? "posted" : "check: upload returned no id",
+          "COL$F": shortsUrl,
+          "COL$G": publishedAt,
+        },
+      }),
+    );
+
+    return { posted: Boolean(videoId), slug, title, shortsUrl };
+  },
+});
+
+export default workflow;

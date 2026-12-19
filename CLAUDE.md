@@ -51,3 +51,9 @@ fal.ai calls (`https://fal.run/...`) need no key in code: the environment's netw
 - Never post a video that failed a check, a duplicate topic, or unverified facts.
 - Never put API keys in files, commits or logs.
 - Keep the style varied: different settings, palettes and story types from one post to the next.
+
+## Posting (Zapier, already live)
+Two Zap workflows post the next `ready` row from the "Twistory queue" sheet at 5:00 PM and 11:00 PM Europe/Berlin
+(Warsaw time): `https://zapier.com/workflow/01a28efa-4e65-7580-bcec-e3fe8e6bb76c` and
+`https://zapier.com/workflow/01a28f00-e983-75de-8752-857c68fb344d`. Their code is in `zapier/workflow.ts`.
+They mark rows `posted` (with the Shorts URL), or `failed: …` / `check: …` if something is wrong. Never post directly from a session.
