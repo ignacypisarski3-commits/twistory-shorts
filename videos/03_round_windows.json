@@ -1,0 +1,97 @@
+{
+ "slug": "03_round_windows",
+ "title": "Why Airplane Windows Are Round",
+ "desc": "The world's first jet airliner had big square windows. Then two of them broke apart in mid-air. Here's how a giant water tank revealed why every plane window is round today.",
+ "tags": [
+  "#shorts",
+  "#aviation",
+  "#engineering",
+  "#science",
+  "#didyouknow"
+ ],
+ "hook_motion": "fluffy clouds drift past outside the airplane window, sunlight shifts gently, camera slowly pushes toward the window",
+ "beats": [
+  {
+   "text": "Look at any airplane window. The corners are always round. And that's because of a mistake that cost lives.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "In 1952, Britain launched the world's first jet airliner, the Comet. It was fast, quiet, and beautiful, with big square windows.",
+   "label": "THE COMET, 1952",
+   "fx": null
+  },
+  {
+   "text": "Then, in 1954, two Comets broke apart in mid-air, just months apart.",
+   "label": "1954",
+   "fx": "boom"
+  },
+  {
+   "text": "No one could figure out why. So engineers did something wild: they put an entire plane in a giant water tank.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Over and over, they pumped it full of pressure, just like a real flight, and then let it back down.",
+   "label": [
+    "count",
+    3000,
+    " CYCLES"
+   ],
+   "fx": null
+  },
+  {
+   "text": "After about three thousand cycles, the metal suddenly ripped open. And the crack started at the corner of a window.",
+   "label": "THE CORNER",
+   "fx": "boom"
+  },
+  {
+   "text": "You see, sharp corners concentrate stress. Every flight, the metal there flexed a little more, until it tore.",
+   "label": "SHARP = STRESS",
+   "fx": null
+  },
+  {
+   "text": "A round corner spreads that stress out evenly. So from then on, airplane windows got curves.",
+   "label": "ROUND = SAFE",
+   "fx": null
+  },
+  {
+   "text": "So next time you fly, those rounded corners are the reason you get there.",
+   "label": null,
+   "fx": null
+  }
+ ],
+ "prompts": [
+  [
+   "close up of a rounded oval airplane cabin window with a view of fluffy clouds outside",
+   "a passenger jet flying above white clouds in a bright blue sky"
+  ],
+  [
+   "a sleek silver 1950s British jet airliner with big square windows on a runway, crowds admiring it",
+   "elegant 1950s passengers in hats and suits boarding a silver jet airliner"
+  ],
+  [
+   "a 1950s silver jet airliner snapping in half in mid air above the sea, explosion and flying debris, dramatic"
+  ],
+  [
+   "1950s engineers in white coats looking puzzled at airplane wreckage in a large hangar",
+   "a whole silver airplane body sitting inside a huge rectangular indoor tank filled with water inside a hangar, engineers on walkways"
+  ],
+  [
+   "1950s engineers turning valves and watching pressure gauges connected to an airplane inside a water tank"
+  ],
+  [
+   "extreme close up of a jagged crack ripping through aluminum at the sharp corner of a square airplane window"
+  ],
+  [
+   "a square airplane window with glowing red stress lines concentrated at its sharp corners, technical illustration"
+  ],
+  [
+   "a white airplane body seen from outside with a row of smooth rounded oval windows, soft blue glow"
+  ],
+  [
+   "a happy passenger looking out a rounded airplane window at a beautiful sunset above the clouds"
+  ]
+ ],
+ "status": "ready"
+}

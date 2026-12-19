@@ -1,0 +1,87 @@
+{
+ "slug": "06_titanic_key",
+ "title": "Why Titanic's Lookouts Had No Binoculars",
+ "desc": "The night Titanic hit the iceberg, its lookouts had no binoculars. The reason was one small key, taken off the ship by accident. In 2007 it sold for about £90,000.",
+ "tags": [
+  "#shorts",
+  "#titanic",
+  "#history",
+  "#didyouknow",
+  "#mystery"
+ ],
+ "hook_motion": "the ocean liner glides forward through the dark calm sea toward the iceberg, smoke drifts from the funnels, stars twinkle, camera slowly pushes in",
+ "beats": [
+  {
+   "text": "The night Titanic hit the iceberg, the two men watching for danger had no binoculars. And it all came down to one tiny key.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "You see, right before the voyage, the ship's officers got shuffled around. One officer, David Blair, was told to stay behind.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "He packed his things, left the ship, and accidentally took a key with him.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "That key opened a locker in the crow's nest, where the lookouts' binoculars were kept.",
+   "label": "LOCKED",
+   "fx": null
+  },
+  {
+   "text": "So for the whole voyage, the lookouts were searching the dark ocean with just their eyes.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Late on April fourteenth, lookout Fred Fleet spotted the iceberg. But by then, it was way too close.",
+   "label": "APRIL 14, 1912",
+   "fx": "boom"
+  },
+  {
+   "text": "Later, he was asked if binoculars would have helped. He said they'd have seen it in time to get out of the way.",
+   "label": "\"ENOUGH TO GET OUT OF THE WAY\"",
+   "fx": null
+  },
+  {
+   "text": "Nobody knows if that's true. But in 2007, that little key sold at auction for about ninety thousand pounds.",
+   "label": [
+    "count",
+    90000,
+    " POUNDS"
+   ],
+   "fx": "flash"
+  }
+ ],
+ "prompts": [
+  [
+   "one single giant ocean liner with four funnels sailing at night on a calm black ocean, a white iceberg far ahead in the dark",
+   "two lookout sailors in the crow's nest of a ship at night squinting into the darkness with their bare eyes, empty hands, freezing cold breath"
+  ],
+  [
+   "a 1912 ship officer in uniform carrying a suitcase walking down the gangway from a huge ocean liner at a busy harbor"
+  ],
+  [
+   "close up of a small old brass key resting in a ship officer's gloved hand"
+  ],
+  [
+   "a locked wooden locker in a ship's crow's nest with old brass binoculars inside"
+  ],
+  [
+   "two lookout sailors in a crow's nest squinting into a pitch black ocean at night, stars above"
+  ],
+  [
+   "a huge iceberg looming suddenly out of the darkness right in front of an ocean liner at night, dramatic"
+  ],
+  [
+   "a sailor answering questions at a 1912 inquiry hearing in a formal wood paneled room, officials listening"
+  ],
+  [
+   "a small old brass key on a red velvet cushion on a pedestal at an auction, bidders raising paddles in the background"
+  ]
+ ],
+ "status": "ready"
+}

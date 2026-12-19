@@ -1,0 +1,97 @@
+{
+ "slug": "09_sandy_island",
+ "title": "The Island That Never Existed",
+ "desc": "For over 100 years Sandy Island sat on world maps between Australia and New Caledonia. In 2012 scientists sailed there and found only open ocean, over 1,400 meters deep.",
+ "tags": [
+  "#shorts",
+  "#geography",
+  "#maps",
+  "#mystery",
+  "#didyouknow"
+ ],
+ "hook_motion": "camera slowly zooms into the small mysterious island on the old map, the compass needle spins, the paper edges flutter",
+ "beats": [
+  {
+   "text": "For over a hundred years, there was an island on the world's maps that didn't exist.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "It was called Sandy Island, and it sat in the Pacific Ocean, between Australia and New Caledonia.",
+   "label": "SANDY ISLAND",
+   "fx": null
+  },
+  {
+   "text": "It showed up on world maps, in scientific atlases, and even on Google Earth, as a dark shape in the blue.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Then, in 2012, a team of Australian scientists was sailing nearby, and they noticed something odd.",
+   "label": "2012",
+   "fx": null
+  },
+  {
+   "text": "Their ship's charts showed open, deep water. But the world maps showed an island. So they went to check.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "When they got there, there was nothing. No sand, no rocks. Just ocean, over a kilometer deep.",
+   "label": [
+    "count",
+    1400,
+    " M DEEP"
+   ],
+   "fx": "flash"
+  },
+  {
+   "text": "Turns out, the island was probably first reported by a whaling ship back in 1876. And mapmakers just kept copying it.",
+   "label": "1876",
+   "fx": null
+  },
+  {
+   "text": "Once one map had it, the next map trusted that one. For more than a century.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "So yes, scientists had to officially un-discover an island.",
+   "label": "UN-DISCOVERED",
+   "fx": null
+  }
+ ],
+ "prompts": [
+  [
+   "an old nautical map of the Pacific Ocean with a small mysterious island and a compass rose"
+  ],
+  [
+   "one single round globe on a wooden stand, showing the Pacific Ocean and Australia, a tiny island circled in red"
+  ],
+  [
+   "an old atlas open on a desk showing a small island in a blue ocean",
+   "satellite view of a deep blue ocean with a strange dark island shape"
+  ],
+  [
+   "a white research ship sailing on the open Pacific Ocean, bright blue sky",
+   "scientists on a ship deck studying charts, puzzled"
+  ],
+  [
+   "one single scientist with glasses at a ship's chart table holding two paper maps side by side, puzzled"
+  ],
+  [
+   "endless open blue ocean with nothing on the horizon, a lone research ship, very deep water"
+  ],
+  [
+   "a 19th century whaling ship with sails on the ocean, sailors on deck",
+   "a 19th century mapmaker copying a map by candlelight with a quill pen"
+  ],
+  [
+   "a stack of old maps copied from one another on a wooden desk, a magnifying glass"
+  ],
+  [
+   "a scientist erasing a small island from a giant map with a big pink eraser, funny"
+  ]
+ ],
+ "status": "ready"
+}

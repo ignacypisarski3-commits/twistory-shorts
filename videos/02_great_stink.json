@@ -1,0 +1,102 @@
+{
+ "slug": "02_great_stink",
+ "title": "The Summer London Couldn't Breathe",
+ "desc": "In 1858 the River Thames smelled so bad that Parliament finally acted. The engineer they hired doubled the size of every pipe, and that's why his sewers still work today.",
+ "tags": [
+  "#shorts",
+  "#history",
+  "#london",
+  "#engineering",
+  "#didyouknow"
+ ],
+ "hook_motion": "gentlemen in top hats gag and press handkerchiefs to their noses as yellow haze drifts over the river, a small boat moves slowly, camera slowly pushes in",
+ "beats": [
+  {
+   "text": "In the summer of 1858, London smelled so bad that politicians talked about moving out of the city.",
+   "label": "LONDON, 1858",
+   "fx": null
+  },
+  {
+   "text": "You see, for centuries, Londoners dumped everything into the River Thames. And I mean everything.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Then came one of the hottest summers anyone could remember, and the river started to cook.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "The smell was so strong, people couldn't go near the water. Newspapers called it the Great Stink.",
+   "label": "THE GREAT STINK",
+   "fx": null
+  },
+  {
+   "text": "Inside Parliament, right on the riverbank, they soaked the curtains in chemicals just to keep working.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "It didn't help. So for once, they moved fast. In just eighteen days, they approved a massive new sewer system.",
+   "label": [
+    "count",
+    18,
+    " DAYS"
+   ],
+   "fx": null
+  },
+  {
+   "text": "The engineer, Joseph Bazalgette, did something strange. He worked out how big the pipes needed to be, then doubled it.",
+   "label": "× 2",
+   "fx": "flash"
+  },
+  {
+   "text": "Everyone thought he was wasting money. But London kept growing, from under three million people to nearly nine million.",
+   "label": [
+    "count",
+    9000000,
+    " PEOPLE"
+   ],
+   "fx": null
+  },
+  {
+   "text": "And those same oversized sewers he built are still working under the city today.",
+   "label": "STILL WORKING",
+   "fx": null
+  }
+ ],
+ "prompts": [
+  [
+   "Victorian London in 1858, the Houses of Parliament beside the River Thames, hazy yellow sky, gentlemen in top hats holding handkerchiefs over their noses"
+  ],
+  [
+   "Victorian London sewage pipes pouring filthy water into the River Thames, dirty brown river",
+   "Victorian people throwing buckets of waste out of windows into a dirty river"
+  ],
+  [
+   "blazing hot sun over Victorian London, heat waves rising from the murky brown River Thames"
+  ],
+  [
+   "Victorian people on a riverbank gagging and covering their noses, green stink clouds rising from the river",
+   "a Victorian newspaper boy in a flat cap shouting on a busy London street holding a stack of newspapers"
+  ],
+  [
+   "Victorian politicians in top hats standing on the floor of a grand gothic hall, dipping long red curtains into buckets of chemicals"
+  ],
+  [
+   "Victorian politicians in a grand chamber cheering while one signs a large document with a quill pen"
+  ],
+  [
+   "a Victorian engineer with big mutton chop whiskers studying blueprints of enormous sewer tunnels at a wooden desk",
+   "Victorian workmen in flat caps and waistcoats digging a huge brick sewer tunnel by lantern light"
+  ],
+  [
+   "a crowded busy Victorian London street full of people, horse carriages and shops",
+   "modern London skyline at golden hour with busy crowds of people"
+  ],
+  [
+   "a huge old Victorian brick sewer tunnel still in use today, lit by modern lights, water flowing"
+  ]
+ ],
+ "status": "ready"
+}

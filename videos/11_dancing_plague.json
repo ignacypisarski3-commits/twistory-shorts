@@ -1,0 +1,93 @@
+{
+ "slug": "11_dancing_plague",
+ "title": "The City That Couldn't Stop Dancing",
+ "desc": "In 1518, hundreds of people in Strasbourg started dancing and couldn't stop. The city's cure? Hire musicians and build a stage. Here's how history's strangest epidemic unfolded.",
+ "tags": [
+  "#shorts",
+  "#history",
+  "#mystery",
+  "#didyouknow",
+  "#weirdhistory"
+ ],
+ "hook_motion": "the woman spins and dances wildly in the street while shocked townspeople step back and stare, her dress swirls, camera slowly pushes in",
+ "status": "ready",
+ "beats": [
+  {
+   "text": "In 1518, a city tried to cure a terrifying epidemic, by throwing a party.",
+   "label": "STRASBOURG, 1518",
+   "fx": null
+  },
+  {
+   "text": "It started one July day, when a woman named Frau Troffea stepped into the street and began to dance.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "No music. No reason. And she couldn't stop. For days.",
+   "label": "CAN'T STOP",
+   "fx": "flash"
+  },
+  {
+   "text": "Then her neighbors joined in. Within weeks, dozens of people were dancing in the streets, day and night. Some say by late summer, it was hundreds.",
+   "label": "UP TO 400",
+   "fx": null
+  },
+  {
+   "text": "So the city asked its doctors for help. And their advice was strange. The dancers needed to dance even more.",
+   "label": "DANCE MORE?",
+   "fx": null
+  },
+  {
+   "text": "You see, the doctors believed the dancers had overheated blood, and the only cure was to dance it out.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "So the city cleared out halls, built a wooden stage, and even hired musicians to keep everyone going.",
+   "label": "HIRED A BAND",
+   "fx": null
+  },
+  {
+   "text": "It backfired. Even more people joined in, and some reportedly collapsed from exhaustion.",
+   "label": null,
+   "fx": "boom"
+  },
+  {
+   "text": "Finally, the city banned public dancing, and sent the worst dancers to a shrine in the hills to pray. And slowly, the strangest epidemic in history just stopped.",
+   "label": "IT STOPPED",
+   "fx": null
+  }
+ ],
+ "prompts": [
+  [
+   "a medieval 1518 town square in Strasbourg with half-timbered houses, a crowd of townspeople in 16th century clothing dancing wildly while musicians play"
+  ],
+  [
+   "one single woman in a plain 16th century peasant dress and white headscarf starting to dance alone on a cobblestone street of half-timbered houses, neighbors staring from doorways"
+  ],
+  [
+   "one single exhausted medieval woman still dancing at night under a full moon on an empty cobblestone street, torn shoes, swirling motion"
+  ],
+  [
+   "dozens of medieval townspeople in 16th century clothing dancing uncontrollably through a narrow street of half-timbered houses, dramatic",
+   "a huge crowd of medieval people dancing in a cathedral square at sunset, worried onlookers"
+  ],
+  [
+   "16th century city councilmen in robes and doctors in long dark gowns arguing around a wooden table in a candlelit medieval hall"
+  ],
+  [
+   "a medieval doctor in a long dark gown pointing at an old anatomy drawing of a human body with red glowing veins, candlelight"
+  ],
+  [
+   "medieval musicians playing drums, pipes and fiddles on a wooden stage in a town square while townspeople dance",
+   "medieval carpenters building a wooden stage in a town square, a guildhall in the background"
+  ],
+  [
+   "chaotic medieval street full of people dancing frantically, some collapsing exhausted on the cobblestones, dramatic"
+  ],
+  [
+   "medieval townspeople in 16th century clothing walking up a forested hill path toward a small stone chapel in a cave, calm golden light",
+   "an empty quiet medieval town square at dawn with a lone abandoned drum on a wooden stage"
+  ]
+ ]
+}

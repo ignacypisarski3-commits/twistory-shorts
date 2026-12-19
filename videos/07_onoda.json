@@ -1,0 +1,104 @@
+{
+ "slug": "07_onoda",
+ "title": "The Soldier Who Fought For 29 Years",
+ "desc": "Hiroo Onoda kept fighting World War II in the Philippine jungle for 29 years, because no one could give him the one order he'd accept. In 1974, his old commander finally did.",
+ "tags": [
+  "#shorts",
+  "#history",
+  "#ww2",
+  "#didyouknow",
+  "#truestory"
+ ],
+ "hook_motion": "the soldier slowly turns his head scanning the jungle, leaves sway in the wind, sunbeams flicker through the trees, camera slowly pushes in",
+ "beats": [
+  {
+   "text": "This soldier kept fighting World War Two for twenty-nine years after it ended.",
+   "label": [
+    "count",
+    29,
+    " YEARS"
+   ],
+   "fx": null
+  },
+  {
+   "text": "In 1944, a young Japanese officer named Hiroo Onoda was sent to an island in the Philippines. His orders: never surrender. Ever.",
+   "label": "NEVER SURRENDER",
+   "fx": null
+  },
+  {
+   "text": "A year later, the war ended. Leaflets fell from the sky saying it was over. He decided they were fake.",
+   "label": "FAKE?",
+   "fx": null
+  },
+  {
+   "text": "So he stayed. Living in the jungle, hiding, convinced the war was still going on.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Years passed. Search parties came. His own family dropped letters. He thought it was all a trick.",
+   "label": [
+    "count",
+    1974,
+    "",
+    1945
+   ],
+   "fx": null
+  },
+  {
+   "text": "Then, in 1974, a young adventurer named Norio Suzuki went looking for him, and actually found him.",
+   "label": "1974",
+   "fx": "flash"
+  },
+  {
+   "text": "But Onoda still wouldn't leave. Only his commanding officer could relieve him of duty.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "So Japan found his old commander, who was now working in a bookstore, and flew him to the island.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "He read Onoda his new orders. And only then, after twenty-nine years, did he finally lay down his rifle.",
+   "label": "MISSION OVER",
+   "fx": null
+  }
+ ],
+ "prompts": [
+  [
+   "one lone Japanese soldier in a faded khaki 1940s uniform and cap standing in a dense tropical jungle, old bolt action rifle on his shoulder"
+  ],
+  [
+   "a young Japanese World War Two officer saluting while receiving orders, 1944",
+   "a tropical island in the Philippines seen from a boat, dense green jungle"
+  ],
+  [
+   "paper leaflets falling from the sky over a tropical jungle, a soldier holding one up suspiciously"
+  ],
+  [
+   "one Japanese soldier in a faded khaki 1940s uniform and cap peeking out from behind huge jungle leaves, watching carefully",
+   "a small hidden jungle camp with a hut made of leaves"
+  ],
+  [
+   "a 1950s search party of men in plain khaki shirts and caps walking through the jungle shouting through old metal megaphones",
+   "letters fluttering down from a small plane over the jungle"
+  ],
+  [
+   "a young Japanese man in his twenties with a hiking backpack meeting a ragged soldier in an old khaki uniform face to face in the jungle, 1974"
+  ],
+  [
+   "a stubborn ragged old soldier crossing his arms and shaking his head in the jungle"
+  ],
+  [
+   "an elderly Japanese man working in a small cozy bookstore surrounded by books",
+   "a 1970s airplane flying over a green tropical island"
+  ],
+  [
+   "an elderly Japanese officer reading orders from a paper to a ragged soldier in the jungle, the soldier standing at attention",
+   "a thin soldier in a faded old khaki 1940s uniform bowing and handing over an old bolt action rifle, sunset over the jungle"
+  ]
+ ],
+ "status": "ready"
+}

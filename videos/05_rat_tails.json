@@ -1,0 +1,96 @@
+{
+ "slug": "05_rat_tails",
+ "title": "The Rat Plan That Backfired",
+ "desc": "In 1902 Hanoi paid people for every rat tail they brought in. Then people started seeing rats with no tails. The true story behind one of economics' favorite lessons.",
+ "tags": [
+  "#shorts",
+  "#history",
+  "#economics",
+  "#didyouknow",
+  "#weirdhistory"
+ ],
+ "hook_motion": "a rat scurries quickly across the street, vendors and pedestrians move about the market, camera slowly pushes in",
+ "beats": [
+  {
+   "text": "In 1902, the city of Hanoi had a rat problem. So the government made a deal: bring us a rat tail, and we'll pay you.",
+   "label": "HANOI, 1902",
+   "fx": null
+  },
+  {
+   "text": "You see, French officials had just built shiny new sewers under the city. And the rats loved them.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "So they hired rat catchers, and they offered a reward to anyone who could help.",
+   "label": "REWARD: 1 CENT",
+   "fx": null
+  },
+  {
+   "text": "At first, it worked. Thousands of tails came in every day.",
+   "label": [
+    "count",
+    20000,
+    " TAILS"
+   ],
+   "fx": null
+  },
+  {
+   "text": "But then, people started noticing something weird: rats running around the streets, with no tails.",
+   "label": "NO TAILS?",
+   "fx": null
+  },
+  {
+   "text": "Turns out, hunters were catching rats, cutting off the tails, and letting them go. A rat without a tail can still make more rats.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Then it got worse. Inspectors found farms outside the city where people were breeding rats on purpose.",
+   "label": "RAT FARMS",
+   "fx": "flash"
+  },
+  {
+   "text": "The reward was cancelled. And the city was left with more rats than ever.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Economists still use this story today. When you pay for a result, people find the easiest way to fake it.",
+   "label": null,
+   "fx": null
+  }
+ ],
+ "prompts": [
+  [
+   "a colonial era street in Hanoi in 1902 with French colonial buildings and street vendors, a rat scurrying across the road",
+   "a French colonial official in a white suit handing a coin to a local man"
+  ],
+  [
+   "new brick sewer tunnels under a city in 1902 crawling with rats, dim lantern light"
+  ],
+  [
+   "rat catchers in 1902 climbing down into a sewer with lanterns and wooden traps",
+   "a long line of local people in 1900s clothing waiting at an old wooden colonial office desk to collect coins, no computers"
+  ],
+  [
+   "a colonial clerk at a desk surrounded by boxes overflowing with rat tails, writing in a ledger"
+  ],
+  [
+   "a confused man on an old 1902 Hanoi street pointing at a rat with no tail running past"
+  ],
+  [
+   "a sneaky human man in a straw hat crouching in a dark alley, opening his hands to let a small rat run away"
+  ],
+  [
+   "a shocked human inspector in a white colonial suit and pith helmet opening a barn door to find wooden cages full of small rats"
+  ],
+  [
+   "an old city street overrun by hundreds of rats, people panicking and jumping on chairs"
+  ],
+  [
+   "a modern economics professor pointing at a chalkboard graph in a lecture hall"
+  ]
+ ],
+ "status": "ready"
+}

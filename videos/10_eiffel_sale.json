@@ -1,0 +1,94 @@
+{
+ "slug": "10_eiffel_sale",
+ "title": "The Man Who Sold the Eiffel Tower",
+ "desc": "In 1925 con man Victor Lustig posed as a government official and sold the Eiffel Tower to a scrap dealer. The buyer was too embarrassed to report it, so Lustig came back to try again.",
+ "tags": [
+  "#shorts",
+  "#history",
+  "#paris",
+  "#truecrime",
+  "#didyouknow"
+ ],
+ "hook_motion": "the smug con man tips his hat and smirks, pedestrians stroll past, clouds drift behind the Eiffel Tower",
+ "beats": [
+  {
+   "text": "In 1925, a man sold the Eiffel Tower. Then he came back and tried to sell it again.",
+   "label": "PARIS, 1925",
+   "fx": null
+  },
+  {
+   "text": "His name was Victor Lustig, and he'd read something in the newspaper: the tower was rusting, and repairs were super expensive.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "So he posed as a government official. He made fake letters and invited six scrap metal dealers to a fancy hotel.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "He told them, in secret, that the city was going to tear the tower down and sell it for scrap. And one of them could have it.",
+   "label": "TOP SECRET",
+   "fx": null
+  },
+  {
+   "text": "One dealer, André Poisson, wanted it badly. He even paid Lustig a bribe on top of the price.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Lustig grabbed the cash and fled to Austria. Then he waited for the police to come after him.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "But they never came. Poisson was so embarrassed, he never reported it.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "So about a month later, Lustig came back, and tried the whole thing again.",
+   "label": "AGAIN",
+   "fx": "flash"
+  },
+  {
+   "text": "This time, the buyer went to the police. But by then, Lustig was already gone.",
+   "label": null,
+   "fx": null
+  }
+ ],
+ "prompts": [
+  [
+   "a smug con man in a 1920s suit and fedora standing in a Paris street, the one single Eiffel Tower far away in the background",
+   "wide view of 1920s Paris rooftops at sunset with the one single Eiffel Tower in the distance"
+  ],
+  [
+   "one single smooth con man with slicked hair in a 1920s suit sitting alone at a Paris cafe table reading a newspaper",
+   "close up of rusty iron beams of the Eiffel Tower with a few 1920s workers painting them, Paris rooftops below"
+  ],
+  [
+   "a 1920s con man stamping fake official letters at a desk",
+   "a fancy 1920s Paris hotel lobby with chandeliers, businessmen in suits arriving"
+  ],
+  [
+   "a 1920s con man whispering a secret to a group of businessmen in a hotel room",
+   "a junkyard full of scrap iron beams and rivets with a 1920s crane, Paris in the background"
+  ],
+  [
+   "two 1920s businessmen in suits shaking hands across a hotel desk, one slipping a white envelope of cash under the table"
+  ],
+  [
+   "a 1920s steam train leaving Paris, a man in a fedora looking out the window holding a suitcase"
+  ],
+  [
+   "an embarrassed 1920s businessman hiding his face in his hands at his office desk"
+  ],
+  [
+   "a 1920s con man walking back into Paris with a smirk, the Eiffel Tower behind him"
+  ],
+  [
+   "two 1920s French policemen standing in the doorway of an empty hotel room looking surprised, curtains blowing at an open window"
+  ]
+ ],
+ "status": "ready"
+}

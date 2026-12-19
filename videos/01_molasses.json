@@ -1,0 +1,107 @@
+{
+ "slug": "01_molasses",
+ "title": "The Deadliest Wave Was Made of Syrup",
+ "desc": "In 1919 a 25-foot wave of molasses tore through Boston at 35 mph. Here's how a leaky tank, painted brown to hide the leaks, caused one of history's strangest disasters.",
+ "tags": [
+  "#shorts",
+  "#history",
+  "#boston",
+  "#didyouknow",
+  "#weirdhistory"
+ ],
+ "hook_motion": "the giant wave of dark brown syrup surges forward and crashes down the street toward the camera, splashing, people run away in panic",
+ "beats": [
+  {
+   "text": "In 1919, a wave as tall as a house rolled through Boston at thirty-five miles an hour.",
+   "label": "BOSTON, 1919",
+   "fx": null
+  },
+  {
+   "text": "And it wasn't water. It was molasses.",
+   "label": "MOLASSES",
+   "fx": "flash"
+  },
+  {
+   "text": "You see, a company had built a giant tank by the harbor, five stories tall, holding over two million gallons of sticky syrup.",
+   "label": [
+    "count",
+    2300000,
+    " GALLONS"
+   ],
+   "fx": null
+  },
+  {
+   "text": "From day one, it leaked. Neighbors would walk past and scoop up the drips to take home.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "So the company fixed it, by painting the tank brown, so the leaks wouldn't show.",
+   "label": "FIXED IT?",
+   "fx": null
+  },
+  {
+   "text": "Then one January day, it got unusually warm.",
+   "label": "JANUARY 15",
+   "fx": null
+  },
+  {
+   "text": "With a sound like a machine gun, the rivets popped, and the whole tank burst open.",
+   "label": null,
+   "fx": "boom"
+  },
+  {
+   "text": "A brown wave, twenty-five feet tall, swept through the streets, crushing buildings and bending the steel of an elevated railway.",
+   "label": "25 FEET TALL",
+   "fx": "shake"
+  },
+  {
+   "text": "Twenty-one people were killed. And as the molasses cooled, it turned thick as cement, trapping anyone caught inside.",
+   "label": "21 LIVES",
+   "fx": null
+  },
+  {
+   "text": "It took weeks to clean up. And locals say that on hot summer days, the neighborhood smelled sweet for decades.",
+   "label": null,
+   "fx": null
+  }
+ ],
+ "prompts": [
+  [
+   "a towering wall of thick dark brown syrup like a giant chocolate tsunami wave crashing down an old 1919 Boston street, liquid splashes, brick buildings, people running away",
+   "an old 1919 Boston street with brick buildings and an elevated railway, sunny winter day"
+  ],
+  [
+   "cartoon drawing of a wooden spoon dripping thick dark brown molasses syrup into a glass jar on a kitchen table"
+  ],
+  [
+   "a gigantic round riveted steel storage tank five stories tall next to Boston harbor in 1919, old ships in the background",
+   "1919 workmen in flat caps, suspenders and overalls standing small next to an enormous riveted steel tank"
+  ],
+  [
+   "brown syrup leaking and dripping down the side of a huge riveted steel tank",
+   "1919 neighborhood kids in old clothes catching dripping brown syrup from a leaking tank in tin cups"
+  ],
+  [
+   "a worker on a tall ladder painting a giant steel tank dark brown with a big brush, 1919"
+  ],
+  [
+   "a big thermometer rising, sunny warm January day in old Boston, melting snow on a brick street"
+  ],
+  [
+   "a huge steel tank bursting open, metal rivets flying, explosion of brown syrup, dramatic action scene"
+  ],
+  [
+   "a massive glossy liquid wave of dark brown syrup crashing through a 1919 city street with horse carts and no cars, splashing, smashing wooden buildings, bending a steel elevated railway",
+   "a horse cart and people in 1919 clothes, flat caps and long coats, stuck in a flood of thick brown molasses on an old cobblestone street, no cars, chaos"
+  ],
+  [
+   "a city street covered in thick sticky brown molasses, rescuers in 1919 clothes, somber gray mood"
+  ],
+  [
+   "old fashioned 1919 firemen in long coats and brass helmets spraying hoses to wash brown syrup off a cobblestone street",
+   "a quiet old Boston neighborhood on a hot summer evening, warm golden haze"
+  ]
+ ],
+ "status": "ready"
+}

@@ -1,0 +1,7 @@
+build/
+output/
+models/
+fal/
+assets/
+__pycache__/
+*.pyc

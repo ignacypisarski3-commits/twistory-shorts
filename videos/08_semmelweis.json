@@ -1,0 +1,92 @@
+{
+ "slug": "08_semmelweis",
+ "title": "The Doctor Everyone Laughed At",
+ "desc": "In 1847 Ignaz Semmelweis figured out that doctors' unwashed hands were killing mothers in childbirth. The death rate fell sharply, and his colleagues still ruined his career.",
+ "tags": [
+  "#shorts",
+  "#history",
+  "#medicine",
+  "#science",
+  "#didyouknow"
+ ],
+ "hook_motion": "the doctor walks forward down the hospital corridor toward the camera, his long coat sways, light shifts through the windows",
+ "beats": [
+  {
+   "text": "In 1847, a doctor discovered how to save thousands of lives. And for that, other doctors destroyed his career.",
+   "label": "VIENNA, 1847",
+   "fx": null
+  },
+  {
+   "text": "His name was Ignaz Semmelweis, and he worked at a hospital in Vienna that had two maternity wards.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "In one ward, run by midwives, few mothers died. In the other, run by doctors, the death rate was more than double.",
+   "label": "× 2",
+   "fx": null
+  },
+  {
+   "text": "Mothers literally begged to be sent to the midwives' ward.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Then a friend of his died after being cut by a scalpel during an autopsy. And he had the exact same symptoms as the mothers.",
+   "label": null,
+   "fx": "boom"
+  },
+  {
+   "text": "That's when it clicked. Doctors were coming straight from the autopsy room to deliver babies, without washing their hands.",
+   "label": null,
+   "fx": "flash"
+  },
+  {
+   "text": "So he made everyone scrub their hands in a chlorine solution. And the death rate dropped to around one or two percent.",
+   "label": "DEATHS: ~1–2%",
+   "fx": null
+  },
+  {
+   "text": "But other doctors were offended. One famous doctor even said that a gentleman's hands are clean.",
+   "label": "\"A GENTLEMAN'S HANDS ARE CLEAN\"",
+   "fx": null
+  },
+  {
+   "text": "He was mocked, lost his job, and died in an asylum. Only years later did the world realize he'd been right all along.",
+   "label": "HE WAS RIGHT",
+   "fx": null
+  }
+ ],
+ "prompts": [
+  [
+   "one single 19th century doctor with a dark beard and long dark coat walking alone down an old hospital corridor in Vienna"
+  ],
+  [
+   "a large grand 19th century hospital building in Vienna, old street with carriages"
+  ],
+  [
+   "a bright calm 19th century maternity ward with midwives caring for mothers",
+   "a gloomy 19th century hospital ward with doctors in dark coats"
+  ],
+  [
+   "a pregnant woman in 19th century clothes pleading with a nurse at a hospital door"
+  ],
+  [
+   "19th century doctors in an old dim anatomy room, a scalpel on a tray, ominous"
+  ],
+  [
+   "one single 19th century doctor with a mustache looking shocked at his own open hands, dramatic realization",
+   "doctors in dark 19th century coats walking from the anatomy room straight into a maternity ward"
+  ],
+  [
+   "a 19th century doctor scrubbing his hands in a basin of water, other doctors lining up to wash"
+  ],
+  [
+   "arrogant 19th century doctors in top hats scoffing and laughing in a parlor"
+  ],
+  [
+   "a lonely 19th century doctor sitting by a window in a gloomy room, candlelight, melancholy"
+  ]
+ ],
+ "status": "ready"
+}

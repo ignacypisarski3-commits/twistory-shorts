@@ -1,0 +1,93 @@
+{
+ "slug": "04_plimsoll",
+ "title": "Why Ships Have This Strange Symbol",
+ "desc": "Ship owners in the 1800s were overloading old ships and insuring them for more than they were worth. One furious politician changed the law, and his line is painted on almost every ship today.",
+ "tags": [
+  "#shorts",
+  "#history",
+  "#ships",
+  "#didyouknow",
+  "#ocean"
+ ],
+ "hook_motion": "the huge cargo ship sails forward through the sea, waves splash against the hull, seagulls fly, camera slowly tracks along the ship",
+ "beats": [
+  {
+   "text": "Almost every big ship has a strange symbol painted on its side. And it exists because some owners were happy to let their ships sink.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "In the 1800s, some British owners found a trick. Buy an old, rotting ship, and insure it for way more than it's worth.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Then pack it with so much cargo that it barely floats.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "If it made the trip, they got paid. If it sank, they got paid even more.",
+   "label": "WIN-WIN?",
+   "fx": null
+  },
+  {
+   "text": "Sailors called them coffin ships. And every year, hundreds of them never came home.",
+   "label": "COFFIN SHIPS",
+   "fx": null
+  },
+  {
+   "text": "Then a politician named Samuel Plimsoll got furious. He wrote a book about it, and yelled at Parliament so hard he was forced to apologize.",
+   "label": null,
+   "fx": "shake"
+  },
+  {
+   "text": "But it worked. In 1876, the law changed. Every ship had to carry a line on its side.",
+   "label": "1876",
+   "fx": "flash"
+  },
+  {
+   "text": "If the water is above that line, the ship is overloaded, and it's not leaving port.",
+   "label": "TOO HEAVY",
+   "fx": null
+  },
+  {
+   "text": "It's called the Plimsoll line. And it's painted on almost every ship in the world.",
+   "label": "THE PLIMSOLL LINE",
+   "fx": null
+  }
+ ],
+ "prompts": [
+  [
+   "a huge cargo ship at sea seen from the side, its tall dark hull with a painted white load line mark near the waterline"
+  ],
+  [
+   "a greedy Victorian ship owner in a top hat counting money in his office, an old rotting wooden ship visible through the window",
+   "a sly Victorian businessman signing an insurance contract with a quill pen"
+  ],
+  [
+   "an old wooden cargo ship overloaded with crates and barrels, sitting dangerously low in the water, waves washing over the deck"
+  ],
+  [
+   "a greedy Victorian ship owner laughing behind a desk piled with gold coins"
+  ],
+  [
+   "an old overloaded cargo ship sinking in a stormy night sea, lightning, dramatic",
+   "worried Victorian sailors holding on to the deck of a ship in a violent storm"
+  ],
+  [
+   "an angry bearded Victorian politician shouting and pointing in Parliament while other politicians look shocked",
+   "a furious Victorian gentleman writing a book by candlelight at night"
+  ],
+  [
+   "Victorian Parliament voting on a new law, politicians raising hands, a wooden gavel"
+  ],
+  [
+   "a harbor inspector pointing at a painted waterline mark on a ship's hull at the dock"
+  ],
+  [
+   "a modern giant cargo ship sailing on a calm sea at sunset"
+  ]
+ ],
+ "status": "ready"
+}
