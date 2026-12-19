@@ -1,7 +1,7 @@
 {
  "slug": "09_letters_from_tomorrow",
  "title": "In This Town, the Mail Comes From Tomorrow",
- "desc": "In Bramblecott, every morning you get a letter from yourself, written tomorrow. Then one day, Wren's letter didn't come.\n\nAn original fictional story from Bramblecott, a village with very strange rules. Narrated by Wren. Visuals and voice made with AI.",
+ "desc": "In Bramblecott, every morning you get a letter from yourself, written tomorrow. Wren's rival Brooke always seemed to know what was coming.\n\nAn original fictional story from Bramblecott, a village with very strange rules. Visuals and voice made with AI.",
  "tags": [
   "#shorts",
   "#inthistown",
@@ -9,90 +9,91 @@
   "#storytime",
   "#creepy"
  ],
- "hook_motion": "the mailman slowly holds out a softly glowing envelope, fog drifts past the cottage door, lantern light flickers, camera slowly pushes in",
+ "hook_motion": "the mailman walks right past the house without stopping, fog drifts, the girl at the door watches him go, camera pushes in",
  "beats": [
   {
-   "text": "In this town, the mailman delivers letters from tomorrow. Every morning, one letter, from you, written tomorrow.",
+   "text": "In this town, you get a letter every morning, from yourself, written tomorrow. Today, Wren's didn't come.",
    "label": "RULE #9",
    "fx": null
   },
   {
-   "text": "Mostly it's boring stuff. 'Bring an umbrella.' 'Don't eat the fish.' 'Math test. Study.'",
+   "text": "Usually it's boring. 'Bring an umbrella.' 'Pop quiz.' Little warnings.",
    "label": null,
    "fx": null
   },
   {
-   "text": "But on Monday, my letter only said four words: 'Don't open tomorrow's letter.'",
+   "text": "Brooke wins everything. Every contest. Every game. Like she always knows what's coming.",
    "label": null,
    "fx": null
   },
   {
-   "text": "So on Tuesday morning, I waited by the door. But the mailman walked right past our house.",
+   "text": "The spelling bee final was Wren versus Brooke. Wren's letter said: 'Don't go.'",
    "label": null,
    "fx": null
   },
   {
-   "text": "'Nothing for you today, Wren,' he said. He looked sad.",
+   "text": "She went anyway. And she won. For the first time ever, she beat Brooke.",
    "label": null,
    "fx": null
   },
   {
-   "text": "'When there's no letter from tomorrow, it means there's no you tomorrow.'",
+   "text": "Brooke didn't look upset. She just smiled. 'Check your mail tomorrow.'",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Next morning, no letter. The mailman looked sad. 'No letter from tomorrow means no you tomorrow.'",
    "label": null,
    "fx": "boom"
   },
   {
-   "text": "I ran inside. I wrote a letter to myself, to yesterday. I begged. I told me everything.",
+   "text": "Then Wren saw Brooke at the end of the street, waving an envelope. In Wren's handwriting.",
    "label": null,
    "fx": null
   },
   {
-   "text": "But the mailman won't take letters going backwards.",
+   "text": "'Looking for this?' Brooke said. 'I've been taking your letters for months. How do you think I always win?'",
    "label": null,
    "fx": null
   },
   {
-   "text": "So I'm sending this one forward instead. To you.",
+   "text": "Wren can have her tomorrow back. All she has to do is lose to Brooke. Forever.",
    "label": null,
-   "fx": null
-  },
-  {
-   "text": "If you're watching this, then you're my tomorrow. Please. Write back.",
-   "label": null,
-   "fx": null
+   "fx": "boom"
   }
  ],
  "prompts": [
   [
-   "one single friendly old village mailman with a leather satchel holding out a softly glowing envelope at a crooked cottage door at dawn, fog"
+   "a blocky Roblox-style avatar mailman walking past a blocky cottage without stopping on a foggy morning, a blocky Roblox-style avatar girl with long brown braided hair and a mustard yellow raincoat watching from the open door"
   ],
   [
-   "a 12-year-old girl with two long dark brown braids and a mustard yellow raincoat reading a letter at a breakfast table and laughing, an umbrella and a math book beside her, morning light"
+   "a blocky Roblox-style avatar girl with long brown braided hair and a mustard yellow raincoat reading a letter at a breakfast table, an umbrella beside her, morning light, blocky Roblox-style kitchen"
   ],
   [
-   "close up of an old handwritten paper letter held in two small hands, a worried girl with dark brown braids behind it, blurred"
+   "a blocky Roblox-style avatar girl with a blonde high ponytail and a pink puffer jacket holding up a big gold trophy on a school stage, smug grin, confetti"
   ],
   [
-   "a 12-year-old girl with two long dark brown braids and a mustard yellow raincoat waiting at an open cottage door at dawn while one single old mailman walks past without stopping, fog"
+   "a blocky Roblox-style avatar girl with long brown braided hair and a mustard yellow raincoat and a blocky Roblox-style avatar girl with a blonde high ponytail and a pink puffer jacket facing each other on a school stage at a spelling bee, microphones, tense"
   ],
   [
-   "one single old mailman with a leather satchel turning back with a sad gentle face, misty morning street"
+   "a blocky Roblox-style avatar girl with long brown braided hair and a mustard yellow raincoat holding up a gold trophy on a school stage, shocked and happy, a blocky Roblox-style avatar girl with a blonde high ponytail and a pink puffer jacket behind her"
   ],
   [
-   "close up of one single old mailman's sad eyes under his cap, dramatic shadows"
+   "close up of a blocky Roblox-style avatar girl with a blonde high ponytail and a pink puffer jacket smiling slyly, school hallway"
   ],
   [
-   "a 12-year-old girl with two long dark brown braids and a mustard yellow raincoat writing frantically by candlelight at a desk covered in crumpled letters, tears in her eyes"
+   "a sad blocky Roblox-style avatar mailman with an empty satchel on a misty morning street, a blocky Roblox-style avatar girl with long brown braided hair and a mustard yellow raincoat at her door"
   ],
   [
-   "a red village postbox at night with a letter sticking out of its slot, pushed back out, eerie glow"
+   "a blocky Roblox-style avatar girl with a blonde high ponytail and a pink puffer jacket at the end of a foggy blocky street waving an envelope, a blocky Roblox-style avatar girl with long brown braided hair and a mustard yellow raincoat staring"
   ],
   [
-   "a 12-year-old girl with two long dark brown braids and a mustard yellow raincoat letting a glowing letter fly away into the wind from a hilltop at night above the village, it drifts toward the stars"
+   "a blocky Roblox-style avatar girl with a blonde high ponytail and a pink puffer jacket holding a stack of stolen envelopes and grinning, close up"
   ],
   [
-   "a 12-year-old girl with two long dark brown braids and a mustard yellow raincoat looking straight at the viewer, holding a pen and a sheet of paper, hopeful and scared, candlelight"
+   "a blocky Roblox-style avatar girl with long brown braided hair and a mustard yellow raincoat standing alone in the fog with clenched fists, torn, looking at the viewer"
   ]
  ],
- "status": "draft"
+ "status": "draft",
+ "style": "roblox"
 }

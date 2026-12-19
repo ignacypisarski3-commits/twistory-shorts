@@ -1,7 +1,7 @@
 {
  "slug": "01_library_memories",
  "title": "In This Town, the Library Takes Memories as Late Fees",
- "desc": "In Bramblecott, overdue books cost memories. Then Wren found a book under her bed that was due back in 1994.\n\nAn original fictional story from Bramblecott, a village with very strange rules. Narrated by Wren. Visuals and voice made with AI.",
+ "desc": "In Bramblecott, overdue books cost memories. Then Wren found a book under her bed that was due back in 1994.\n\nAn original fictional story from Bramblecott, a village with very strange rules. Visuals and voice made with AI.",
  "tags": [
   "#shorts",
   "#inthistown",
@@ -12,47 +12,47 @@
  "hook_motion": "glowing wisps of light drift slowly out of the old books into the air, candle flames flicker, camera slowly pushes in",
  "beats": [
   {
-   "text": "In this town, the library never charges money for late books. It takes memories. One day late, one memory.",
+   "text": "In this town, the library doesn't charge for late books. It takes memories. One day late, one memory.",
    "label": "RULE #1",
    "fx": null
   },
   {
-   "text": "My grandpa returned a book thirty years late. Now he can't remember my grandma's face.",
+   "text": "Old Mister Hale returned a book thirty years late. Now he can't remember his own wife's face.",
    "label": null,
    "fx": null
   },
   {
-   "text": "So I'm careful. I always return my books on time. Always.",
+   "text": "So young Wren was careful. Always on time. Always.",
    "label": null,
    "fx": null
   },
   {
-   "text": "Then last night, I found a library book under my bed, stamped: due back in 1994.",
+   "text": "Then one night, she found a library book under her bed. Due back in 1994.",
    "label": "DUE: 1994",
    "fx": "boom"
   },
   {
-   "text": "I'm twelve. I've never seen this book. But the card inside had my name on it, in my handwriting.",
+   "text": "She'd never seen it before. But the card inside had her name on it, in her own handwriting.",
    "label": null,
    "fx": null
   },
   {
-   "text": "I ran it back to the library. The librarian smiled and opened a drawer full of tiny glowing jars.",
+   "text": "She ran it back. The librarian smiled, and opened a drawer full of tiny glowing jars.",
    "label": null,
    "fx": null
   },
   {
-   "text": "In one jar, a little girl was blowing out birthday candles. It was me.",
+   "text": "In one of them, a little girl was blowing out birthday candles. It was Wren.",
    "label": null,
    "fx": null
   },
   {
-   "text": "'Don't worry, Wren,' she said. 'You've been paying for years. You just don't remember.'",
+   "text": "'Don't worry, dear,' the librarian whispered. 'You've been paying for years. You just don't remember.'",
    "label": null,
    "fx": "boom"
   },
   {
-   "text": "That's when I realized I can't remember anything from before my tenth birthday.",
+   "text": "And Wren couldn't remember a single day before her tenth birthday.",
    "label": null,
    "fx": null
   },

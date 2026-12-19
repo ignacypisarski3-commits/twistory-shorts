@@ -1,7 +1,7 @@
 {
  "slug": "10_never_whistle_after_dark",
  "title": "In This Town, Never Whistle After Dark",
- "desc": "In Bramblecott, nobody whistles after dark, because something in the woods learns your tune. Wren heard her dad's whistle from the trees.\n\nAn original fictional story from Bramblecott, a village with very strange rules. Narrated by Wren. Visuals and voice made with AI.",
+ "desc": "In Bramblecott, you never whistle after dark, because something in the woods learns your tune. Wren's rival Brooke dared her to.\n\nAn original fictional story from Bramblecott, a village with very strange rules. Visuals and voice made with AI.",
  "tags": [
   "#shorts",
   "#inthistown",
@@ -9,90 +9,91 @@
   "#storytime",
   "#creepy"
  ],
- "hook_motion": "mist drifts slowly between the dark pine trees, faint glowing eyes blink in the darkness, camera slowly pushes in",
+ "hook_motion": "mist drifts between the dark pine trees, glowing eyes blink open in the darkness, camera pushes in slowly",
  "beats": [
   {
-   "text": "In this town, nobody whistles after dark. Ever.",
+   "text": "In this town, never whistle after dark. Brooke dared Wren to do it. Now something in the woods knows her tune.",
    "label": "RULE #10",
    "fx": null
   },
   {
-   "text": "Because something in the woods whistles back. And it learns your tune.",
+   "text": "Because something out there whistles back. And it learns.",
    "label": null,
    "fx": null
   },
   {
-   "text": "When I was little, Dad had a special whistle to call me home. Three notes. Only ours.",
+   "text": "Brooke whistled first. Three silly notes. Nothing answered. 'See? Fake,' she said. 'Your turn.'",
    "label": null,
    "fx": null
   },
   {
-   "text": "Last night, I heard it. Three notes, from the woods. Then again, closer.",
+   "text": "Wren whistled her dad's special tune. The one he used to call her home.",
    "label": null,
    "fx": null
   },
   {
-   "text": "I almost went outside. But then I heard Dad snoring upstairs.",
+   "text": "From the trees, three notes came back. Perfect.",
    "label": null,
    "fx": "shake"
   },
   {
-   "text": "I woke him up. When I told him, his face went grey.",
+   "text": "That night, Wren heard her dad's whistle outside. Calling her home.",
    "label": null,
    "fx": null
   },
   {
-   "text": "'Wren, I never whistle after dark. Never. Not once.'",
+   "text": "But her dad was asleep upstairs. She could hear him snoring.",
    "label": null,
    "fx": null
   },
   {
-   "text": "'Then how did it learn our tune?'",
-   "label": null,
-   "fx": null
-  },
-  {
-   "text": "He looked at me for a long time. 'From you, sweetheart. You whistle it every night. In your sleep.'",
+   "text": "Then her phone lit up. Brooke: 'Why is your dad whistling outside my house?'",
    "label": null,
    "fx": "boom"
   },
   {
-   "text": "So tonight I'm staying awake. It's three in the morning. And someone in my room is whistling.",
+   "text": "Wren looked out the window. Down the street, at Brooke's door, stood something very tall. Whistling.",
    "label": null,
    "fx": null
+  },
+  {
+   "text": "Then Brooke texted again: 'Never mind. He's inside now.'",
+   "label": null,
+   "fx": "boom"
   }
  ],
  "prompts": [
   [
-   "a dark pine forest at the edge of a crooked village at night, moonlight, two faint glowing eyes deep between the trees"
+   "a blocky Roblox-style avatar girl with long brown braided hair and a mustard yellow raincoat and a blocky Roblox-style avatar girl with a blonde high ponytail and a pink puffer jacket at the edge of a dark blocky Roblox-style pine forest at night, glowing eyes deep between the trees, mist"
   ],
   [
-   "one single tall thin shadowy figure barely visible between dark pine trees in moonlit mist, eerie"
+   "one single very tall thin shadowy blocky Roblox-style avatar figure barely visible between dark pine trees, moonlit mist"
   ],
   [
-   "a warm golden memory of one single father whistling at a garden gate at sunset while a little girl with braids runs home happily"
+   "a blocky Roblox-style avatar girl with a blonde high ponytail and a pink puffer jacket whistling and smirking at the forest edge at dusk, a blocky Roblox-style avatar girl with long brown braided hair and a mustard yellow raincoat nervous beside her"
   ],
   [
-   "a 12-year-old girl with two long dark brown braids in striped pajamas at her bedroom window at night staring toward the dark forest, mist, faint glowing musical notes floating in the air"
+   "a blocky Roblox-style avatar girl with long brown braided hair and a mustard yellow raincoat whistling toward the dark forest, eyes closed, faint glowing music notes in the air"
   ],
   [
-   "a 12-year-old girl with two long dark brown braids in striped pajamas frozen with her hand on the front door handle, looking up a dark staircase, moonlight"
+   "three faint glowing music notes drifting out of a dark blocky pine forest at night, eerie"
   ],
   [
-   "one single father sitting up in bed by lamplight, his face pale and frightened, a 12-year-old girl with two long dark brown braids in striped pajamas beside the bed"
+   "a blocky Roblox-style avatar girl with long brown braided hair in striped pajamas at her bedroom window at night listening, the dark forest beyond, mist"
   ],
   [
-   "close up of one single father's pale face in lamplight, whispering seriously"
+   "a blocky Roblox-style avatar father snoring in bed upstairs, a blocky Roblox-style avatar girl with long brown braided hair in striped pajamas peeking in the doorway"
   ],
   [
-   "close up of the scared face of a 12-year-old girl with two long dark brown braids in striped pajamas in warm lamplight"
+   "close up of a glowing phone screen in the hand of a blocky Roblox-style avatar girl with long brown braided hair in striped pajamas in a dark bedroom"
   ],
   [
-   "one single father looking at his daughter with a long worried stare, dim lamp, long shadows"
+   "a very tall thin shadowy figure standing at a cottage door down a foggy blocky street at night, seen from a window"
   ],
   [
-   "a dark child's bedroom at three in the morning, a 12-year-old girl with two long dark brown braids in striped pajamas sitting awake in bed hugging her knees, a dark tall shape standing in the corner"
+   "a blocky Roblox-style avatar girl with long brown braided hair in striped pajamas staring at her phone in horror in the dark, lit by the screen"
   ]
  ],
- "status": "draft"
+ "status": "draft",
+ "style": "roblox"
 }

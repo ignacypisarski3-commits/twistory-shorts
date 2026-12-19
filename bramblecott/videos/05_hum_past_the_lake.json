@@ -1,7 +1,7 @@
 {
  "slug": "05_hum_past_the_lake",
- "title": "In This Town, You Must Hum When You Pass the Lake",
- "desc": "In Bramblecott, you hum when you walk past the lake, and the lake hums back. Wren's best friend Mira stopped humming, just to see.\n\nAn original fictional story from Bramblecott, a village with very strange rules. Narrated by Wren. Visuals and voice made with AI.",
+ "title": "In This Town, You Must Hum Past the Lake",
+ "desc": "In Bramblecott, you hum when you pass the lake. Wren's rival Brooke stopped humming to prove she wasn't scared.\n\nAn original fictional story from Bramblecott, a village with very strange rules. Visuals and voice made with AI.",
  "tags": [
   "#shorts",
   "#inthistown",
@@ -9,90 +9,91 @@
   "#storytime",
   "#creepy"
  ],
- "hook_motion": "mist drifts slowly across the still lake, fireflies float, gentle ripples spread across the water, camera slowly glides along the shore",
+ "hook_motion": "mist rolls across the black lake, ripples spread from the center, the two girls freeze on the shore, camera pushes in",
  "beats": [
   {
-   "text": "In this town, when you walk past the lake, you have to hum. Any song. Doesn't matter.",
+   "text": "In this town, you hum when you pass the lake. The day Brooke stopped, the lake kept something of hers.",
    "label": "RULE #5",
    "fx": null
   },
   {
-   "text": "Because the lake hums back. If you hear it humming, you're safe.",
+   "text": "Because the lake hums back. If it hums, you're safe. If it goes quiet... it's listening.",
    "label": null,
    "fx": null
   },
   {
-   "text": "If the lake goes quiet... it's listening for your voice.",
+   "text": "Brooke dared Wren to stop humming. Wren refused. 'Baby,' Brooke laughed, and went silent herself.",
    "label": null,
    "fx": null
   },
   {
-   "text": "My best friend Mira thought it was a dumb rule. So yesterday, she stopped humming. Just to see.",
-   "label": null,
-   "fx": null
-  },
-  {
-   "text": "The lake went silent. Totally silent. Even the frogs stopped.",
+   "text": "The lake went silent too. Even the frogs stopped.",
    "label": null,
    "fx": "shake"
   },
   {
-   "text": "Then Mira laughed and said, 'See? Nothing.' And we went home.",
+   "text": "'See? Nothing,' Brooke said. And they went home.",
    "label": null,
    "fx": null
   },
   {
-   "text": "Today at school, Mira hummed. All day. The same strange song, over and over. Her lips never moved.",
+   "text": "Next day, Brooke hummed in class. All day. The same strange song. Her lips never moved.",
    "label": null,
    "fx": null
   },
   {
-   "text": "After school, I went back to the lake and looked into the water.",
+   "text": "She stopped teasing Wren. She stopped talking at all. She just stared out the window, toward the lake.",
    "label": null,
    "fx": null
   },
   {
-   "text": "Mira's reflection was still down there. Pounding on the surface from below.",
+   "text": "After school, Wren went to the lake and looked into the water.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Brooke's reflection was down there. Pounding on the surface from below. Mouthing: help me.",
    "label": null,
    "fx": "boom"
   },
   {
-   "text": "Now the girl at school hums all day. And every night, from the lake, someone hums my name.",
+   "text": "Wren could save her. She'd just have to stop humming too.",
    "label": null,
    "fx": null
   }
  ],
  "prompts": [
   [
-   "a still misty lake at dusk beside a crooked village, a wooden path along the shore, a 12-year-old girl with two long dark brown braids and a mustard yellow raincoat walking past it, fireflies"
+   "a blocky Roblox-style avatar girl with long brown braided hair and a mustard yellow raincoat and a blocky Roblox-style avatar girl with a blonde high ponytail and a pink puffer jacket on the shore of a still black misty lake at dusk beside a blocky Roblox-style village, ripples spreading"
   ],
   [
-   "the dark surface of a lake rippling in gentle rhythmic rings as if it were humming, faint glowing lights deep under the water"
+   "the dark surface of a lake in a blocky Roblox-style world rippling in rhythmic rings, faint glowing lights under the water"
   ],
   [
-   "a perfectly still black lake like a mirror at night, mist hovering, eerie silence"
+   "a blocky Roblox-style avatar girl with a blonde high ponytail and a pink puffer jacket laughing and pointing at a blocky Roblox-style avatar girl with long brown braided hair and a mustard yellow raincoat on a lakeside path, mocking her"
   ],
   [
-   "a 12-year-old girl with two long dark brown braids and a mustard yellow raincoat walking on a lakeside path with her best friend, a 12-year-old girl with short curly red hair and a blue scarf, who is smirking"
+   "the lake suddenly perfectly still and silent, a blocky Roblox-style avatar girl with long brown braided hair and a mustard yellow raincoat and a blocky Roblox-style avatar girl with a blonde high ponytail and a pink puffer jacket frozen on the shore, mist"
   ],
   [
-   "the lake suddenly silent and dark, two girls frozen on the shore, mist swirling around them"
+   "a blocky Roblox-style avatar girl with a blonde high ponytail and a pink puffer jacket shrugging and laughing on the lake shore, a blocky Roblox-style avatar girl with long brown braided hair and a mustard yellow raincoat uneasy behind her"
   ],
   [
-   "one single 12-year-old girl with short curly red hair and a blue scarf laughing and shrugging on a lake shore at dusk"
+   "a blocky Roblox-style classroom where a blocky Roblox-style avatar girl with a blonde high ponytail and a pink puffer jacket sits perfectly still with closed lips staring blankly, other students uneasy"
   ],
   [
-   "a classroom where one single girl with short curly red hair and a blue scarf sits perfectly still with closed lips, staring blankly, other children uneasy"
+   "a blocky Roblox-style avatar girl with a blonde high ponytail and a pink puffer jacket staring out a classroom window toward a distant misty lake, blank expression"
   ],
   [
-   "a 12-year-old girl with two long dark brown braids and a mustard yellow raincoat kneeling at the edge of the lake at dusk, looking down into the dark water"
+   "a blocky Roblox-style avatar girl with long brown braided hair and a mustard yellow raincoat kneeling at the edge of the lake at dusk looking down into the dark water"
   ],
   [
-   "seen from underwater, one single girl with short curly red hair and a blue scarf pressing both hands against the water surface from below, mouth open in a silent scream"
+   "seen from underwater, a blocky Roblox-style avatar girl with a blonde high ponytail and a pink puffer jacket pressing both hands against the water surface from below, mouth open, desperate"
   ],
   [
-   "the misty lake at night under the moon, faint ripples forming rings, the warm village lights far away"
+   "a blocky Roblox-style avatar girl with long brown braided hair and a mustard yellow raincoat standing at the misty lake at night, torn, looking at her own reflection, moonlight"
   ]
  ],
- "status": "draft"
+ "status": "draft",
+ "style": "roblox"
 }

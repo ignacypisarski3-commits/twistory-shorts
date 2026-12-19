@@ -1,7 +1,7 @@
 {
  "slug": "12_taller_than_the_mayor",
  "title": "In This Town, Nobody Can Be Taller Than the Mayor",
- "desc": "In Bramblecott, nobody may grow taller than the mayor. Kids who do 'move away'. This year, Wren grew one centimeter too much.\n\nAn original fictional story from Bramblecott, a village with very strange rules. Narrated by Wren. Visuals and voice made with AI.",
+ "desc": "In Bramblecott, nobody may grow taller than the mayor. This spring, Wren and her rival Brooke both did.\n\nAn original fictional story from Bramblecott, a village with very strange rules. Visuals and voice made with AI.",
  "tags": [
   "#shorts",
   "#inthistown",
@@ -9,90 +9,91 @@
   "#storytime",
   "#creepy"
  ],
- "hook_motion": "spring blossoms drift through the air, the children shuffle in line, the mayor taps his measuring stick, camera slowly pushes in",
+ "hook_motion": "blossoms drift down, the mayor slides his measuring stick up to the chalk mark, the two girls glare at each other, camera pushes in",
  "beats": [
   {
-   "text": "In this town, nobody is allowed to grow taller than the mayor.",
+   "text": "In this town, nobody is allowed to grow taller than the mayor. This spring, Wren and Brooke both did.",
    "label": "RULE #12",
    "fx": null
   },
   {
-   "text": "Every spring, he measures every kid against the old town gate.",
+   "text": "Every spring, the mayor measures every kid against the old town gate.",
    "label": null,
    "fx": null
   },
   {
-   "text": "Kids who grow too tall... move away. That's what they tell us.",
+   "text": "Kids who grow too tall move away. That's what they tell you.",
    "label": null,
    "fx": null
   },
   {
-   "text": "This year, I grew a lot. So I slouched. I wore flat shoes. I practiced looking short.",
+   "text": "Brooke wanted to win measuring day, like she wins everything. She wore platform shoes.",
    "label": null,
    "fx": null
   },
   {
-   "text": "But on measuring day, the mark said I was one centimeter taller than him.",
-   "label": "+1 CM",
+   "text": "Wren slouched. Flat shoes. She practiced looking short.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "The chalk marks went up. Wren: one centimeter over. Brooke: two.",
+   "label": "BROOKE +2 CM",
    "fx": "boom"
   },
   {
-   "text": "The mayor didn't look angry. He looked... relieved.",
+   "text": "'I win!' Brooke shouted. And the mayor smiled. A tired, relieved smile.",
    "label": null,
    "fx": null
   },
   {
-   "text": "He took off his hat and his sash and put them on me. 'Congratulations,' he said. 'You're the new mayor.'",
-   "label": null,
-   "fx": null
-  },
-  {
-   "text": "Then he walked out the town gate, laughing, and started to get old. Really old. Really fast.",
+   "text": "He put his top hat on her head. 'Congratulations. You're the new mayor.' Then he walked out the gate, and grew old in seconds.",
    "label": null,
    "fx": "shake"
   },
   {
-   "text": "Turns out, the mayor never ages. Never leaves. Not until a kid outgrows him.",
+   "text": "Turns out, the mayor never ages. Never leaves. Not until someone outgrows them.",
    "label": null,
    "fx": null
   },
   {
-   "text": "He was mayor for three hundred years. I've been mayor for one week. So if you're tall for your age, please, come visit Bramblecott.",
+   "text": "Brooke can never leave town hall now. And every spring, she measures Wren first. Hoping.",
    "label": null,
-   "fx": null
+   "fx": "boom"
   }
  ],
  "prompts": [
   [
-   "one single pompous village mayor in a tall top hat and red sash measuring a line of children against an old stone town gate carved with height marks, spring blossoms"
+   "a blocky Roblox-style avatar mayor in a tall top hat and red sash measuring a blocky Roblox-style avatar girl with long brown braided hair and a mustard yellow raincoat and a blocky Roblox-style avatar girl with a blonde high ponytail and a pink puffer jacket against an old stone town gate with chalk height marks, spring blossoms, blocky Roblox style"
   ],
   [
-   "children lining up against an old carved stone gate covered in height marks, one single mayor holding a long measuring stick, spring"
+   "a line of blocky Roblox-style avatar children against a carved stone gate with height marks, the mayor holding a measuring stick, spring"
   ],
   [
-   "an empty child's bedroom with packed suitcases and an open window, faded curtains blowing, eerie"
+   "an empty blocky Roblox-style bedroom with packed suitcases and an open window, curtains blowing, eerie"
   ],
   [
-   "a 12-year-old girl with two long dark brown braids and a mustard yellow raincoat slouching awkwardly in flat shoes in front of a tall mirror, practicing looking shorter, funny"
+   "a blocky Roblox-style avatar girl with a blonde high ponytail and a pink puffer jacket showing off tall platform shoes, smug, spring village square"
   ],
   [
-   "close up of a fresh chalk mark on an old stone gate just above a top hat, a 12-year-old girl with two long dark brown braids and a mustard yellow raincoat standing against the gate nervously"
+   "a blocky Roblox-style avatar girl with long brown braided hair and a mustard yellow raincoat slouching awkwardly in flat shoes practicing looking short in front of a mirror"
   ],
   [
-   "one single village mayor in a top hat with a strange relieved smile and tears of joy, spring light"
+   "close up of two fresh chalk marks on an old stone gate above the line of a top hat, blocky Roblox style"
   ],
   [
-   "one single mayor placing his tall top hat and red sash onto a 12-year-old girl with two long dark brown braids and a mustard yellow raincoat in the town square, villagers watching silently"
+   "a blocky Roblox-style avatar girl with a blonde high ponytail and a pink puffer jacket cheering with arms raised, the blocky Roblox-style avatar mayor behind her smiling with relief"
   ],
   [
-   "one single old man walking out of a stone village gate into a sunny meadow, his hair turning white as he ages rapidly, laughing with joy"
+   "the blocky Roblox-style avatar mayor placing his top hat on a blocky Roblox-style avatar girl with a blonde high ponytail and a pink puffer jacket, then walking out the stone gate into a meadow aging rapidly"
   ],
   [
-   "a gallery of old oil portraits in a town hall showing the same mayor in top hat painted in many different centuries"
+   "a gallery of old portraits in a blocky town hall showing the same mayor in different centuries"
   ],
   [
-   "a 12-year-old girl with two long dark brown braids and a mustard yellow raincoat sitting alone on a giant ornate chair in a grand town hall, wearing an oversized top hat and red sash, looking at the viewer with a sly smile"
+   "a blocky Roblox-style avatar girl with a blonde high ponytail and a pink puffer jacket wearing an oversized top hat and red sash in a grand blocky town hall, measuring a blocky Roblox-style avatar girl with long brown braided hair and a mustard yellow raincoat against a wall, bittersweet"
   ]
  ],
- "status": "draft"
+ "status": "draft",
+ "style": "roblox"
 }

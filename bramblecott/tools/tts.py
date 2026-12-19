@@ -3,16 +3,34 @@ import sys, os, re, json
 import numpy as np, soundfile as sf
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from scripts import SCRIPTS
-from kokoro_onnx import Kokoro
+import hashlib, json as _json, subprocess, urllib.request
 
 ROOT = "/home/user/twistory-shorts/bramblecott"
-VOICE = os.environ.get("VOICE", "af_heart")
+VOICE = os.environ.get("VOICE", "Bill")            # ElevenLabs voice on fal.ai (male storyteller)
 SPEED = float(os.environ.get("SPEED", "1.0"))
+MODEL = "fal-ai/elevenlabs/tts/multilingual-v2"
+PRICE_PER_1K_CHARS = 0.10                           # estimate for spend.json
 SR = 24000
-k = Kokoro(f"{ROOT}/models/kokoro-v1.0.onnx", f"{ROOT}/models/voices-v1.0.bin")
+CACHE = f"{ROOT}/build/tts_cache"; os.makedirs(CACHE, exist_ok=True)
+
+def synth(text):
+    """One sentence -> mono float32 at SR. Cached by text+voice+speed so re-runs cost nothing."""
+    key = hashlib.sha1(f"{MODEL}|{VOICE}|{SPEED}|{text}".encode()).hexdigest()[:16]
+    mp3, wav = f"{CACHE}/{key}.mp3", f"{CACHE}/{key}.wav"
+    if not os.path.exists(mp3):
+        body = _json.dumps({"text": text, "voice": VOICE, "speed": SPEED, "stability": 0.5, "similarity_boost": 0.75}).encode()
+        r = _json.load(urllib.request.urlopen(urllib.request.Request(f"https://fal.run/{MODEL}", data=body, headers={"Content-Type": "application/json"}), timeout=180))
+        urllib.request.urlretrieve(r["audio"]["url"], mp3 + ".part"); os.replace(mp3 + ".part", mp3)
+        log = f"{ROOT}/spend.json"; sp = _json.load(open(log))
+        sp["tts_chars"] = sp.get("tts_chars", 0) + len(text); sp["est_usd"] = round(sp["est_usd"] + len(text) / 1000 * PRICE_PER_1K_CHARS, 3)
+        _json.dump(sp, open(log, "w"))
+    if not os.path.exists(wav):
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", mp3, "-ac", "1", "-ar", str(SR), wav], check=True)
+    a, sr = sf.read(wav, dtype="float32"); assert sr == SR
+    return a
 
 # spoken respellings (captions keep the real spelling; word count must stay the same)
-SAY = {"Bramblecott": "Bramblecot", "Bramblecott's": "Bramblecot's"}
+SAY = {}   # ElevenLabs pronounces the names correctly
 def spoken(sent):
     for a, b in SAY.items(): sent = re.sub(rf"\b{a}\b", b, sent)
     return sent
@@ -86,9 +104,7 @@ def build(script):
     for bi, beat in enumerate(script["beats"]):
         bstart = t
         for si, sent in enumerate(sentences(beat[0])):
-            a, sr = k.create(spoken(sent), voice=VOICE, speed=SPEED, lang="en-us")
-            assert sr == SR
-            a = trim(a.astype(np.float32))
+            a = trim(synth(spoken(sent)))
             words += [dict(x, beat=bi) for x in word_times(sent, a, t)]
             chunks.append(a); t += len(a) / SR
             gap = 0.12

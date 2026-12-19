@@ -2,6 +2,8 @@
 import os, sys, json, base64, time, urllib.request, concurrent.futures as cf
 MODEL = "fal-ai/kling-video/v2.1/standard/image-to-video"
 import glob
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from prompts import HOOK_STYLE
 MOTION = {json.load(open(p))["slug"]: json.load(open(p))["hook_motion"] for p in sorted(glob.glob(os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "videos", "*.json")))}
 ONLY = sys.argv[1:]
 if ONLY: MOTION = {k: v for k, v in MOTION.items() if k in ONLY}
@@ -10,7 +12,7 @@ def run(slug):
     out = f"/home/user/twistory-shorts/bramblecott/build/{slug}/hook.mp4"
     if os.path.exists(out): return slug, "exists"
     img = base64.b64encode(open(f"/home/user/twistory-shorts/bramblecott/build/{slug}/fal_00_0.jpg", "rb").read()).decode()
-    body = json.dumps({"prompt": MOTION[slug] + ", flat 2D hand-drawn animation, subtle smooth motion, keep the illustrated style, eerie mood", "image_url": "data:image/jpeg;base64," + img,
+    body = json.dumps({"prompt": MOTION[slug] + HOOK_STYLE[slug], "image_url": "data:image/jpeg;base64," + img,
                        "duration": "5", "negative_prompt": "blur, distort, low quality, morphing faces, extra limbs"}).encode()
     t = time.time()
     r = json.load(urllib.request.urlopen(urllib.request.Request(f"https://fal.run/{MODEL}", data=body, headers={"Content-Type": "application/json"}), timeout=1200))

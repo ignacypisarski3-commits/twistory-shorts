@@ -1,7 +1,7 @@
 {
  "slug": "03_snow_falls_on_liars",
  "title": "In This Town, Snow Only Falls on Liars",
- "desc": "In Bramblecott, snow only falls on people who lie. Then one morning, the whole town woke up buried.\n\nAn original fictional story from Bramblecott, a village with very strange rules. Narrated by Wren. Visuals and voice made with AI.",
+ "desc": "In Bramblecott, snow only falls on liars. Then the whole town woke up buried, except Wren's rival Brooke.\n\nAn original fictional story from Bramblecott, a village with very strange rules. Visuals and voice made with AI.",
  "tags": [
   "#shorts",
   "#inthistown",
@@ -9,45 +9,40 @@
   "#storytime",
   "#creepy"
  ],
- "hook_motion": "snow falls gently from a small cloud onto just one villager while the rest of the street stays dry, lanterns flicker, camera slowly pushes in",
+ "hook_motion": "snow drifts across the buried village at dawn, chimney smoke rises, the girl in the doorway gasps, camera pushes in",
  "beats": [
   {
-   "text": "In this town, snow only falls on liars.",
+   "text": "In this town, snow only falls on liars. So when the whole town woke up buried, Wren knew everyone was hiding something.",
    "label": "RULE #3",
    "fx": null
   },
   {
-   "text": "Tell a little lie, and a few flakes land on your head. Tell a big one, and you get your own blizzard.",
+   "text": "Little lie? A few flakes. Big lie? Your own blizzard.",
    "label": null,
    "fx": null
   },
   {
-   "text": "It's how we know. My aunt says she loves my drawings. Light flurries.",
+   "text": "Brooke always had flurries. Wren never had a single flake. And Brooke hated her for it.",
    "label": null,
    "fx": null
   },
   {
-   "text": "The mayor? He hasn't seen the sun in eleven years.",
-   "label": null,
-   "fx": null
-  },
-  {
-   "text": "Me? I've never had a single snowflake. I never lie.",
-   "label": null,
-   "fx": null
-  },
-  {
-   "text": "But this morning, the whole town was buried. Every roof. Every street. Every single grown-up.",
+   "text": "But that morning, every roof, every street, every grown-up was under snow.",
    "label": null,
    "fx": "boom"
   },
   {
-   "text": "What lie could the whole town tell at once?",
+   "text": "Every grown-up... and Brooke? Standing in the square. Perfectly dry. Smiling.",
    "label": null,
    "fx": null
   },
   {
-   "text": "Then I remembered what every grown-up in Bramblecott says to their kids at bedtime.",
+   "text": "'Guess I'm not the liar anymore,' she said.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Then Wren remembered what every grown-up in Bramblecott tells their kids at bedtime.",
    "label": null,
    "fx": null
   },
@@ -57,51 +52,48 @@
    "fx": null
   },
   {
-   "text": "Snow catches liars. But it also catches footprints. Fresh ones. Huge ones. Coming from the woods...",
-   "label": null,
-   "fx": "shake"
-  },
-  {
-   "text": "...and stopping right under my window.",
+   "text": "Brooke stopped smiling. 'Then why,' she whispered, 'did something follow me home?'",
    "label": null,
    "fx": null
+  },
+  {
+   "text": "Behind her, fresh footprints. Huge ones. Coming out of the woods, and stopping right where Brooke stood.",
+   "label": null,
+   "fx": "shake"
   }
  ],
  "prompts": [
   [
-   "a cozy crooked village street at dusk where snow falls only on one single man from a tiny personal grey cloud above his head, the rest of the street dry, lanterns"
+   "a blocky Roblox-style village completely buried in deep snow at dawn, only rooftops and chimneys showing, a blocky Roblox-style avatar girl with long brown braided hair and a mustard yellow raincoat standing in a doorway staring in shock"
   ],
   [
-   "one single man with a small grey cloud above his head dropping a few snowflakes on him, sheepish guilty expression",
-   "one single woman caught in her own tiny personal blizzard on a dry village street while people stare"
+   "a blocky Roblox-style avatar man with a tiny grey cloud above his head dropping snow on him, sheepish, a dry blocky village street"
   ],
   [
-   "one single smiling aunt holding a child's crayon drawing while light snow flurries fall from a small cloud over her head, a 12-year-old girl with two long dark brown braids and a mustard yellow raincoat watching suspiciously"
+   "a blocky Roblox-style avatar girl with a blonde high ponytail and a pink puffer jacket with light snow flurries falling on her from a small cloud, glaring jealously at a blocky Roblox-style avatar girl with long brown braided hair and a mustard yellow raincoat who is completely dry, blocky schoolyard"
   ],
   [
-   "one single pompous village mayor in a top hat and red sash buried in his own constant blizzard, giving a speech in the town square"
+   "a whole blocky Roblox-style village buried under deep snow seen from above, eerie silence"
   ],
   [
-   "a 12-year-old girl with two long dark brown braids and a mustard yellow raincoat standing on a dry sunny street smiling with no cloud above her, villagers with little snow clouds behind her"
+   "a blocky Roblox-style avatar girl with a blonde high ponytail and a pink puffer jacket standing perfectly dry in the middle of a snow-buried town square, arms crossed, smug smile"
   ],
   [
-   "a 12-year-old girl with two long dark brown braids and a mustard yellow raincoat at her bedroom window at dawn looking out at a whole village completely buried in deep snow"
+   "close up of a blocky Roblox-style avatar girl with a blonde high ponytail and a pink puffer jacket grinning smugly, snowy village behind her"
   ],
   [
-   "the entire snow-buried village seen from above at dawn, only chimneys and rooftops poking out, eerie silence"
+   "a blocky Roblox-style avatar mother tucking her child into bed by candlelight, a small snow cloud above her head"
   ],
   [
-   "one single mother tucking her child into bed by candlelight, snow quietly falling on her from a small cloud above her head"
+   "close up of a blocky Roblox-style avatar mother smiling gently with snowflakes falling on her hair, candlelight, unsettling"
   ],
   [
-   "indoors in a cozy candlelit child's bedroom, close up of one single mother in her thirties with a gentle reassuring smile, snowflakes falling onto her hair from a small cloud above her head, unsettling"
+   "a blocky Roblox-style avatar girl with a blonde high ponytail and a pink puffer jacket suddenly frightened, whispering, glancing over her shoulder, snowy square"
   ],
   [
-   "a long trail of enormous clawed footprints, each one much bigger than a man, pressed deep into fresh snow, leading out of a dark pine forest toward a village, moonlight, ominous"
-  ],
-  [
-   "seen from above at night, a trail of enormous clawed footprints in fresh snow ending right below a glowing child's bedroom window of a cottage, ominous"
+   "enormous clawed footprints in fresh snow leading out of a dark blocky pine forest and stopping right behind a blocky Roblox-style avatar girl with a blonde high ponytail and a pink puffer jacket, ominous"
   ]
  ],
- "status": "draft"
+ "status": "draft",
+ "style": "roblox"
 }

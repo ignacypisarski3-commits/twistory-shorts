@@ -1,7 +1,7 @@
 {
  "slug": "08_streetlights_count",
- "title": "In This Town, Streetlights Count the People Under Them",
- "desc": "In Bramblecott, every streetlight counts the people standing under it. Walking home alone, Wren's said two.\n\nAn original fictional story from Bramblecott, a village with very strange rules. Narrated by Wren. Visuals and voice made with AI.",
+ "title": "In This Town, Streetlights Count You",
+ "desc": "In Bramblecott, every streetlight counts the people under it. Walking home alone, Wren's said two. Her rival Brooke was across the street.\n\nAn original fictional story from Bramblecott, a village with very strange rules. Visuals and voice made with AI.",
  "tags": [
   "#shorts",
   "#inthistown",
@@ -9,45 +9,45 @@
   "#storytime",
   "#creepy"
  ],
- "hook_motion": "fog rolls slowly under the glowing streetlamp, the light flickers softly, camera slowly pushes in toward the little brass counter",
+ "hook_motion": "fog rolls under the streetlamp, the brass counter clicks, the girl's breath fogs, camera pushes in fast",
  "beats": [
   {
-   "text": "In this town, every streetlight has a little counter. It shows how many people are standing under it.",
+   "text": "In this town, streetlights count the people under them. Tonight, Wren's said two. She was alone.",
    "label": "RULE #8",
    "fx": null
   },
   {
-   "text": "One person, it says one. Two people, two. It's never wrong.",
+   "text": "If the number's too high, keep walking. And never look up.",
    "label": null,
    "fx": null
   },
   {
-   "text": "So the rule is: if the number is bigger than the people you can see, keep walking. And don't look up.",
+   "text": "It started as Brooke's prank. She'd hidden behind the bakery to scare Wren on her way home from piano.",
    "label": null,
    "fx": null
   },
   {
-   "text": "Last night, I walked home alone from piano lessons. First streetlight: two.",
+   "text": "First streetlight: two. Wren rolled her eyes. 'Nice try, Brooke.'",
    "label": "2",
+   "fx": null
+  },
+  {
+   "text": "Then Brooke stepped out from behind the bakery. Across the street. Waving.",
+   "label": null,
    "fx": "shake"
   },
   {
-   "text": "I didn't look up. I walked faster. Next streetlight: two. Next one: two.",
+   "text": "Next streetlight: two. Next one: two.",
    "label": "2",
    "fx": null
   },
   {
-   "text": "I ran the last block, slammed the door, and locked it behind me.",
+   "text": "Brooke stopped waving. She was staring above Wren's head, backing away.",
    "label": null,
    "fx": null
   },
   {
-   "text": "Mom called from the kitchen, 'Wren, is that you?' I said yes.",
-   "label": null,
-   "fx": null
-  },
-  {
-   "text": "Then she came into the hall and stopped. She was staring above my head.",
+   "text": "Wren ran home, slammed the door, and locked it.",
    "label": null,
    "fx": null
   },
@@ -57,42 +57,43 @@
    "fx": "boom"
   },
   {
-   "text": "Mom. Me. And in this town, you never... ever... look up.",
+   "text": "Mom. Wren. And a text from Brooke: 'Don't. Look. Up.'",
    "label": null,
    "fx": null
   }
  ],
  "prompts": [
   [
-   "an old iron streetlamp on a foggy cobblestone street at night with a small glowing brass number dial on its post, a warm pool of light"
+   "a blocky Roblox-style avatar girl with long brown braided hair and a mustard yellow raincoat standing alone under an iron streetlamp with a small glowing brass number counter on its post, foggy blocky Roblox-style street at night, two shadows on the ground"
   ],
   [
-   "two villagers standing together under a glowing iron streetlamp with a small brass number dial on the post, foggy night"
+   "looking up past a glowing streetlamp into a pitch black foggy sky in a blocky Roblox-style world, something vast hidden above"
   ],
   [
-   "looking up past a glowing streetlamp into a pitch black foggy sky, something vast hidden in the darkness above, ominous"
+   "a blocky Roblox-style avatar girl with a blonde high ponytail and a pink puffer jacket hiding behind a blocky bakery corner at night, giggling, foggy street"
   ],
   [
-   "a 12-year-old girl with two long dark brown braids and a mustard yellow raincoat walking alone under a streetlamp at night holding sheet music, fog, a second long faint shadow on the ground next to hers"
+   "a blocky Roblox-style avatar girl with long brown braided hair and a mustard yellow raincoat rolling her eyes under a streetlamp with a brass counter, carrying sheet music, fog"
   ],
   [
-   "a 12-year-old girl with two long dark brown braids and a mustard yellow raincoat walking fast past a row of glowing streetlamps in the fog, staring straight ahead in fear"
+   "a blocky Roblox-style avatar girl with a blonde high ponytail and a pink puffer jacket stepping out from behind a bakery across the foggy street, waving"
   ],
   [
-   "a 12-year-old girl with two long dark brown braids and a mustard yellow raincoat slamming a cottage front door and turning the lock, breathing hard, warm hallway light"
+   "a blocky Roblox-style avatar girl with long brown braided hair and a mustard yellow raincoat walking fast past a row of glowing streetlamps in the fog, scared"
   ],
   [
-   "one single mother cooking in a cozy cottage kitchen glowing warm at night, calling out toward the hallway"
+   "a blocky Roblox-style avatar girl with a blonde high ponytail and a pink puffer jacket frozen across the street staring upward in horror, backing away, foggy night"
   ],
   [
-   "one single mother standing frozen in a narrow cottage hallway, staring upward in horror"
+   "a blocky Roblox-style avatar girl with long brown braided hair and a mustard yellow raincoat slamming a cottage door and locking it, breathing hard, warm hallway light"
   ],
   [
-   "a hallway ceiling lamp with a small brass number dial glowing, long dark shapes hiding in the shadowy ceiling corner above"
+   "a hallway ceiling lamp with a glowing brass counter, long dark shapes in the shadowy ceiling corner, blocky Roblox style"
   ],
   [
-   "a 12-year-old girl with two long dark brown braids and a mustard yellow raincoat standing perfectly still in a hallway with her eyes squeezed shut, a long dark shadow stretching over her from above"
+   "a blocky Roblox-style avatar girl with long brown braided hair and a mustard yellow raincoat standing frozen in a hallway with eyes squeezed shut holding a glowing phone, a long dark shadow stretching over her from above"
   ]
  ],
- "status": "draft"
+ "status": "draft",
+ "style": "roblox"
 }

@@ -1,7 +1,7 @@
 {
  "slug": "07_shadows_go_for_a_walk",
- "title": "In This Town, Our Shadows Go for a Walk",
- "desc": "In Bramblecott, on the night of the first frost, shadows leave their owners and dance in the square. Wren's came back wrong.\n\nAn original fictional story from Bramblecott, a village with very strange rules. Narrated by Wren. Visuals and voice made with AI.",
+ "title": "In This Town, Shadows Leave on the First Frost",
+ "desc": "In Bramblecott, shadows go out dancing on the night of the first frost. Wren's rival Brooke watched them, and hers never came back.\n\nAn original fictional story from Bramblecott, a village with very strange rules. Visuals and voice made with AI.",
  "tags": [
   "#shorts",
   "#inthistown",
@@ -9,91 +9,91 @@
   "#storytime",
   "#creepy"
  ],
- "hook_motion": "shadows dance and swirl across the frosty moonlit square, frost sparkles on the cobblestones, camera slowly pushes in",
+ "hook_motion": "dark shadows dance and swirl across the frosty moonlit square, one shadow stops and looks up, camera pushes in",
  "beats": [
   {
-   "text": "In this town, on the night of the first frost, our shadows go for a walk.",
+   "text": "In this town, your shadow leaves on the night of the first frost. Wren's came back holding someone else's hand.",
    "label": "RULE #7",
    "fx": null
   },
   {
-   "text": "You have to stay inside, lights off, until they come back at sunrise.",
+   "text": "Everyone stays inside, lights off, while the shadows dance in the square.",
    "label": null,
    "fx": null
   },
   {
-   "text": "Last year, I peeked through the curtains. Thousands of shadows were dancing in the square, with nobody to cast them.",
+   "text": "Brooke bragged she'd watch them. 'Scaredy-cat,' she texted Wren, and opened her curtains.",
    "label": null,
    "fx": null
   },
   {
-   "text": "At sunrise, they all slid back under the doors. Mine too.",
-   "label": null,
-   "fx": null
-  },
-  {
-   "text": "But something was wrong. My shadow was slow. Half a second behind me.",
-   "label": null,
-   "fx": null
-  },
-  {
-   "text": "Then, one day, it moved first. I raised my hand... after it did.",
+   "text": "Wren peeked too. Thousands of shadows, dancing. And one of them looked straight up at Brooke's window.",
    "label": null,
    "fx": "shake"
   },
   {
-   "text": "It waves at people when I'm not waving. It points at doors. It's leading me somewhere.",
+   "text": "At sunrise, they slid back under the doors. All except Brooke's.",
    "label": null,
    "fx": null
   },
   {
-   "text": "Tonight is the first frost again. Everyone's lights are off.",
+   "text": "Brooke came to school with no shadow. Kids whispered. Teachers wouldn't look at her.",
    "label": null,
    "fx": null
   },
   {
-   "text": "And my shadow is standing by the front door, holding the handle.",
+   "text": "And Wren's shadow was slow now. Half a second behind her. And sometimes, there were two.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "One was hers. The other had a high ponytail.",
    "label": null,
    "fx": "boom"
   },
   {
-   "text": "I think this time, it doesn't want to go for a walk alone.",
+   "text": "Brooke cried in the bathroom. 'Give it back, Wren. Please.'",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Wren wants to. But tonight is the first frost again. And both shadows are waiting by the front door.",
    "label": null,
    "fx": null
   }
  ],
  "prompts": [
   [
-   "a frosty village square at night under a full moon, dozens of dark human shadows dancing on the cobblestones with nobody casting them"
+   "a frosty blocky Roblox-style village square at night under a full moon, dozens of dark avatar shadows dancing on the cobblestones with nobody casting them"
   ],
   [
-   "a family sitting together in a dark cottage room with all the lights off on a frosty night, frost on the windows, moonlight"
+   "a blocky Roblox-style avatar family sitting in a dark cottage room with all lights off, frost on the windows"
   ],
   [
-   "a 12-year-old girl with two long dark brown braids in striped pajamas peeking through a gap in heavy curtains at night, frost on the glass, blue moonlight on her face",
-   "thousands of dark shadows dancing in a moonlit frosty village square, seen from an upstairs window"
+   "a blocky Roblox-style avatar girl with a blonde high ponytail and a pink puffer jacket opening her bedroom curtains at night with a smug grin, texting on her phone, frosty window"
   ],
   [
-   "dark shadows sliding back under cottage doors at sunrise, golden dawn light, frost melting"
+   "thousands of dark shadows dancing in a moonlit frosty square, one shadow looking up at a lit window, blocky Roblox style"
   ],
   [
-   "a 12-year-old girl with two long dark brown braids and a mustard yellow raincoat walking along a sunny cottage hallway, her shadow on the wall slightly lagging behind her pose"
+   "dark shadows sliding back under blocky cottage doors at sunrise, golden light, frost melting"
   ],
   [
-   "a 12-year-old girl with two long dark brown braids and a mustard yellow raincoat standing still in front of a white wall while her shadow on the wall raises its hand on its own, unsettling"
+   "a blocky Roblox-style avatar girl with a blonde high ponytail and a pink puffer jacket walking down a sunny blocky school hallway with no shadow on the floor, other students whispering"
   ],
   [
-   "the shadow of a 12-year-old girl with two long dark brown braids and a mustard yellow raincoat on a village wall pointing toward a dark alley while she looks the other way, villagers staring"
+   "a blocky Roblox-style avatar girl with long brown braided hair and a mustard yellow raincoat walking in a sunny hallway with two shadows on the wall behind her"
   ],
   [
-   "a frosty village at night with every single window dark, frost forming on the rooftops, moonlight"
+   "two shadows on a white wall, one with long braids and one with a high ponytail, holding hands, eerie"
   ],
   [
-   "a dark cottage hallway at night, the shadow of a girl with two braids standing by the front door with its hand on the handle, a 12-year-old girl with two long dark brown braids in striped pajamas watching from the stairs in terror"
+   "a blocky Roblox-style avatar girl with a blonde high ponytail and a pink puffer jacket crying in a school bathroom, begging a blocky Roblox-style avatar girl with long brown braided hair and a mustard yellow raincoat"
   ],
   [
-   "close up of the frightened face of a 12-year-old girl with two long dark brown braids in striped pajamas in the dark, a tall shadow looming behind her on the wall, moonlight"
+   "a dark cottage hallway at night, two shadows standing by the front door, a blocky Roblox-style avatar girl with long brown braided hair in striped pajamas watching from the stairs"
   ]
  ],
- "status": "draft"
+ "status": "draft",
+ "style": "roblox"
 }
