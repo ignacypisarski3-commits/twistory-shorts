@@ -21,6 +21,11 @@ BAD = []
 with cf.ThreadPoolExecutor(2) as ex:
     for f in cf.as_completed([ex.submit(run, s) for s in MOTION]):
         try: print(*f.result(), flush=True)
-        except Exception as e: print("FAILED", e, flush=True); BAD.append(str(e))
+        except Exception as e:
+            msg = str(e)
+            if hasattr(e, "read"):
+                try: msg += " " + e.read().decode()[:300]
+                except Exception: pass
+            print("FAILED", msg, flush=True); BAD.append(msg)
 print("HOOKS DONE", flush=True)
 sys.exit(1 if BAD else 0)

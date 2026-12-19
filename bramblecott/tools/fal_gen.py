@@ -17,6 +17,10 @@ def call(slug, bi, k, p):
             return (slug, bi, k)
         except Exception as e:
             err = str(e)
+            if hasattr(e, "read"):
+                try: err += " " + e.read().decode()[:300]
+                except Exception: pass
+            if "401" in err or "403" in err or "402" in err: print("FAL REFUSED:", err, flush=True)
             if "401" in err or "403" in err or "402" in err: raise
             time.sleep(5 * (attempt + 1))
     raise RuntimeError(f"failed {slug} {bi} {k}: {err}")

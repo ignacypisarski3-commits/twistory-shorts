@@ -292,7 +292,8 @@ def label_img(text, accent, size=86, minw=0):
 
 def clean_word(w):
     w = w.upper().replace("\u2014", "")
-    return re.sub(r"[.,;:\"]", "", w)
+    w = re.sub(r"[.,;:\"\u201c\u201d]", "", w)
+    return w.strip("'\u2018\u2019")   # dialogue quotes; keeps inner apostrophes (DON'T)
 
 def build_chunks(words):
     chunks = []; cur = []

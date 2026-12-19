@@ -7,7 +7,7 @@ from kokoro_onnx import Kokoro
 
 ROOT = "/home/user/twistory-shorts/bramblecott"
 VOICE = os.environ.get("VOICE", "af_heart")
-SPEED = float(os.environ.get("SPEED", "1.08"))
+SPEED = float(os.environ.get("SPEED", "1.0"))
 SR = 24000
 k = Kokoro(f"{ROOT}/models/kokoro-v1.0.onnx", f"{ROOT}/models/voices-v1.0.bin")
 
