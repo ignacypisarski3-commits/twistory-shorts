@@ -32,5 +32,6 @@ near-identical copies. Ideas already dropped: extra kid in class photos, haunted
 rain falls upward, snowmen come alive, wishing well.
 
 ## Posting
-Not set up yet: the YouTube channel must first be created by the owner and connected in Zapier. Then a Zap workflow
-like Twistory's (`../zapier/workflow.ts`) can post from `bramblecott/queue.csv` via its own sheet.
+Sheet "Twistory queue": tab `bram_queue` (IMPORTDATA of `bramblecott/queue.csv` + status formula) and tab `bram_posted`
+(log). Workflow code: `../zapier/bramblecott_workflow.ts` (same as Twistory's, own YouTube connection). It goes live once
+the owner has created the Bramblecott channel and connected it in Zapier (YouTube app, choosing the Bramblecott channel).
