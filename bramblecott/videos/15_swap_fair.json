@@ -1,0 +1,99 @@
+{
+ "slug": "15_swap_fair",
+ "title": "In This Town, You Can Swap Lives for One Day",
+ "desc": "In Bramblecott, the swap fair lets you trade lives with anyone until midnight. Wren traded with her rival Brooke. Brooke didn't give it back.\n\nAn original fictional story from Bramblecott, a village with very strange rules. Visuals and voice made with AI.",
+ "beats": [
+  {
+   "text": "In this town, at the swap fair, you can trade lives with anyone for one day. Wren traded with Brooke. Brooke didn't give it back.",
+   "label": "RULE #15",
+   "fx": null
+  },
+  {
+   "text": "Once a year, a striped tent appears in the square. Shake hands inside, and you swap bodies until midnight.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Wren always wondered why Brooke's life seemed so perfect. So she paid one candy, and shook Brooke's hand.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Suddenly, Wren was looking at herself. Brooke, in Wren's raincoat. Grinning.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Brooke's house was huge. Her room was huge. And it was completely silent.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "No parents. Just a note on the fridge: Back next month.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "At midnight, Wren ran back to switch. But the tent was gone.",
+   "label": null,
+   "fx": "shake"
+  },
+  {
+   "text": "And Brooke, in Wren's body, was hugging Wren's mom on the porch.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "She looked at Wren through the window, and mouthed: 'Sorry. You have a family. I don't.'",
+   "label": null,
+   "fx": "boom"
+  },
+  {
+   "text": "The tent comes back in one year. Until then, Wren is Brooke. And Brooke is finally home.",
+   "label": null,
+   "fx": null
+  }
+ ],
+ "prompts": [
+  [
+   "striped carnival tent glowing in a snowy town square at night, lanterns, mysterious"
+  ],
+  [
+   "inside a striped tent, two blocky game hands shaking, magical sparks"
+  ],
+  [
+   "blocky game girl with brown braids and yellow raincoat holding out a candy, curious, striped tent behind her"
+  ],
+  [
+   "blocky game girl with brown braids and yellow raincoat grinning slyly, glowing eyes, night"
+  ],
+  [
+   "blocky game girl with blonde ponytail and pink puffer jacket standing alone in a huge empty mansion bedroom, lonely"
+  ],
+  [
+   "close up of a fridge with one yellow sticky note, empty dark kitchen"
+  ],
+  [
+   "blocky game girl with blonde ponytail and pink puffer jacket running into an empty snowy town square at midnight, shocked"
+  ],
+  [
+   "blocky game girl with brown braids and yellow raincoat hugging her mother on a warm lit cottage porch, snow"
+  ],
+  [
+   "blocky game girl with brown braids and yellow raincoat looking sadly through a frosty window at night"
+  ],
+  [
+   "blocky game girl with blonde ponytail and pink puffer jacket alone on a dark snowy street looking back at a warm lit cottage"
+  ]
+ ],
+ "tags": [
+  "#shorts",
+  "#inthistown",
+  "#scarystories",
+  "#storytime",
+  "#creepy"
+ ],
+ "hook_motion": "",
+ "status": "draft",
+ "style": "blockyfree"
+}

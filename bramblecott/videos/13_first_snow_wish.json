@@ -1,0 +1,99 @@
+{
+ "slug": "13_first_snow_wish",
+ "title": "In This Town, the First Snowflake Grants a Wish",
+ "desc": "In Bramblecott, the first snowflake of winter grants a wish, but whoever wishes second gets the opposite. This year, Wren and her rival Brooke caught it together.\n\nAn original fictional story from Bramblecott, a village with very strange rules. Visuals and voice made with AI.",
+ "beats": [
+  {
+   "text": "In this town, the first snowflake grants a wish. But whoever wishes second gets the opposite. This year, Brooke wished first.",
+   "label": "RULE #13",
+   "fx": null
+  },
+  {
+   "text": "Every winter, the whole town waits outside, mouths open. Whoever catches the first flake gets to wish.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Wren has waited three years. Brooke has won every single time.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "This year, the flake landed on both their tongues. At the exact same second.",
+   "label": null,
+   "fx": "shake"
+  },
+  {
+   "text": "Brooke shouted first. 'I wish I was the most popular girl in Bramblecott!'",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Wren panicked. 'I wish Brooke was gone!'",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "The snow stopped. In the air. Every single flake, frozen.",
+   "label": null,
+   "fx": "boom"
+  },
+  {
+   "text": "Second wish gets the opposite. So Brooke didn't vanish. Instead, everyone in town turned toward her.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Smiling. Reaching. Hugging. And they wouldn't let go.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "'Wren,' Brooke whispered, buried in arms. 'Make them stop.' But you only get one wish a year.",
+   "label": null,
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "blocky game girl with blonde ponytail and pink puffer jacket catching a glowing snowflake on her tongue, snowy street at night"
+  ],
+  [
+   "crowd of blocky game villagers looking up at falling snow at night, mouths open"
+  ],
+  [
+   "blocky game girl with blonde ponytail and pink puffer jacket smug holding a small gold snowflake trophy, snowy night"
+  ],
+  [
+   "one glowing snowflake falling between two blocky game girls, close up, night"
+  ],
+  [
+   "blocky game girl with blonde ponytail and pink puffer jacket shouting happily with arms raised, sparkles, snowy street"
+  ],
+  [
+   "blocky game girl with brown braids and yellow raincoat shouting angrily with fists clenched, snowy street at night"
+  ],
+  [
+   "snowflakes frozen in midair over an empty snowy street at night, eerie blue glow"
+  ],
+  [
+   "blocky game villagers turning their heads toward the camera, snowy street, eerie smiles"
+  ],
+  [
+   "crowd of smiling blocky game villagers hugging one blonde girl in a pink jacket, snow"
+  ],
+  [
+   "blocky game girl with blonde ponytail and pink puffer jacket trapped in a crowd hug reaching out one hand, scared, snowy night"
+  ]
+ ],
+ "tags": [
+  "#shorts",
+  "#inthistown",
+  "#scarystories",
+  "#storytime",
+  "#creepy"
+ ],
+ "hook_motion": "",
+ "status": "draft",
+ "style": "blockyfree"
+}
