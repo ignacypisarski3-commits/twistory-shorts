@@ -1,0 +1,277 @@
+{
+ "slug": "16_weather_moods",
+ "title": "In This Town, the Weather Copies One Girl's Mood",
+ "desc": "In Bramblecott, the weather does whatever Wren's rival Brooke feels. Then Wren beat her at something.\n\nAn original fictional story from Bramblecott, a village with very strange rules. Visuals and voice made with AI.",
+ "beats": [
+  {
+   "text": "In this town, the weather copies one girl's mood. When Brooke gets mad, lightning hits the school.",
+   "label": "RULE #16",
+   "fx": "boom",
+   "shots": [
+    {
+     "set": "street",
+     "cast": [
+      {
+       "id": "brooke",
+       "act": "angry",
+       "x": 0,
+       "z": 0
+      }
+     ],
+     "cam": "low",
+     "night": true
+    }
+   ]
+  },
+  {
+   "text": "When she's happy, it's sunny. When she sulks, it drizzles for a week.",
+   "label": null,
+   "fx": null,
+   "shots": [
+    {
+     "set": "street",
+     "cast": [
+      {
+       "id": "brooke",
+       "act": "laugh",
+       "x": 0,
+       "z": 0
+      }
+     ],
+     "cam": "close",
+     "night": false
+    },
+    {
+     "set": "street",
+     "cast": [
+      {
+       "id": "brooke",
+       "act": "sad",
+       "x": 0,
+       "z": 0
+      }
+     ],
+     "cam": "face",
+     "night": true
+    }
+   ]
+  },
+  {
+   "text": "Wren lives next door, so Wren always carries an umbrella.",
+   "label": null,
+   "fx": null,
+   "shots": [
+    {
+     "set": "street",
+     "cast": [
+      {
+       "id": "wren",
+       "act": "talk",
+       "x": -1.7,
+       "z": 0,
+       "yaw": 18
+      },
+      {
+       "id": "brooke",
+       "act": "angry",
+       "x": 1.7,
+       "z": 0,
+       "yaw": -18
+      }
+     ],
+     "cam": "two",
+     "night": false
+    }
+   ]
+  },
+  {
+   "text": "Then Wren won the school art prize. Brooke came second.",
+   "label": null,
+   "fx": null,
+   "shots": [
+    {
+     "set": "classroom",
+     "cast": [
+      {
+       "id": "wren",
+       "act": "cheer",
+       "x": -1.7,
+       "z": 0,
+       "yaw": 18
+      },
+      {
+       "id": "brooke",
+       "act": "angry",
+       "x": 1.7,
+       "z": 0,
+       "yaw": -18
+      }
+     ],
+     "cam": "two",
+     "night": false
+    }
+   ]
+  },
+  {
+   "text": "The sky went black. Thunder shook the windows.",
+   "label": null,
+   "fx": "boom",
+   "shots": [
+    {
+     "set": "classroom",
+     "cast": [
+      {
+       "id": "wren",
+       "act": "scared",
+       "x": 0,
+       "z": 0
+      }
+     ],
+     "cam": "close",
+     "night": true
+    },
+    {
+     "set": "street",
+     "cast": [
+      {
+       "id": "wren",
+       "act": "run",
+       "x": 2,
+       "z": 3,
+       "to": [
+        -2,
+        -6
+       ]
+      }
+     ],
+     "cam": "wide",
+     "night": true
+    }
+   ]
+  },
+  {
+   "text": "Wren found Brooke crying behind the gym. 'Every time I lose, the town gets hurt.'",
+   "label": null,
+   "fx": null,
+   "shots": [
+    {
+     "set": "street",
+     "cast": [
+      {
+       "id": "wren",
+       "act": "stand",
+       "x": -1.7,
+       "z": 0,
+       "yaw": 18,
+       "face": "worry"
+      },
+      {
+       "id": "brooke",
+       "act": "sad",
+       "x": 1.7,
+       "z": 0,
+       "yaw": -18
+      }
+     ],
+     "cam": "two",
+     "night": true
+    }
+   ]
+  },
+  {
+   "text": "'So I can never lose. Ever.'",
+   "label": null,
+   "fx": null,
+   "shots": [
+    {
+     "set": "street",
+     "cast": [
+      {
+       "id": "brooke",
+       "act": "sad",
+       "x": 0,
+       "z": 0
+      }
+     ],
+     "cam": "face",
+     "night": true
+    }
+   ]
+  },
+  {
+   "text": "So Wren handed her the prize. And for the first time in years, the sky went quiet.",
+   "label": null,
+   "fx": null,
+   "shots": [
+    {
+     "set": "street",
+     "cast": [
+      {
+       "id": "wren",
+       "act": "talk",
+       "x": -1.7,
+       "z": 0,
+       "yaw": 18
+      },
+      {
+       "id": "brooke",
+       "act": "stand",
+       "x": 1.7,
+       "z": 0,
+       "yaw": -18,
+       "face": "shock",
+       "face2": "happy",
+       "faceAt": 0.5
+      }
+     ],
+     "cam": "two",
+     "night": true
+    }
+   ]
+  },
+  {
+   "text": "Brooke wasn't mad, or sad. She was surprised. Nobody had ever surprised her before.",
+   "label": null,
+   "fx": null,
+   "shots": [
+    {
+     "set": "street",
+     "cast": [
+      {
+       "id": "brooke",
+       "act": "cheer",
+       "x": 0,
+       "z": 0
+      }
+     ],
+     "cam": "low",
+     "night": false
+    }
+   ]
+  }
+ ],
+ "tags": [
+  "#shorts",
+  "#inthistown",
+  "#scarystories",
+  "#storytime",
+  "#creepy"
+ ],
+ "status": "draft",
+ "engine": "kit",
+ "style": "kit",
+ "hook_motion": "",
+ "view_check": "not done: TubeAlfred has 0 credits and YouTube blocked this server (HTTP 429), so the 1M-view check is still to do",
+ "prompts": [
+  [],
+  [],
+  [],
+  [],
+  [],
+  [],
+  [],
+  [],
+  []
+ ],
+ "chars": {}
+}

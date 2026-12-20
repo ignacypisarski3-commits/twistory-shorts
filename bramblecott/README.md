@@ -42,6 +42,27 @@ topic has over 1 million views, drop the idea and make a new one (the owner's ru
 near-identical copies. Ideas already dropped: extra kid in class photos, haunted ice cream truck, goodnight to the moon,
 rain falls upward, snowmen come alive, wishing well.
 
+## Kit-made Shorts (#16 onward): /roblox kit, no image model
+Specs with `"engine": "kit"` describe every beat as **shots** (set, day/night, cast with actions and faces, camera framing)
+instead of image prompts. `tools/kit_make.py <slug>` does voice (Chatterbox) -> speech check -> word timings -> 3D render
+with the kit (`kit/story_scene.js` on top of the /roblox STYLE KIT) -> music + effects -> mux -> `qa.py`.
+Style rules and the scoring rubric: `STYLE.md`. Free; about 25-30 s of render per second of video on 4 CPU cores.
+
+Setup (once per fresh session):
+```bash
+git clone https://github.com/artemnovitckii/claude-animation-skills.git /home/user/ext/claude-animation-skills   # MIT
+cd /home/user/ext/claude-animation-skills/kit && PLAYWRIGHT_SKIP_BROWSER_DOWNLOAD=1 npm install
+mkdir -p vendor && (cd /tmp && npm pack gsap@3.12.5 && tar xzf gsap-3.12.5.tgz && cp package/dist/gsap.min.js /home/user/ext/claude-animation-skills/kit/vendor/)
+npx --yes hyperframes@0.8.34 --version      # downloads its headless Chrome once
+```
+- Sets: `classroom`, `bedroom`, `street`, `forest`, `lake`; `"night": true` for night light.
+- Actions: stand talk walk run sneak laugh cheer yell panic point scared sad angry wave shrug sleep sleepwalk crouch hop leap
+  (+ `freeze: true` to hold a pose). Faces: smile happy grin focus go yell yell2 shock scared wince worry sideeye awkward blink dizzy.
+- Cameras: close (default), face, low, wide, two (centred between the first two), over, top, push.
+- Characters: Wren and Brooke are built in (`tools/kit_make.py`); others go in the spec's `"chars"` (kit `makeKid` options + `scale`).
+- `bash tools/voice_only.sh <slugs>` voices several in advance; then `SKIP_VOICE=1 python3 tools/kit_make.py <slug>`.
+- Never use Roblox's name, logo, faces or avatars; design original characters (the kit's own rule).
+
 ## Posting
 Sheet "Twistory queue": tab `bram_queue` (IMPORTDATA of `bramblecott/queue.csv` + status formula) and tab `bram_posted`
 (log). Workflow code: `../zapier/bramblecott_workflow.ts` (same as Twistory's, own YouTube connection). It goes live once

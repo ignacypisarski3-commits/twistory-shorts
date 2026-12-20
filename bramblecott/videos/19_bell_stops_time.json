@@ -1,0 +1,257 @@
+{
+ "slug": "19_bell_stops_time",
+ "title": "In This Town, the School Bell Stops Time",
+ "desc": "In Bramblecott, the old school bell freezes time for one minute. Wren's rival Brooke rings it during every test.\n\nAn original fictional story from Bramblecott, a village with very strange rules. Visuals and voice made with AI.",
+ "chars": {
+  "teacher": {
+   "skin": "#c98e6a",
+   "shirt": "#2aa7a0",
+   "collar": "#ffffff",
+   "skirt": "#3b3f5c",
+   "pants": "#ffffff",
+   "hair": [
+    "buns",
+    "#2a1d1a"
+   ],
+   "glasses": "#2a2a33",
+   "scale": 1.18,
+   "face": {
+    "brow": "#2a1d1a"
+   }
+  }
+ },
+ "beats": [
+  {
+   "text": "In this town, the old school bell stops time for one minute. And Brooke rings it during every test.",
+   "label": "RULE #19",
+   "fx": null,
+   "shots": [
+    {
+     "set": "classroom",
+     "cast": [
+      {
+       "id": "brooke",
+       "act": "point",
+       "x": 0,
+       "z": 0
+      }
+     ],
+     "cam": "low",
+     "night": false
+    }
+   ]
+  },
+  {
+   "text": "That's how she always finishes first. One frozen minute, every single test.",
+   "label": null,
+   "fx": null,
+   "shots": [
+    {
+     "set": "classroom",
+     "cast": [
+      {
+       "id": "brooke",
+       "act": "laugh",
+       "x": 0,
+       "z": 0
+      }
+     ],
+     "cam": "face",
+     "night": false
+    }
+   ]
+  },
+  {
+   "text": "So Wren hid in the bell tower before the math test.",
+   "label": null,
+   "fx": null,
+   "shots": [
+    {
+     "set": "street",
+     "cast": [
+      {
+       "id": "wren",
+       "act": "sneak",
+       "x": -2,
+       "z": 3,
+       "to": [
+        1,
+        -4
+       ]
+      }
+     ],
+     "cam": "wide",
+     "night": false
+    }
+   ]
+  },
+  {
+   "text": "Brooke rang the bell. The whole school froze. Except Wren.",
+   "label": null,
+   "fx": "boom",
+   "shots": [
+    {
+     "set": "classroom",
+     "cast": [
+      {
+       "id": "teacher",
+       "act": "point",
+       "x": 3,
+       "z": -4,
+       "freeze": true,
+       "face": "happy"
+      },
+      {
+       "id": "wren",
+       "act": "stand",
+       "x": -2,
+       "z": 0
+      }
+     ],
+     "cam": "wide",
+     "night": false
+    }
+   ]
+  },
+  {
+   "text": "Brooke walked between the desks, copying answers. Then she saw Wren. Moving.",
+   "label": null,
+   "fx": null,
+   "shots": [
+    {
+     "set": "classroom",
+     "cast": [
+      {
+       "id": "brooke",
+       "act": "sneak",
+       "x": 3,
+       "z": -2,
+       "to": [
+        -1,
+        0
+       ]
+      },
+      {
+       "id": "wren",
+       "act": "stand",
+       "x": -3,
+       "z": 1,
+       "face": "sideeye"
+      }
+     ],
+     "cam": "two",
+     "night": false
+    }
+   ]
+  },
+  {
+   "text": "'How are you not frozen?' Brooke whispered.",
+   "label": null,
+   "fx": null,
+   "shots": [
+    {
+     "set": "classroom",
+     "cast": [
+      {
+       "id": "brooke",
+       "act": "scared",
+       "x": 0,
+       "z": 0
+      }
+     ],
+     "cam": "face",
+     "night": false
+    }
+   ]
+  },
+  {
+   "text": "But Wren wasn't looking at Brooke. She was looking behind her.",
+   "label": null,
+   "fx": null,
+   "shots": [
+    {
+     "set": "classroom",
+     "cast": [
+      {
+       "id": "wren",
+       "act": "scared",
+       "x": 0,
+       "z": 0
+      }
+     ],
+     "cam": "face",
+     "night": false
+    }
+   ]
+  },
+  {
+   "text": "Because someone else was moving too. The teacher. Smiling.",
+   "label": null,
+   "fx": "shake",
+   "shots": [
+    {
+     "set": "classroom",
+     "cast": [
+      {
+       "id": "teacher",
+       "act": "walk",
+       "x": 3,
+       "z": -6,
+       "to": [
+        1,
+        -2
+       ],
+       "face": "grin"
+      }
+     ],
+     "cam": "low",
+     "night": false
+    }
+   ]
+  },
+  {
+   "text": "'Finally,' the teacher said. 'Two of you. I've been so lonely in here.'",
+   "label": null,
+   "fx": "boom",
+   "shots": [
+    {
+     "set": "classroom",
+     "cast": [
+      {
+       "id": "teacher",
+       "act": "talk",
+       "x": 0,
+       "z": 0,
+       "face": "grin"
+      }
+     ],
+     "cam": "push",
+     "night": false
+    }
+   ]
+  }
+ ],
+ "tags": [
+  "#shorts",
+  "#inthistown",
+  "#scarystories",
+  "#storytime",
+  "#creepy"
+ ],
+ "status": "draft",
+ "engine": "kit",
+ "style": "kit",
+ "hook_motion": "",
+ "view_check": "not done: TubeAlfred has 0 credits and YouTube blocked this server (HTTP 429), so the 1M-view check is still to do",
+ "prompts": [
+  [],
+  [],
+  [],
+  [],
+  [],
+  [],
+  [],
+  [],
+  []
+ ]
+}

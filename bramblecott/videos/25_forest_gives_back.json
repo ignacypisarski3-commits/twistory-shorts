@@ -1,0 +1,262 @@
+{
+ "slug": "25_forest_gives_back",
+ "title": "In This Town, the Forest Gives Everything Back Bigger",
+ "desc": "In Bramblecott, whatever you throw into the forest comes back the next morning, bigger. Wren's rival Brooke threw in Wren's drawing of a monster.\n\nAn original fictional story from Bramblecott, a village with very strange rules. Visuals and voice made with AI.",
+ "chars": {
+  "monster": {
+   "skin": "#9b6dff",
+   "shirt": "#ff8a3d",
+   "stripe": "#ffd23d",
+   "pants": "#3dbb6a",
+   "hair": [
+    "spiky",
+    "#3dbbf0"
+   ],
+   "shoes": "#ff5d9e",
+   "scale": 2.4,
+   "face": {
+    "blush": true
+   }
+  }
+ },
+ "beats": [
+  {
+   "text": "In this town, whatever you throw into the forest comes back the next morning. Bigger. Brooke threw in Wren's drawing.",
+   "label": "RULE #25",
+   "fx": null,
+   "shots": [
+    {
+     "set": "forest",
+     "cast": [
+      {
+       "id": "brooke",
+       "act": "laugh",
+       "x": 0,
+       "z": 0
+      }
+     ],
+     "cam": "close",
+     "night": false
+    }
+   ]
+  },
+  {
+   "text": "A pebble comes back a boulder. A paper plane comes back a real one.",
+   "label": null,
+   "fx": null,
+   "shots": [
+    {
+     "set": "forest",
+     "cast": [
+      {
+       "id": "wren",
+       "act": "stand",
+       "x": 0,
+       "z": 0,
+       "face": "happy"
+      }
+     ],
+     "cam": "wide",
+     "night": false
+    }
+   ]
+  },
+  {
+   "text": "Wren's drawing was a monster. Brooke threw it in as a joke.",
+   "label": null,
+   "fx": null,
+   "shots": [
+    {
+     "set": "forest",
+     "cast": [
+      {
+       "id": "wren",
+       "act": "sad",
+       "x": -1.7,
+       "z": 0,
+       "yaw": 18
+      },
+      {
+       "id": "brooke",
+       "act": "laugh",
+       "x": 1.7,
+       "z": 0,
+       "yaw": -18
+      }
+     ],
+     "cam": "two",
+     "night": false
+    }
+   ]
+  },
+  {
+   "text": "The next morning, the whole town woke up to footsteps.",
+   "label": null,
+   "fx": "boom",
+   "shots": [
+    {
+     "set": "street",
+     "cast": [
+      {
+       "id": "wren",
+       "act": "scared",
+       "x": 0,
+       "z": 0
+      }
+     ],
+     "cam": "close",
+     "night": false
+    }
+   ]
+  },
+  {
+   "text": "It was huge. Crayon colours. And it was looking for the girl who drew it.",
+   "label": null,
+   "fx": "shake",
+   "shots": [
+    {
+     "set": "street",
+     "cast": [
+      {
+       "id": "monster",
+       "act": "walk",
+       "x": 0,
+       "z": -8,
+       "to": [
+        0,
+        -2
+       ],
+       "face": "focus"
+      }
+     ],
+     "cam": "low",
+     "night": false
+    }
+   ]
+  },
+  {
+   "text": "Brooke screamed. Wren didn't. She'd drawn this monster every night since she was six.",
+   "label": null,
+   "fx": null,
+   "shots": [
+    {
+     "set": "street",
+     "cast": [
+      {
+       "id": "brooke",
+       "act": "panic",
+       "x": 0,
+       "z": 0
+      }
+     ],
+     "cam": "face",
+     "night": false
+    },
+    {
+     "set": "street",
+     "cast": [
+      {
+       "id": "wren",
+       "act": "stand",
+       "x": 0,
+       "z": 0,
+       "face": "happy"
+      }
+     ],
+     "cam": "face",
+     "night": false
+    }
+   ]
+  },
+  {
+   "text": "It sat down in front of Wren. It wanted a hug.",
+   "label": null,
+   "fx": null,
+   "shots": [
+    {
+     "set": "street",
+     "cast": [
+      {
+       "id": "monster",
+       "act": "sit",
+       "x": 1.5,
+       "z": -3,
+       "face": "happy"
+      },
+      {
+       "id": "wren",
+       "act": "cheer",
+       "x": -2.5,
+       "z": 2
+      }
+     ],
+     "cam": "wide",
+     "night": false
+    }
+   ]
+  },
+  {
+   "text": "Now Wren has a giant best friend. And Brooke has thrown three drawings into the forest.",
+   "label": null,
+   "fx": null,
+   "shots": [
+    {
+     "set": "forest",
+     "cast": [
+      {
+       "id": "brooke",
+       "act": "angry",
+       "x": 0,
+       "z": 0
+      }
+     ],
+     "cam": "close",
+     "night": false
+    }
+   ]
+  },
+  {
+   "text": "But hers keep coming back angry.",
+   "label": null,
+   "fx": "boom",
+   "shots": [
+    {
+     "set": "forest",
+     "cast": [
+      {
+       "id": "brooke",
+       "act": "panic",
+       "x": 0,
+       "z": 0
+      }
+     ],
+     "cam": "low",
+     "night": false
+    }
+   ]
+  }
+ ],
+ "tags": [
+  "#shorts",
+  "#inthistown",
+  "#scarystories",
+  "#storytime",
+  "#creepy"
+ ],
+ "status": "draft",
+ "engine": "kit",
+ "style": "kit",
+ "hook_motion": "",
+ "view_check": "not done: TubeAlfred has 0 credits and YouTube blocked this server (HTTP 429), so the 1M-view check is still to do",
+ "prompts": [
+  [],
+  [],
+  [],
+  [],
+  [],
+  [],
+  [],
+  [],
+  []
+ ]
+}

@@ -1,0 +1,298 @@
+{
+ "slug": "24_scarecrow_vote",
+ "title": "In This Town, the Scarecrow Gets a Vote",
+ "desc": "In Bramblecott, the scarecrow on the school field gets one vote in every election. This year it's Wren against Brooke.\n\nAn original fictional story from Bramblecott, a village with very strange rules. Visuals and voice made with AI.",
+ "chars": {
+  "scarecrow": {
+   "skin": "#e6c98a",
+   "shirt": "#b5432d",
+   "stripe": "#7a2a1a",
+   "pants": "#5a6b8a",
+   "hair": [
+    "spiky",
+    "#e8d06a"
+   ],
+   "hat": [
+    "cap",
+    "#7a5a2e"
+   ],
+   "scale": 1.3,
+   "face": {
+    "brow": "#7a5a2e"
+   }
+  },
+  "scarebrooke": {
+   "skin": "#e6c98a",
+   "shirt": "#b5432d",
+   "stripe": "#7a2a1a",
+   "pants": "#5a6b8a",
+   "hair": [
+    "pony",
+    "#f3d36b"
+   ],
+   "scale": 1.3,
+   "face": {
+    "brow": "#7a5a2e"
+   }
+  }
+ },
+ "beats": [
+  {
+   "text": "In this town, the scarecrow on the school field gets one vote in every class election. And it always picks the winner.",
+   "label": "RULE #24",
+   "fx": null,
+   "shots": [
+    {
+     "set": "forest",
+     "cast": [
+      {
+       "id": "scarecrow",
+       "act": "stand",
+       "x": 0,
+       "z": 0,
+       "freeze": true,
+       "face": "focus"
+      }
+     ],
+     "cam": "low",
+     "night": true
+    }
+   ]
+  },
+  {
+   "text": "This year, it was Wren against Brooke for class president.",
+   "label": null,
+   "fx": null,
+   "shots": [
+    {
+     "set": "classroom",
+     "cast": [
+      {
+       "id": "wren",
+       "act": "cheer",
+       "x": -1.7,
+       "z": 0,
+       "yaw": 18
+      },
+      {
+       "id": "brooke",
+       "act": "cheer",
+       "x": 1.7,
+       "z": 0,
+       "yaw": -18
+      }
+     ],
+     "cam": "two",
+     "night": false
+    }
+   ]
+  },
+  {
+   "text": "Brooke gave everyone candy. Wren gave everyone a speech. It was a tie.",
+   "label": null,
+   "fx": null,
+   "shots": [
+    {
+     "set": "classroom",
+     "cast": [
+      {
+       "id": "brooke",
+       "act": "wave",
+       "x": 0,
+       "z": 0
+      }
+     ],
+     "cam": "close",
+     "night": false
+    },
+    {
+     "set": "classroom",
+     "cast": [
+      {
+       "id": "wren",
+       "act": "talk",
+       "x": 0,
+       "z": 0
+      }
+     ],
+     "cam": "close",
+     "night": false
+    }
+   ]
+  },
+  {
+   "text": "So the whole school went out to the field to watch the scarecrow vote.",
+   "label": null,
+   "fx": null,
+   "shots": [
+    {
+     "set": "forest",
+     "cast": [
+      {
+       "id": "wren",
+       "act": "stand",
+       "x": -2.5,
+       "z": 3,
+       "face": "worry"
+      },
+      {
+       "id": "brooke",
+       "act": "stand",
+       "x": 2.5,
+       "z": 3,
+       "face": "smile"
+      },
+      {
+       "id": "scarecrow",
+       "act": "stand",
+       "x": 0,
+       "z": -3,
+       "freeze": true,
+       "face": "focus"
+      }
+     ],
+     "cam": "wide",
+     "night": true
+    }
+   ]
+  },
+  {
+   "text": "At midnight, its head turned. Slowly. Toward Brooke.",
+   "label": null,
+   "fx": "boom",
+   "shots": [
+    {
+     "set": "forest",
+     "cast": [
+      {
+       "id": "scarecrow",
+       "act": "stand",
+       "x": 0,
+       "z": 0,
+       "freeze": true,
+       "yaw": -30,
+       "face": "sideeye"
+      }
+     ],
+     "cam": "face",
+     "night": true
+    }
+   ]
+  },
+  {
+   "text": "Brooke cheered. But Wren saw its eyes. They weren't buttons anymore.",
+   "label": null,
+   "fx": null,
+   "shots": [
+    {
+     "set": "forest",
+     "cast": [
+      {
+       "id": "wren",
+       "act": "scared",
+       "x": -1.7,
+       "z": 0,
+       "yaw": 18
+      },
+      {
+       "id": "brooke",
+       "act": "cheer",
+       "x": 1.7,
+       "z": 0,
+       "yaw": -18
+      }
+     ],
+     "cam": "two",
+     "night": true
+    }
+   ]
+  },
+  {
+   "text": "They were last year's winner's eyes. And the year before.",
+   "label": null,
+   "fx": "shake",
+   "shots": [
+    {
+     "set": "forest",
+     "cast": [
+      {
+       "id": "scarecrow",
+       "act": "stand",
+       "x": 0,
+       "z": 0,
+       "freeze": true,
+       "face": "shock"
+      }
+     ],
+     "cam": "push",
+     "night": true
+    }
+   ]
+  },
+  {
+   "text": "'Every winner joins it,' Wren whispered. 'That's how it always knows.'",
+   "label": null,
+   "fx": null,
+   "shots": [
+    {
+     "set": "forest",
+     "cast": [
+      {
+       "id": "wren",
+       "act": "scared",
+       "x": 0,
+       "z": 0
+      }
+     ],
+     "cam": "face",
+     "night": true
+    }
+   ]
+  },
+  {
+   "text": "The next morning, the scarecrow had a blonde ponytail. And it was looking at Wren.",
+   "label": null,
+   "fx": "boom",
+   "shots": [
+    {
+     "set": "forest",
+     "cast": [
+      {
+       "id": "scarebrooke",
+       "act": "stand",
+       "x": 0,
+       "z": 0,
+       "freeze": true,
+       "face": "sideeye"
+      }
+     ],
+     "cam": "low",
+     "night": false
+    }
+   ]
+  }
+ ],
+ "tags": [
+  "#shorts",
+  "#inthistown",
+  "#scarystories",
+  "#storytime",
+  "#creepy"
+ ],
+ "status": "draft",
+ "engine": "kit",
+ "style": "kit",
+ "hook_motion": "",
+ "view_check": "not done: TubeAlfred has 0 credits and YouTube blocked this server (HTTP 429), so the 1M-view check is still to do",
+ "prompts": [
+  [],
+  [],
+  [],
+  [],
+  [],
+  [],
+  [],
+  [],
+  []
+ ]
+}

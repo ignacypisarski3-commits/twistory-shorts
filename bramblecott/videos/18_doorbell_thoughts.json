@@ -1,0 +1,233 @@
+{
+ "slug": "18_doorbell_thoughts",
+ "title": "In This Town, Your Doorbell Rings When Someone Thinks of You",
+ "desc": "In Bramblecott, your doorbell rings whenever someone thinks about you. Wren's never rang. Then it rang at three in the morning.\n\nAn original fictional story from Bramblecott, a village with very strange rules. Visuals and voice made with AI.",
+ "beats": [
+  {
+   "text": "In this town, your doorbell rings whenever someone thinks about you. Brooke's rings all day. Wren's never rings.",
+   "label": "RULE #18",
+   "fx": null,
+   "shots": [
+    {
+     "set": "street",
+     "cast": [
+      {
+       "id": "wren",
+       "act": "sad",
+       "x": -1.7,
+       "z": 0,
+       "yaw": 18
+      },
+      {
+       "id": "brooke",
+       "act": "cheer",
+       "x": 1.7,
+       "z": 0,
+       "yaw": -18
+      }
+     ],
+     "cam": "two",
+     "night": false
+    }
+   ]
+  },
+  {
+   "text": "Brooke loves to brag. 'Two hundred rings yesterday. How many did you get?'",
+   "label": null,
+   "fx": null,
+   "shots": [
+    {
+     "set": "street",
+     "cast": [
+      {
+       "id": "brooke",
+       "act": "laugh",
+       "x": 0,
+       "z": 0
+      }
+     ],
+     "cam": "face",
+     "night": false
+    }
+   ]
+  },
+  {
+   "text": "Zero. Every single day.",
+   "label": null,
+   "fx": null,
+   "shots": [
+    {
+     "set": "street",
+     "cast": [
+      {
+       "id": "wren",
+       "act": "sad",
+       "x": 0,
+       "z": 0
+      }
+     ],
+     "cam": "close",
+     "night": false
+    }
+   ]
+  },
+  {
+   "text": "Then one night, Wren's doorbell rang. Once. At three in the morning.",
+   "label": null,
+   "fx": "boom",
+   "shots": [
+    {
+     "set": "bedroom",
+     "cast": [
+      {
+       "id": "wren",
+       "act": "scared",
+       "x": 2,
+       "z": -6
+      }
+     ],
+     "cam": "close",
+     "night": false
+    }
+   ]
+  },
+  {
+   "text": "She opened the door. Nobody. Just footprints, leading to Brooke's house.",
+   "label": null,
+   "fx": null,
+   "shots": [
+    {
+     "set": "street",
+     "cast": [
+      {
+       "id": "wren",
+       "act": "walk",
+       "x": 0,
+       "z": 4,
+       "to": [
+        0,
+        -6
+       ]
+      }
+     ],
+     "cam": "wide",
+     "night": true
+    }
+   ]
+  },
+  {
+   "text": "It rang the next night too. And every night after, at three.",
+   "label": null,
+   "fx": null,
+   "shots": [
+    {
+     "set": "bedroom",
+     "cast": [
+      {
+       "id": "wren",
+       "act": "shrug",
+       "x": 2,
+       "z": -6
+      }
+     ],
+     "cam": "face",
+     "night": false
+    }
+   ]
+  },
+  {
+   "text": "So Wren waited under Brooke's window, and saw her awake, staring at Wren's house.",
+   "label": null,
+   "fx": null,
+   "shots": [
+    {
+     "set": "street",
+     "cast": [
+      {
+       "id": "brooke",
+       "act": "stand",
+       "x": 0,
+       "z": 0,
+       "face": "worry"
+      }
+     ],
+     "cam": "low",
+     "night": true
+    }
+   ]
+  },
+  {
+   "text": "Brooke gets two hundred rings a day. But she only thinks about one person.",
+   "label": null,
+   "fx": null,
+   "shots": [
+    {
+     "set": "street",
+     "cast": [
+      {
+       "id": "wren",
+       "act": "stand",
+       "x": -1.7,
+       "z": 0,
+       "yaw": 18,
+       "face": "shock"
+      },
+      {
+       "id": "brooke",
+       "act": "sad",
+       "x": 1.7,
+       "z": 0,
+       "yaw": -18
+      }
+     ],
+     "cam": "two",
+     "night": true
+    }
+   ]
+  },
+  {
+   "text": "'Don't tell anyone,' Brooke whispered. 'If you win, I'm nobody.'",
+   "label": null,
+   "fx": null,
+   "shots": [
+    {
+     "set": "street",
+     "cast": [
+      {
+       "id": "brooke",
+       "act": "sad",
+       "x": 0,
+       "z": 0
+      }
+     ],
+     "cam": "face",
+     "night": true
+    }
+   ]
+  }
+ ],
+ "tags": [
+  "#shorts",
+  "#inthistown",
+  "#scarystories",
+  "#storytime",
+  "#creepy"
+ ],
+ "status": "draft",
+ "engine": "kit",
+ "style": "kit",
+ "hook_motion": "",
+ "view_check": "not done: TubeAlfred has 0 credits and YouTube blocked this server (HTTP 429), so the 1M-view check is still to do",
+ "prompts": [
+  [],
+  [],
+  [],
+  [],
+  [],
+  [],
+  [],
+  [],
+  []
+ ],
+ "chars": {}
+}

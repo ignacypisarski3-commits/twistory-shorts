@@ -1,0 +1,304 @@
+{
+ "slug": "21_sleepwalkers",
+ "title": "In This Town, Every Sleepwalker Walks to One House",
+ "desc": "In Bramblecott, every sleepwalker walks to the same house at midnight. This year, it's Wren's, and Brooke is leading them.\n\nAn original fictional story from Bramblecott, a village with very strange rules. Visuals and voice made with AI.",
+ "chars": {
+  "sw1": {
+   "skin": "#a56b46",
+   "shirt": "#8d9de0",
+   "stripe": "#ffffff",
+   "pants": "#8d9de0",
+   "hair": [
+    "curly",
+    "#2a1d1a"
+   ],
+   "shoes": "#ffffff"
+  },
+  "sw2": {
+   "skin": "#f5c79f",
+   "shirt": "#9fd6a8",
+   "stripe": "#ffffff",
+   "pants": "#9fd6a8",
+   "hair": [
+    "swoop",
+    "#c9502a"
+   ],
+   "shoes": "#ffffff"
+  },
+  "sw3": {
+   "skin": "#7a4c34",
+   "shirt": "#f2a7c0",
+   "stripe": "#ffffff",
+   "pants": "#f2a7c0",
+   "hair": [
+    "bob",
+    "#1f1715"
+   ],
+   "shoes": "#ffffff",
+   "scale": 1.15
+  }
+ },
+ "beats": [
+  {
+   "text": "In this town, every sleepwalker walks to the same house at midnight. This year, it's Wren's.",
+   "label": "RULE #21",
+   "fx": null,
+   "shots": [
+    {
+     "set": "street",
+     "cast": [
+      {
+       "id": "sw1",
+       "act": "sleepwalk",
+       "x": -2,
+       "z": 2,
+       "to": [
+        -2,
+        -4
+       ]
+      },
+      {
+       "id": "sw2",
+       "act": "sleepwalk",
+       "x": 1.5,
+       "z": 0,
+       "to": [
+        1.5,
+        -6
+       ]
+      },
+      {
+       "id": "sw3",
+       "act": "sleepwalk",
+       "x": 3.5,
+       "z": 4,
+       "to": [
+        3.5,
+        -2
+       ]
+      }
+     ],
+     "cam": "wide",
+     "night": true
+    }
+   ]
+  },
+  {
+   "text": "They come down the street in pyjamas. Eyes closed. Arms out.",
+   "label": null,
+   "fx": null,
+   "shots": [
+    {
+     "set": "street",
+     "cast": [
+      {
+       "id": "sw2",
+       "act": "sleepwalk",
+       "x": 0,
+       "z": 3,
+       "to": [
+        0,
+        -1
+       ]
+      }
+     ],
+     "cam": "low",
+     "night": true
+    }
+   ]
+  },
+  {
+   "text": "They stand on your lawn until sunrise. Then they walk home and remember nothing.",
+   "label": null,
+   "fx": null,
+   "shots": [
+    {
+     "set": "street",
+     "cast": [
+      {
+       "id": "sw1",
+       "act": "sleepwalk",
+       "x": -2,
+       "z": 0,
+       "freeze": true
+      },
+      {
+       "id": "sw3",
+       "act": "sleepwalk",
+       "x": 2,
+       "z": -1,
+       "freeze": true
+      }
+     ],
+     "cam": "two",
+     "night": true
+    }
+   ]
+  },
+  {
+   "text": "Wren counted them from her window. Twelve. Fifteen. Twenty.",
+   "label": null,
+   "fx": null,
+   "shots": [
+    {
+     "set": "bedroom",
+     "cast": [
+      {
+       "id": "wren",
+       "act": "scared",
+       "x": 2,
+       "z": -9,
+       "yaw": 180
+      }
+     ],
+     "cam": "over",
+     "night": false
+    }
+   ]
+  },
+  {
+   "text": "Then she saw Brooke at the front, knocking on the door.",
+   "label": null,
+   "fx": "boom",
+   "shots": [
+    {
+     "set": "street",
+     "cast": [
+      {
+       "id": "brooke",
+       "act": "sleepwalk",
+       "x": 0,
+       "z": 2,
+       "to": [
+        0,
+        0
+       ]
+      }
+     ],
+     "cam": "low",
+     "night": true
+    }
+   ]
+  },
+  {
+   "text": "Wren opened it. 'Brooke, wake up!' Brooke opened her eyes.",
+   "label": null,
+   "fx": null,
+   "shots": [
+    {
+     "set": "street",
+     "cast": [
+      {
+       "id": "wren",
+       "act": "yell",
+       "x": -1.7,
+       "z": 0,
+       "yaw": 18
+      },
+      {
+       "id": "brooke",
+       "act": "stand",
+       "x": 1.7,
+       "z": 0,
+       "yaw": -18,
+       "face": "blink",
+       "face2": "sideeye",
+       "faceAt": 0.6
+      }
+     ],
+     "cam": "two",
+     "night": true
+    }
+   ]
+  },
+  {
+   "text": "'I'm awake,' she said. 'I've always been awake. I lead them.'",
+   "label": null,
+   "fx": null,
+   "shots": [
+    {
+     "set": "street",
+     "cast": [
+      {
+       "id": "brooke",
+       "act": "talk",
+       "x": 0,
+       "z": 0,
+       "face": "grin"
+      }
+     ],
+     "cam": "face",
+     "night": true
+    }
+   ]
+  },
+  {
+   "text": "'Every year they pick a house. And whoever lives there sleepwalks next.'",
+   "label": null,
+   "fx": null,
+   "shots": [
+    {
+     "set": "street",
+     "cast": [
+      {
+       "id": "brooke",
+       "act": "point",
+       "x": 0,
+       "z": 0
+      }
+     ],
+     "cam": "close",
+     "night": true
+    }
+   ]
+  },
+  {
+   "text": "Wren laughed. Then she looked down. Her feet were already walking.",
+   "label": null,
+   "fx": "shake",
+   "shots": [
+    {
+     "set": "street",
+     "cast": [
+      {
+       "id": "wren",
+       "act": "sleepwalk",
+       "x": 0,
+       "z": 0,
+       "to": [
+        0,
+        -5
+       ],
+       "face": "shock"
+      }
+     ],
+     "cam": "low",
+     "night": true
+    }
+   ]
+  }
+ ],
+ "tags": [
+  "#shorts",
+  "#inthistown",
+  "#scarystories",
+  "#storytime",
+  "#creepy"
+ ],
+ "status": "draft",
+ "engine": "kit",
+ "style": "kit",
+ "hook_motion": "",
+ "view_check": "not done: TubeAlfred has 0 credits and YouTube blocked this server (HTTP 429), so the 1M-view check is still to do",
+ "prompts": [
+  [],
+  [],
+  [],
+  [],
+  [],
+  [],
+  [],
+  [],
+  []
+ ]
+}

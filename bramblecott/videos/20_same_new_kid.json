@@ -1,0 +1,250 @@
+{
+ "slug": "20_same_new_kid",
+ "title": "In This Town, the New Kid Is Always the Same Kid",
+ "desc": "In Bramblecott, a new kid arrives at school every year, and it's always the same kid. Only Wren remembers.\n\nAn original fictional story from Bramblecott, a village with very strange rules. Visuals and voice made with AI.",
+ "chars": {
+  "milo": {
+   "skin": "#f0c8a0",
+   "shirt": "#3d9a4a",
+   "pants": "#2b4a8f",
+   "hair": [
+    "short",
+    "#c9502a"
+   ],
+   "hat": [
+    "cap",
+    "#2f6bff"
+   ],
+   "pack": "#ff6f3c",
+   "face": {
+    "freckles": true,
+    "brow": "#b5431d"
+   }
+  }
+ },
+ "beats": [
+  {
+   "text": "In this town, there's a new kid at school every year. And every year, it's the same kid.",
+   "label": "RULE #20",
+   "fx": null,
+   "shots": [
+    {
+     "set": "classroom",
+     "cast": [
+      {
+       "id": "milo",
+       "act": "wave",
+       "x": 0,
+       "z": 0
+      }
+     ],
+     "cam": "close",
+     "night": false
+    }
+   ]
+  },
+  {
+   "text": "Same face. Same backpack. Same name, Milo.",
+   "label": null,
+   "fx": null,
+   "shots": [
+    {
+     "set": "classroom",
+     "cast": [
+      {
+       "id": "milo",
+       "act": "stand",
+       "x": 0,
+       "z": 0,
+       "face": "smile"
+      }
+     ],
+     "cam": "face",
+     "night": false
+    }
+   ]
+  },
+  {
+   "text": "Nobody remembers him from last year. Nobody except Wren.",
+   "label": null,
+   "fx": null,
+   "shots": [
+    {
+     "set": "classroom",
+     "cast": [
+      {
+       "id": "wren",
+       "act": "stand",
+       "x": 0,
+       "z": 0,
+       "face": "sideeye"
+      }
+     ],
+     "cam": "close",
+     "night": false
+    }
+   ]
+  },
+  {
+   "text": "Brooke laughed at her. 'You're making it up for attention.'",
+   "label": null,
+   "fx": null,
+   "shots": [
+    {
+     "set": "classroom",
+     "cast": [
+      {
+       "id": "wren",
+       "act": "sad",
+       "x": -1.7,
+       "z": 0,
+       "yaw": 18
+      },
+      {
+       "id": "brooke",
+       "act": "laugh",
+       "x": 1.7,
+       "z": 0,
+       "yaw": -18
+      }
+     ],
+     "cam": "two",
+     "night": false
+    }
+   ]
+  },
+  {
+   "text": "So Wren checked the old yearbooks. Every class photo since nineteen fifty. Milo. Same smile.",
+   "label": null,
+   "fx": "shake",
+   "shots": [
+    {
+     "set": "classroom",
+     "cast": [
+      {
+       "id": "wren",
+       "act": "scared",
+       "x": 0,
+       "z": 0
+      }
+     ],
+     "cam": "push",
+     "night": false
+    }
+   ]
+  },
+  {
+   "text": "That afternoon, Milo asked Brooke to be his best friend.",
+   "label": null,
+   "fx": null,
+   "shots": [
+    {
+     "set": "street",
+     "cast": [
+      {
+       "id": "milo",
+       "act": "talk",
+       "x": -1.7,
+       "z": 0,
+       "yaw": 18
+      },
+      {
+       "id": "brooke",
+       "act": "stand",
+       "x": 1.7,
+       "z": 0,
+       "yaw": -18,
+       "face": "happy"
+      }
+     ],
+     "cam": "two",
+     "night": false
+    }
+   ]
+  },
+  {
+   "text": "And Brooke said yes.",
+   "label": null,
+   "fx": null,
+   "shots": [
+    {
+     "set": "street",
+     "cast": [
+      {
+       "id": "brooke",
+       "act": "cheer",
+       "x": 0,
+       "z": 0
+      }
+     ],
+     "cam": "close",
+     "night": false
+    }
+   ]
+  },
+  {
+   "text": "The next morning, there was a new kid at school.",
+   "label": null,
+   "fx": null,
+   "shots": [
+    {
+     "set": "classroom",
+     "cast": [
+      {
+       "id": "wren",
+       "act": "stand",
+       "x": 0,
+       "z": 0,
+       "face": "worry"
+      }
+     ],
+     "cam": "close",
+     "night": false
+    }
+   ]
+  },
+  {
+   "text": "Blonde ponytail. Pink jacket. And nobody remembered her. Nobody except Wren.",
+   "label": null,
+   "fx": "boom",
+   "shots": [
+    {
+     "set": "classroom",
+     "cast": [
+      {
+       "id": "brooke",
+       "act": "sad",
+       "x": 0,
+       "z": 0
+      }
+     ],
+     "cam": "push",
+     "night": false
+    }
+   ]
+  }
+ ],
+ "tags": [
+  "#shorts",
+  "#inthistown",
+  "#scarystories",
+  "#storytime",
+  "#creepy"
+ ],
+ "status": "draft",
+ "engine": "kit",
+ "style": "kit",
+ "hook_motion": "",
+ "view_check": "not done: TubeAlfred has 0 credits and YouTube blocked this server (HTTP 429), so the 1M-view check is still to do",
+ "prompts": [
+  [],
+  [],
+  [],
+  [],
+  [],
+  [],
+  [],
+  [],
+  []
+ ]
+}

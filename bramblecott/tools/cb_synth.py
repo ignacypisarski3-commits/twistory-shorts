@@ -4,7 +4,7 @@ import os, sys, json, time
 os.environ.setdefault("HF_HUB_DISABLE_XET", "1"); os.environ.setdefault("HF_HOME", "/home/user/shorts/models/hf")
 import torch, soundfile as sf
 from chatterbox.tts import ChatterboxTTS
-torch.set_num_threads(4)
+torch.set_num_threads(int(os.environ.get("CB_THREADS", "4")))
 jobs = json.load(open(sys.argv[1]))
 EXAG = float(os.environ.get("CB_EXAGGERATION", "0.5")); CFG = float(os.environ.get("CB_CFG", "0.5"))
 REF = os.environ.get("CB_REF") or None          # None = Chatterbox built-in voice (the owner's pick, voice "A")

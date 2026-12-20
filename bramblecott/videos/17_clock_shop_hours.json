@@ -1,0 +1,266 @@
+{
+ "slug": "17_clock_shop_hours",
+ "title": "In This Town, You Can Buy an Extra Hour",
+ "desc": "In Bramblecott, the clock shop sells extra hours, taken from someone else. Wren's days kept getting shorter.\n\nAn original fictional story from Bramblecott, a village with very strange rules. Visuals and voice made with AI.",
+ "chars": {
+  "clockmaker": {
+   "skin": "#e8b98f",
+   "shirt": "#7a4a2e",
+   "collar": "#ffffff",
+   "pants": "#3a2f2a",
+   "hair": [
+    "short",
+    "#d9d9d9"
+   ],
+   "glasses": "#2a2a33",
+   "shoes": "#3a2a20",
+   "scale": 1.15,
+   "face": {
+    "brow": "#bbbbbb"
+   }
+  }
+ },
+ "beats": [
+  {
+   "text": "In this town, the clock shop sells extra hours. Brooke bought a hundred, and Wren's days got shorter.",
+   "label": "RULE #17",
+   "fx": null,
+   "shots": [
+    {
+     "set": "street",
+     "cast": [
+      {
+       "id": "brooke",
+       "act": "laugh",
+       "x": 0,
+       "z": 0
+      }
+     ],
+     "cam": "low",
+     "night": false
+    }
+   ]
+  },
+  {
+   "text": "Every hour you buy comes from someone. The clockmaker never says who.",
+   "label": null,
+   "fx": null,
+   "shots": [
+    {
+     "set": "street",
+     "cast": [
+      {
+       "id": "clockmaker",
+       "act": "talk",
+       "x": 0,
+       "z": 0
+      }
+     ],
+     "cam": "face",
+     "night": true
+    }
+   ]
+  },
+  {
+   "text": "Brooke uses hers to study. That's how she beats Wren at everything.",
+   "label": null,
+   "fx": null,
+   "shots": [
+    {
+     "set": "classroom",
+     "cast": [
+      {
+       "id": "wren",
+       "act": "sad",
+       "x": -1.7,
+       "z": 0,
+       "yaw": 18
+      },
+      {
+       "id": "brooke",
+       "act": "cheer",
+       "x": 1.7,
+       "z": 0,
+       "yaw": -18
+      }
+     ],
+     "cam": "two",
+     "night": false
+    }
+   ]
+  },
+  {
+   "text": "But Wren's days kept shrinking. Breakfast, school, bedtime, gone in a blink.",
+   "label": null,
+   "fx": null,
+   "shots": [
+    {
+     "set": "classroom",
+     "cast": [
+      {
+       "id": "wren",
+       "act": "run",
+       "x": -3,
+       "z": 0,
+       "to": [
+        3,
+        -2
+       ]
+      }
+     ],
+     "cam": "wide",
+     "night": false
+    },
+    {
+     "set": "bedroom",
+     "cast": [
+      {
+       "id": "wren",
+       "act": "sleep",
+       "x": -4.6,
+       "z": -7.5,
+       "y": 1.4
+      }
+     ],
+     "cam": "wide",
+     "night": false
+    }
+   ]
+  },
+  {
+   "text": "So one night, Wren sneaked into the clock shop.",
+   "label": null,
+   "fx": null,
+   "shots": [
+    {
+     "set": "street",
+     "cast": [
+      {
+       "id": "wren",
+       "act": "sneak",
+       "x": 3,
+       "z": 4,
+       "to": [
+        0,
+        -4
+       ]
+      }
+     ],
+     "cam": "wide",
+     "night": true
+    }
+   ]
+  },
+  {
+   "text": "Every clock had a name on it. Hers was spinning backwards.",
+   "label": null,
+   "fx": "boom",
+   "shots": [
+    {
+     "set": "street",
+     "cast": [
+      {
+       "id": "wren",
+       "act": "scared",
+       "x": 0,
+       "z": 0
+      }
+     ],
+     "cam": "push",
+     "night": true
+    }
+   ]
+  },
+  {
+   "text": "'She wants all of your hours,' the clockmaker whispered. 'Every single one.'",
+   "label": null,
+   "fx": null,
+   "shots": [
+    {
+     "set": "street",
+     "cast": [
+      {
+       "id": "clockmaker",
+       "act": "talk",
+       "x": -1.6,
+       "z": 0,
+       "yaw": 18
+      },
+      {
+       "id": "wren",
+       "act": "scared",
+       "x": 1.6,
+       "z": 0,
+       "yaw": -18
+      }
+     ],
+     "cam": "two",
+     "night": true
+    }
+   ]
+  },
+  {
+   "text": "So Wren bought one hour back. From Brooke.",
+   "label": null,
+   "fx": null,
+   "shots": [
+    {
+     "set": "street",
+     "cast": [
+      {
+       "id": "wren",
+       "act": "angry",
+       "x": 0,
+       "z": 0
+      }
+     ],
+     "cam": "low",
+     "night": true
+    }
+   ]
+  },
+  {
+   "text": "And across town, Brooke's alarm clock started ringing. And it never stopped.",
+   "label": null,
+   "fx": "shake",
+   "shots": [
+    {
+     "set": "bedroom",
+     "cast": [
+      {
+       "id": "brooke",
+       "act": "panic",
+       "x": 0,
+       "z": -4
+      }
+     ],
+     "cam": "close",
+     "night": false
+    }
+   ]
+  }
+ ],
+ "tags": [
+  "#shorts",
+  "#inthistown",
+  "#scarystories",
+  "#storytime",
+  "#creepy"
+ ],
+ "status": "draft",
+ "engine": "kit",
+ "style": "kit",
+ "hook_motion": "",
+ "view_check": "not done: TubeAlfred has 0 credits and YouTube blocked this server (HTTP 429), so the 1M-view check is still to do",
+ "prompts": [
+  [],
+  [],
+  [],
+  [],
+  [],
+  [],
+  [],
+  [],
+  []
+ ]
+}

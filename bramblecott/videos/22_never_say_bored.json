@@ -1,0 +1,258 @@
+{
+ "slug": "22_never_say_bored",
+ "title": "In This Town, Never Say You're Bored",
+ "desc": "In Bramblecott, if you say you're bored, the town gives you something to do. Wren's rival Brooke said it on a Sunday.\n\nAn original fictional story from Bramblecott, a village with very strange rules. Visuals and voice made with AI.",
+ "beats": [
+  {
+   "text": "In this town, never say you're bored, because the town gives you something to do. Brooke said it on a Sunday.",
+   "label": "RULE #22",
+   "fx": null,
+   "shots": [
+    {
+     "set": "street",
+     "cast": [
+      {
+       "id": "brooke",
+       "act": "shrug",
+       "x": 0,
+       "z": 0
+      }
+     ],
+     "cam": "close",
+     "night": false
+    }
+   ]
+  },
+  {
+   "text": "At first, it was nice. Her shoes tied themselves. The sun came out just for her.",
+   "label": null,
+   "fx": null,
+   "shots": [
+    {
+     "set": "street",
+     "cast": [
+      {
+       "id": "brooke",
+       "act": "cheer",
+       "x": 0,
+       "z": 0
+      }
+     ],
+     "cam": "low",
+     "night": false
+    }
+   ]
+  },
+  {
+   "text": "Then the chores started. Sweep every street. Paint every fence. Count every leaf in the forest.",
+   "label": null,
+   "fx": null,
+   "shots": [
+    {
+     "set": "street",
+     "cast": [
+      {
+       "id": "brooke",
+       "act": "run",
+       "x": -3,
+       "z": 2,
+       "to": [
+        3,
+        -4
+       ]
+      }
+     ],
+     "cam": "wide",
+     "night": false
+    },
+    {
+     "set": "forest",
+     "cast": [
+      {
+       "id": "brooke",
+       "act": "panic",
+       "x": 0,
+       "z": 0
+      }
+     ],
+     "cam": "close",
+     "night": false
+    }
+   ]
+  },
+  {
+   "text": "Brooke begged Wren for help. 'Please. I can't stop.'",
+   "label": null,
+   "fx": null,
+   "shots": [
+    {
+     "set": "forest",
+     "cast": [
+      {
+       "id": "brooke",
+       "act": "panic",
+       "x": 1.7,
+       "z": 0,
+       "yaw": -18
+      },
+      {
+       "id": "wren",
+       "act": "stand",
+       "x": -1.7,
+       "z": 0,
+       "yaw": 18,
+       "face": "worry"
+      }
+     ],
+     "cam": "two",
+     "night": false
+    }
+   ]
+  },
+  {
+   "text": "Wren knew the rule. The only way out is to hand the job to someone else.",
+   "label": null,
+   "fx": null,
+   "shots": [
+    {
+     "set": "forest",
+     "cast": [
+      {
+       "id": "wren",
+       "act": "stand",
+       "x": 0,
+       "z": 0,
+       "face": "sideeye"
+      }
+     ],
+     "cam": "face",
+     "night": false
+    }
+   ]
+  },
+  {
+   "text": "Rivals for six years. Wren could just walk away.",
+   "label": null,
+   "fx": null,
+   "shots": [
+    {
+     "set": "forest",
+     "cast": [
+      {
+       "id": "wren",
+       "act": "walk",
+       "x": 0,
+       "z": 0,
+       "to": [
+        -4,
+        3
+       ]
+      }
+     ],
+     "cam": "wide",
+     "night": false
+    }
+   ]
+  },
+  {
+   "text": "Instead, she picked up a broom. 'Fine. I'm bored too.'",
+   "label": null,
+   "fx": "boom",
+   "shots": [
+    {
+     "set": "street",
+     "cast": [
+      {
+       "id": "wren",
+       "act": "cheer",
+       "x": 0,
+       "z": 0
+      }
+     ],
+     "cam": "low",
+     "night": false
+    }
+   ]
+  },
+  {
+   "text": "Two kids, one job. They finished in an hour.",
+   "label": null,
+   "fx": null,
+   "shots": [
+    {
+     "set": "street",
+     "cast": [
+      {
+       "id": "wren",
+       "act": "cheer",
+       "x": -1.7,
+       "z": 0,
+       "yaw": 18
+      },
+      {
+       "id": "brooke",
+       "act": "laugh",
+       "x": 1.7,
+       "z": 0,
+       "yaw": -18
+      }
+     ],
+     "cam": "two",
+     "night": false
+    }
+   ]
+  },
+  {
+   "text": "Turns out, the town doesn't want you busy. It wants you not alone.",
+   "label": null,
+   "fx": null,
+   "shots": [
+    {
+     "set": "street",
+     "cast": [
+      {
+       "id": "wren",
+       "act": "wave",
+       "x": -1.7,
+       "z": 0,
+       "yaw": 18
+      },
+      {
+       "id": "brooke",
+       "act": "wave",
+       "x": 1.7,
+       "z": 0,
+       "yaw": -18
+      }
+     ],
+     "cam": "wide",
+     "night": true
+    }
+   ]
+  }
+ ],
+ "tags": [
+  "#shorts",
+  "#inthistown",
+  "#scarystories",
+  "#storytime",
+  "#creepy"
+ ],
+ "status": "draft",
+ "engine": "kit",
+ "style": "kit",
+ "hook_motion": "",
+ "view_check": "not done: TubeAlfred has 0 credits and YouTube blocked this server (HTTP 429), so the 1M-view check is still to do",
+ "prompts": [
+  [],
+  [],
+  [],
+  [],
+  [],
+  [],
+  [],
+  [],
+  []
+ ],
+ "chars": {}
+}

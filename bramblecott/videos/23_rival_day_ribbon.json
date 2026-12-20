@@ -1,0 +1,248 @@
+{
+ "slug": "23_rival_day_ribbon",
+ "title": "In This Town, Rivals Get Tied Together",
+ "desc": "In Bramblecott, once a year, rivals get tied together with a red ribbon. Wren and Brooke have been stuck for three days.\n\nAn original fictional story from Bramblecott, a village with very strange rules. Visuals and voice made with AI.",
+ "beats": [
+  {
+   "text": "In this town, once a year, rivals get tied together with a red ribbon. Wren and Brooke have been stuck for three days.",
+   "label": "RULE #23",
+   "fx": null,
+   "shots": [
+    {
+     "set": "street",
+     "cast": [
+      {
+       "id": "wren",
+       "act": "angry",
+       "x": -1.7,
+       "z": 0,
+       "yaw": 18
+      },
+      {
+       "id": "brooke",
+       "act": "angry",
+       "x": 1.7,
+       "z": 0,
+       "yaw": -18
+      }
+     ],
+     "cam": "two",
+     "night": false
+    }
+   ]
+  },
+  {
+   "text": "The ribbon appears on Rival Day, wrist to wrist. Nobody knows who ties it.",
+   "label": null,
+   "fx": null,
+   "shots": [
+    {
+     "set": "street",
+     "cast": [
+      {
+       "id": "wren",
+       "act": "shrug",
+       "x": 0,
+       "z": 0
+      }
+     ],
+     "cam": "face",
+     "night": false
+    }
+   ]
+  },
+  {
+   "text": "It only comes off when you each say one true, nice thing about the other.",
+   "label": null,
+   "fx": null,
+   "shots": [
+    {
+     "set": "classroom",
+     "cast": [
+      {
+       "id": "wren",
+       "act": "stand",
+       "x": -1.7,
+       "z": 0,
+       "yaw": 18,
+       "face": "sideeye"
+      },
+      {
+       "id": "brooke",
+       "act": "stand",
+       "x": 1.7,
+       "z": 0,
+       "yaw": -18
+      }
+     ],
+     "cam": "two",
+     "night": false
+    }
+   ]
+  },
+  {
+   "text": "Day one, Brooke tried scissors. The scissors broke.",
+   "label": null,
+   "fx": "shake",
+   "shots": [
+    {
+     "set": "classroom",
+     "cast": [
+      {
+       "id": "brooke",
+       "act": "angry",
+       "x": 0,
+       "z": 0
+      }
+     ],
+     "cam": "close",
+     "night": false
+    }
+   ]
+  },
+  {
+   "text": "Day two, Wren said, 'Your hair is nice.' The ribbon got tighter.",
+   "label": null,
+   "fx": null,
+   "shots": [
+    {
+     "set": "street",
+     "cast": [
+      {
+       "id": "wren",
+       "act": "talk",
+       "x": -1.7,
+       "z": 0,
+       "yaw": 18
+      },
+      {
+       "id": "brooke",
+       "act": "stand",
+       "x": 1.7,
+       "z": 0,
+       "yaw": -18,
+       "face": "wince"
+      }
+     ],
+     "cam": "two",
+     "night": false
+    }
+   ]
+  },
+  {
+   "text": "Because it has to be true.",
+   "label": null,
+   "fx": null,
+   "shots": [
+    {
+     "set": "street",
+     "cast": [
+      {
+       "id": "wren",
+       "act": "stand",
+       "x": 0,
+       "z": 0,
+       "face": "awkward"
+      }
+     ],
+     "cam": "face",
+     "night": false
+    }
+   ]
+  },
+  {
+   "text": "Day three, at midnight, Brooke whispered, 'You're the only one who beats me. It makes me better.'",
+   "label": null,
+   "fx": null,
+   "shots": [
+    {
+     "set": "street",
+     "cast": [
+      {
+       "id": "brooke",
+       "act": "sad",
+       "x": 0,
+       "z": 0,
+       "face": "worry"
+      }
+     ],
+     "cam": "face",
+     "night": true
+    }
+   ]
+  },
+  {
+   "text": "The ribbon fell off Brooke's wrist. Wren just stared at her.",
+   "label": null,
+   "fx": "boom",
+   "shots": [
+    {
+     "set": "street",
+     "cast": [
+      {
+       "id": "wren",
+       "act": "stand",
+       "x": -1.7,
+       "z": 0,
+       "yaw": 18,
+       "face": "shock"
+      },
+      {
+       "id": "brooke",
+       "act": "cheer",
+       "x": 1.7,
+       "z": 0,
+       "yaw": -18
+      }
+     ],
+     "cam": "two",
+     "night": true
+    }
+   ]
+  },
+  {
+   "text": "Then it tied itself tighter around Wren's. Because Wren still hadn't said hers.",
+   "label": null,
+   "fx": null,
+   "shots": [
+    {
+     "set": "street",
+     "cast": [
+      {
+       "id": "wren",
+       "act": "panic",
+       "x": 0,
+       "z": 0
+      }
+     ],
+     "cam": "low",
+     "night": true
+    }
+   ]
+  }
+ ],
+ "tags": [
+  "#shorts",
+  "#inthistown",
+  "#scarystories",
+  "#storytime",
+  "#creepy"
+ ],
+ "status": "draft",
+ "engine": "kit",
+ "style": "kit",
+ "hook_motion": "",
+ "view_check": "not done: TubeAlfred has 0 credits and YouTube blocked this server (HTTP 429), so the 1M-view check is still to do",
+ "prompts": [
+  [],
+  [],
+  [],
+  [],
+  [],
+  [],
+  [],
+  [],
+  []
+ ],
+ "chars": {}
+}
