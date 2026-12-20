@@ -4,11 +4,22 @@ A separate channel from Twistory. Each Short is one rule of the fictional villag
 (12, braids, mustard-yellow raincoat) and her rival Brooke (blonde ponytail, pink puffer jacket), told by a male
 storyteller, with a twist ending and the rule plus the stakes in the first 5 seconds. Look per spec `"style"`:
 `storybook` (#1, 2D) or `roblox` (#2-#12; the prompts and style text never use the brand name, the image checker blocks it),
-`blockyfree` (#13+, free mode). Voice: ElevenLabs "Bill" via fal.ai (#1-#9); Kokoro bm_george locally (#10+).
+`blockyfree` (#13+, free mode). Voice: ElevenLabs "Bill" via fal.ai (#1-#9, `TTS_ENGINE=eleven`); **Chatterbox built-in
+voice for #10 onward and all future videos** (the owner's pick: free, local, MIT licence, inaudible AI watermark).
+
+## Voice setup (Chatterbox, once per fresh session)
+Chatterbox pins old library versions, so it lives in its own environment that reuses the system PyTorch:
+```bash
+python3 -m venv --system-site-packages /home/user/cbenv
+/home/user/cbenv/bin/pip install --no-deps chatterbox-tts==0.1.7
+/home/user/cbenv/bin/pip install s3tokenizer resemble-perth conformer==0.3.2 librosa pyloudnorm omegaconf pykakasi "setuptools<81"
+```
+`tools/tts.py` voices all sentences of a script in one run of `tools/cb_synth.py` (about 4 s of compute per 1 s of audio on
+CPU; cached by sentence). Model download needs `HF_HUB_DISABLE_XET=1` (the Xet host is blocked).
 
 ## Free mode (no fal.ai credit)
-`FREE=1 KSPEED=1.15 python3 tools/make.py <slug>`: local SDXL-Turbo images (`tools/local_gen.py`, CPU, ~15 s each;
-use `GW=576 GH=1024` and short prompts, max ~70 tokens, one character per shot, or it duplicates people), Kokoro voice,
+`FREE=1 python3 tools/make.py <slug>`: local SDXL-Turbo images (`tools/local_gen.py`, CPU, ~15 s each;
+use `GW=576 GH=1024` and short prompts, max ~70 tokens, one character per shot, or it duplicates people), Chatterbox voice,
 no hook clip. Never load the image model twice at once (out of memory). `tools/run_queue.sh` builds several in a row.
 
 Channel kit (name, description, profile picture, banner): `channel/CHANNEL_KIT.md`.

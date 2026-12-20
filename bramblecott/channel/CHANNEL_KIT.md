@@ -22,6 +22,11 @@ All stories are original fiction. Visuals and voice are made with AI.
 in this town, scary stories, creepy stories, story time, horror shorts, town rules, animated stories, bramblecott, wren
 
 ## Files
+**Use these (they match the videos' blocky game look):**
+- `blocky_profile_picture_1024x1024.png` / `blocky_profile_picture_800x800.png`: Wren with her lantern and the full moon.
+- `blocky_banner_2560x1440.jpg`: blocky village at night, title and tagline inside the 1546x423 safe area.
+
+Older 2D storybook versions (matching only Short #1):
 - `profile_picture_2048x2048.png`: profile picture (Wren with her lantern). YouTube shows it as a circle; the face is centred.
 - `profile_picture_800x800.png`: smaller copy of the same.
 - `banner_2560x1440.jpg`: banner. Title and tagline are inside the 1546×423 safe area, so they show on phones, desktop and TV.

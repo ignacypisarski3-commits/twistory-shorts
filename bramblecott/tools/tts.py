@@ -13,13 +13,28 @@ PRICE_PER_1K_CHARS = 0.10                           # estimate for spend.json
 SR = 24000
 CACHE = f"{ROOT}/build/tts_cache"; os.makedirs(CACHE, exist_ok=True)
 
-ENGINE = os.environ.get("TTS_ENGINE", "eleven")
+ENGINE = os.environ.get("TTS_ENGINE", "chatterbox")   # owner's pick for future videos: Chatterbox built-in voice
+CB_PY = "/home/user/cbenv/bin/python"
+
+def cb_path(text):
+    return f"{CACHE}/cb_{hashlib.sha1(('cb-default|' + text).encode()).hexdigest()[:16]}.wav"
+
+def cb_prepare(script):
+    """Voice every missing sentence of a script in one Chatterbox run (loads the model once)."""
+    jobs = [[spoken(x), cb_path(spoken(x))] for b in script["beats"] for x in sentences(b[0])]
+    jobs = [j for j in jobs if not os.path.exists(j[1])]
+    if not jobs: return
+    jf = f"{CACHE}/cb_jobs_{script['slug']}.json"; _json.dump(jobs, open(jf, "w"))
+    subprocess.run([CB_PY, os.path.join(os.path.dirname(os.path.abspath(__file__)), "cb_synth.py"), jf], check=True)
 if ENGINE == "kokoro":
     from kokoro_onnx import Kokoro
     _k = Kokoro(f"{ROOT}/models/kokoro-v1.0.onnx", f"{ROOT}/models/voices-v1.0.bin")
     KVOICE = os.environ.get("KVOICE", "bm_george"); KSPEED = float(os.environ.get("KSPEED", "1.0"))
 
 def synth(text):
+    if ENGINE == "chatterbox":
+        a, sr = sf.read(cb_path(text), dtype="float32"); assert sr == SR, sr
+        return a
     if ENGINE == "kokoro":
         a, sr = _k.create(text, voice=KVOICE, speed=KSPEED, lang="en-gb" if KVOICE.startswith("b") else "en-us"); assert sr == SR
         return a.astype("float32")
@@ -45,8 +60,18 @@ def spoken(sent):
     return sent
 
 def sentences(text):
-    parts = re.split(r'(?<=[.!?])\s+', text.strip())
-    return [p for p in parts if p]
+    parts = [p for p in re.split(r'(?<=[.!?])\s+', text.strip()) if p]
+    if os.environ.get("TTS_ENGINE", "chatterbox") == "chatterbox":
+        # Chatterbox garbles 1-2 word inputs ("Brooke." -> "idiot"): join them onto the next sentence
+        out, buf = [], ""
+        for p in parts:
+            buf = (buf + " " + p).strip()
+            if len(buf.split()) >= 3: out.append(buf); buf = ""
+        if buf:
+            if out: out[-1] = out[-1] + " " + buf
+            else: out.append(buf)
+        return out
+    return parts
 
 def trim(a, thr=0.012):
     idx = np.where(np.abs(a) > thr)[0]
@@ -107,6 +132,7 @@ def word_times(sent, a, t0):
     return out
 
 def build(script):
+    if ENGINE == "chatterbox": cb_prepare(script)
     lead = 0.15
     chunks = [np.zeros(int(lead * SR), np.float32)]
     t = lead; beats = []; words = []
