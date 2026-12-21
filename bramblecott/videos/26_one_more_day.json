@@ -1,0 +1,375 @@
+{
+ "slug": "26_one_more_day",
+ "title": "In This Town, the Dead Get One More Day",
+ "desc": "In Bramblecott, when someone dies, they come back for one more day, and nobody may tell them. Today it's Wren's grandpa, and her rival Brooke won't stay away.\n\nAn original fictional story from Bramblecott, a village with very strange rules. Visuals and voice made with AI.",
+ "chars": {
+  "grandpa": {
+   "skin": "#e8b98f",
+   "shirt": "#3f6e8c",
+   "collar": "#f2efe6",
+   "pants": "#4a4038",
+   "hair": [
+    "short",
+    "#e0e0e0"
+   ],
+   "glasses": "#2a2a33",
+   "shoes": "#3a2a20",
+   "scale": 1.15,
+   "face": {
+    "brow": "#cccccc"
+   }
+  }
+ },
+ "beats": [
+  {
+   "text": "In this town, when someone dies, they get one more day. Today was Wren's grandpa's day.",
+   "label": "RULE #26",
+   "fx": null,
+   "shots": [
+    {
+     "set": "street",
+     "cast": [
+      {
+       "id": "grandpa",
+       "act": "wave",
+       "x": 0,
+       "z": 0
+      }
+     ],
+     "cam": "low",
+     "night": false
+    }
+   ]
+  },
+  {
+   "text": "He comes back at sunrise and leaves at sunset. And there's one rule.",
+   "label": null,
+   "fx": null,
+   "shots": [
+    {
+     "set": "street",
+     "cast": [
+      {
+       "id": "wren",
+       "act": "stand",
+       "x": -1.7,
+       "z": 0,
+       "yaw": 18,
+       "face": "happy"
+      },
+      {
+       "id": "grandpa",
+       "act": "talk",
+       "x": 1.7,
+       "z": 0,
+       "yaw": -18
+      }
+     ],
+     "cam": "two",
+     "night": false
+    }
+   ]
+  },
+  {
+   "text": "Never say it out loud. If you tell a visitor they're gone, they vanish on the spot.",
+   "label": null,
+   "fx": "boom",
+   "shots": [
+    {
+     "set": "bedroom",
+     "cast": [
+      {
+       "id": "wren",
+       "act": "scared",
+       "x": 0,
+       "z": 0
+      }
+     ],
+     "cam": "close",
+     "night": true
+    }
+   ]
+  },
+  {
+   "text": "So Wren planned the perfect day. Fishing at the lake, just like always.",
+   "label": null,
+   "fx": null,
+   "shots": [
+    {
+     "set": "lake",
+     "cast": [
+      {
+       "id": "wren",
+       "act": "cheer",
+       "x": -1.7,
+       "z": 0,
+       "yaw": 18
+      },
+      {
+       "id": "grandpa",
+       "act": "laugh",
+       "x": 1.7,
+       "z": 0,
+       "yaw": -18
+      }
+     ],
+     "cam": "two",
+     "night": false
+    }
+   ]
+  },
+  {
+   "text": "Then Brooke showed up. Brooke, who tells everyone everything.",
+   "label": null,
+   "fx": null,
+   "shots": [
+    {
+     "set": "street",
+     "cast": [
+      {
+       "id": "brooke",
+       "act": "walk",
+       "x": 0,
+       "z": -6,
+       "to": [
+        0,
+        0
+       ],
+       "end": "stand",
+       "face": "grin"
+      }
+     ],
+     "cam": "close",
+     "night": false
+    }
+   ]
+  },
+  {
+   "text": "Wren chased her off the dock. She hid her bike. She even told her the lake was closed.",
+   "label": null,
+   "fx": null,
+   "shots": [
+    {
+     "set": "lake",
+     "cast": [
+      {
+       "id": "wren",
+       "act": "yell",
+       "x": -1.7,
+       "z": 0,
+       "yaw": 18
+      },
+      {
+       "id": "brooke",
+       "act": "angry",
+       "x": 1.7,
+       "z": 0,
+       "yaw": -18
+      }
+     ],
+     "cam": "two",
+     "night": false
+    },
+    {
+     "set": "street",
+     "cast": [
+      {
+       "id": "brooke",
+       "act": "angry",
+       "x": 0,
+       "z": 0
+      }
+     ],
+     "cam": "close",
+     "night": false
+    }
+   ]
+  },
+  {
+   "text": "But Brooke kept coming back, all day long, always trying to get to Grandpa.",
+   "label": null,
+   "fx": null,
+   "shots": [
+    {
+     "set": "street",
+     "cast": [
+      {
+       "id": "brooke",
+       "act": "sneak",
+       "x": -3,
+       "z": 0,
+       "to": [
+        3,
+        0
+       ]
+      }
+     ],
+     "cam": "wide",
+     "night": false
+    }
+   ]
+  },
+  {
+   "text": "At sunset, she finally got past Wren and ran straight to him.",
+   "label": null,
+   "fx": "flash",
+   "shots": [
+    {
+     "set": "street",
+     "cast": [
+      {
+       "id": "brooke",
+       "act": "run",
+       "x": -3,
+       "z": 0,
+       "to": [
+        3,
+        0
+       ]
+      }
+     ],
+     "cam": "wide",
+     "night": true
+    },
+    {
+     "set": "lake",
+     "cast": [
+      {
+       "id": "wren",
+       "act": "panic",
+       "x": 0,
+       "z": 0
+      }
+     ],
+     "cam": "face",
+     "night": true
+    }
+   ]
+  },
+  {
+   "text": "Wren screamed. But Brooke just hugged him. 'Thanks for teaching me to ride my bike.'",
+   "label": null,
+   "fx": null,
+   "shots": [
+    {
+     "set": "lake",
+     "cast": [
+      {
+       "id": "brooke",
+       "act": "stand",
+       "x": -1.2,
+       "z": 0,
+       "yaw": 25,
+       "face": "happy"
+      },
+      {
+       "id": "grandpa",
+       "act": "stand",
+       "x": 1.2,
+       "z": 0,
+       "yaw": -25,
+       "face": "happy"
+      }
+     ],
+     "cam": "two",
+     "night": true
+    }
+   ]
+  },
+  {
+   "text": "Grandpa winked at Wren. 'I knew at breakfast, kiddo. You let me catch the bigger fish.'",
+   "label": null,
+   "fx": null,
+   "shots": [
+    {
+     "set": "lake",
+     "cast": [
+      {
+       "id": "grandpa",
+       "act": "talk",
+       "x": -1.7,
+       "z": 0,
+       "yaw": 10
+      }
+     ],
+     "cam": "face",
+     "night": true
+    },
+    {
+     "set": "lake",
+     "cast": [
+      {
+       "id": "wren",
+       "act": "stand",
+       "x": 0,
+       "z": 0,
+       "face": "shock"
+      }
+     ],
+     "cam": "face",
+     "night": true
+    }
+   ]
+  },
+  {
+   "text": "'You never let me win.' Then the sun went down, and Wren and Brooke walked home together.",
+   "label": null,
+   "fx": null,
+   "shots": [
+    {
+     "set": "street",
+     "cast": [
+      {
+       "id": "wren",
+       "act": "walk",
+       "x": -1.5,
+       "z": 4,
+       "to": [
+        -1.5,
+        -4
+       ]
+      },
+      {
+       "id": "brooke",
+       "act": "walk",
+       "x": 1.5,
+       "z": 4,
+       "to": [
+        1.5,
+        -4
+       ]
+      }
+     ],
+     "cam": "wide",
+     "night": true
+    }
+   ]
+  }
+ ],
+ "tags": [
+  "#shorts",
+  "#inthistown",
+  "#scarystories",
+  "#storytime",
+  "#creepy"
+ ],
+ "status": "ready",
+ "engine": "kit",
+ "style": "kit",
+ "hook_motion": "",
+ "inspired_by": "rule idea from a 15-view Short (youtube.com/shorts/sqtm13EfqGE) the owner asked to remake; story, characters and ending written fresh",
+ "view_check": "reference video has 15 views (well under 1M); idea kept",
+ "prompts": [
+  [],
+  [],
+  [],
+  [],
+  [],
+  [],
+  [],
+  [],
+  [],
+  [],
+  []
+ ]
+}
