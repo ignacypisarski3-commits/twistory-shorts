@@ -13,7 +13,7 @@ PRICE_PER_1K_CHARS = 0.10                           # estimate for spend.json
 SR = 24000
 CACHE = f"{ROOT}/build/tts_cache"; os.makedirs(CACHE, exist_ok=True)
 
-ENGINE = os.environ.get("TTS_ENGINE", "orpheus")   # 2026-12-20: owner asked for Orpheus on all Bramblecott Shorts (voice "leo")
+ENGINE = os.environ.get("TTS_ENGINE", "chatterbox")   # owner switched back from Orpheus to Chatterbox on 2026-12-21
 CB_PY = "/home/user/cbenv/bin/python"
 OR_VOICE = os.environ.get("ORPHEUS_VOICE", "leo")
 

@@ -46,11 +46,9 @@ fal.ai calls (`https://fal.run/...`) need no key in code: the environment's netw
    Keep `media/` files for at least 7 days after they are queued; never delete one that is still unposted.
 
 ## Voice
-Since 2026-12-21 the voice is **Orpheus TTS, voice "leo"** (the owner's pick; free, local, Apache-2.0), sped up 1.1x
-(`ORPHEUS_TEMPO`). `tools/tts.py` starts `llama-server` with the Orpheus model by itself when needed (installed by `setup.sh`),
-voices each sentence and re-takes any sentence the speech recogniser hears wrong. About 8 s of compute per 1 s of speech.
-Don't run another heavy job (render, image generation) while it voices: that slows it about 10x. `TTS_ENGINE=kokoro` gives the
-old voice. Names: if Orpheus mispronounces one, add a respelling to `SAY` in `tools/tts.py`.
+The voice is **Kokoro "am_michael" at 1.1x** (the owner switched back to it on 2026-12-21 after trying Orpheus "leo").
+`TTS_ENGINE=orpheus` still works (Orpheus TTS through llama-server; install it with `WITH_ORPHEUS=1 bash setup.sh`), but use it
+only if the owner asks. Names: if one is mispronounced, add a respelling to `SAY` in `tools/tts.py`.
 
 ## Rules
 - Never post a video that failed a check, a duplicate topic, or unverified facts.

@@ -44,7 +44,7 @@ def mix(slug, idx, dur, cuts, booms, label_t):
 def main(slug):
     t_start = time.time(); i = index_of(slug); d = ROOT / "build" / slug
     if os.environ.get("SKIP_VOICE") != "1":
-        step("voiceover (Orpheus)", ["tts.py", slug]); step("speech check", ["asr.py", i]); step("caption sync", ["align.py", i])
+        step("voiceover (Chatterbox)", ["tts.py", slug]); step("speech check", ["asr.py", i]); step("caption sync", ["align.py", i])
     spec = json.load(open(ROOT / "videos" / f"{slug}.json")); tm = json.load(open(d / "timing.json")); dur = tm["duration"]
     shots, cuts, booms = [], [], []
     for bi, (b, bt) in enumerate(zip(spec["beats"], tm["beats"])):

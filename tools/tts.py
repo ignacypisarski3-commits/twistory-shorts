@@ -9,7 +9,7 @@ ROOT = "/home/user/shorts"
 SR = 24000
 # Voice engine. "orpheus" (default since 2026-12-21, the owner's pick): Orpheus TTS voice "leo", run locally through
 # llama-server (see CLAUDE.md "Voice"); sped up by ORPHEUS_TEMPO to keep Twistory's brisk pace. "kokoro": the original voice.
-ENGINE = os.environ.get("TTS_ENGINE", "orpheus")
+ENGINE = os.environ.get("TTS_ENGINE", "kokoro")
 VOICE = os.environ.get("VOICE", "am_michael")          # Kokoro voice
 SPEED = float(os.environ.get("SPEED", "1.1"))          # Kokoro speed
 OR_VOICE = os.environ.get("ORPHEUS_VOICE", "leo")

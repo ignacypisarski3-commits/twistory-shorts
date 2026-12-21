@@ -4,9 +4,8 @@ A separate channel from Twistory. Each Short is one rule of the fictional villag
 (12, braids, mustard-yellow raincoat) and her rival Brooke (blonde ponytail, pink puffer jacket), told by a male
 storyteller, with a twist ending and the rule plus the stakes in the first 5 seconds. Look per spec `"style"`:
 `storybook` (#1, 2D) or `roblox` (#2-#12; the prompts and style text never use the brand name, the image checker blocks it),
-`blockyfree` (#13+, free mode). Voice: **Orpheus TTS, voice "leo", on all Shorts #1-#25 and future videos** (the owner's
-pick on 2026-12-20: free, local, Apache-2.0; `TTS_ENGINE=orpheus`, the default). Older engines still work:
-ElevenLabs "Bill" via fal.ai (`TTS_ENGINE=eleven`), Chatterbox built-in voice (`TTS_ENGINE=chatterbox`), Kokoro.
+`blockyfree` (#13+, free mode). Voice: ElevenLabs "Bill" (#3-#9) and the **Chatterbox built-in voice (#10 onward and future videos)**, the owner's choice
+again on 2026-12-21 after trying Orpheus "leo" (only #1 and #2 were posted with leo). `TTS_ENGINE=orpheus` still works.
 
 ## Voice setup (Orpheus, once per fresh session)
 Orpheus 3B (Q8_0 GGUF) runs in llama.cpp's `llama-server`; `tools/orpheus_synth.py` sends each sentence, turns the audio
