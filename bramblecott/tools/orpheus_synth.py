@@ -3,7 +3,8 @@
 Usage: python3 orpheus_synth.py jobs.json      (jobs = [[text, out_wav], ...])
 Needs llama-server running Orpheus-3b-FT-Q8_0.gguf on ORPHEUS_URL (default http://127.0.0.1:8088).
 """
-import sys, os, json, urllib.request
+import sys, os, json, urllib.request, subprocess, time
+from pathlib import Path
 import numpy as np, soundfile as sf, torch
 
 URL = os.environ.get("ORPHEUS_URL", "http://127.0.0.1:8088")
@@ -68,13 +69,29 @@ def synth(text, out, seed=7):
     sf.write(out + ".part.wav", a, 24000); os.replace(out + ".part.wav", out)
     return len(toks), len(a) / 24000
 
+LLAMA = os.environ.get("LLAMA_SERVER", "/home/user/ext/llama.cpp/build/bin/llama-server")
+GGUF = os.environ.get("ORPHEUS_GGUF", "/home/user/models_orpheus/Orpheus-3b-FT-Q8_0.gguf")
+def ensure_server():
+    """Start llama-server with Orpheus if nothing answers on ORPHEUS_URL (--cache-ram 0: its prompt cache otherwise grows until
+    the model is pushed out of RAM). Never run a 3D render or other heavy job at the same time: it slows Orpheus ~10x."""
+    try: urllib.request.urlopen(URL + "/health", timeout=5); return
+    except Exception: pass
+    port = URL.rsplit(":", 1)[-1]
+    subprocess.Popen([LLAMA, "-m", GGUF, "-c", "8192", "-t", "4", "-cram", "0", "--port", port, "--host", "127.0.0.1", "-np", "1"],
+                     stdout=open("/tmp/llama_orpheus.log", "a"), stderr=subprocess.STDOUT, start_new_session=True)
+    for _ in range(120):
+        time.sleep(2)
+        try: urllib.request.urlopen(URL + "/health", timeout=5); return
+        except Exception: pass
+    raise SystemExit("llama-server with Orpheus did not start; see /tmp/llama_orpheus.log")
+
 _rec = None
 def asr_score(a, text):
     """Share of script words the speech recogniser hears (Parakeet), so garbled takes get redone."""
     global _rec
     import re, difflib, sherpa_onnx
     if _rec is None:
-        M = "/home/user/twistory-shorts/bramblecott/models/sherpa-onnx-nemo-parakeet-tdt-0.6b-v2-int8"
+        M = os.environ.get("ASR_MODEL") or str(Path(__file__).resolve().parent.parent / "models" / "sherpa-onnx-nemo-parakeet-tdt-0.6b-v2-int8")
         _rec = sherpa_onnx.OfflineRecognizer.from_transducer(encoder=f"{M}/encoder.int8.onnx", decoder=f"{M}/decoder.int8.onnx",
             joiner=f"{M}/joiner.int8.onnx", tokens=f"{M}/tokens.txt", model_type="nemo_transducer", num_threads=4)
     st = _rec.create_stream(); st.accept_waveform(24000, a); _rec.decode_stream(st)
@@ -86,7 +103,11 @@ def asr_score(a, text):
     ref, hyp = [canon(w) for w in n(text)], [canon(w) for w in n(st.result.text)]
     sm = difflib.SequenceMatcher(a=ref, b=hyp, autojunk=False)
     m = sum(x.size for x in sm.get_matching_blocks())
-    return m / max(1, len(ref)) - 0.5 * max(0, len(hyp) - len(ref)) / max(1, len(ref)), st.result.text
+    word = m / max(1, len(ref)) - 0.5 * max(0, len(hyp) - len(ref)) / max(1, len(ref))
+    # letters only, so "twenty-nine"/"twenty nine" and "bookstore"/"book store" count as the same
+    ca, cb = "".join(ref), "".join(hyp)
+    char = difflib.SequenceMatcher(a=ca, b=cb, autojunk=False).ratio() if ca else 0
+    return max(word, char - 0.02), st.result.text
 
 def good_take(text, out):
     """Up to 4 seeds; keep the first take that is clearly right, else the best one."""
@@ -98,7 +119,7 @@ def good_take(text, out):
         a = decode(toks); dur = len(a) / 24000
         sc, heard = asr_score(a, text)
         wps = words / max(dur, 0.1)
-        if not (1.3 <= wps <= 4.6): sc -= 0.3          # runaway or cut-short take
+        if not (1.3 <= wps <= 5.6): sc -= 0.3          # runaway or cut-short take
         print(f"  seed {seed}: {dur:.1f}s score {sc:.2f} | {heard[:70]}", flush=True)
         if best is None or sc > best[0]: best = (sc, a)
         if sc >= 0.95: break
@@ -107,6 +128,7 @@ def good_take(text, out):
 
 if __name__ == "__main__":
     jobs = json.load(open(sys.argv[1]))
+    if any(not os.path.exists(o) for _, o in jobs): ensure_server()
     for j, (text, out) in enumerate(jobs):
         if os.path.exists(out): continue
         sc, d = good_take(text, out)

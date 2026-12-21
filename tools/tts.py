@@ -3,23 +3,66 @@ import sys, os, re, json
 import numpy as np, soundfile as sf
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from scripts import SCRIPTS
-from kokoro_onnx import Kokoro
+import hashlib, subprocess
 
 ROOT = "/home/user/shorts"
-VOICE = os.environ.get("VOICE", "am_michael")
-SPEED = float(os.environ.get("SPEED", "1.1"))
 SR = 24000
-k = Kokoro(f"{ROOT}/models/kokoro-v1.0.onnx", f"{ROOT}/models/voices-v1.0.bin")
+# Voice engine. "orpheus" (default since 2026-12-21, the owner's pick): Orpheus TTS voice "leo", run locally through
+# llama-server (see CLAUDE.md "Voice"); sped up by ORPHEUS_TEMPO to keep Twistory's brisk pace. "kokoro": the original voice.
+ENGINE = os.environ.get("TTS_ENGINE", "orpheus")
+VOICE = os.environ.get("VOICE", "am_michael")          # Kokoro voice
+SPEED = float(os.environ.get("SPEED", "1.1"))          # Kokoro speed
+OR_VOICE = os.environ.get("ORPHEUS_VOICE", "leo")
+OR_TEMPO = float(os.environ.get("ORPHEUS_TEMPO", "1.1"))
+CACHE = f"{ROOT}/build/tts_cache"; os.makedirs(CACHE, exist_ok=True)
+if ENGINE == "kokoro":
+    from kokoro_onnx import Kokoro
+    k = Kokoro(f"{ROOT}/models/kokoro-v1.0.onnx", f"{ROOT}/models/voices-v1.0.bin")
+
+def or_path(text):
+    return f"{CACHE}/or_{OR_VOICE}_{hashlib.sha1(text.encode()).hexdigest()[:16]}.wav"
+
+def or_prepare(script):
+    """Voice every missing sentence with Orpheus in one run (retakes a sentence when the speech recogniser hears it wrong)."""
+    jobs = [[spoken(x), or_path(spoken(x))] for b in script["beats"] for x in sentences(b[0])]
+    jobs = [j for j in jobs if not os.path.exists(j[1])]
+    if not jobs: return
+    jf = f"{CACHE}/or_jobs_{script['slug']}.json"; json.dump(jobs, open(jf, "w"))
+    subprocess.run([sys.executable, os.path.join(os.path.dirname(os.path.abspath(__file__)), "orpheus_synth.py"), jf],
+                   check=True, env={**os.environ, "ORPHEUS_VOICE": OR_VOICE})
+
+def synth(text):
+    if ENGINE == "kokoro":
+        a, sr = k.create(text, voice=VOICE, speed=SPEED, lang="en-us"); assert sr == SR
+        return a.astype(np.float32)
+    src = or_path(text)
+    if OR_TEMPO != 1.0:
+        fast = src.replace(".wav", f"_t{OR_TEMPO}.wav")
+        if not os.path.exists(fast):
+            subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", src, "-af", f"atempo={OR_TEMPO}", "-ar", str(SR), fast], check=True)
+        src = fast
+    a, sr = sf.read(src, dtype="float32"); assert sr == SR
+    v = a[np.abs(a) > 0.02]      # even out loudness between separately generated sentences
+    if len(v): a = (a * min(4.0, 0.12 / (np.sqrt(np.mean(v ** 2)) + 1e-9))).clip(-0.99, 0.99).astype(np.float32)
+    return a
 
 # spoken respellings (captions keep the real spelling; word count must stay the same)
-SAY = {"Poisson": "Pwasson", "Onoda": "Ohnoda", "Hiroo": "Heeroh"}
+SAY = {"Poisson": "Pwasson", "Onoda": "Ohnoda", "Hiroo": "Heeroh"} if ENGINE == "kokoro" else {"Poisson": "Pwasson"}  # Orpheus says the Japanese names right
 def spoken(sent):
     for a, b in SAY.items(): sent = re.sub(rf"\b{a}\b", b, sent)
     return sent
 
 def sentences(text):
-    parts = re.split(r'(?<=[.!?])\s+', text.strip())
-    return [p for p in parts if p]
+    parts = [p for p in re.split(r'(?<=[.!?])\s+', text.strip()) if p]
+    if ENGINE != "orpheus": return parts
+    out, buf = [], ""          # Orpheus garbles 1-2 word inputs: join them onto the next sentence
+    for p in parts:
+        buf = (buf + " " + p).strip()
+        if len(buf.split()) >= 3: out.append(buf); buf = ""
+    if buf:
+        if out: out[-1] = out[-1] + " " + buf
+        else: out.append(buf)
+    return out
 
 def trim(a, thr=0.012):
     idx = np.where(np.abs(a) > thr)[0]
@@ -80,15 +123,14 @@ def word_times(sent, a, t0):
     return out
 
 def build(script):
+    if ENGINE == "orpheus": or_prepare(script)
     lead = 0.15
     chunks = [np.zeros(int(lead * SR), np.float32)]
     t = lead; beats = []; words = []
     for bi, beat in enumerate(script["beats"]):
         bstart = t
         for si, sent in enumerate(sentences(beat[0])):
-            a, sr = k.create(spoken(sent), voice=VOICE, speed=SPEED, lang="en-us")
-            assert sr == SR
-            a = trim(a.astype(np.float32))
+            a = trim(synth(spoken(sent)))
             words += [dict(x, beat=bi) for x in word_times(sent, a, t)]
             chunks.append(a); t += len(a) / SR
             gap = 0.12

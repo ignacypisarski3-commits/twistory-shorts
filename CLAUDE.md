@@ -45,6 +45,13 @@ fal.ai calls (`https://fal.run/...`) need no key in code: the environment's netw
 8. **Commit and push** the spec, `spend.json`, `media/` and any tool fixes to `main` with a short message.
    Keep `media/` files for at least 7 days after they are queued; never delete one that is still unposted.
 
+## Voice
+Since 2026-12-21 the voice is **Orpheus TTS, voice "leo"** (the owner's pick; free, local, Apache-2.0), sped up 1.1x
+(`ORPHEUS_TEMPO`). `tools/tts.py` starts `llama-server` with the Orpheus model by itself when needed (installed by `setup.sh`),
+voices each sentence and re-takes any sentence the speech recogniser hears wrong. About 8 s of compute per 1 s of speech.
+Don't run another heavy job (render, image generation) while it voices: that slows it about 10x. `TTS_ENGINE=kokoro` gives the
+old voice. Names: if Orpheus mispronounces one, add a respelling to `SAY` in `tools/tts.py`.
+
 ## Rules
 - Never post a video that failed a check, a duplicate topic, or unverified facts.
 - Never put API keys in files, commits or logs.
