@@ -13,8 +13,21 @@ PRICE_PER_1K_CHARS = 0.10                           # estimate for spend.json
 SR = 24000
 CACHE = f"{ROOT}/build/tts_cache"; os.makedirs(CACHE, exist_ok=True)
 
-ENGINE = os.environ.get("TTS_ENGINE", "chatterbox")   # owner's pick for future videos: Chatterbox built-in voice
+ENGINE = os.environ.get("TTS_ENGINE", "orpheus")   # 2026-12-20: owner asked for Orpheus on all Bramblecott Shorts (voice "leo")
 CB_PY = "/home/user/cbenv/bin/python"
+OR_VOICE = os.environ.get("ORPHEUS_VOICE", "leo")
+
+def or_path(text):
+    return f"{CACHE}/or_{OR_VOICE}_{hashlib.sha1(text.encode()).hexdigest()[:16]}.wav"
+
+def or_prepare(script):
+    """Voice every missing sentence with Orpheus (needs llama-server with the Orpheus GGUF, see README)."""
+    jobs = [[spoken(x), or_path(spoken(x))] for b in script["beats"] for x in sentences(b[0])]
+    jobs = [j for j in jobs if not os.path.exists(j[1])]
+    if not jobs: return
+    jf = f"{CACHE}/or_jobs_{script['slug']}.json"; _json.dump(jobs, open(jf, "w"))
+    subprocess.run([sys.executable, os.path.join(os.path.dirname(os.path.abspath(__file__)), "orpheus_synth.py"), jf],
+                   check=True, env={**os.environ, "ORPHEUS_VOICE": OR_VOICE})
 
 def cb_path(text):
     return f"{CACHE}/cb_{hashlib.sha1(('cb-default|' + text).encode()).hexdigest()[:16]}.wav"
@@ -32,6 +45,9 @@ if ENGINE == "kokoro":
     KVOICE = os.environ.get("KVOICE", "bm_george"); KSPEED = float(os.environ.get("KSPEED", "1.0"))
 
 def synth(text):
+    if ENGINE == "orpheus":
+        a, sr = sf.read(or_path(text), dtype="float32"); assert sr == SR, sr
+        return a
     if ENGINE == "chatterbox":
         a, sr = sf.read(cb_path(text), dtype="float32"); assert sr == SR, sr
         return a
@@ -54,15 +70,15 @@ def synth(text):
     return a
 
 # spoken respellings (captions keep the real spelling; word count must stay the same)
-SAY = {}   # ElevenLabs pronounces the names correctly
+SAY = {"Wren: one centimeter": "Wren, one centimeter", "Brooke: two": "Brooke, two"}   # Orpheus drops words after "Name:"
 def spoken(sent):
     for a, b in SAY.items(): sent = re.sub(rf"\b{a}\b", b, sent)
     return sent
 
 def sentences(text):
     parts = [p for p in re.split(r'(?<=[.!?])\s+', text.strip()) if p]
-    if os.environ.get("TTS_ENGINE", "chatterbox") == "chatterbox":
-        # Chatterbox garbles 1-2 word inputs ("Brooke." -> "idiot"): join them onto the next sentence
+    if ENGINE in ("chatterbox", "orpheus"):
+        # Chatterbox (and Orpheus) garble 1-2 word inputs ("Brooke." -> "idiot"): join them onto the next sentence
         out, buf = [], ""
         for p in parts:
             buf = (buf + " " + p).strip()
@@ -133,6 +149,7 @@ def word_times(sent, a, t0):
 
 def build(script):
     if ENGINE == "chatterbox": cb_prepare(script)
+    if ENGINE == "orpheus": or_prepare(script)
     lead = 0.15
     chunks = [np.zeros(int(lead * SR), np.float32)]
     t = lead; beats = []; words = []
@@ -140,6 +157,9 @@ def build(script):
         bstart = t
         for si, sent in enumerate(sentences(beat[0])):
             a = trim(synth(spoken(sent)))
+            if ENGINE == "orpheus":   # even out loudness between separately generated sentences
+                v = a[np.abs(a) > 0.02]
+                if len(v): a = (a * min(4.0, 0.12 / (np.sqrt(np.mean(v ** 2)) + 1e-9))).clip(-0.99, 0.99).astype(np.float32)
             words += [dict(x, beat=bi) for x in word_times(sent, a, t)]
             chunks.append(a); t += len(a) / SR
             gap = 0.12

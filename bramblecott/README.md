@@ -4,10 +4,26 @@ A separate channel from Twistory. Each Short is one rule of the fictional villag
 (12, braids, mustard-yellow raincoat) and her rival Brooke (blonde ponytail, pink puffer jacket), told by a male
 storyteller, with a twist ending and the rule plus the stakes in the first 5 seconds. Look per spec `"style"`:
 `storybook` (#1, 2D) or `roblox` (#2-#12; the prompts and style text never use the brand name, the image checker blocks it),
-`blockyfree` (#13+, free mode). Voice: ElevenLabs "Bill" via fal.ai (#1-#9, `TTS_ENGINE=eleven`); **Chatterbox built-in
-voice for #10 onward and all future videos** (the owner's pick: free, local, MIT licence, inaudible AI watermark).
+`blockyfree` (#13+, free mode). Voice: **Orpheus TTS, voice "leo", on all Shorts #1-#25 and future videos** (the owner's
+pick on 2026-12-20: free, local, Apache-2.0; `TTS_ENGINE=orpheus`, the default). Older engines still work:
+ElevenLabs "Bill" via fal.ai (`TTS_ENGINE=eleven`), Chatterbox built-in voice (`TTS_ENGINE=chatterbox`), Kokoro.
 
-## Voice setup (Chatterbox, once per fresh session)
+## Voice setup (Orpheus, once per fresh session)
+Orpheus 3B (Q8_0 GGUF) runs in llama.cpp's `llama-server`; `tools/orpheus_synth.py` sends each sentence, turns the audio
+tokens into sound with the SNAC decoder and re-takes a sentence (up to 4 seeds) when the speech recogniser hears it wrong.
+About 8 s of compute per 1 s of speech on 4 CPU cores; cached by sentence in `build/tts_cache/or_leo_*.wav`.
+```bash
+git clone --depth 1 https://github.com/ggml-org/llama.cpp /home/user/ext/llama.cpp
+cd /home/user/ext/llama.cpp && cmake -B build -DLLAMA_CURL=OFF -DCMAKE_BUILD_TYPE=Release && cmake --build build -j4 --target llama-server
+mkdir -p /home/user/models_orpheus && curl -L -o /home/user/models_orpheus/Orpheus-3b-FT-Q8_0.gguf \
+  https://huggingface.co/lex-au/Orpheus-3b-FT-Q8_0.gguf/resolve/main/Orpheus-3b-FT-Q8_0.gguf
+pip install snac
+/home/user/ext/llama.cpp/build/bin/llama-server -m /home/user/models_orpheus/Orpheus-3b-FT-Q8_0.gguf -c 8192 -t 4 --port 8088 &
+```
+Re-voice and re-render existing Shorts: `bash tools/revoice_all.sh voice <slugs>` and, in parallel,
+`bash tools/revoice_all.sh render <slugs>` (waits for each voice; kit Shorts re-render the 3D scenes because timing changes).
+
+## Older voice: Chatterbox setup
 Chatterbox pins old library versions, so it lives in its own environment that reuses the system PyTorch:
 ```bash
 python3 -m venv --system-site-packages /home/user/cbenv
@@ -44,7 +60,7 @@ rain falls upward, snowmen come alive, wishing well.
 
 ## Kit-made Shorts (#16 onward): /roblox kit, no image model
 Specs with `"engine": "kit"` describe every beat as **shots** (set, day/night, cast with actions and faces, camera framing)
-instead of image prompts. `tools/kit_make.py <slug>` does voice (Chatterbox) -> speech check -> word timings -> 3D render
+instead of image prompts. `tools/kit_make.py <slug>` does voice (Orpheus) -> speech check -> word timings -> 3D render
 with the kit (`kit/story_scene.js` on top of the /roblox STYLE KIT) -> music + effects -> mux -> `qa.py`.
 Style rules and the scoring rubric: `STYLE.md`. Free; about 25-30 s of render per second of video on 4 CPU cores.
 
