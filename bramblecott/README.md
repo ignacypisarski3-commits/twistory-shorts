@@ -82,7 +82,7 @@ npx --yes hyperframes@0.8.34 --version      # downloads its headless Chrome once
 ## Posting
 Sheet "Twistory queue": tab `bram_queue` (IMPORTDATA of `bramblecott/queue.csv` + status formula) and tab `bram_posted`
 (log). Workflow code: `../zapier/bramblecott_workflow.ts` (same as Twistory's, own YouTube connection "YouTube #2" =
-the Bramblecott channel @bramblecottshorts). Two Zap workflows, 3:00 PM and 8:00 PM Europe/Berlin, built and dry-run tested
-2026-12-21 and left **switched off** at the owner's request ("don't post yet"); turn them on only when the owner says so:
-`https://zapier.com/workflow/01a29a06-dcba-7470-85d1-ac7d94387cf6` (3 PM) and
+the Bramblecott channel @bramblecottshorts). Two Zap workflows post the next `ready` row at **5:00 PM and 8:00 PM Europe/Berlin**; switched on 2026-12-21 at the owner's
+request, the same evening #1 and #2 were posted by hand runs:
+`https://zapier.com/workflow/01a29a06-dcba-7470-85d1-ac7d94387cf6` (5 PM) and
 `https://zapier.com/workflow/01a29a06-e209-7614-b950-cefcb6fe881d` (8 PM).
