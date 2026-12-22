@@ -1,0 +1,94 @@
+{
+ "slug": "87_sunglasses",
+ "title": "The First Sunglasses Were Made to Hide Judges' Faces",
+ "desc": "In medieval China, lenses of smoky quartz were worn, and according to historian Joseph Needham some judges used them to hide their reactions in court. Cheap sunglasses only took off in 1929 on the Atlantic City boardwalk.",
+ "tags": [
+  "#shorts",
+  "#history",
+  "#inventions",
+  "#didyouknow",
+  "#fashion"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "Some of the first dark glasses weren't for the sun. They were for hiding your face.",
+   "label": null,
+   "fx": "boom"
+  },
+  {
+   "text": "Around a thousand years ago in China, people made dark lenses out of smoky quartz.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "According to historian Joseph Needham, some judges wore them in court.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "You see, that way, nobody could read their eyes while they heard the evidence.",
+   "label": null,
+   "fx": "flash"
+  },
+  {
+   "text": "For centuries, tinted glasses stayed rare and expensive.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Then in nineteen twenty-nine, a businessman named Sam Foster started selling cheap sunglasses.",
+   "label": "1929",
+   "fx": null
+  },
+  {
+   "text": "He sold them on the boardwalk in Atlantic City, at a Woolworth store.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Beachgoers loved them, and soon movie stars were wearing them too.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "From hiding judges' faces, to everyday fashion.",
+   "label": null,
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "person in dark sunglasses, reflection of the sea in the lenses, no text",
+   "person in dark sunglasses, reflection of the sea in the lenses, different angle, close up, no text"
+  ],
+  [
+   "medieval chinese craftsman polishing a thin slice of smoky brown quartz, no text"
+  ],
+  [
+   "medieval chinese courtroom, a judge in robes wearing dark quartz glasses, no text"
+  ],
+  [
+   "close up of a medieval chinese judge's face behind dark lenses, mysterious, no text"
+  ],
+  [
+   "1800s gentleman holding pricey tinted spectacles in a shop, no text"
+  ],
+  [
+   "one single 1920s businessman in a straw hat holding a pair of sunglasses, no text"
+  ],
+  [
+   "1920s atlantic city boardwalk, beach crowds, a shop with sunglasses in the window, no text"
+  ],
+  [
+   "1930s glamorous movie star in sunglasses stepping out of a car, no text"
+  ],
+  [
+   "modern shop rack full of sunglasses, no text"
+  ]
+ ],
+ "status": "queued",
+ "queue_pos": 7.968,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "YouTube search 2026-12-22: top similar video 28K views"
+}

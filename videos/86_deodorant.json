@@ -1,0 +1,96 @@
+{
+ "slug": "86_deodorant",
+ "title": "An Ad Convinced Women They Smelled Bad",
+ "desc": "In 1919 copywriter James Webb Young wrote the ad 'Within the Curve of a Woman's Arm' for Odorono. It shocked readers, but sales rose 112 percent, and it helped create the modern deodorant industry.",
+ "tags": [
+  "#shorts",
+  "#history",
+  "#inventions",
+  "#didyouknow",
+  "#advertising"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "Deodorant became a big business because of one shocking ad.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "In the early nineteen hundreds, most people didn't use deodorant.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "A young woman named Edna Murphey sold a product called Odorono, to stop sweating.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "But sales were slow. Talking about sweat was just too embarrassing.",
+   "label": null,
+   "fx": "shake"
+  },
+  {
+   "text": "In nineteen nineteen, an ad writer named James Webb Young wrote an ad for a women's magazine.",
+   "label": "1919",
+   "fx": null
+  },
+  {
+   "text": "You see, it suggested women might smell, and not even know it.",
+   "label": null,
+   "fx": "flash"
+  },
+  {
+   "text": "Readers were outraged. Some cancelled their subscriptions.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "But sales jumped by a hundred and twelve percent.",
+   "label": "+112%",
+   "fx": null
+  },
+  {
+   "text": "Advertisers learned a lesson. Make people worried, and they'll buy.",
+   "label": null,
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "deodorant stick on a bathroom shelf, no text"
+  ],
+  [
+   "1910s crowded tram full of people in heavy coats, no text"
+  ],
+  [
+   "one single 1910s young woman in a long dress holding a small glass bottle, no text"
+  ],
+  [
+   "1910s women blushing and looking away from a product display, no text",
+   "1910s women blushing and looking away from a product display, different angle, close up, no text"
+  ],
+  [
+   "1910s man in a suit typing at a desk in an advertising office, no text"
+  ],
+  [
+   "1910s elegant woman at a dance, people turning away, worried look, no text"
+  ],
+  [
+   "1910s angry woman tearing up a magazine at a kitchen table, no text",
+   "1910s angry woman tearing up a magazine at a kitchen table, different angle, close up, no text"
+  ],
+  [
+   "1910s shop shelves selling out of small glass bottles, no text"
+  ],
+  [
+   "1920s billboard of a worried woman with no letters",
+   "modern supermarket aisle full of deodorants, no text"
+  ]
+ ],
+ "status": "queued",
+ "queue_pos": 7.967,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "YouTube search 2026-12-22: top similar video 4K views"
+}

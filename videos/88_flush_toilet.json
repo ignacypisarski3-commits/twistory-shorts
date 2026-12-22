@@ -1,0 +1,94 @@
+{
+ "slug": "88_flush_toilet",
+ "title": "The Queen's Godson Invented a Flush Toilet in the 1590s",
+ "desc": "Sir John Harington, godson of Queen Elizabeth I, designed a flushing toilet with a cistern and valve, and installed one for the queen. He wrote about it in his 1596 book The Metamorphosis of Ajax, but the idea didn't catch on for two centuries.",
+ "tags": [
+  "#shorts",
+  "#history",
+  "#inventions",
+  "#didyouknow",
+  "#tudor"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "The flush toilet was invented over four hundred years ago, by the Queen of England's godson.",
+   "label": null,
+   "fx": "boom"
+  },
+  {
+   "text": "In Tudor times, most people used chamber pots, or a hole over a pit.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Even palaces smelled terrible.",
+   "label": null,
+   "fx": "shake"
+  },
+  {
+   "text": "Sir John Harington was a poet, and the godson of Queen Elizabeth the First.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "He designed a seat with a water tank above it, and a valve to let the water rush through.",
+   "label": null,
+   "fx": "flash"
+  },
+  {
+   "text": "You see, he built one for the queen at her palace.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "In fifteen ninety-six, he wrote a whole book about it, full of toilet jokes.",
+   "label": "1596",
+   "fx": null
+  },
+  {
+   "text": "But it didn't catch on. It took almost two hundred years for flush toilets to take off.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Some people say that's why a toilet is sometimes called the john.",
+   "label": null,
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "modern white toilet in a clean bathroom, no text"
+  ],
+  [
+   "tudor era chamber pot under a wooden bed, candle light, no text"
+  ],
+  [
+   "tudor palace courtiers holding their noses in a hallway, no text"
+  ],
+  [
+   "one single tudor gentleman with a beard and ruff collar writing with a quill, no text"
+  ],
+  [
+   "tudor era wooden toilet seat with a lead water tank above it, illustration style, no text"
+  ],
+  [
+   "tudor palace room with an elaborate wooden toilet, servants watching, no text"
+  ],
+  [
+   "tudor book on a desk with drawings of plumbing, no readable text, no text"
+  ],
+  [
+   "1770s plumber fitting an early flush toilet, no text",
+   "1770s plumber fitting an early flush toilet, different angle, close up, no text"
+  ],
+  [
+   "modern bathroom door, a person walking in, funny, no text"
+  ]
+ ],
+ "status": "queued",
+ "queue_pos": 7.969,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "YouTube search 2026-12-22: top similar video 454K views"
+}

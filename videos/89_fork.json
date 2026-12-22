@@ -1,0 +1,94 @@
+{
+ "slug": "89_fork",
+ "title": "The Fork Was Once Called a Sin",
+ "desc": "In the 11th century, cardinal Peter Damian wrote about a Byzantine princess in Venice who ate with a golden fork instead of her fingers. He condemned her vanity, and forks took centuries to catch on in Europe.",
+ "tags": [
+  "#shorts",
+  "#history",
+  "#inventions",
+  "#didyouknow",
+  "#food"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "Eating with a fork was once called a sin.",
+   "label": null,
+   "fx": "boom"
+  },
+  {
+   "text": "A thousand years ago, most Europeans ate with their hands, and a knife.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "But in the Byzantine Empire, rich people used little forks.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "When a Byzantine princess married into a noble family in Venice, she brought her golden fork with her.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "She refused to touch food with her fingers.",
+   "label": null,
+   "fx": "flash"
+  },
+  {
+   "text": "You see, the church was horrified. A cardinal named Peter Damian wrote that it was vanity, an insult to God.",
+   "label": null,
+   "fx": "shake"
+  },
+  {
+   "text": "He even said her death from disease was a punishment.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "For hundreds of years after, many Europeans still saw forks as fussy, and a bit ridiculous.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Today, billions of people eat with one every day.",
+   "label": null,
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "silver fork on a white napkin, close up, no text"
+  ],
+  [
+   "medieval feast, people eating meat with their hands at a long table, no text"
+  ],
+  [
+   "byzantine noble lady with a small golden fork at a richly set table, no text"
+  ],
+  [
+   "medieval venetian palace dining hall, a byzantine princess in jewels at the table, no text"
+  ],
+  [
+   "close up of a jeweled hand lifting food with a two pronged golden fork, no text"
+  ],
+  [
+   "one single medieval cardinal in red robes writing angrily with a quill, no text",
+   "one single medieval cardinal in red robes writing angrily with a quill, different angle, close up, no text"
+  ],
+  [
+   "medieval church interior, candles, dark mood, no text"
+  ],
+  [
+   "1600s english men laughing at a man eating with a fork, no text"
+  ],
+  [
+   "modern family dinner table with forks and plates, no text"
+  ]
+ ],
+ "status": "queued",
+ "queue_pos": 7.97,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "YouTube search 2026-12-22: top similar video 1K views"
+}

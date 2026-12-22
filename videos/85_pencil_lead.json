@@ -1,0 +1,96 @@
+{
+ "slug": "85_pencil_lead",
+ "title": "There's No Lead in a Pencil, and Never Was",
+ "desc": "Pencil 'lead' is graphite. When a huge deposit was found at Borrowdale in England, people thought it was a kind of lead and called it black lead. It became so valuable that stealing it was made a crime in 1752.",
+ "tags": [
+  "#shorts",
+  "#history",
+  "#inventions",
+  "#didyouknow",
+  "#science"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "There's no lead in a pencil. There never was.",
+   "label": null,
+   "fx": "boom"
+  },
+  {
+   "text": "In the fifteen hundreds, people in Borrowdale, England found a strange black rock.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "It was shiny and soft, and it left dark marks on anything.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "They thought it was a type of lead, so they called it black lead.",
+   "label": "BLACK LEAD",
+   "fx": null
+  },
+  {
+   "text": "You see, it was actually graphite, a kind of carbon.",
+   "label": null,
+   "fx": "flash"
+  },
+  {
+   "text": "It was so useful that it became really valuable.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Thieves raided the mine, and in seventeen fifty-two stealing it was made a crime.",
+   "label": "1752",
+   "fx": "shake"
+  },
+  {
+   "text": "People wrapped the graphite in wood to keep their hands clean. That became the pencil.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "We still call it pencil lead. But it's just graphite.",
+   "label": null,
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "close up of a sharpened pencil tip on paper, no text",
+   "close up of a sharpened pencil tip on paper, different angle, close up, no text"
+  ],
+  [
+   "1500s english countryside, shepherds finding shiny black rock on a hillside, no text"
+  ],
+  [
+   "1500s shepherd marking a sheep with a black lump of rock, no text"
+  ],
+  [
+   "close up of a lump of shiny grey graphite on a wooden table, no text"
+  ],
+  [
+   "scientific illustration of graphite layers, no letters"
+  ],
+  [
+   "1700s merchants weighing graphite lumps on a scale, no text"
+  ],
+  [
+   "1750s guards at a mine entrance on a misty mountainside, no text"
+  ],
+  [
+   "1700s craftsman fitting a graphite stick into a wooden holder, no text",
+   "1700s craftsman fitting a graphite stick into a wooden holder, different angle, close up, no text"
+  ],
+  [
+   "modern pencils in a cup on a school desk, no text",
+   "modern pencils in a cup on a school desk, different angle, close up, no text"
+  ]
+ ],
+ "status": "queued",
+ "queue_pos": 7.966,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "YouTube search 2026-12-22: top similar video 7K views"
+}
