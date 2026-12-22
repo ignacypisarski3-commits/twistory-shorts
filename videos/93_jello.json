@@ -1,0 +1,93 @@
+{
+ "slug": "93_jello",
+ "title": "The Man Who Invented Jell-O Sold It for $450",
+ "desc": "Pearle Wait, a carpenter in Le Roy, New York, created Jell-O in 1897 but struggled to sell it. In 1899 he sold the name to Orator Woodward for $450, and it went on to become a multimillion-dollar brand.",
+ "tags": [
+  "#shorts",
+  "#history",
+  "#inventions",
+  "#didyouknow",
+  "#food"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "The man who invented Jell-O sold it for four hundred and fifty dollars.",
+   "label": "$450",
+   "fx": "boom"
+  },
+  {
+   "text": "In eighteen ninety-seven, Pearle Wait was a carpenter in Le Roy, New York, who made cough medicine on the side.",
+   "label": "1897",
+   "fx": null
+  },
+  {
+   "text": "He started playing with gelatin, sugar and fruit flavors.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "His wife, May, named it Jell-O.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "You see, he had no money to advertise, and nobody bought it.",
+   "label": null,
+   "fx": "shake"
+  },
+  {
+   "text": "In eighteen ninety-nine, he sold the name to a local businessman for four hundred and fifty dollars.",
+   "label": "1899",
+   "fx": null
+  },
+  {
+   "text": "The new owner nearly gave up too, but he kept advertising, with recipe books and salesmen.",
+   "label": null,
+   "fx": "flash"
+  },
+  {
+   "text": "Within a few years, Jell-O was making a fortune.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "And Pearle Wait missed out on millions.",
+   "label": null,
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "wobbly red jelly dessert on a plate, close up, no text"
+  ],
+  [
+   "one single 1890s carpenter in a small kitchen mixing bottles of syrup, no text"
+  ],
+  [
+   "1890s kitchen table with bowls of colorful jelly, fruit and sugar, no text"
+  ],
+  [
+   "1890s woman smiling at a bowl of jelly in a farmhouse kitchen, no text"
+  ],
+  [
+   "1890s grocery shelf with dusty unsold boxes, no text"
+  ],
+  [
+   "1890s two men shaking hands over a small pile of dollar bills, no text"
+  ],
+  [
+   "1900s salesmen handing out recipe booklets to housewives, no readable text, no text"
+  ],
+  [
+   "1910s busy factory with boxes rolling off a line, no text"
+  ],
+  [
+   "modern colorful jelly desserts at a party, no text"
+  ]
+ ],
+ "status": "queued",
+ "queue_pos": 7.974,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "YouTube search 2026-12-22: top similar video 1K views"
+}

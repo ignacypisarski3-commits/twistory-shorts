@@ -1,0 +1,95 @@
+{
+ "slug": "92_plastic_bag",
+ "title": "The Plastic Bag Was Invented to Save Trees",
+ "desc": "Swedish engineer Sten Gustaf Thulin designed the one-piece plastic carrier bag around 1959. According to his son, he thought strong plastic bags would be reused for years, replacing paper bags that cost trees.",
+ "tags": [
+  "#shorts",
+  "#history",
+  "#inventions",
+  "#didyouknow",
+  "#environment"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "The plastic bag was invented to help the environment.",
+   "label": null,
+   "fx": "boom"
+  },
+  {
+   "text": "In the nineteen fifties, shoppers carried their groceries in paper bags.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Paper bags tore easily, and making them meant cutting down a lot of trees.",
+   "label": null,
+   "fx": "shake"
+  },
+  {
+   "text": "Around nineteen fifty-nine, a Swedish engineer called Sten Gustaf Thulin came up with a new design.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "One single sheet of plastic, folded and sealed, with handles built in.",
+   "label": null,
+   "fx": "flash"
+  },
+  {
+   "text": "You see, his son later said the idea was that you'd keep it, and use it again and again.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Strong, light and cheap. Stores loved them.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "But people used them once and threw them away.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "So the bag that was meant to save trees became one of the biggest pollution problems. Not quite what he planned.",
+   "label": null,
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "plastic shopping bag floating in the wind, no text"
+  ],
+  [
+   "1950s woman carrying a paper grocery bag, no text"
+  ],
+  [
+   "1950s forest being cut down for paper, no text"
+  ],
+  [
+   "one single 1950s swedish engineer in glasses at a drafting table, no text"
+  ],
+  [
+   "close up of a simple white plastic bag with cut out handles, no text"
+  ],
+  [
+   "1960s man folding a plastic bag and putting it in his pocket, no text"
+  ],
+  [
+   "1970s supermarket checkout with plastic bags, no text",
+   "1970s supermarket checkout with plastic bags, different angle, close up, no text"
+  ],
+  [
+   "pile of discarded plastic bags in a landfill, no text"
+  ],
+  [
+   "plastic bags caught in tree branches, no text",
+   "modern reusable shopping bag, no text"
+  ]
+ ],
+ "status": "queued",
+ "queue_pos": 7.973,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "YouTube search 2026-12-22: top similar video 271K views"
+}

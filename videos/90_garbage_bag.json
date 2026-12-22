@@ -1,0 +1,93 @@
+{
+ "slug": "90_garbage_bag",
+ "title": "The Garbage Bag Was Invented for a Hospital",
+ "desc": "In 1950 Winnipeg inventor Harry Wasylyk and Ontario's Larry Hansen created the polyethylene garbage bag. The first customer was reportedly Winnipeg General Hospital, and Union Carbide later sold the bags to homes as Glad.",
+ "tags": [
+  "#shorts",
+  "#history",
+  "#inventions",
+  "#didyouknow",
+  "#canada"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "The garbage bag was invented for a hospital.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Before nineteen fifty, trash went straight into metal cans, which got dirty and smelly.",
+   "label": "1950",
+   "fx": null
+  },
+  {
+   "text": "People lined them with newspaper, or just scrubbed them out.",
+   "label": null,
+   "fx": "shake"
+  },
+  {
+   "text": "Harry Wasylyk was an inventor in Winnipeg, Canada.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Hospital workers told him how hard it was to keep their garbage cans clean.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "You see, so he started making bags from a new plastic called polyethylene, in his own kitchen.",
+   "label": null,
+   "fx": "flash"
+  },
+  {
+   "text": "The local hospital became one of his first customers.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Later, a big chemical company bought his business, and sold the bags to homes as Glad.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Now billions of garbage bags are used every year.",
+   "label": null,
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "black garbage bag tied up on a kitchen floor, no text"
+  ],
+  [
+   "1940s dented metal garbage can overflowing in an alley, no text"
+  ],
+  [
+   "1940s woman scrubbing out a smelly garbage can, disgusted, no text"
+  ],
+  [
+   "one single 1950s canadian man in a cardigan in a small workshop, no text"
+  ],
+  [
+   "1950s nurses carrying garbage cans out of a hospital, no text"
+  ],
+  [
+   "1950s kitchen with rolls of clear plastic and a heat sealer, no text"
+  ],
+  [
+   "1950s hospital storeroom with stacks of plastic bags, no text"
+  ],
+  [
+   "1960s housewife lining a kitchen bin with a plastic bag, no text"
+  ],
+  [
+   "modern city street with garbage bags piled up for collection, no text"
+  ]
+ ],
+ "status": "queued",
+ "queue_pos": 7.971,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "YouTube search 2026-12-22: top similar video 1K views"
+}

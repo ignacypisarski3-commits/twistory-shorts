@@ -1,0 +1,95 @@
+{
+ "slug": "91_chicken_nuggets",
+ "title": "A Professor Invented Chicken Nuggets and Gave Them Away",
+ "desc": "In 1963 Cornell poultry scientist Robert C. Baker published how to make chicken sticks that held together when frozen and fried. He never patented it, and fast food chains later made nuggets a global hit.",
+ "tags": [
+  "#shorts",
+  "#history",
+  "#inventions",
+  "#didyouknow",
+  "#food"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "The chicken nugget was invented by a university professor, who gave the idea away for free.",
+   "label": null,
+   "fx": "boom"
+  },
+  {
+   "text": "Robert Baker taught food science at Cornell University.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "In the nineteen sixties, Americans mostly bought whole chickens, and farmers wanted new ways to sell them.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Ground chicken fell apart when you fried it.",
+   "label": null,
+   "fx": "shake"
+  },
+  {
+   "text": "So Baker found a way to bind it together, and coat it in batter that stayed on, even after freezing.",
+   "label": null,
+   "fx": "flash"
+  },
+  {
+   "text": "You see, he didn't patent it. He published the method for anyone to use.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "He came up with dozens of other chicken foods too, like chicken hot dogs.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Years later, a giant fast food chain started selling their own nuggets.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "They became one of the most popular foods in the world. And Baker never got a cent.",
+   "label": null,
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "golden chicken nuggets with dipping sauce, close up, no text"
+  ],
+  [
+   "one single 1960s professor in a white coat in a food laboratory, no text"
+  ],
+  [
+   "1960s butcher shop with whole chickens hanging, no text"
+  ],
+  [
+   "1960s frying pan with crumbled chicken falling apart, no text"
+  ],
+  [
+   "1960s lab, scientist dipping chicken sticks in batter, no text"
+  ],
+  [
+   "1960s university bulletin on a desk, no readable text, no text",
+   "1960s professor handing a stack of plain blank booklets to farmers, smiling, no writing, no text"
+  ],
+  [
+   "1960s table full of chicken products, sausages and sticks, no text"
+  ],
+  [
+   "1980s diner counter with plain white paper boxes of chicken nuggets, no logos, no letters, no text"
+  ],
+  [
+   "modern kids happily eating chicken nuggets, no text",
+   "modern kids happily eating chicken nuggets, different angle, close up, no text"
+  ]
+ ],
+ "status": "queued",
+ "queue_pos": 7.972,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "YouTube search 2026-12-22: top similar video 123K views"
+}
