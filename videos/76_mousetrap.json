@@ -1,0 +1,94 @@
+{
+ "slug": "76_mousetrap",
+ "title": "The Classic Mousetrap Has Barely Changed in 125 Years",
+ "desc": "The spring mousetrap was patented in the US by William Hooker in 1894 and improved by Leeds ironmonger James Henry Atkinson, whose Little Nipper went on sale in 1899. The design is still sold today.",
+ "tags": [
+  "#shorts",
+  "#history",
+  "#inventions",
+  "#didyouknow",
+  "#design"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "The mousetrap you can buy today is almost the same one from the eighteen nineties.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Mice have been eating people's food for as long as people have stored it.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "For centuries, traps were clumsy boxes and cages.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "In eighteen ninety-four, an American, William Hooker, patented a trap with a spring and a snapping bar.",
+   "label": "1894",
+   "fx": null
+  },
+  {
+   "text": "A few years later in England, an ironmonger called James Atkinson made his own version.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "You see, it was cheap, and it snapped shut in a split second.",
+   "label": null,
+   "fx": "flash"
+  },
+  {
+   "text": "He called it the Little Nipper.",
+   "label": "LITTLE NIPPER",
+   "fx": null
+  },
+  {
+   "text": "In nineteen thirteen, he sold the rights to a company for a thousand pounds.",
+   "label": "1913",
+   "fx": null
+  },
+  {
+   "text": "Inventors have tried to build a better mousetrap ever since. But the old one is still everywhere.",
+   "label": null,
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "classic wooden spring mousetrap with a piece of cheese, close up, no text"
+  ],
+  [
+   "mice nibbling sacks of grain in an old barn, no text"
+  ],
+  [
+   "old wooden cage mouse trap on a farmhouse floor, no text"
+  ],
+  [
+   "1890s american inventor holding a spring trap in a workshop, no text"
+  ],
+  [
+   "one single 1890s english ironmonger in an apron in a shop full of tools, no text"
+  ],
+  [
+   "close up of a mousetrap bar snapping shut, motion blur, no text"
+  ],
+  [
+   "1890s shop shelf stacked with small wooden mousetraps, no text"
+  ],
+  [
+   "1910s businessmen shaking hands over a desk with a mousetrap on it, no text"
+  ],
+  [
+   "many strange mousetrap inventions on a table, no text",
+   "modern kitchen with a simple wooden mousetrap under the sink, no text"
+  ]
+ ],
+ "status": "queued",
+ "queue_pos": 7.957,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "YouTube search 2026-12-22: top similar video 1K views"
+}

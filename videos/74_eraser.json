@@ -1,0 +1,93 @@
+{
+ "slug": "74_eraser",
+ "title": "Before Erasers, People Rubbed Out Mistakes With Bread",
+ "desc": "Before rubber erasers, people used breadcrumbs to remove pencil marks. Around 1770, Joseph Priestley noted rubber worked well and instrument maker Edward Nairne sold rubber erasers in London.",
+ "tags": [
+  "#shorts",
+  "#history",
+  "#inventions",
+  "#didyouknow",
+  "#school"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "Before erasers, people rubbed out mistakes with bread.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Fresh, soft bread, squashed into a ball, picked up pencil marks.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "It was messy, crumbly, and it went stale.",
+   "label": null,
+   "fx": "shake"
+  },
+  {
+   "text": "Then, in seventeen seventy, scientist Joseph Priestley wrote about a new trick.",
+   "label": "1770",
+   "fx": null
+  },
+  {
+   "text": "A strange material from South America could rub pencil right off the page.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "That same year, a London instrument maker called Edward Nairne started selling little cubes of it.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "You see, one popular story says he discovered it by accident, grabbing the rubber instead of his bread.",
+   "label": null,
+   "fx": "flash"
+  },
+  {
+   "text": "Because it rubbed out mistakes, English speakers started calling it rubber.",
+   "label": "RUBBER",
+   "fx": null
+  },
+  {
+   "text": "And now, a lot of the world still uses that name, for everything made of it.",
+   "label": null,
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "1760s hand rubbing a ball of white bread on a pencil drawing, no text"
+  ],
+  [
+   "close up of squashed white bread and crumbs on paper, no text"
+  ],
+  [
+   "1760s desk covered in breadcrumbs, a mouse nibbling them, no text"
+  ],
+  [
+   "one single 1770s english scientist in a wig writing with a quill, no text"
+  ],
+  [
+   "1770s lump of natural rubber next to a pencil drawing, no text"
+  ],
+  [
+   "1770s london shop counter with small cubes of rubber for sale, no text"
+  ],
+  [
+   "1770s man reaching for bread and grabbing a lump of rubber by mistake, funny, no text"
+  ],
+  [
+   "1770s student rubbing out pencil marks with a rubber, no text"
+  ],
+  [
+   "modern pencil with a pink eraser rubbing out a math mistake, no text"
+  ]
+ ],
+ "status": "queued",
+ "queue_pos": 7.955,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "YouTube search 2026-12-22: top similar video 650K views"
+}

@@ -1,0 +1,95 @@
+{
+ "slug": "75_ice_cream_cone",
+ "title": "The Ice Cream Cone Was Born When a Stall Ran Out of Bowls",
+ "desc": "The best-known story says that at the 1904 World's Fair in St. Louis, an ice cream seller ran out of dishes and a nearby waffle maker rolled waffles into cones. Others claimed the idea too.",
+ "tags": [
+  "#shorts",
+  "#history",
+  "#inventions",
+  "#didyouknow",
+  "#food"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "The ice cream cone became famous because a stall ran out of bowls.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "In nineteen oh four, millions of people came to the World's Fair in Saint Louis.",
+   "label": "1904",
+   "fx": null
+  },
+  {
+   "text": "It was hot, and ice cream stands were busy.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Back then, ice cream came in glass dishes, and you gave the dish back.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "The story goes that one seller sold so much, he ran out of dishes.",
+   "label": null,
+   "fx": "shake"
+  },
+  {
+   "text": "Next door was a man selling thin waffles.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "You see, he rolled a warm waffle into a cone, let it cool, and handed it over.",
+   "label": null,
+   "fx": "flash"
+  },
+  {
+   "text": "Ice cream on top, no dish needed. And you could eat the bowl.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Others also claimed they came up with the idea. But after the fair, cones were everywhere.",
+   "label": null,
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "ice cream cone with two scoops on a sunny day, no text"
+  ],
+  [
+   "1904 world's fair with grand white palaces and crowds in hats, no text"
+  ],
+  [
+   "1904 crowd of people in summer clothes queueing at an ice cream stand, no text"
+  ],
+  [
+   "1900s ice cream in a small glass dish with a spoon, no text"
+  ],
+  [
+   "1904 ice cream seller looking at an empty shelf, panicking, no text"
+  ],
+  [
+   "1904 vendor cooking thin waffles on a hot iron at a fair stand, no text"
+  ],
+  [
+   "close up of hands rolling a warm waffle into a cone, no text"
+  ],
+  [
+   "1904 happy kids eating ice cream cones at a fair, no text",
+   "1904 happy kids eating ice cream cones at a fair, different angle, close up, no text"
+  ],
+  [
+   "1900s men arguing over an ice cream cone, no text",
+   "1920s ice cream parlor full of people with cones, no text"
+  ]
+ ],
+ "status": "queued",
+ "queue_pos": 7.956,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "YouTube search 2026-12-22: top similar video 728K views"
+}

@@ -1,0 +1,94 @@
+{
+ "slug": "78_doughnut_hole",
+ "title": "A Teenage Sailor Says He Invented the Doughnut Hole",
+ "desc": "Hanson Gregory, a New England sea captain, said that in 1847, as a teenage sailor, he punched a hole in a doughnut with a pepper box lid because the centers were always raw. Historians aren't sure, but his story stuck.",
+ "tags": [
+  "#shorts",
+  "#history",
+  "#inventions",
+  "#didyouknow",
+  "#food"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "A teenage sailor says he invented the hole in the doughnut.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Back in the eighteen forties, doughnuts were solid balls of fried dough.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "The outside cooked fast, but the middle often stayed raw and greasy.",
+   "label": null,
+   "fx": "shake"
+  },
+  {
+   "text": "Hanson Gregory was a young sailor on a ship off the coast of Maine.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Years later he told reporters that in eighteen forty-seven, he took the lid of the ship's pepper box, and punched a hole right through the middle.",
+   "label": "1847",
+   "fx": null
+  },
+  {
+   "text": "You see, with no middle, the whole thing cooked evenly.",
+   "label": null,
+   "fx": "flash"
+  },
+  {
+   "text": "He said he showed his mother, and she started making them that way.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Historians aren't sure his story is true. But his hometown put up a plaque in his honor.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "And now, almost every doughnut in the world has a hole.",
+   "label": null,
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "ring doughnut with sprinkles held up to the camera, no text"
+  ],
+  [
+   "1840s plate of round lumpy fried dough balls, no text"
+  ],
+  [
+   "cut open fried dough ball with a gooey raw center, close up, no text"
+  ],
+  [
+   "one single 1840s teenage sailor on the deck of a wooden schooner, no text"
+  ],
+  [
+   "close up of a tin lid punching a hole in raw dough, 1840s galley, no text"
+  ],
+  [
+   "golden ring doughnuts frying in a pot of oil, 1840s ship galley, no text"
+  ],
+  [
+   "1840s mother frying ring doughnuts in a seaside cottage kitchen, no text"
+  ],
+  [
+   "bronze plaque on a stone wall by the sea, no readable text, no text",
+   "bronze plaque on a stone wall by the sea, no readable text, different angle, close up, no text"
+  ],
+  [
+   "modern bakery window full of colorful ring doughnuts, no text"
+  ]
+ ],
+ "status": "queued",
+ "queue_pos": 7.959,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "YouTube search 2026-12-22: top similar video 117K views"
+}

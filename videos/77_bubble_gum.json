@@ -1,0 +1,96 @@
+{
+ "slug": "77_bubble_gum",
+ "title": "Bubble Gum Is Pink Because It Was the Only Color Left",
+ "desc": "In 1928 Walter Diemer, a young accountant at the Fleer candy company in Philadelphia, made the first successful bubble gum. Pink was the only food coloring on hand, and almost every bubble gum since has copied it.",
+ "tags": [
+  "#shorts",
+  "#history",
+  "#inventions",
+  "#didyouknow",
+  "#candy"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "Bubble gum is pink because it was the only color left on the shelf.",
+   "label": null,
+   "fx": "boom"
+  },
+  {
+   "text": "In nineteen twenty-eight, Walter Diemer was an accountant at a candy company in Philadelphia.",
+   "label": "1928",
+   "fx": null
+  },
+  {
+   "text": "He wasn't a chemist. He just started playing with gum recipes in his spare time.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Ordinary chewing gum couldn't blow bubbles. It was too sticky, and it tore.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "After months of failures, one batch finally stretched into a bubble.",
+   "label": null,
+   "fx": "flash"
+  },
+  {
+   "text": "You see, the gum was a dull grey. He wanted to give it a color.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "The only food coloring in the factory was pink.",
+   "label": "PINK",
+   "fx": null
+  },
+  {
+   "text": "They called it Dubble Bubble, and it sold out on its first day in a little candy shop.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Almost a hundred years later, most bubble gum is still pink.",
+   "label": null,
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "pink bubble gum bubble being blown, close up, bright, no text"
+  ],
+  [
+   "one single 1920s young accountant with glasses at a desk full of ledgers, no text"
+  ],
+  [
+   "1920s young man stirring a pot of sticky gum mixture in a small factory kitchen, no text",
+   "1920s young man stirring a pot of sticky gum mixture in a small factory kitchen, different angle, close up, no text"
+  ],
+  [
+   "1920s boy trying to blow a bubble with gum, gum stuck to his face, funny, no text",
+   "1920s boy trying to blow a bubble with gum, gum stuck to his face, funny, different angle, close up, no text"
+  ],
+  [
+   "1920s man amazed at a stretchy lump of gum on a table, no text"
+  ],
+  [
+   "grey lump of gum on a white plate, 1920s, no text",
+   "grey lump of gum on a white plate, 1920s, different angle, close up, no text"
+  ],
+  [
+   "1920s factory shelf with a single bottle of pink dye, no label text, no text"
+  ],
+  [
+   "1920s candy shop counter with kids buying pink gum, excited, no text"
+  ],
+  [
+   "modern pile of pink bubble gum pieces, no text"
+  ]
+ ],
+ "status": "queued",
+ "queue_pos": 7.958,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "YouTube search 2026-12-22: top similar video 65K views"
+}
