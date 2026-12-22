@@ -1,0 +1,99 @@
+{
+ "slug": "109_duct_tape",
+ "title": "Duct Tape Was Invented Because of a Factory Worker's Letter",
+ "desc": "In 1943 Vesta Stoudt, an ordnance plant worker with two sons in the Navy, wrote to President Roosevelt suggesting waterproof cloth tape for ammunition boxes. The idea was approved, and the tape became duck tape, then duct tape.",
+ "tags": [
+  "#shorts",
+  "#history",
+  "#inventions",
+  "#didyouknow",
+  "#ww2"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "Duct tape exists because a mother wrote a letter to the President.",
+   "label": null,
+   "fx": "boom"
+  },
+  {
+   "text": "In World War Two, Vesta Stoudt packed ammunition at a factory in Illinois. Her two sons were in the Navy.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "The boxes were sealed with thin paper tape and wax.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "In battle, soldiers struggled to tear them open. Precious seconds lost.",
+   "label": null,
+   "fx": "shake"
+  },
+  {
+   "text": "She had an idea. A strong, waterproof cloth tape, with a tab to rip it open fast.",
+   "label": null,
+   "fx": "flash"
+  },
+  {
+   "text": "Her bosses ignored her. So in nineteen forty-three, she wrote to President Roosevelt.",
+   "label": "1943",
+   "fx": null
+  },
+  {
+   "text": "You see, he liked it. He sent it on, and within weeks it was approved.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Soldiers called it duck tape, because it was green cloth and shed water like a duck.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "After the war, it was made silver for heating ducts. And now it fixes almost everything.",
+   "label": null,
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "roll of silver duct tape, close up, no text"
+  ],
+  [
+   "one single 1940s woman in overalls and headscarf packing boxes in a factory, no text",
+   "one single 1940s woman in overalls and headscarf packing boxes in a factory, different angle, close up, no text"
+  ],
+  [
+   "1940s close up of a box sealed with paper tape and wax, no text"
+  ],
+  [
+   "1940s soldier struggling to open a sealed box in the mud, no text",
+   "1940s soldier struggling to open a sealed box in the mud, different angle, close up, no text"
+  ],
+  [
+   "1940s woman holding a strip of cloth tape, thinking, no text",
+   "1940s woman holding a strip of cloth tape, thinking, different angle, close up, no text"
+  ],
+  [
+   "1940s woman writing a letter at a kitchen table, no readable text, no text",
+   "1940s woman writing a letter at a kitchen table, no readable text, different angle, close up, no text"
+  ],
+  [
+   "1940s officials in an office reading a letter and nodding, no text",
+   "1940s officials in an office reading a letter and nodding, different angle, close up, no text"
+  ],
+  [
+   "1940s soldiers taping boxes with green cloth tape, no text"
+  ],
+  [
+   "modern hands fixing a broken chair with silver duct tape, no text",
+   "modern hands wrapping silver duct tape around a broken garden hose, no text"
+  ]
+ ],
+ "status": "queued",
+ "queue_pos": 7.99,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "YouTube search 2026-12-22: top similar video 70K views"
+}
