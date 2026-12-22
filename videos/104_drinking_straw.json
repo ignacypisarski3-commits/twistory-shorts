@@ -1,0 +1,96 @@
+{
+ "slug": "104_drinking_straw",
+ "title": "The Bendy Straw Was Invented for a Little Girl",
+ "desc": "In 1888 Marvin Stone patented a paper straw because grass straws made his drinks taste bad. In the 1930s Joseph Friedman watched his daughter struggle with a straight straw and made a bendy one using a screw and dental floss.",
+ "tags": [
+  "#shorts",
+  "#history",
+  "#inventions",
+  "#didyouknow",
+  "#food"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "The bendy straw was invented because a little girl couldn't reach her milkshake.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Back in the eighteen hundreds, drinking straws were made of actual straw. Dried rye grass.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "They went soggy, and made drinks taste like grass.",
+   "label": null,
+   "fx": "shake"
+  },
+  {
+   "text": "In eighteen eighty-eight, Marvin Stone wrapped paper into a thin tube, and patented the paper straw.",
+   "label": "1888",
+   "fx": null
+  },
+  {
+   "text": "Decades later, Joseph Friedman was in an ice cream shop with his young daughter.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "She was too short to drink from the straight straw.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "You see, he pushed a screw into a paper straw, and wrapped dental floss around it to make ridges.",
+   "label": null,
+   "fx": "flash"
+  },
+  {
+   "text": "Now the straw could bend. He patented it in nineteen thirty-seven.",
+   "label": "1937",
+   "fx": null
+  },
+  {
+   "text": "Hospitals loved it first, so patients could drink lying down. Then everyone did.",
+   "label": null,
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "striped bendy straw in a tall milkshake, no text"
+  ],
+  [
+   "1800s bundle of dry grass stalks used as drinking straws, no text",
+   "1800s bundle of dry grass stalks used as drinking straws, different angle, close up, no text"
+  ],
+  [
+   "1880s man pulling a face while drinking through a grass straw, no text"
+  ],
+  [
+   "one single 1880s man rolling paper around a pencil in a workshop, no text"
+  ],
+  [
+   "1930s soda fountain, a dad and a little girl at the counter, no text"
+  ],
+  [
+   "1930s little girl straining to reach a straw in a tall glass, no text"
+  ],
+  [
+   "close up of hands wrapping thread around a paper straw on a screw, no text"
+  ],
+  [
+   "1930s bendy paper straw in a glass, no text",
+   "1930s bendy paper straw in a glass, different angle, close up, no text"
+  ],
+  [
+   "1950s nurse giving a patient a drink with a bendy straw, no text",
+   "modern kids with bendy straws, no text"
+  ]
+ ],
+ "status": "queued",
+ "queue_pos": 7.985,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "YouTube search 2026-12-22: top similar video 26K views"
+}

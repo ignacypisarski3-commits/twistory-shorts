@@ -1,0 +1,98 @@
+{
+ "slug": "103_sticky_notes",
+ "title": "Sticky Notes Came From a Glue That Didn't Work",
+ "desc": "In 1968 3M scientist Spencer Silver made a weak, reusable adhesive while trying to make a strong one. In 1974 colleague Art Fry used it to stop bookmarks falling out of his choir hymnal, and Post-it Notes launched nationally in 1980.",
+ "tags": [
+  "#shorts",
+  "#history",
+  "#inventions",
+  "#didyouknow",
+  "#office"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "Sticky notes came from a glue that was a failure.",
+   "label": null,
+   "fx": "boom"
+  },
+  {
+   "text": "In nineteen sixty-eight, scientist Spencer Silver was trying to invent a super strong glue.",
+   "label": "1968",
+   "fx": null
+  },
+  {
+   "text": "Instead, he made one that was weak. It stuck, but peeled right off.",
+   "label": null,
+   "fx": "shake"
+  },
+  {
+   "text": "For years, nobody knew what to do with it.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Then his coworker Art Fry had a problem. He sang in a church choir.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "You see, his paper bookmarks kept falling out of his hymn book.",
+   "label": null,
+   "fx": "flash"
+  },
+  {
+   "text": "He put some of that weak glue on them. They stayed put, and came off without tearing the page.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "At first, stores weren't interested. So the company gave away free samples, and people got hooked.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "By nineteen eighty, they were on sale across America. A failed glue, turned into a hit.",
+   "label": "1980",
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "yellow sticky notes stuck on a computer monitor, no text"
+  ],
+  [
+   "one single 1960s scientist in a lab coat testing glue in a laboratory, no text"
+  ],
+  [
+   "close up of a piece of paper peeling easily off a surface, no text",
+   "close up of a piece of paper peeling easily off a surface, different angle, close up, no text"
+  ],
+  [
+   "1970s office, scientists shrugging at a jar of glue, no text"
+  ],
+  [
+   "1970s church choir singing, one man frowning at his hymn book, no text",
+   "1970s church choir singing, one man frowning at his hymn book, different angle, close up, no text"
+  ],
+  [
+   "close up of paper bookmarks falling out of a book, no text"
+  ],
+  [
+   "1970s man smiling at a sticky bookmark in his book, no text",
+   "1970s man smiling at a sticky bookmark in his book, different angle, close up, no text"
+  ],
+  [
+   "1970s office workers trying sticky notes for the first time, no text",
+   "1970s office workers trying sticky notes for the first time, different angle, close up, no text"
+  ],
+  [
+   "modern office wall covered in colorful sticky notes, no text",
+   "modern office wall covered in colorful sticky notes, different angle, close up, no text"
+  ]
+ ],
+ "status": "queued",
+ "queue_pos": 7.984,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "YouTube search 2026-12-22: top similar video 17K views"
+}

@@ -1,0 +1,93 @@
+{
+ "slug": "100_cheerios",
+ "title": "Cheerios Used to Be Called CheeriOats",
+ "desc": "General Mills launched the cereal in 1941 as CheeriOats, using a machine that puffed oats into rings. Quaker Oats objected to the use of 'oats', so in 1945 it was renamed Cheerios.",
+ "tags": [
+  "#shorts",
+  "#history",
+  "#inventions",
+  "#didyouknow",
+  "#food"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "Cheerios had to change their name, because another company owned the word oats.",
+   "label": null,
+   "fx": "boom"
+  },
+  {
+   "text": "In nineteen forty-one, a cereal company wanted a new ready to eat cereal made from oats.",
+   "label": "1941",
+   "fx": null
+  },
+  {
+   "text": "A physicist there built a machine that puffed oat dough into little rings.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "They called it CheeriOats.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "You see, a rival company, Quaker Oats, wasn't happy.",
+   "label": null,
+   "fx": "shake"
+  },
+  {
+   "text": "They said oats in the name was too close to their brand.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Instead of fighting in court, in nineteen forty-five, they just dropped the oats.",
+   "label": "1945",
+   "fx": null
+  },
+  {
+   "text": "CheeriOats became Cheerios.",
+   "label": "CHEERIOS",
+   "fx": "flash"
+  },
+  {
+   "text": "And it went on to become one of America's best selling cereals.",
+   "label": null,
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "bowl of oat ring cereal with milk, close up, no text"
+  ],
+  [
+   "1940s food factory with sacks of oats, no text"
+  ],
+  [
+   "one single 1940s physicist with glasses beside a big metal machine, no text"
+  ],
+  [
+   "1940s cereal box with a smiling cartoon face, no readable text, no text"
+  ],
+  [
+   "1940s angry businessmen in an office, no text"
+  ],
+  [
+   "1940s lawyers arguing across a desk, no text"
+  ],
+  [
+   "1940s man crossing out part of a word on a box design, no readable text, no text"
+  ],
+  [
+   "1940s family breakfast table with a bowl of oat rings, no text"
+  ],
+  [
+   "modern supermarket cereal aisle, no text"
+  ]
+ ],
+ "status": "queued",
+ "queue_pos": 7.981,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "YouTube search 2026-12-22: top similar video 4K views"
+}

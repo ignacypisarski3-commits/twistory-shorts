@@ -1,0 +1,97 @@
+{
+ "slug": "105_peanut_butter",
+ "title": "George Washington Carver Didn't Invent Peanut Butter",
+ "desc": "Many people credit George Washington Carver with peanut butter, but Marcellus Gilmore Edson patented a peanut paste in 1884 and John Harvey Kellogg patented a nut butter process in 1895, partly for patients who couldn't chew well.",
+ "tags": [
+  "#shorts",
+  "#history",
+  "#inventions",
+  "#didyouknow",
+  "#food"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "George Washington Carver did not invent peanut butter.",
+   "label": null,
+   "fx": "boom"
+  },
+  {
+   "text": "He's famous for finding hundreds of uses for peanuts. But peanut butter was already around.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "In eighteen eighty-four, a Canadian chemist named Marcellus Edson patented a peanut paste.",
+   "label": "1884",
+   "fx": null
+  },
+  {
+   "text": "Then in eighteen ninety-five, Dr. John Harvey Kellogg patented a way to make nut butter.",
+   "label": "1895",
+   "fx": null
+  },
+  {
+   "text": "You see, it was health food for his patients. Some could barely chew.",
+   "label": null,
+   "fx": "flash"
+  },
+  {
+   "text": "At the World's Fair in nineteen oh four, people tried it, and loved it.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "But it separated into oil and paste, and went bad fast.",
+   "label": null,
+   "fx": "shake"
+  },
+  {
+   "text": "In the nineteen twenties, a new process made it smooth and long lasting.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "So next time you make a sandwich, it wasn't Carver. It was a team effort.",
+   "label": null,
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "jar of peanut butter with a knife, close up, no text"
+  ],
+  [
+   "one single early 1900s scientist in a suit in a greenhouse with peanut plants, no text",
+   "one single early 1900s scientist in a suit in a greenhouse with peanut plants, different angle, close up, no text"
+  ],
+  [
+   "1880s chemist grinding roasted peanuts in a mortar, no text"
+  ],
+  [
+   "1890s doctor in a white coat at a health sanitarium, no text",
+   "1890s doctor in a white coat at a health sanitarium, different angle, close up, no text"
+  ],
+  [
+   "1890s elderly patient eating a soft paste from a spoon, no text",
+   "1890s elderly patient eating a soft paste from a spoon, different angle, close up, no text"
+  ],
+  [
+   "1904 world's fair crowd tasting food at a stall, no text"
+  ],
+  [
+   "old jar of peanut butter with a layer of oil on top, no text"
+  ],
+  [
+   "1920s factory filling jars of creamy peanut butter, no text"
+  ],
+  [
+   "modern kid making a peanut butter sandwich, no text",
+   "modern kid making a peanut butter sandwich, different angle, close up, no text"
+  ]
+ ],
+ "status": "queued",
+ "queue_pos": 7.986,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "YouTube search 2026-12-22: top similar video 13K views"
+}

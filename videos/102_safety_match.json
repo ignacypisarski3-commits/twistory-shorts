@@ -1,0 +1,95 @@
+{
+ "slug": "102_safety_match",
+ "title": "Old Matches Were So Dangerous They Rotted Workers' Jaws",
+ "desc": "Early matches used white phosphorus, which caused a terrible bone disease called phossy jaw in factory workers. Swedes Gustaf Erik Pasch and the Lundström brothers moved the red phosphorus to the box, creating the safety match.",
+ "tags": [
+  "#shorts",
+  "#history",
+  "#inventions",
+  "#didyouknow",
+  "#science"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "Early matches were so dangerous, they could rot the jaws of the people who made them.",
+   "label": null,
+   "fx": "boom"
+  },
+  {
+   "text": "In the eighteen hundreds, matches were made with white phosphorus.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "They could light by rubbing on almost anything, even in your pocket.",
+   "label": null,
+   "fx": "shake"
+  },
+  {
+   "text": "Worse, the fumes poisoned factory workers. Some got a horrible bone disease called phossy jaw.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "In Sweden, a chemist named Gustaf Pasch had a clever idea.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "You see, he moved the phosphorus off the match, and onto a strip on the box.",
+   "label": null,
+   "fx": "flash"
+  },
+  {
+   "text": "Now a match would only light when you struck it on the box. A safety match.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "The Lundström brothers in Jönköping made it cheap and safe, and sold it around the world.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Eventually, countries banned white phosphorus matches altogether.",
+   "label": null,
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "single match bursting into flame in the dark, close up, no text"
+  ],
+  [
+   "1800s match factory with workers dipping sticks into pots, no text"
+  ],
+  [
+   "1800s man shocked as his coat pocket starts smoking, no text"
+  ],
+  [
+   "1800s tired factory girls working in a dim match factory, no text",
+   "1800s tired factory girls working in a dim match factory, different angle, close up, no text"
+  ],
+  [
+   "one single 1840s swedish chemist with sideburns in a laboratory, no text"
+  ],
+  [
+   "close up of a matchbox striking strip and a match head, no text"
+  ],
+  [
+   "hand striking a match on a matchbox, small flame, no text",
+   "hand striking a match on a matchbox, small flame, different angle, close up, no text"
+  ],
+  [
+   "1850s swedish factory full of workers packing matchboxes, no text"
+  ],
+  [
+   "modern matchbox on a kitchen table next to candles, no text"
+  ]
+ ],
+ "status": "queued",
+ "queue_pos": 7.983,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "YouTube search 2026-12-22: top similar video 35K views"
+}
