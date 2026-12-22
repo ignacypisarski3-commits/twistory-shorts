@@ -1,0 +1,98 @@
+{
+ "slug": "81_stethoscope",
+ "title": "The Stethoscope Was Invented Because a Doctor Felt Awkward",
+ "desc": "In 1816 French doctor René Laennec found it awkward to press his ear to a young woman's chest. He rolled a sheet of paper into a tube and could hear her heart clearly, inventing the stethoscope.",
+ "tags": [
+  "#shorts",
+  "#history",
+  "#inventions",
+  "#didyouknow",
+  "#medicine"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "The stethoscope was invented because a doctor felt too awkward to touch his patient.",
+   "label": null,
+   "fx": "boom"
+  },
+  {
+   "text": "In eighteen sixteen, doctors listened to your heart by pressing an ear right against your chest.",
+   "label": "1816",
+   "fx": null
+  },
+  {
+   "text": "René Laennec was a young doctor in Paris. And one day, his patient was a young woman.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Putting his ear on her chest felt improper. And he couldn't hear much anyway.",
+   "label": null,
+   "fx": "shake"
+  },
+  {
+   "text": "Then he remembered something he'd seen. Kids scratching one end of a long piece of wood, and listening at the other.",
+   "label": null,
+   "fx": "flash"
+  },
+  {
+   "text": "So he grabbed a sheet of paper, and rolled it into a tube.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "You see, he put one end on her chest and the other to his ear. The heartbeat came through louder than ever.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "He later made one out of wood, and called it the stethoscope. Greek for chest viewer.",
+   "label": "STETHOSCOPE",
+   "fx": null
+  },
+  {
+   "text": "Two hundred years later, almost every doctor still carries one.",
+   "label": null,
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "doctor holding a stethoscope, close up, bright clinic, no text"
+  ],
+  [
+   "1810s doctor in a tailcoat leaning his ear against a patient's back, no text"
+  ],
+  [
+   "one single 1810s french doctor with a high collar in a paris hospital ward, no text",
+   "one single 1810s french doctor with a high collar in a paris hospital ward, different angle, close up, no text"
+  ],
+  [
+   "1810s doctor hesitating awkwardly beside a young woman patient in a bonnet, no text",
+   "1810s doctor hesitating awkwardly beside a young woman patient in a bonnet, different angle, close up, no text"
+  ],
+  [
+   "1810s children playing with a long wooden beam, one with ear pressed to it, no text",
+   "1810s children playing with a long wooden beam, one with ear pressed to it, different angle, close up, no text"
+  ],
+  [
+   "close up of 1810s hands rolling paper into a tight tube, no text"
+  ],
+  [
+   "1810s french doctor in a tailcoat holding a rolled paper tube to his ear, standing by a hospital bed, amazed, no text",
+   "close up of an 1810s doctor's ear pressed to the end of a rolled paper tube, candle light, no text"
+  ],
+  [
+   "1810s simple wooden tube stethoscope on a desk, no text",
+   "1810s simple wooden tube stethoscope on a desk, different angle, close up, no text"
+  ],
+  [
+   "modern doctor listening to a child's heart with a stethoscope, no text"
+  ]
+ ],
+ "status": "queued",
+ "queue_pos": 7.962,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "YouTube search 2026-12-22: top similar video 52K views"
+}
