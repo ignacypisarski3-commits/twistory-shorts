@@ -1,0 +1,95 @@
+{
+ "slug": "38_wristwatch",
+ "title": "Men Thought Wristwatches Were for Women",
+ "desc": "For decades wristwatches were seen as women's jewelry while men carried pocket watches. World War One changed that.",
+ "tags": [
+  "#shorts",
+  "#history",
+  "#inventions",
+  "#didyouknow",
+  "#ww1"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "A hundred years ago, a man wearing a wristwatch looked a bit ridiculous.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Real men carried pocket watches, on a chain in their vest.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Wristwatches were seen as jewelry for women.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Then came World War One.",
+   "label": "WW1",
+   "fx": "shake"
+  },
+  {
+   "text": "You see, in a trench, you can't dig out a pocket watch while holding a rifle.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "And officers needed to know the exact second to attack.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "So soldiers strapped watches to their wrists. Watchmakers started making tough ones, with glowing numbers for the dark.",
+   "label": "TRENCH WATCH",
+   "fx": null
+  },
+  {
+   "text": "After the war, the ads made wristwatches look tough and manly.",
+   "label": null,
+   "fx": "flash"
+  },
+  {
+   "text": "And slowly, the pocket watch disappeared. All because soldiers needed both hands.",
+   "label": null,
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "1900s gentleman being laughed at by friends for wearing a watch on his wrist, no text"
+  ],
+  [
+   "1900s man in a waistcoat checking a gold pocket watch on a chain, no text"
+  ],
+  [
+   "elegant 1900s woman wearing a small jeweled watch on her wrist, no text"
+  ],
+  [
+   "world war one trenches with soldiers in helmets, smoke and mud, no text"
+  ],
+  [
+   "world war one soldier fumbling with a pocket watch while holding a rifle, no text"
+  ],
+  [
+   "world war one officer looking at his wrist with a whistle in his mouth, no text"
+  ],
+  [
+   "close up of a rugged leather strap wristwatch with glowing numbers in the dark, no text",
+   "1910s watchmaker workshop with rows of military wristwatches, no text"
+  ],
+  [
+   "1920s magazine style illustration of a rugged man wearing a wristwatch, no letters"
+  ],
+  [
+   "old pocket watch lying forgotten in a dusty drawer, no text",
+   "modern man glancing at his wristwatch on a city street, no text"
+  ]
+ ],
+ "status": "queued",
+ "queue_pos": 7.919,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "YouTube search 2026-12-22: top similar video 75K views"
+}

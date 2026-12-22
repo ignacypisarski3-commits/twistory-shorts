@@ -1,0 +1,95 @@
+{
+ "slug": "36_monopoly",
+ "title": "Monopoly Was Invented to Show Why Monopolies Are Bad",
+ "desc": "Lizzie Magie patented The Landlord's Game in 1904 to show the harm of land monopolies. Decades later Charles Darrow sold Monopoly to Parker Brothers and was credited as its inventor.",
+ "tags": [
+  "#shorts",
+  "#history",
+  "#inventions",
+  "#didyouknow",
+  "#games"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "Monopoly was invented to show people why monopolies are bad.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "In nineteen oh four, a woman named Lizzie Magie got a patent for a board game called The Landlord's Game.",
+   "label": "1904",
+   "fx": null
+  },
+  {
+   "text": "Players moved around the board, buying land and charging rent.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "But it had a message. When one player owns everything, everyone else goes broke.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "The game spread for years, as people drew their own boards by hand.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Then, in the nineteen thirties, a man named Charles Darrow sold a version called Monopoly to Parker Brothers.",
+   "label": null,
+   "fx": "flash"
+  },
+  {
+   "text": "You see, for decades, Darrow was called the inventor of Monopoly.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Parker Brothers did buy Lizzie's patent, reportedly for five hundred dollars. But her name was mostly forgotten.",
+   "label": "$500",
+   "fx": null
+  },
+  {
+   "text": "So every time someone wins Monopoly by bankrupting everyone else, they're proving her point.",
+   "label": null,
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "board game with houses and hotels and paper money on a family table, blank board, no text"
+  ],
+  [
+   "one single early 1900s woman with her hair up proudly holding a hand drawn game board, no text"
+  ],
+  [
+   "early 1900s family playing a board game by lamplight, no text"
+  ],
+  [
+   "early 1900s game piece standing on a pile of coins while other pieces have nothing, no text",
+   "early 1900s game piece standing on a pile of coins while other pieces have nothing, different angle, close up, no text"
+  ],
+  [
+   "1920s college students drawing a game board on a cloth with pencils, no text"
+  ],
+  [
+   "1930s man in a suit handing a board game box to businessmen, blank box, no text"
+  ],
+  [
+   "1940s newspaper photo of a smiling man holding a board game, no readable text, no text"
+  ],
+  [
+   "1930s woman looking sadly at a few dollar bills on a table, no text",
+   "1930s woman looking sadly at a few dollar bills on a table, different angle, close up, no text"
+  ],
+  [
+   "modern friends groaning at a board game while one laughs with all the money, no text"
+  ]
+ ],
+ "status": "queued",
+ "queue_pos": 7.917,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "YouTube search 2026-12-22: top similar video 639K views"
+}

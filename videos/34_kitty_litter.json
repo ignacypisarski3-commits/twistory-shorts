@@ -1,0 +1,97 @@
+{
+ "slug": "34_kitty_litter",
+ "title": "Kitty Litter Was Invented Because of a Frozen Sandbox",
+ "desc": "In 1947 Ed Lowe's neighbor asked for sand because her cat box sand was frozen. He gave her absorbent clay instead, and Kitty Litter was born.",
+ "tags": [
+  "#shorts",
+  "#history",
+  "#inventions",
+  "#didyouknow",
+  "#cats"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "Kitty litter was invented because a neighbor's sand pile froze.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "In nineteen forty-seven, in Michigan, Ed Lowe worked for his father's business selling sawdust and absorbent clay.",
+   "label": "1947",
+   "fx": null
+  },
+  {
+   "text": "One winter day, his neighbor Kay Draper came over and asked for some sand.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Her cat's box was full of ashes, because her sand was frozen. And the ashes were getting tracked all over her house.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Ed handed her a bag of clay instead.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "A few days later she came back for more. It soaked everything up, and didn't make a mess.",
+   "label": null,
+   "fx": "flash"
+  },
+  {
+   "text": "So Ed filled ten bags, wrote Kitty Litter on them, and took them to a pet shop.",
+   "label": "KITTY LITTER",
+   "fx": null
+  },
+  {
+   "text": "You see, the owner thought nobody would pay for dirt. So Ed told him to give it away for free.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "People came back asking for more. And cats finally got to stay indoors.",
+   "label": null,
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "cute cat stepping out of a litter box in a cozy home, no text"
+  ],
+  [
+   "one single young 1940s man in work clothes in a warehouse full of sacks, no text"
+  ],
+  [
+   "1940s woman in a winter coat knocking on a warehouse door, snow falling, no text"
+  ],
+  [
+   "1940s cat leaving sooty paw prints across a clean kitchen floor, no text",
+   "1940s woman with a broom looking annoyed at black paw prints, no text"
+  ],
+  [
+   "1940s young man handing a paper bag to a woman, warehouse, no text"
+  ],
+  [
+   "1940s woman returning happily with an empty bag, no text",
+   "clean litter box with grey clay granules, happy cat, no text"
+  ],
+  [
+   "1940s man carrying a stack of brown paper bags into a small pet shop, no text"
+  ],
+  [
+   "1940s pet shop owner laughing at a bag of clay, no text",
+   "1940s pet shop customers taking free bags, no text"
+  ],
+  [
+   "1950s pet shop with a line of customers buying bags, no text",
+   "cat sleeping on a sofa in a cozy modern living room, no text"
+  ]
+ ],
+ "status": "queued",
+ "queue_pos": 7.915,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "YouTube search 2026-12-22: top similar video 2K views"
+}

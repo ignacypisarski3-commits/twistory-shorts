@@ -1,0 +1,96 @@
+{
+ "slug": "35_smoke_detector",
+ "title": "The Smoke Detector Was Discovered by a Cigarette",
+ "desc": "In the late 1930s Swiss physicist Walter Jaeger was building a poison gas sensor that didn't work. When he lit a cigarette, the meter moved, a discovery that led to ionization smoke detectors.",
+ "tags": [
+  "#shorts",
+  "#history",
+  "#inventions",
+  "#didyouknow",
+  "#science"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "The smoke detector exists because a frustrated scientist lit a cigarette.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "In the late nineteen thirties, a Swiss physicist named Walter Jaeger was trying to build a sensor for poison gas.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "The idea was simple. If poison gas got into the device, a needle on a meter would move.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "But it didn't work. The needle barely moved.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Frustrated, Jaeger lit a cigarette.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "And the needle jumped.",
+   "label": null,
+   "fx": "boom"
+  },
+  {
+   "text": "You see, his device couldn't sense the gas. But it was very good at sensing smoke.",
+   "label": "SMOKE",
+   "fx": "flash"
+  },
+  {
+   "text": "Other scientists built on his discovery, and decades later, that same idea became the ionization smoke detector.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Today, millions of homes are protected by an invention that started with a failed experiment and a cigarette break.",
+   "label": null,
+   "fx": null
+  }
+ ],
+ "prompts": [
+  [
+   "white smoke detector on a ceiling with a red light, no text"
+  ],
+  [
+   "one single 1930s swiss physicist in a lab coat working on an electrical device with dials, no text"
+  ],
+  [
+   "close up of an old meter with a needle on a 1930s device, no text",
+   "close up of an old meter with a needle on a 1930s device, different angle, close up, no text"
+  ],
+  [
+   "1930s scientist staring at a meter with a still needle, disappointed, no text",
+   "1930s scientist staring at a meter with a still needle, disappointed, different angle, close up, no text"
+  ],
+  [
+   "1930s man leaning back in his chair lighting a cigarette, sighing, no text"
+  ],
+  [
+   "old meter needle swinging to the side, smoke drifting over it, no text"
+  ],
+  [
+   "smoke curling around a 1930s scientific device, dramatic light, no text",
+   "smoke curling around a 1930s scientific device, dramatic light, different angle, close up, no text"
+  ],
+  [
+   "1960s factory assembling round white smoke detectors, no text"
+  ],
+  [
+   "modern family asleep in a house at night, smoke detector glowing on the ceiling, no text"
+  ]
+ ],
+ "status": "queued",
+ "queue_pos": 7.916,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "YouTube search 2026-12-22: top similar video 4K views"
+}

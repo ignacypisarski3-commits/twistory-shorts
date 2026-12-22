@@ -1,0 +1,98 @@
+{
+ "slug": "37_tupperware",
+ "title": "Tupperware Flopped in Stores Until a Woman Invented Parties",
+ "desc": "Earl Tupper's airtight containers sold poorly in department stores. Brownie Wise's home parties made Tupperware a hit, and in 1958 Tupper fired her.",
+ "tags": [
+  "#shorts",
+  "#history",
+  "#inventions",
+  "#didyouknow",
+  "#business"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "Tupperware flopped in stores. Then one woman saved it with parties.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "In the nineteen forties, inventor Earl Tupper made plastic bowls with airtight lids.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Magazines loved them. But in stores, they just sat on the shelves.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "People didn't understand how the clever lids worked.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "A saleswoman named Brownie Wise figured out the answer. Show them, at home, with friends.",
+   "label": null,
+   "fx": "flash"
+  },
+  {
+   "text": "Her Tupperware parties were so successful that Tupper pulled the products from stores, and put her in charge.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Thousands of women started selling Tupperware from their living rooms.",
+   "label": "PARTIES",
+   "fx": null
+  },
+  {
+   "text": "You see, Brownie Wise became famous. She was even on the cover of a business magazine.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "But in nineteen fifty-eight, Tupper fired her. And when he sold the company, she got nothing.",
+   "label": "1958",
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "1950s department store shelf of colorful plastic containers, nobody buying, no text",
+   "1950s living room party with women laughing around plastic containers, no text"
+  ],
+  [
+   "one single 1940s inventor holding up a pastel plastic bowl with a lid in a workshop, no text"
+  ],
+  [
+   "1940s woman reading a magazine about kitchen products, no text",
+   "dusty 1940s store shelf with plastic bowls, no text"
+  ],
+  [
+   "1940s shopper frowning while trying to open a plastic container, no text"
+  ],
+  [
+   "one single 1950s saleswoman with a big smile holding a plastic bowl, no text",
+   "1950s cozy living room full of housewives watching a demonstration, no text"
+  ],
+  [
+   "1950s businessman and businesswoman shaking hands in an office, no text"
+  ],
+  [
+   "1950s suburban street with women carrying boxes to houses, no text"
+  ],
+  [
+   "1950s woman posing for a magazine photographer, flash bulbs, no readable text, no text",
+   "1950s woman posing for a magazine photographer, flash bulbs, no readable text, different angle, close up, no text"
+  ],
+  [
+   "1950s woman leaving an office building with a box of her things, sad, no text",
+   "1950s man counting a big stack of money at a desk, no text"
+  ]
+ ],
+ "status": "queued",
+ "queue_pos": 7.918,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "YouTube search 2026-12-22: top similar video 760K views"
+}
