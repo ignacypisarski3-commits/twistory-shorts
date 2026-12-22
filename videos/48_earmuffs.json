@@ -1,0 +1,95 @@
+{
+ "slug": "48_earmuffs",
+ "title": "The Teen Who Didn't Invent Earmuffs Made His Town Famous",
+ "desc": "Chester Greenwood is often credited with inventing earmuffs as a teenager in 1873. He actually patented an improved design in 1877, and his factory kept Farmington, Maine busy for decades.",
+ "tags": [
+  "#shorts",
+  "#history",
+  "#inventions",
+  "#didyouknow",
+  "#maine"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "A teenager is famous for inventing earmuffs. But he didn't actually invent them.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "In eighteen seventy-three, in Farmington, Maine, a fifteen-year-old named Chester Greenwood had freezing ears.",
+   "label": "1873",
+   "fx": null
+  },
+  {
+   "text": "So, with his grandmother's help, he made himself ear covers out of wire and fur.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Ear covers already existed. But his had a clever hinge that kept them tight against your ears.",
+   "label": null,
+   "fx": "flash"
+  },
+  {
+   "text": "In eighteen seventy-seven, he patented his improved earmuffs.",
+   "label": "1877",
+   "fx": null
+  },
+  {
+   "text": "Then he built a factory in his hometown.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "You see, his factory turned out earmuffs for decades, and kept his town busy for about sixty years.",
+   "label": "60 YEARS",
+   "fx": null
+  },
+  {
+   "text": "Farmington became known as the earmuff capital of the world.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "And Maine even celebrates Chester Greenwood Day.",
+   "label": null,
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "fuzzy earmuffs on a snowy fence post, no text",
+   "one single 1870s teenage boy with big ears ice skating on a frozen pond, no text"
+  ],
+  [
+   "1870s teenage boy shivering on a frozen pond, red ears, no text"
+  ],
+  [
+   "1870s grandmother sewing fur onto a wire loop by the fireplace, boy watching, no text"
+  ],
+  [
+   "close up of an old metal hinge on vintage earmuffs, no text",
+   "1870s teenager skating happily wearing earmuffs, no text"
+  ],
+  [
+   "1870s patent drawing of earmuffs, no readable text, no text"
+  ],
+  [
+   "1880s small brick factory in a snowy maine town, no text"
+  ],
+  [
+   "1890s workers sewing earmuffs at long tables, no text"
+  ],
+  [
+   "snowy small town with a parade, people wearing earmuffs, no text"
+  ],
+  [
+   "modern winter parade in a small maine town, kids in earmuffs waving, no text"
+  ]
+ ],
+ "status": "queued",
+ "queue_pos": 7.929,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "YouTube search 2026-12-22: top similar video 25K views"
+}

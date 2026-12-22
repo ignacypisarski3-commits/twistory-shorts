@@ -1,0 +1,95 @@
+{
+ "slug": "46_toaster",
+ "title": "The Pop-Up Toaster Was Invented Because of Burnt Toast",
+ "desc": "Charles Strite was fed up with burnt toast in his Minnesota factory's cafeteria. In 1921 he patented an automatic toaster that pops up, and a home version followed in 1926.",
+ "tags": [
+  "#shorts",
+  "#history",
+  "#inventions",
+  "#didyouknow",
+  "#food"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "The pop-up toaster exists because one man was tired of burnt toast.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "In the late nineteen tens, Charles Strite worked at a factory in Minnesota.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Every day, the toast in the factory cafeteria came out burnt.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Back then, toasters had to be watched, and the bread flipped by hand.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "If the cook got distracted, the toast was ruined.",
+   "label": null,
+   "fx": "shake"
+  },
+  {
+   "text": "So Strite built a toaster with a timer and springs. When the toast was done, it popped up by itself.",
+   "label": null,
+   "fx": "flash"
+  },
+  {
+   "text": "He patented it in nineteen twenty-one, and sold it to restaurants.",
+   "label": "1921",
+   "fx": null
+  },
+  {
+   "text": "You see, in nineteen twenty-six, a version for the home went on sale, the Toastmaster.",
+   "label": "1926",
+   "fx": null
+  },
+  {
+   "text": "And breakfast was never burnt again. At least, not by accident.",
+   "label": null,
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "two slices of golden toast popping out of a chrome toaster, no text"
+  ],
+  [
+   "one single 1910s man in a shirt and vest at a minnesota factory, no text"
+  ],
+  [
+   "1910s factory cafeteria, a cook distracted while toast burns, smoke, no text"
+  ],
+  [
+   "1910s cook holding bread in front of an open electric toaster, turning it, no text"
+  ],
+  [
+   "thick smoke rising from a toaster in a 1910s kitchen, cook panicking, no text"
+  ],
+  [
+   "1910s inventor tinkering with springs inside a toaster on a workbench, no text",
+   "toast popping up out of an early metal toaster, cheerful, no text"
+  ],
+  [
+   "1920s busy diner with a big chrome toaster behind the counter, no text"
+  ],
+  [
+   "1920s family kitchen with a shiny chrome toaster on the counter, no text"
+  ],
+  [
+   "modern family breakfast table with toast and jam, no text",
+   "modern family breakfast table with toast and jam, different angle, close up, no text"
+  ]
+ ],
+ "status": "queued",
+ "queue_pos": 7.927,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "YouTube search 2026-12-22: top similar video 26K views"
+}

@@ -1,0 +1,94 @@
+{
+ "slug": "44_vacuum_cleaner",
+ "title": "The First Vacuum Cleaner Was Pulled by Horses",
+ "desc": "In 1901 Hubert Cecil Booth tested his idea by sucking through a handkerchief on a restaurant chair. His first machine was a horse-drawn engine nicknamed Puffing Billy.",
+ "tags": [
+  "#shorts",
+  "#history",
+  "#inventions",
+  "#didyouknow",
+  "#london"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "The first vacuum cleaner was so big it was pulled through the streets by horses.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "In nineteen oh one, a British engineer named Hubert Cecil Booth watched a machine that was meant to clean by blowing dust away.",
+   "label": "1901",
+   "fx": null
+  },
+  {
+   "text": "Most of the dust just landed somewhere else.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Booth thought, why not suck it up instead?",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "So, at a restaurant, he put a handkerchief on a chair, and sucked through it with his mouth.",
+   "label": null,
+   "fx": "flash"
+  },
+  {
+   "text": "The handkerchief turned black with dust.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "You see, his first machine was a giant engine on a horse cart. People called it Puffing Billy.",
+   "label": "PUFFING BILLY",
+   "fx": null
+  },
+  {
+   "text": "Workers parked it outside, and pushed long hoses through the windows to clean the carpets.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Decades later, it shrank down into the vacuum cleaner in your closet.",
+   "label": null,
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "1900s horse pulling a huge red engine on a cart through a london street, no text"
+  ],
+  [
+   "one single 1900s engineer in a bowler hat watching a machine blow a cloud of dust, no text"
+  ],
+  [
+   "cloud of dust settling over people coughing, 1900s, no text"
+  ],
+  [
+   "1900s man with a mustache thinking, finger on his chin, no text"
+  ],
+  [
+   "1900s gentleman bent over a restaurant chair breathing through a handkerchief, diners staring, no text"
+  ],
+  [
+   "close up of a white handkerchief covered in black dust, no text"
+  ],
+  [
+   "1900s horse drawn cart with a big engine parked outside a fancy house, no text",
+   "1900s workers feeding long hoses through a window into a house, no text"
+  ],
+  [
+   "1900s maids watching a hose suck dust from a carpet in an elegant room, no text"
+  ],
+  [
+   "modern small vacuum cleaner on a living room rug, no text"
+  ]
+ ],
+ "status": "queued",
+ "queue_pos": 7.925,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "YouTube search 2026-12-22: top similar video 24K views"
+}

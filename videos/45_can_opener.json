@@ -1,0 +1,97 @@
+{
+ "slug": "45_can_opener",
+ "title": "The Can Opener Came Almost 50 Years After the Can",
+ "desc": "Canned food was patented in 1810, but the first practical can openers only appeared decades later. Until then people used a hammer and chisel, or a bayonet.",
+ "tags": [
+  "#shorts",
+  "#history",
+  "#inventions",
+  "#didyouknow",
+  "#food"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "The can was invented almost fifty years before the can opener.",
+   "label": null,
+   "fx": "boom"
+  },
+  {
+   "text": "In eighteen ten, Peter Durand got a patent in England for storing food in tin cans.",
+   "label": "1810",
+   "fx": null
+  },
+  {
+   "text": "It was perfect for armies and sailors. Food that wouldn't spoil.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "There was just one problem. Nobody had a way to open them.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "The early cans were thick and heavy. The instructions basically said, cut around the top with a hammer and chisel.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Soldiers stabbed them open with bayonets, or even shot them.",
+   "label": null,
+   "fx": "shake"
+  },
+  {
+   "text": "You see, the cans only got thinner years later. And then someone finally made a tool to open them.",
+   "label": null,
+   "fx": "flash"
+  },
+  {
+   "text": "In eighteen fifty-eight, an American named Ezra Warner patented a can opener with a big curved blade.",
+   "label": "1858",
+   "fx": null
+  },
+  {
+   "text": "Which means for almost half a century, opening dinner took a hammer.",
+   "label": null,
+   "fx": null
+  }
+ ],
+ "prompts": [
+  [
+   "old metal food can next to a modern can opener on a kitchen table, no text"
+  ],
+  [
+   "1810s english workshop with men sealing heavy metal food cans, no text"
+  ],
+  [
+   "1810s sailors on a ship deck with crates of food cans, no text",
+   "1810s sailors on a ship deck with crates of food cans, different angle, close up, no text"
+  ],
+  [
+   "1810s soldier staring at a heavy sealed can, confused, no text",
+   "1810s soldier staring at a heavy sealed can, confused, different angle, close up, no text"
+  ],
+  [
+   "thick heavy 1810s metal can on a table, no text",
+   "1810s man hammering a chisel into the lid of a can, sweating, no text"
+  ],
+  [
+   "1810s soldier stabbing a can with a bayonet, food splashing, no text"
+  ],
+  [
+   "thin 1850s tin cans on a shop shelf, no text",
+   "1850s inventor holding a strange blade tool next to a can, no text"
+  ],
+  [
+   "1850s american man demonstrating a can opener with a curved blade, no text"
+  ],
+  [
+   "frustrated family in 1830s clothes hammering a can at the dinner table, no text"
+  ]
+ ],
+ "status": "queued",
+ "queue_pos": 7.926,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "YouTube search 2026-12-22: top similar video 167K views"
+}

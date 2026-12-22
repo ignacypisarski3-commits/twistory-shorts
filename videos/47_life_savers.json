@@ -1,0 +1,96 @@
+{
+ "slug": "47_life_savers",
+ "title": "Life Savers Were Invented Because Chocolate Melts",
+ "desc": "In 1912 Cleveland chocolate maker Clarence Crane wanted a candy that wouldn't melt in summer. He made ring-shaped mints named after life preservers, then sold the brand for $2,900.",
+ "tags": [
+  "#shorts",
+  "#history",
+  "#inventions",
+  "#didyouknow",
+  "#food"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "Life Savers candy exists because chocolate melts.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "In nineteen twelve, Clarence Crane made chocolate in Cleveland, Ohio.",
+   "label": "1912",
+   "fx": null
+  },
+  {
+   "text": "Every summer, his sales dropped. The chocolate melted in the heat.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "So he made a candy that couldn't melt. A hard peppermint.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "He used a machine made for pressing pills, and gave each mint a hole in the middle.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "You see, the mints looked just like little life preservers. So he called them Life Savers.",
+   "label": "LIFE SAVERS",
+   "fx": "flash"
+  },
+  {
+   "text": "But Crane wasn't interested in selling mints.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "In nineteen thirteen, he sold the whole brand to a salesman named Edward Noble, reportedly for two thousand nine hundred dollars.",
+   "label": "$2,900",
+   "fx": null
+  },
+  {
+   "text": "Noble turned it into one of the most famous candies in America.",
+   "label": null,
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "colorful ring shaped hard candies on a table, no text"
+  ],
+  [
+   "one single 1910s candy maker in an apron in a chocolate factory, no text"
+  ],
+  [
+   "1910s candy shop window in summer heat, chocolates drooping, no text",
+   "1910s candy shop window in summer heat, chocolates drooping, different angle, close up, no text"
+  ],
+  [
+   "white peppermint candies on a wooden board, fresh, no text",
+   "white peppermint candies on a wooden board, fresh, different angle, close up, no text"
+  ],
+  [
+   "1910s pill pressing machine stamping out round white mints with holes, no text"
+  ],
+  [
+   "white life preserver ring hanging on a ship, no text",
+   "white mint with a hole next to a tiny life preserver, side by side, no text"
+  ],
+  [
+   "1910s man shrugging at a jar of mints, uninterested, no text"
+  ],
+  [
+   "1910s two men shaking hands over a jar of mints, money on the table, no text"
+  ],
+  [
+   "1920s candy store with towers of colorful candy rolls, blank wrappers, no text"
+  ]
+ ],
+ "status": "queued",
+ "queue_pos": 7.928,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "YouTube search 2026-12-22: top similar video 9K views"
+}
