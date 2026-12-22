@@ -1,0 +1,92 @@
+{
+ "slug": "12_bubble_wrap",
+ "title": "Bubble Wrap Was Never Meant for Packing",
+ "desc": "In 1957 two engineers tried to sell plastic full of air bubbles as wallpaper. Nobody wanted it, until a computer company needed to ship its machines.",
+ "tags": [
+  "#shorts",
+  "#inventions",
+  "#history",
+  "#didyouknow",
+  "#bubblewrap"
+ ],
+ "hook_motion": "a sheet of bubble wrap on the wall ripples gently, light glints across the bubbles, camera slowly pushes in",
+ "beats": [
+  {
+   "text": "Bubble wrap was never supposed to protect anything. It was supposed to hang on your wall.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "In nineteen fifty-seven, two engineers in New Jersey, Alfred Fielding and Marc Chavannes, wanted to invent a brand new kind of wallpaper.",
+   "label": "1957",
+   "fx": null
+  },
+  {
+   "text": "They sealed two shower curtains together, trapping tiny bubbles of air in between.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "The plan? Bubbly plastic wallpaper. Modern, washable, and very strange.",
+   "label": "WALLPAPER?",
+   "fx": null
+  },
+  {
+   "text": "Nobody wanted it. Not one store wanted plastic bubble walls.",
+   "label": "FLOP",
+   "fx": "shake"
+  },
+  {
+   "text": "So they tried again, and sold it as greenhouse insulation. That flopped too.",
+   "label": "FLOP #2",
+   "fx": null
+  },
+  {
+   "text": "You see, the answer was a brand new machine. IBM needed to ship its giant new computers without breaking them.",
+   "label": "IBM",
+   "fx": "flash"
+  },
+  {
+   "text": "Bubble wrap was perfect. The computers arrived safe, and suddenly every company wanted it.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "The wallpaper nobody wanted became the packing everybody uses. And the most satisfying pop in the world.",
+   "label": "POP!",
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "a giant sheet of bubble wrap hanging on a living room wall like wallpaper, 1950s home, no text"
+  ],
+  [
+   "two 1950s engineers, one with glasses, one with a mustache, testing a plastic sheet at a workbench, no text"
+  ],
+  [
+   "hands pressing two clear plastic sheets together, small air bubbles trapped inside, workshop table, no text"
+  ],
+  [
+   "one single 1950s housewife staring confused at a bubbly plastic wall, no text"
+  ],
+  [
+   "empty 1950s hardware store with a dusty roll of bubble plastic on a shelf, no text"
+  ],
+  [
+   "glass greenhouse covered in bubble plastic sheets, plants inside, no text"
+  ],
+  [
+   "huge 1960s room-sized computer with blinking lights and tape reels, no text"
+  ],
+  [
+   "wooden crates wrapped in bubble wrap on a delivery truck, 1960s, no text"
+  ],
+  [
+   "close up of a finger pressing a clear transparent plastic bubble wrap sheet, shiny air bubbles, no text"
+  ]
+ ],
+ "status": "queued",
+ "queue_pos": 7.1,
+ "view_check": "YouTube search 2026-12-22: top similar video under 1M views"
+}

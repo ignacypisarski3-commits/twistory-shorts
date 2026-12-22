@@ -1,0 +1,92 @@
+{
+ "slug": "15_barcode",
+ "title": "The Barcode Was First Drawn in the Sand",
+ "desc": "The barcode began as Morse code dots and dashes that Joe Woodland dragged through the sand on Miami Beach. The first product ever scanned was a pack of Juicy Fruit gum.",
+ "tags": [
+  "#shorts",
+  "#inventions",
+  "#history",
+  "#didyouknow",
+  "#science"
+ ],
+ "hook_motion": "waves wash gently over the sand, a finger draws a line in the sand, camera slowly pushes in",
+ "beats": [
+  {
+   "text": "Every barcode in your house started as a doodle in the sand at the beach.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "In the late nineteen forties, a grocery boss complained that checkout lines were way too slow.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "A young engineer named Joe Woodland heard about it, and couldn't stop thinking about it.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "He went to Miami Beach to think. And he remembered the Morse code he learned as a Boy Scout.",
+   "label": "MORSE CODE",
+   "fx": null
+  },
+  {
+   "text": "Dots and dashes. He pushed his fingers into the sand, and dragged them down.",
+   "label": null,
+   "fx": "flash"
+  },
+  {
+   "text": "Thin lines and thick lines. A code a machine could read.",
+   "label": "LINES",
+   "fx": null
+  },
+  {
+   "text": "He patented it in nineteen fifty-two. But no machine could read it yet.",
+   "label": "1952",
+   "fx": null
+  },
+  {
+   "text": "You see, it took more than twenty years, and the laser, for the idea to finally work.",
+   "label": "LASER",
+   "fx": "flash"
+  },
+  {
+   "text": "Then in nineteen seventy-four, in a supermarket in Ohio, a cashier scanned the very first product. A pack of Juicy Fruit gum.",
+   "label": "1974",
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "lines drawn with fingers in beach sand, ocean waves behind, sunny, no text"
+  ],
+  [
+   "long slow 1940s grocery checkout line, tired cashier, no text"
+  ],
+  [
+   "one single young 1940s engineer with glasses thinking hard at a desk, no text"
+  ],
+  [
+   "one single young man sitting on miami beach sand in 1940s clothes, palm trees, no text"
+  ],
+  [
+   "close up of fingers dragging long lines through sand, no text"
+  ],
+  [
+   "thick and thin lines carved into sand like a barcode, beach, no text"
+  ],
+  [
+   "1950s patent office desk with stamped papers and a round bullseye drawing, no text"
+  ],
+  [
+   "red laser beam scanning across a grocery counter, 1970s, no text"
+  ],
+  [
+   "1970s supermarket checkout, female cashier holding a small pack of yellow chewing gum over a red laser glow, plain packaging, no logos, no letters"
+  ]
+ ],
+ "status": "queued",
+ "queue_pos": 7.3999999999999995,
+ "view_check": "YouTube search 2026-12-22: top similar video under 1M views"
+}

@@ -1,0 +1,92 @@
+{
+ "slug": "14_shopping_cart",
+ "title": "Nobody Wanted the First Shopping Cart",
+ "desc": "In 1937 Oklahoma grocer Sylvan Goldman invented the shopping cart, and customers refused to use it. So he hired people to push carts around his store.",
+ "tags": [
+  "#shorts",
+  "#inventions",
+  "#history",
+  "#didyouknow",
+  "#business"
+ ],
+ "hook_motion": "a shopping cart rolls slowly by itself down the empty aisle, camera follows it",
+ "beats": [
+  {
+   "text": "When the shopping cart was invented, nobody would touch it. So the inventor paid people to pretend.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Oklahoma City, nineteen thirty-seven. Grocer Sylvan Goldman noticed something. Shoppers stopped buying the moment their basket got too heavy.",
+   "label": "1937",
+   "fx": null
+  },
+  {
+   "text": "So he took a folding chair, added wheels and two baskets, and built the first shopping cart.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "He proudly lined them up at the door of his Humpty Dumpty store. And customers walked right past them.",
+   "label": "IGNORED",
+   "fx": null
+  },
+  {
+   "text": "Men said pushing a cart made them look weak. Women said it looked like another baby stroller.",
+   "label": null,
+   "fx": "shake"
+  },
+  {
+   "text": "You see, Goldman didn't change the cart. He changed what people saw.",
+   "label": null,
+   "fx": "flash"
+  },
+  {
+   "text": "He hired models to push carts around the store, filling them up like it was the most normal thing in the world.",
+   "label": "HIRED SHOPPERS",
+   "fx": null
+  },
+  {
+   "text": "And real shoppers started copying them.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Goldman became a multimillionaire from carts across America. All because a few people pretended to shop.",
+   "label": "MILLIONAIRE",
+   "fx": null
+  }
+ ],
+ "prompts": [
+  [
+   "1930s grocery store with a row of empty shopping carts and nobody using them, no text"
+  ],
+  [
+   "one single 1930s grocer in a white apron watching a woman struggle with a heavy basket, no text"
+  ],
+  [
+   "inventor workshop, folding chair with wheels and two wire baskets, 1930s, no text"
+  ],
+  [
+   "1930s grocery store entrance, a line of wire carts on wheels, people in hats walking past, plain walls, no signs, no letters"
+  ],
+  [
+   "1930s man in a vest and woman in a dress laughing at a wire cart in a grocery aisle, plain shelves, no signs, no letters"
+  ],
+  [
+   "one single 1930s grocer with a clever smile, store aisle behind him, no text"
+  ],
+  [
+   "smiling 1930s well dressed women pushing full shopping carts through a grocery aisle, no text"
+  ],
+  [
+   "busy 1930s grocery store full of customers pushing shopping carts, no text"
+  ],
+  [
+   "one single 1930s businessman in a suit standing on a mountain of shopping carts, no text"
+  ]
+ ],
+ "status": "queued",
+ "queue_pos": 7.3,
+ "view_check": "YouTube search 2026-12-22: top similar video under 1M views"
+}

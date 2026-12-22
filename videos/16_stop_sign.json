@@ -1,0 +1,92 @@
+{
+ "slug": "16_stop_sign",
+ "title": "Why Stop Signs Have Eight Sides",
+ "desc": "In 1923 American highway engineers decided a sign's shape should tell you how dangerous the road is. The more sides, the more danger, and stop signs were yellow until 1954.",
+ "tags": [
+  "#shorts",
+  "#history",
+  "#didyouknow",
+  "#roads",
+  "#design"
+ ],
+ "hook_motion": "camera slowly pushes in toward the stop sign, leaves blow across the road, a car drives past in the background",
+ "beats": [
+  {
+   "text": "Every stop sign in America has eight sides. And the reason is how scared you should be.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "In the early nineteen twenties, roads were brand new, and drivers had no idea what any sign meant.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "So in nineteen twenty-three, a group of highway engineers came up with a simple rule.",
+   "label": "1923",
+   "fx": null
+  },
+  {
+   "text": "The more sides a sign has, the more dangerous the road ahead.",
+   "label": "MORE SIDES = MORE DANGER",
+   "fx": "flash"
+  },
+  {
+   "text": "A circle, with endless sides, was for the deadliest spot of all. Railroad crossings.",
+   "label": "RAILROAD",
+   "fx": null
+  },
+  {
+   "text": "Next came the octagon, for the place you must always stop. Intersections.",
+   "label": "STOP",
+   "fx": null
+  },
+  {
+   "text": "You see, a driver could know what the sign meant from its shape alone, even at night, even covered in snow.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "But those first stop signs weren't red. They were yellow, with black letters.",
+   "label": "YELLOW?",
+   "fx": "shake"
+  },
+  {
+   "text": "They only turned red in nineteen fifty-four. And the shape that meant danger never changed.",
+   "label": "1954",
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "red octagon stop sign at a quiet american suburban intersection, golden hour, blank sign with no letters"
+  ],
+  [
+   "1920s dirt road crossing with old cars and confused drivers, wooden signs, no text"
+  ],
+  [
+   "1920s engineers in suits around a table covered in sign shapes cut from paper, no text"
+  ],
+  [
+   "row of blank road signs: a diamond, a triangle, an octagon and a circle, plain colors, no letters"
+  ],
+  [
+   "1920s round railroad crossing sign beside train tracks, steam train coming, no letters"
+  ],
+  [
+   "1920s intersection with an eight sided sign on a post, old cars stopping, no letters"
+  ],
+  [
+   "snow covered eight sided road sign at night, headlights shining on it, no letters"
+  ],
+  [
+   "old yellow eight sided road sign on a wooden post, 1930s road, no letters"
+  ],
+  [
+   "shiny red octagon stop sign glowing in car headlights at night, 1950s car, no letters"
+  ]
+ ],
+ "status": "queued",
+ "queue_pos": 7.5,
+ "view_check": "YouTube search 2026-12-22: top similar video 391K views (under 1M)"
+}

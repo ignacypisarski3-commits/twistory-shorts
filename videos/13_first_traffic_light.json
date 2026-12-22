@@ -1,0 +1,92 @@
+{
+ "slug": "13_first_traffic_light",
+ "title": "The World's First Traffic Light Exploded",
+ "desc": "In 1868 London put up the world's first traffic light outside Parliament. It was lit by gas, and a few weeks later it blew up next to the policeman running it.",
+ "tags": [
+  "#shorts",
+  "#history",
+  "#london",
+  "#didyouknow",
+  "#weirdhistory"
+ ],
+ "hook_motion": "flames burst from the gas lamps, sparks fly, smoke rises, camera shakes slightly",
+ "beats": [
+  {
+   "text": "The world's first traffic light lasted only a few weeks. Then it exploded.",
+   "label": null,
+   "fx": "boom"
+  },
+  {
+   "text": "London, eighteen sixty-eight. The streets outside Parliament were chaos. Horses, carriages, and people, all crashing into each other.",
+   "label": "1868",
+   "fx": null
+  },
+  {
+   "text": "A railway engineer named John Peake Knight had an idea. Trains already stopped for signals. Why not carriages?",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "So in December, a giant signal went up outside the Houses of Parliament, with red and green gas lamps for the night.",
+   "label": "RED / GREEN",
+   "fx": null
+  },
+  {
+   "text": "A policeman stood beside it, turning it by hand. And at first, it worked. Drivers actually stopped.",
+   "label": "IT WORKED",
+   "fx": null
+  },
+  {
+   "text": "You see, those lamps ran on gas, piped in under the street. And in January, one of the pipes leaked.",
+   "label": "GAS LEAK",
+   "fx": "flash"
+  },
+  {
+   "text": "The lamp exploded, right next to the policeman. His face was badly burned.",
+   "label": null,
+   "fx": "shake"
+  },
+  {
+   "text": "London took the light down, and policemen went back to waving their arms.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Traffic lights didn't come back to London for more than fifty years. This time, they were electric.",
+   "label": "50+ YEARS",
+   "fx": null
+  }
+ ],
+ "prompts": [
+  [
+   "victorian street signal post with red and green gas lamps exploding in flames at night, no text"
+  ],
+  [
+   "crowded victorian london street with only horse drawn carriages and people in top hats, big gothic building, no text, no signs"
+  ],
+  [
+   "one single victorian engineer with sideburns and top hat looking at a railway signal, no text"
+  ],
+  [
+   "tall victorian iron signal post with red and green lamps glowing at night outside a gothic building, no text"
+  ],
+  [
+   "one single victorian policeman in a tall helmet operating a lever on a signal post, carriages stopped, no text"
+  ],
+  [
+   "gas leaking from a cracked pipe under a cobblestone street, green mist, victorian, no text"
+  ],
+  [
+   "explosion of fire from a victorian street lamp, a policeman thrown back, night, no text"
+  ],
+  [
+   "one single victorian policeman directing horse carriages with raised arms, no text"
+  ],
+  [
+   "1920s london street with a modern electric traffic light and old cars, no text"
+  ]
+ ],
+ "status": "queued",
+ "queue_pos": 7.199999999999999,
+ "view_check": "YouTube search 2026-12-22: top similar video under 1M views"
+}

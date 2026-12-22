@@ -4,8 +4,10 @@ import os, json, glob, csv
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 RAW = "https://raw.githubusercontent.com/ignacypisarski3-commits/twistory-shorts/main/media"
 rows = []
-for p in sorted(glob.glob(f"{ROOT}/videos/*.json")):
-    s = json.load(open(p))
+# Posting order: a spec's optional "queue_pos" (e.g. 7.1 = right after #7), otherwise its number.
+specs = [json.load(open(p)) for p in glob.glob(f"{ROOT}/videos/*.json")]
+specs.sort(key=lambda s: (float(s.get("queue_pos", int(s["slug"].split("_")[0]))), s["slug"]))
+for s in specs:
     if s.get("status") not in ("queued", "ready", "posted"): continue
     if not os.path.exists(f"{ROOT}/media/{s['slug']}.mp4"): continue
     desc = (s["desc"] + "\n\n" + " ".join(s["tags"])).replace("\r", "").replace("\n", "\\n")

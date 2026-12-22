@@ -119,7 +119,7 @@ def mix(script, idx):
     out = out / (np.max(np.abs(out)) + 1e-9) * 0.95
     sf.write(f"{d}/mix_raw.wav", out.astype(np.float32), SR)
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", f"{d}/mix_raw.wav", "-af",
-                    "loudnorm=I=-14:TP=-1.5:LRA=11,alimiter=limit=0.84:level=disabled", "-ar", str(SR), f"{d}/mix.wav"], check=True)
+                    "loudnorm=I=-14:TP=-1.5:LRA=11,alimiter=limit=0.7:level=disabled", "-ar", str(SR), f"{d}/mix.wav"], check=True)
 
 if __name__ == "__main__":
     only = sys.argv[1:]
