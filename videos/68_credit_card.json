@@ -59,7 +59,7 @@
  ],
  "prompts": [
   [
-   "hand placing a credit card on a restaurant bill, no text"
+   "hand placing a plain blue card on a white restaurant tablecloth next to a coffee cup, no paper, no text"
   ],
   [
    "1940s new york restaurant, a waiter holding a bill, a man looking awkward, no text"
@@ -83,8 +83,8 @@
    "1950s office with stacks of membership cards and typists, no text"
   ],
   [
-   "modern wallet full of colorful payment cards, no text",
-   "modern wallet full of colorful payment cards, different angle, close up, no text"
+   "modern leather wallet with plain colored blank cards, no logos, no letters, no text",
+   "close up of a hand pulling a plain blank card out of a wallet, no logos, no letters, no text"
   ]
  ],
  "status": "queued",
