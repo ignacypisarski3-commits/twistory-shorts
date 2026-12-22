@@ -1,0 +1,95 @@
+{
+ "slug": "96_silly_putty",
+ "title": "Silly Putty Was a Failed War Invention",
+ "desc": "During World War II, GE chemist James Wright was trying to make a rubber substitute when he made a bouncy, stretchy goo. It was useless for the war, but in 1950 Peter Hodgson sold it in plastic eggs as Silly Putty.",
+ "tags": [
+  "#shorts",
+  "#history",
+  "#inventions",
+  "#didyouknow",
+  "#toys"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "Silly Putty was a failed attempt to help win World War Two.",
+   "label": null,
+   "fx": "boom"
+  },
+  {
+   "text": "During the war, rubber was running out. It was needed for tires, boots and planes.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Chemists were asked to invent a substitute.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "At General Electric, James Wright mixed silicone oil with boric acid.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "You see, it bounced, it stretched, and it snapped if you pulled it fast. But it was useless as rubber.",
+   "label": null,
+   "fx": "flash"
+  },
+  {
+   "text": "For years, nobody knew what to do with it.",
+   "label": null,
+   "fx": "shake"
+  },
+  {
+   "text": "Then a marketing man named Peter Hodgson borrowed a little money and bought the rights.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "In nineteen fifty, he sold it inside plastic eggs, and called it Silly Putty.",
+   "label": "1950",
+   "fx": null
+  },
+  {
+   "text": "It even went to the Moon with astronauts.",
+   "label": null,
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "hands stretching a blob of pink putty, no text"
+  ],
+  [
+   "1940s military trucks and stacks of rubber tires, no text",
+   "1940s military trucks and stacks of rubber tires, different angle, close up, no text"
+  ],
+  [
+   "1940s lab full of chemists in white coats with test tubes, no text"
+  ],
+  [
+   "one single 1940s chemist pouring liquid into a beaker, no text"
+  ],
+  [
+   "1940s chemist bouncing a blob of putty on a lab bench, amazed, no text",
+   "1940s chemist bouncing a blob of putty on a lab bench, amazed, different angle, close up, no text"
+  ],
+  [
+   "1940s scientists shrugging over a jar of putty, no text"
+  ],
+  [
+   "1940s man in a suit counting a few dollar bills at a desk, no text"
+  ],
+  [
+   "1950s toy shop counter with plastic eggs full of putty, no text"
+  ],
+  [
+   "1960s astronaut floating in a capsule with a plastic egg, no text"
+  ]
+ ],
+ "status": "queued",
+ "queue_pos": 7.977,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "YouTube search 2026-12-22: top similar video 25K views"
+}

@@ -1,0 +1,94 @@
+{
+ "slug": "98_jigsaw_puzzle",
+ "title": "The First Jigsaw Puzzles Were Geography Lessons",
+ "desc": "London engraver John Spilsbury, often credited with the first jigsaw puzzle, glued maps to wood and cut along country borders in the 1760s to teach children geography. The word jigsaw came much later.",
+ "tags": [
+  "#shorts",
+  "#history",
+  "#inventions",
+  "#didyouknow",
+  "#maps"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "The first jigsaw puzzles weren't games. They were geography lessons.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "In the seventeen sixties, John Spilsbury was an engraver and map maker in London.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "He glued a map of Europe onto a thin sheet of wood.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Then he carefully cut it up along the borders of each country.",
+   "label": null,
+   "fx": "flash"
+  },
+  {
+   "text": "You see, children learned where each country went, by putting the map back together.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "They were called dissected maps, and only rich families could afford them.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Later, puzzle makers started using pictures, not just maps.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "The word jigsaw only came in the early nineteen hundreds, after the saw used to cut them.",
+   "label": null,
+   "fx": "shake"
+  },
+  {
+   "text": "Today, millions of people do them for fun.",
+   "label": null,
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "half finished jigsaw puzzle on a table, pieces scattered, no text",
+   "half finished jigsaw puzzle on a table, pieces scattered, different angle, close up, no text"
+  ],
+  [
+   "one single 1760s london engraver in a wig at a desk with maps, no text"
+  ],
+  [
+   "1760s hands pasting a map onto a wooden board, no text"
+  ],
+  [
+   "close up of a small saw cutting a wooden map into pieces, no text"
+  ],
+  [
+   "1760s children in fancy clothes assembling a wooden map puzzle, no text"
+  ],
+  [
+   "1760s wealthy family parlor with a wooden map puzzle on a table, no text"
+  ],
+  [
+   "1800s wooden picture puzzle of a countryside scene, no text"
+  ],
+  [
+   "early 1900s workshop with a jigsaw cutting puzzle pieces, no text"
+  ],
+  [
+   "modern family doing a jigsaw puzzle together, no text"
+  ]
+ ],
+ "status": "queued",
+ "queue_pos": 7.979,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "YouTube search 2026-12-22: top similar video 42K views"
+}

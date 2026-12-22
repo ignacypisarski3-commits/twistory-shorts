@@ -1,0 +1,94 @@
+{
+ "slug": "99_scrabble",
+ "title": "Scrabble Was Invented by an Unemployed Architect",
+ "desc": "Alfred Butts, an architect who lost his job in the Great Depression, designed a word game and worked out how many of each letter to include by counting letters in printed text. After years of rejections, it became Scrabble.",
+ "tags": [
+  "#shorts",
+  "#history",
+  "#inventions",
+  "#didyouknow",
+  "#games"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "Scrabble was invented by an architect who had lost his job.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "In the nineteen thirties, the Great Depression left Alfred Butts out of work.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "With time on his hands, he decided to invent a game.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "You see, he wanted to get the letters just right. So he counted how often each letter appeared in printed text.",
+   "label": null,
+   "fx": "flash"
+  },
+  {
+   "text": "That's why there are lots of E's, and only one Z.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "He made the first boards by hand, and tried to sell the game.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Game companies rejected him again and again.",
+   "label": null,
+   "fx": "shake"
+  },
+  {
+   "text": "Years later, a friend helped manufacture it, and renamed it Scrabble.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Today, it's sold in more than a hundred countries.",
+   "label": null,
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "scrabble style wooden letter tiles on a game board, no readable words, no text"
+  ],
+  [
+   "one single 1930s architect in a suit sitting at home, sad, drafting tools, no text"
+  ],
+  [
+   "1930s man sketching a game board at a kitchen table, no text"
+  ],
+  [
+   "1930s man counting letters in a newspaper with a pencil, no readable text, no text",
+   "1930s man counting letters in a newspaper with a pencil, no readable text, different angle, close up, no text"
+  ],
+  [
+   "close up of wooden letter tiles, mostly blank faces, no text"
+  ],
+  [
+   "1930s handmade wooden game board and tiles, no text"
+  ],
+  [
+   "1930s man reading rejection letters, no readable text, no text"
+  ],
+  [
+   "1940s small workshop making game boxes, no text"
+  ],
+  [
+   "modern friends laughing over a board game, no text"
+  ]
+ ],
+ "status": "queued",
+ "queue_pos": 7.98,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "YouTube search 2026-12-22: top similar video 14K views"
+}

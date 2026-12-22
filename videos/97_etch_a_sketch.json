@@ -1,0 +1,93 @@
+{
+ "slug": "97_etch_a_sketch",
+ "title": "The Etch A Sketch Was Discovered on a Light Switch",
+ "desc": "In the 1950s French electrician André Cassagnes noticed that pencil marks on a light switch cover showed through on the other side. That led to a drawing toy using aluminium powder, sold by Ohio Art as the Etch A Sketch from 1960.",
+ "tags": [
+  "#shorts",
+  "#history",
+  "#inventions",
+  "#didyouknow",
+  "#toys"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "The Etch A Sketch was discovered by accident on a light switch.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "In the nineteen fifties, André Cassagnes was an electrician in France.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "One day, he made a pencil mark on a light switch cover.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "You see, the mark showed up as a clear line on the other side.",
+   "label": null,
+   "fx": "flash"
+  },
+  {
+   "text": "The cover was coated with fine metal powder that stuck to the plastic.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "He built a toy where two knobs move a little pen behind a glass screen.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Shake it, and the powder covers the screen again.",
+   "label": null,
+   "fx": "shake"
+  },
+  {
+   "text": "In nineteen sixty, an American toy company started selling it, just in time for Christmas.",
+   "label": "1960",
+   "fx": null
+  },
+  {
+   "text": "Sixty years later, it's still on shelves.",
+   "label": null,
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "red drawing toy with two white knobs and a grey screen with a doodle, no text"
+  ],
+  [
+   "one single 1950s french electrician in overalls installing a light switch, no text"
+  ],
+  [
+   "close up of a hand making a pencil mark on a switch plate, no text"
+  ],
+  [
+   "close up of a thin clear line appearing through a grey powdery film, no text"
+  ],
+  [
+   "close up of shimmering grey metal powder, no text"
+  ],
+  [
+   "1950s workshop, a man assembling a drawing toy with knobs, no text"
+  ],
+  [
+   "1950s child shaking a red drawing toy, no text"
+  ],
+  [
+   "1960s christmas morning, kids unwrapping a red drawing toy, no text"
+  ],
+  [
+   "modern child drawing on the toy, smiling, no text"
+  ]
+ ],
+ "status": "queued",
+ "queue_pos": 7.978,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "YouTube search 2026-12-22: top similar video 36K views"
+}

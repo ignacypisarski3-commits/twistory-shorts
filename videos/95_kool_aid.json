@@ -1,0 +1,93 @@
+{
+ "slug": "95_kool_aid",
+ "title": "Kool-Aid Was Invented Because Glass Bottles Kept Breaking",
+ "desc": "In 1927 Edwin Perkins of Hastings, Nebraska turned his bottled drink concentrate Fruit Smack into a powder. The glass bottles were heavy and broke in the mail, and the powder, Kool-Aid, sold in envelopes.",
+ "tags": [
+  "#shorts",
+  "#history",
+  "#inventions",
+  "#didyouknow",
+  "#food"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "Kool-Aid was invented because glass bottles kept breaking.",
+   "label": null,
+   "fx": "boom"
+  },
+  {
+   "text": "In the nineteen twenties, Edwin Perkins ran a small mail order business in Hastings, Nebraska.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "His best seller was a fruit syrup called Fruit Smack, sold in glass bottles.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "But the bottles were heavy, they leaked, and many broke in the mail.",
+   "label": null,
+   "fx": "shake"
+  },
+  {
+   "text": "He'd seen how Jell-O was sold as a powder.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "You see, in nineteen twenty-seven, he found a way to dry the syrup into a powder.",
+   "label": "1927",
+   "fx": "flash"
+  },
+  {
+   "text": "He packed it in little envelopes, cheap and light enough to mail anywhere.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "One packet made a whole jug.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Today, his hometown throws a festival for it every year.",
+   "label": null,
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "glass pitcher of bright red drink with ice, no text"
+  ],
+  [
+   "one single 1920s man in a vest in a small mail order office in a prairie town, no text"
+  ],
+  [
+   "1920s shelf of small glass bottles of colorful syrup, no text"
+  ],
+  [
+   "1920s mail sack dripping with sticky red syrup, broken glass, no text"
+  ],
+  [
+   "1920s box of dessert powder on a kitchen table, no text"
+  ],
+  [
+   "1920s man stirring a tray of colorful powder in a kitchen, no text"
+  ],
+  [
+   "1920s small paper envelopes of drink powder, no readable text, no text"
+  ],
+  [
+   "1930s kids pouring powder into a jug of water, excited, no text"
+  ],
+  [
+   "small town summer festival with families drinking red drinks, no text"
+  ]
+ ],
+ "status": "queued",
+ "queue_pos": 7.976,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "YouTube search 2026-12-22: top similar video 347K views"
+}
