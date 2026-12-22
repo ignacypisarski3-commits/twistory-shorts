@@ -1,0 +1,95 @@
+{
+ "slug": "84_shampoo",
+ "title": "The Word Shampoo Came From an Indian Massage",
+ "desc": "Sake Dean Mahomed, an Indian-born entrepreneur, opened a bath house in Brighton around 1814 offering 'shampooing', a head and body massage. The word comes from Hindi, and he became shampooing surgeon to King George IV.",
+ "tags": [
+  "#shorts",
+  "#history",
+  "#inventions",
+  "#didyouknow",
+  "#words"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "Shampoo didn't start as soap. It started as a massage.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "The word comes from Hindi, meaning to press, or to massage.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Sake Dean Mahomed was born in India, and moved to Britain.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Around eighteen fourteen, he opened a bath house by the sea in Brighton.",
+   "label": "1814",
+   "fx": null
+  },
+  {
+   "text": "He offered a steam bath with Indian oils, and a massage he called shampooing.",
+   "label": null,
+   "fx": "flash"
+  },
+  {
+   "text": "Rich English people loved it. You see, he even became shampooing surgeon to the King.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Over time, the word shifted to mean washing the hair.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "By the twentieth century, shampoo was a soap you bought in a bottle.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "And it all started with a massage in Brighton.",
+   "label": null,
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "bottle of shampoo and bubbles in a shower, no text",
+   "bottle of shampoo and bubbles in a shower, different angle, close up, no text"
+  ],
+  [
+   "18th century india, a man giving another a head massage, no text"
+  ],
+  [
+   "one single early 1800s indian man in elegant british clothes, no text"
+  ],
+  [
+   "regency era brighton seafront with an elegant bath house, no text"
+  ],
+  [
+   "regency era bath house interior with steam, a gentleman being massaged, no text"
+  ],
+  [
+   "regency era king in fine robes visiting a bath house, no text",
+   "regency era king in fine robes visiting a bath house, different angle, close up, no text"
+  ],
+  [
+   "victorian woman washing her hair in a basin, no text"
+  ],
+  [
+   "1930s bathroom shelf with glass bottles, no labels, no text"
+  ],
+  [
+   "modern hair salon with a stylist washing a client's hair, no text"
+  ]
+ ],
+ "status": "queued",
+ "queue_pos": 7.965,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "YouTube search 2026-12-22: top similar video 3K views"
+}

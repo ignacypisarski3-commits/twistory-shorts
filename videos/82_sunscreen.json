@@ -1,0 +1,94 @@
+{
+ "slug": "82_sunscreen",
+ "title": "Sunscreen Was Invented After a Bad Sunburn on a Mountain",
+ "desc": "In 1938 Swiss chemistry student Franz Greiter got badly sunburned climbing Piz Buin. In 1946 he launched Gletscher Crème, one of the first effective sunscreens, and he later helped popularise the sun protection factor.",
+ "tags": [
+  "#shorts",
+  "#history",
+  "#inventions",
+  "#didyouknow",
+  "#summer"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "Modern sunscreen was invented because a student got badly burned on a mountain.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "In nineteen thirty-eight, Franz Greiter, a Swiss chemistry student, climbed a mountain called Piz Buin.",
+   "label": "1938",
+   "fx": null
+  },
+  {
+   "text": "Up in the snow, the sun hit him from above, and bounced back up from the ice.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "He came down with a terrible sunburn.",
+   "label": null,
+   "fx": "shake"
+  },
+  {
+   "text": "He decided to make something that could block the sun.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "You see, in nineteen forty-six, he sold his cream. He called it Glacier Cream.",
+   "label": "1946",
+   "fx": "flash"
+  },
+  {
+   "text": "Later, he helped make popular the S P F number, which tells you how much protection you're getting.",
+   "label": "SPF",
+   "fx": null
+  },
+  {
+   "text": "His cream became the brand Piz Buin, named after the mountain that burned him.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "So every summer, you can thank one sunburned climber.",
+   "label": null,
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "bottle of sunscreen on a sunny beach towel, no text"
+  ],
+  [
+   "one single 1930s mountain climber with ropes on a snowy alpine peak, bright sun, no text"
+  ],
+  [
+   "bright sun reflecting off a snowy glacier, glare, no text"
+  ],
+  [
+   "1930s young man with a bright red sunburned face, wincing, no text"
+  ],
+  [
+   "1930s young man mixing creams in a small laboratory, no text"
+  ],
+  [
+   "1940s small jar of white cream on a rock with mountains behind, no text",
+   "1940s small jar of white cream on a rock with mountains behind, no text, different angle, close up"
+  ],
+  [
+   "1970s scientist pointing at a chart of sun rays, no letters"
+  ],
+  [
+   "1970s beach with people applying sun cream, mountains in the distance, no text"
+  ],
+  [
+   "modern family putting on sunscreen at the beach, no text"
+  ]
+ ],
+ "status": "queued",
+ "queue_pos": 7.963,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "YouTube search 2026-12-22: top similar video 1K views"
+}

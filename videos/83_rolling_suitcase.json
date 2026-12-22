@@ -1,0 +1,94 @@
+{
+ "slug": "83_rolling_suitcase",
+ "title": "We Landed on the Moon Before Suitcases Had Wheels",
+ "desc": "Bernard Sadow put wheels on a suitcase in 1970, a year after the moon landing, after watching an airport worker move a heavy machine on a wheeled skid. Department stores first turned him down.",
+ "tags": [
+  "#shorts",
+  "#history",
+  "#inventions",
+  "#didyouknow",
+  "#travel"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "Humans walked on the moon before suitcases had wheels.",
+   "label": null,
+   "fx": "boom"
+  },
+  {
+   "text": "For decades, travelers carried heavy bags by hand, or paid porters to do it.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "In nineteen seventy, Bernard Sadow was coming home from a holiday, lugging two heavy suitcases through an airport.",
+   "label": "1970",
+   "fx": null
+  },
+  {
+   "text": "Then he saw a worker rolling a heavy machine along on a little wheeled platform.",
+   "label": null,
+   "fx": "flash"
+  },
+  {
+   "text": "At home, he screwed four wheels onto a suitcase and pulled it with a strap.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "You see, the stores turned him down. Some thought men would never pull their bags.",
+   "label": null,
+   "fx": "shake"
+  },
+  {
+   "text": "Finally, one big department store agreed to sell it, and it took off.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Then in the late eighties, a pilot made the upright version with a handle, the one we use today.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Now almost every suitcase in the world rolls.",
+   "label": null,
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "astronaut on the moon, no text"
+  ],
+  [
+   "1960s porter carrying a stack of suitcases in an airport, no text"
+  ],
+  [
+   "one single 1970s man in a suit struggling with two heavy suitcases in an airport, no text"
+  ],
+  [
+   "1970s airport worker pushing a heavy machine on a small wheeled skid, no text"
+  ],
+  [
+   "1970s suitcase with four little wheels and a leash strap in a garage, no text"
+  ],
+  [
+   "1970s department store buyers laughing at a suitcase with wheels, no text",
+   "1970s department store buyers laughing at a suitcase with wheels, different angle, close up, no text"
+  ],
+  [
+   "1970s store display with wheeled suitcases, shoppers interested, no text"
+  ],
+  [
+   "1980s pilot pulling an upright suitcase with a handle through an airport, no text"
+  ],
+  [
+   "modern busy airport full of people pulling rolling suitcases, no text"
+  ]
+ ],
+ "status": "queued",
+ "queue_pos": 7.964,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "YouTube search 2026-12-22: top similar video 1K views"
+}

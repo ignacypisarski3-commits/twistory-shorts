@@ -1,0 +1,95 @@
+{
+ "slug": "79_paper_cup",
+ "title": "Paper Cups Were Invented to Stop People Sharing One Cup",
+ "desc": "Around 1907, Boston inventor Lawrence Luellen worried about germs from shared public drinking cups and made a disposable paper cup. With Hugh Moore it became the Health Kup, later renamed Dixie after a doll company next door.",
+ "tags": [
+  "#shorts",
+  "#history",
+  "#inventions",
+  "#didyouknow",
+  "#health"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "A hundred years ago, everyone drank from the same cup.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "At train stations, schools and offices, there was one shared cup next to the water.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Healthy or sick, everyone used it.",
+   "label": null,
+   "fx": "shake"
+  },
+  {
+   "text": "Around nineteen oh seven, a Boston inventor named Lawrence Luellen thought this was spreading germs.",
+   "label": "1907",
+   "fx": null
+  },
+  {
+   "text": "So he made a cup out of paper, that you used once and threw away.",
+   "label": null,
+   "fx": "flash"
+  },
+  {
+   "text": "With his partner Hugh Moore, he sold them from water machines, a penny a drink.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "They were called Health Kups. You see, a company in the same building made dolls called Dixie Dolls.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "They borrowed the name, and became Dixie cups.",
+   "label": "DIXIE",
+   "fx": null
+  },
+  {
+   "text": "During flu outbreaks, people wanted paper cups even more. And the shared cup slowly disappeared.",
+   "label": null,
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "1900s train station water barrel with one metal cup on a chain, people queueing, no text"
+  ],
+  [
+   "1900s school children taking turns drinking from the same metal cup, no text"
+  ],
+  [
+   "1900s man coughing next to a water barrel, others looking worried, no text"
+  ],
+  [
+   "one single 1900s inventor in a suit frowning at a shared drinking cup, no text"
+  ],
+  [
+   "1900s hands folding a simple paper drinking cup, no text"
+  ],
+  [
+   "1900s water vending machine with paper cups, a boy putting in a coin, no text"
+  ],
+  [
+   "1910s office building with doll makers on one floor and cup makers on the other, no text",
+   "1910s office building with doll makers on one floor and cup makers on the other, different angle, close up, no text"
+  ],
+  [
+   "1910s stack of white paper cups on a counter, no readable text, no text"
+  ],
+  [
+   "1918 people in face masks drinking from paper cups, no text",
+   "modern office water cooler with paper cups, no text"
+  ]
+ ],
+ "status": "queued",
+ "queue_pos": 7.96,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "YouTube search 2026-12-22: top similar video 1.5K views"
+}

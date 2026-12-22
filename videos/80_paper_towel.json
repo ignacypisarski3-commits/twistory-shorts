@@ -1,0 +1,94 @@
+{
+ "slug": "80_paper_towel",
+ "title": "Paper Towels Started as a Mistake at a Toilet Paper Factory",
+ "desc": "In 1907 the Scott Paper Company in Philadelphia received a railroad car of paper too thick for toilet paper. Arthur Scott heard of a teacher using paper instead of a shared cloth towel, and turned the mistake into Sani-Towels.",
+ "tags": [
+  "#shorts",
+  "#history",
+  "#inventions",
+  "#didyouknow",
+  "#business"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "Paper towels started as a mistake at a toilet paper factory.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "In nineteen oh seven, the Scott Paper Company in Philadelphia got a whole train car of paper.",
+   "label": "1907",
+   "fx": null
+  },
+  {
+   "text": "But it was rolled too thick and heavy for toilet paper.",
+   "label": null,
+   "fx": "shake"
+  },
+  {
+   "text": "Arthur Scott could throw it all away, or find a use for it.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Then he heard about a teacher who was worried about colds spreading in her class.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "You see, all the kids dried their hands on the same cloth towel.",
+   "label": null,
+   "fx": "flash"
+  },
+  {
+   "text": "So she gave each child a piece of soft paper instead.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Scott cut his thick paper into towel sized sheets, and sold them as Sani-Towels.",
+   "label": "SANI-TOWELS",
+   "fx": null
+  },
+  {
+   "text": "Years later, they made a roll for the kitchen. Now almost every home has one.",
+   "label": null,
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "roll of paper towels on a kitchen counter, no text"
+  ],
+  [
+   "1900s railroad freight car full of giant paper rolls at a factory, no text"
+  ],
+  [
+   "1900s worker frowning at a thick roll of paper, no text"
+  ],
+  [
+   "one single 1900s businessman in a suit standing next to piles of paper rolls, no text"
+  ],
+  [
+   "1900s classroom with sniffling children and a worried teacher, no text"
+  ],
+  [
+   "1900s dirty shared cloth roller towel in a school washroom, no text"
+  ],
+  [
+   "1900s teacher handing out pieces of paper to children, no text"
+  ],
+  [
+   "1900s stack of paper towels in a public washroom, no readable text, no text"
+  ],
+  [
+   "1930s housewife tearing a paper towel off a roll, no text",
+   "modern kitchen with a paper towel holder, no text"
+  ]
+ ],
+ "status": "queued",
+ "queue_pos": 7.961,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "YouTube search 2026-12-22: top similar video 105 views"
+}
