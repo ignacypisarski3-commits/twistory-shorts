@@ -1,0 +1,95 @@
+{
+ "slug": "52_fire_hydrant",
+ "title": "Nobody Can Prove Who Invented the Fire Hydrant",
+ "desc": "Philadelphia engineer Frederick Graff is usually credited with the fire hydrant around 1801. But if there was a patent, it was likely lost when the US Patent Office burned in 1836.",
+ "tags": [
+  "#shorts",
+  "#history",
+  "#inventions",
+  "#didyouknow",
+  "#weirdhistory"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "We don't know for sure who invented the fire hydrant. Because the patent records went up in flames.",
+   "label": null,
+   "fx": "boom"
+  },
+  {
+   "text": "In eighteen oh one, Philadelphia was building one of the first big water systems in America.",
+   "label": "1801",
+   "fx": null
+  },
+  {
+   "text": "Its chief engineer, Frederick Graff, is usually credited with designing the fire hydrant.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Before that, firefighters had to dig down to the wooden water pipes under the street and drill into them.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "The hydrant put the water right there, above ground, ready to go.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "You see, the story goes that Graff patented it. But nobody can check.",
+   "label": null,
+   "fx": "flash"
+  },
+  {
+   "text": "In eighteen thirty-six, the US Patent Office caught fire, and thousands of patent records burned.",
+   "label": "1836",
+   "fx": "shake"
+  },
+  {
+   "text": "Some were rebuilt from copies, but many were lost forever.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "So the invention that fights fires may have had its own records destroyed by fire.",
+   "label": null,
+   "fx": null
+  }
+ ],
+ "prompts": [
+  [
+   "red fire hydrant on a city sidewalk, no text",
+   "old government building burning at night, 1830s, no text"
+  ],
+  [
+   "1800s philadelphia street with workers laying wooden water pipes, no text"
+  ],
+  [
+   "one single 1800s engineer in a long coat studying plans beside a water pipe, no text"
+  ],
+  [
+   "1800s firefighters digging up a street to reach a wooden pipe, buildings burning behind, no text"
+  ],
+  [
+   "early 1800s cast iron fire hydrant with firefighters connecting a leather hose, no text"
+  ],
+  [
+   "dusty empty shelf in an old archive, no readable text, no text",
+   "dusty empty shelf in an old archive, no readable text, different angle, close up, no text"
+  ],
+  [
+   "1836 washington building on fire at night, people with buckets, no text"
+  ],
+  [
+   "clerks sorting through burned papers, 1830s, no text"
+  ],
+  [
+   "fire hydrant spraying water on a sunny city street, kids playing, no text"
+  ]
+ ],
+ "status": "queued",
+ "queue_pos": 7.933,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "YouTube search 2026-12-22: top similar video 41K views"
+}

@@ -1,0 +1,96 @@
+{
+ "slug": "49_smiley_face",
+ "title": "The Smiley Face Artist Was Paid $45",
+ "desc": "In 1963 graphic artist Harvey Ball drew a yellow smiley face for an insurance company in about ten minutes and was paid $45. He never trademarked it.",
+ "tags": [
+  "#shorts",
+  "#history",
+  "#inventions",
+  "#didyouknow",
+  "#design"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "The man usually credited with the yellow smiley face was paid forty-five dollars for it.",
+   "label": null,
+   "fx": "boom"
+  },
+  {
+   "text": "In nineteen sixty-three, an insurance company in Massachusetts had a problem. After a merger, its workers were miserable.",
+   "label": "1963",
+   "fx": null
+  },
+  {
+   "text": "So they hired a local graphic artist named Harvey Ball to cheer everyone up.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "He drew a yellow circle, two dots for eyes, and a smile.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "It reportedly took him about ten minutes.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "The company printed it on buttons and posters, and the workers loved it.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "You see, neither he nor the company ever trademarked it.",
+   "label": null,
+   "fx": "flash"
+  },
+  {
+   "text": "So the smile spread everywhere. On shirts, mugs, and stickers, and others made millions from smiley products.",
+   "label": "$$$",
+   "fx": null
+  },
+  {
+   "text": "Harvey Ball got his forty-five dollars. And reportedly said he never regretted it.",
+   "label": null,
+   "fx": null
+  }
+ ],
+ "prompts": [
+  [
+   "classic yellow smiley face button on a denim jacket, no text"
+  ],
+  [
+   "1960s office full of grumpy workers at desks, no text",
+   "1960s office full of grumpy workers at desks, different angle, close up, no text"
+  ],
+  [
+   "one single 1960s graphic artist at a drawing table with pencils and paint, no text"
+  ],
+  [
+   "hand drawing a smile on a bright yellow circle with a black marker, no text"
+  ],
+  [
+   "1960s wall clock showing ten minutes passing, artist leaning back, no text"
+  ],
+  [
+   "1960s office workers wearing yellow smiley buttons, laughing, no text"
+  ],
+  [
+   "empty trademark form on a desk, no readable text, no text"
+  ],
+  [
+   "1970s shop full of yellow smiley face t-shirts and mugs, no text",
+   "pile of money next to smiley face merchandise, no text"
+  ],
+  [
+   "older man smiling peacefully in a garden, 1990s, no text",
+   "older man smiling peacefully in a garden, 1990s, different angle, close up, no text"
+  ]
+ ],
+ "status": "queued",
+ "queue_pos": 7.93,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "YouTube search 2026-12-22: top similar video 195K views"
+}

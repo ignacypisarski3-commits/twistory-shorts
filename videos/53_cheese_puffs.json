@@ -1,0 +1,94 @@
+{
+ "slug": "53_cheese_puffs",
+ "title": "Cheese Puffs Came Out of an Animal Feed Machine",
+ "desc": "In the 1930s, workers at Flakall, an animal feed company in Beloit, Wisconsin, noticed puffy strings of corn coming out of a machine. Edward Wilson seasoned them and they became Korn Kurls.",
+ "tags": [
+  "#shorts",
+  "#history",
+  "#inventions",
+  "#didyouknow",
+  "#food"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "Cheese puffs were discovered inside a machine that made food for cows.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "In the nineteen thirties, a company in Wisconsin called Flakall made animal feed.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Their machines pressed moist corn into flakes for livestock.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "But workers noticed something strange. When the machine got hot, puffy strings of corn came shooting out.",
+   "label": null,
+   "fx": "flash"
+  },
+  {
+   "text": "A man named Edward Wilson took them home.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "You see, he seasoned them, and realized they made a great snack for people.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "The company named them Korn Kurls.",
+   "label": "KORN KURLS",
+   "fx": null
+  },
+  {
+   "text": "Years later, other companies made their own versions, covered in orange cheese dust.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "And Beloit, Wisconsin still makes cheese puffs today.",
+   "label": null,
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "bowl of orange cheese puffs on a table, no text"
+  ],
+  [
+   "1930s factory in wisconsin with sacks of animal feed, workers, no text"
+  ],
+  [
+   "1930s industrial machine pressing corn into flakes, steam, no text"
+  ],
+  [
+   "1930s worker staring at puffy corn strings coming out of a machine, no text",
+   "close up of puffy corn strings falling out of a metal pipe, no text"
+  ],
+  [
+   "1930s man carrying a paper bag of corn puffs home at sunset, no text"
+  ],
+  [
+   "1930s kitchen, a couple seasoning puffy corn snacks in a bowl, tasting, no text"
+  ],
+  [
+   "1930s snack bags on a store counter, blank labels, no text"
+  ],
+  [
+   "1950s snack factory with orange cheese puffs on a conveyor belt, no text"
+  ],
+  [
+   "modern snack factory in a small town, orange snacks on a conveyor, no text"
+  ]
+ ],
+ "status": "queued",
+ "queue_pos": 7.934,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "YouTube search 2026-12-22: top similar video 113K views"
+}

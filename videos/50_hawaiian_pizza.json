@@ -1,0 +1,97 @@
+{
+ "slug": "50_hawaiian_pizza",
+ "title": "Hawaiian Pizza Was Invented in Canada by a Greek",
+ "desc": "Sam Panopoulos, a Greek immigrant running a restaurant in Chatham, Ontario, said he put canned pineapple on a pizza in 1962. He named it after the brand of pineapple.",
+ "tags": [
+  "#shorts",
+  "#history",
+  "#inventions",
+  "#didyouknow",
+  "#food"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "Hawaiian pizza has nothing to do with Hawaii. It was invented in Canada, by a Greek.",
+   "label": null,
+   "fx": "boom"
+  },
+  {
+   "text": "Sam Panopoulos moved from Greece to Canada in the nineteen fifties.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "With his brothers, he ran a restaurant called the Satellite, in Chatham, Ontario.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Pizza was still new and unusual in small town Canada. So Sam started experimenting.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "In nineteen sixty-two, he opened a can of pineapple, and put it on a pizza with ham.",
+   "label": "1962",
+   "fx": "flash"
+  },
+  {
+   "text": "You see, the name came from the can. The pineapple brand was called Hawaiian.",
+   "label": "HAWAIIAN",
+   "fx": null
+  },
+  {
+   "text": "Customers weren't sure at first. Then they kept ordering it.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "It spread around the world, and became one of the most argued about pizzas ever.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "All thanks to a Greek cook, in a small town in Canada, with a can of pineapple.",
+   "label": null,
+   "fx": null
+  }
+ ],
+ "prompts": [
+  [
+   "slice of pizza with ham and pineapple, close up, no text",
+   "snowy small canadian town main street in the 1960s, no text"
+  ],
+  [
+   "1950s ship arriving in a canadian harbor, immigrants on deck, no text"
+  ],
+  [
+   "1960s small family diner with three brothers in aprons behind the counter, blank sign, no text"
+  ],
+  [
+   "1960s cook in a small kitchen stretching pizza dough, curious, no text",
+   "1960s cook in a small kitchen stretching pizza dough, curious, different angle, close up, no text"
+  ],
+  [
+   "opened tin can of pineapple rings on a kitchen counter, 1960s, no text"
+  ],
+  [
+   "vintage can of pineapple with a palm tree picture, blank label, no text",
+   "vintage can of pineapple with a palm tree picture, blank label, different angle, close up, no text"
+  ],
+  [
+   "1960s diner customers suspiciously tasting pizza, no text",
+   "1960s diner customers happily eating pizza and laughing, no text"
+  ],
+  [
+   "modern friends arguing over a pineapple pizza at a table, funny, no text"
+  ],
+  [
+   "smiling older chef in a canadian restaurant holding a pineapple pizza, no text"
+  ]
+ ],
+ "status": "queued",
+ "queue_pos": 7.931,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "YouTube search 2026-12-22: top similar video 644K views"
+}

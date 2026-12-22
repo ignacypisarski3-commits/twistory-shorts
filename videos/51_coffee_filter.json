@@ -1,0 +1,94 @@
+{
+ "slug": "51_coffee_filter",
+ "title": "The Coffee Filter Was Made From a Kid's Homework",
+ "desc": "In 1908 Dresden housewife Melitta Bentz punched holes in a brass pot and lined it with blotting paper from her son's school notebook. She founded a company that still makes coffee filters.",
+ "tags": [
+  "#shorts",
+  "#history",
+  "#inventions",
+  "#didyouknow",
+  "#coffee"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "The paper coffee filter was invented with a page from a kid's school notebook.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "In the early nineteen hundreds, in Dresden, Germany, Melitta Bentz was tired of bitter coffee full of grounds.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Cloth filters were messy, and coffee boiled in a pot tasted harsh.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "So she grabbed a brass pot and punched holes in the bottom with a nail.",
+   "label": null,
+   "fx": "shake"
+  },
+  {
+   "text": "Then she took a sheet of blotting paper from her son's school notebook, and laid it inside.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "The coffee dripped through clean, with no grounds at all.",
+   "label": null,
+   "fx": "flash"
+  },
+  {
+   "text": "In nineteen oh eight, she registered her invention, and started a company from her own apartment.",
+   "label": "1908",
+   "fx": null
+  },
+  {
+   "text": "You see, her family's company still exists today. It's called Melitta.",
+   "label": "MELITTA",
+   "fx": null
+  },
+  {
+   "text": "All because one homemaker wanted a better cup of coffee, and borrowed her son's homework.",
+   "label": null,
+   "fx": null
+  }
+ ],
+ "prompts": [
+  [
+   "paper coffee filter in a dripper with coffee dripping into a cup, no text"
+  ],
+  [
+   "one single 1900s german housewife frowning at a cup of gritty coffee, no text"
+  ],
+  [
+   "1900s stained cloth coffee bag dripping messily into a pot, no text"
+  ],
+  [
+   "1900s woman hammering a nail through the bottom of a brass pot, no text"
+  ],
+  [
+   "1900s boy watching his mother tear a page from his notebook, surprised, no text"
+  ],
+  [
+   "clean coffee dripping through paper into a white porcelain cup, 1900s, no text"
+  ],
+  [
+   "1900s apartment room turned into a tiny workshop with coffee filters, no text"
+  ],
+  [
+   "modern supermarket shelf with boxes of coffee filters, blank packaging, no text",
+   "modern supermarket shelf with boxes of coffee filters, blank packaging, different angle, close up, no text"
+  ],
+  [
+   "modern woman enjoying coffee by a sunny window, no text"
+  ]
+ ],
+ "status": "queued",
+ "queue_pos": 7.932,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "YouTube search 2026-12-22: top similar video 559K views"
+}
