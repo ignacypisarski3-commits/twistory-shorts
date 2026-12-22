@@ -1,0 +1,94 @@
+{
+ "slug": "118_milk_carton",
+ "title": "The Milk Carton Was Invented by a Toy Maker",
+ "desc": "Milk used to come in heavy glass bottles that had to be collected and washed. John Van Wormer, a toy manufacturer in Toledo, Ohio, patented a folding paper milk carton in 1915, later sold as Pure-Pak.",
+ "tags": [
+  "#shorts",
+  "#history",
+  "#inventions",
+  "#didyouknow",
+  "#food"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "The milk carton was invented by a toy maker.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "A hundred years ago, milk came in heavy glass bottles.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "They broke easily, and had to be collected, washed and refilled.",
+   "label": null,
+   "fx": "shake"
+  },
+  {
+   "text": "John Van Wormer owned a toy factory in Toledo, Ohio.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "He wanted a container that wouldn't shatter, and could just be thrown away.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "You see, he designed a paper box that came flat, and folded into a carton.",
+   "label": null,
+   "fx": "flash"
+  },
+  {
+   "text": "In nineteen fifteen, he got his patent.",
+   "label": "1915",
+   "fx": null
+  },
+  {
+   "text": "Dairies were slow to switch. But by the nineteen fifties, cartons were taking over.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Next time you pour milk, thank a toy maker.",
+   "label": null,
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "paper milk carton on a breakfast table, no text"
+  ],
+  [
+   "1910s milkman carrying a crate of glass milk bottles to a door, no text"
+  ],
+  [
+   "1910s broken milk bottle on a doorstep, milk spilled, no text"
+  ],
+  [
+   "one single 1910s businessman in a toy factory surrounded by wooden toys, no text"
+  ],
+  [
+   "1910s man holding a glass bottle and a sheet of paper, thinking, no text"
+  ],
+  [
+   "close up of hands folding a flat paper sheet into a milk carton, no text"
+  ],
+  [
+   "1910s inventor's desk with folded paper boxes, no text"
+  ],
+  [
+   "1950s supermarket dairy shelf with paper milk cartons, no text",
+   "1950s supermarket dairy shelf with paper milk cartons, different angle, close up, no text"
+  ],
+  [
+   "modern kid pouring milk from a carton into cereal, no text"
+  ]
+ ],
+ "status": "queued",
+ "queue_pos": 7.997,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "YouTube search 2026-12-22: top similar video 1K views"
+}

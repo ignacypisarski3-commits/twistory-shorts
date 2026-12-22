@@ -1,0 +1,95 @@
+{
+ "slug": "119_hot_dog",
+ "title": "Nobody Knows Why Hot Dogs Are Called Hot Dogs",
+ "desc": "The popular story says cartoonist Tad Dorgan named the hot dog in 1901 because he couldn't spell dachshund, but historians have found the term in print years earlier, including in a Yale student magazine in 1895.",
+ "tags": [
+  "#shorts",
+  "#history",
+  "#inventions",
+  "#didyouknow",
+  "#food"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "The famous story of how the hot dog got its name is a myth.",
+   "label": null,
+   "fx": "boom"
+  },
+  {
+   "text": "German immigrants brought sausages to America in the eighteen hundreds.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Some people called them dachshund sausages, because they were long and thin, like the dog.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "The legend says that in nineteen oh one, a cartoonist drew a dachshund in a bun.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "He supposedly couldn't spell dachshund, so he wrote hot dog instead.",
+   "label": null,
+   "fx": "flash"
+  },
+  {
+   "text": "You see, historians searched for that cartoon. Nobody has ever found it.",
+   "label": null,
+   "fx": "shake"
+  },
+  {
+   "text": "And the words hot dog were already in print years earlier, in a Yale student magazine.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Back then, students joked the sausages might be made of dog meat.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "So the real origin? It might just be a college joke.",
+   "label": null,
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "hot dog in a bun with mustard, close up, no text"
+  ],
+  [
+   "1800s german butcher shop in new york with hanging sausages, no text"
+  ],
+  [
+   "dachshund dog sitting next to a long sausage, funny, no text"
+  ],
+  [
+   "1900s cartoonist drawing a dog in a bun at a ballpark, no text"
+  ],
+  [
+   "1900s cartoonist scratching his head over a drawing, no text"
+  ],
+  [
+   "librarian searching through piles of old newspapers, no text",
+   "librarian searching through piles of old newspapers, different angle, close up, no text"
+  ],
+  [
+   "1890s yale college students eating sausages from a food cart, no text"
+  ],
+  [
+   "1890s students laughing at a sausage cart, a dog watching nervously, no text"
+  ],
+  [
+   "modern baseball stadium, fans eating hot dogs, no text",
+   "modern baseball stadium, fans eating hot dogs, different angle, close up, no text"
+  ]
+ ],
+ "status": "queued",
+ "queue_pos": 7.9975,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "YouTube search 2026-12-22: top similar video 244K views"
+}

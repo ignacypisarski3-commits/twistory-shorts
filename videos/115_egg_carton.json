@@ -1,0 +1,94 @@
+{
+ "slug": "115_egg_carton",
+ "title": "The Egg Carton Was Invented to Stop an Argument",
+ "desc": "In 1911 Joseph Coyle, a newspaper publisher in British Columbia, overheard a farmer and a hotel owner arguing over eggs that kept arriving broken. He designed a paper carton with separate slots, patented it, and the idea spread worldwide.",
+ "tags": [
+  "#shorts",
+  "#history",
+  "#inventions",
+  "#didyouknow",
+  "#canada"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "The egg carton was invented to stop an argument.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "In nineteen eleven, Joseph Coyle ran a small newspaper in British Columbia, Canada.",
+   "label": "1911",
+   "fx": null
+  },
+  {
+   "text": "One day, he overheard a farmer and a hotel owner shouting at each other.",
+   "label": null,
+   "fx": "shake"
+  },
+  {
+   "text": "The eggs the farmer delivered kept arriving broken.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Back then, eggs were carried loose in baskets or buckets.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "You see, Coyle went home and folded paper into a box, with a little slot for every egg.",
+   "label": null,
+   "fx": "flash"
+  },
+  {
+   "text": "No egg touched another. They arrived in one piece.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "He patented it, and egg cartons spread around the world.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "All because two men couldn't stop arguing about eggs.",
+   "label": null,
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "cardboard egg carton with brown eggs, close up, no text"
+  ],
+  [
+   "one single 1910s newspaper editor in a vest at a printing press in a small canadian town, no text"
+  ],
+  [
+   "1910s farmer and hotel owner arguing beside a wagon, no text"
+  ],
+  [
+   "1910s basket of broken eggs on a wagon, yolk dripping, no text"
+  ],
+  [
+   "1910s wagon on a bumpy dirt road with a basket of eggs, no text"
+  ],
+  [
+   "1910s hands folding paper into an egg box with separate slots, no text"
+  ],
+  [
+   "1910s hotel kitchen, a cook smiling at a box of unbroken eggs, no text",
+   "1910s hotel kitchen, a cook smiling at a box of unbroken eggs, different angle, close up, no text"
+  ],
+  [
+   "1920s factory stacking paper egg cartons, no text"
+  ],
+  [
+   "modern supermarket shelf full of egg cartons, no text"
+  ]
+ ],
+ "status": "queued",
+ "queue_pos": 7.9955,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "YouTube search 2026-12-22: top similar video 2K views"
+}

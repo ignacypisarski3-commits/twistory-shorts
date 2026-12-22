@@ -1,0 +1,94 @@
+{
+ "slug": "116_bread_clip",
+ "title": "The Bread Clip Was Invented on an Airplane",
+ "desc": "In the 1950s Floyd Paxton couldn't reseal a snack bag on a flight, so the story goes he cut a clip from a plastic card with a pocketknife. His company Kwik Lok, in Yakima, Washington, now makes billions of bread clips a year.",
+ "tags": [
+  "#shorts",
+  "#history",
+  "#inventions",
+  "#didyouknow",
+  "#food"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "The little plastic clip on your bread bag was invented on an airplane.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "In the early nineteen fifties, Floyd Paxton was on a flight, eating a bag of nuts.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "He wanted to save some for later, but there was no way to close the bag.",
+   "label": null,
+   "fx": "shake"
+  },
+  {
+   "text": "The story goes that he pulled out his pocketknife, and cut a little clip out of a plastic card.",
+   "label": null,
+   "fx": "flash"
+  },
+  {
+   "text": "It snapped onto the bag, and held it shut.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "You see, back home in Washington State, apple packers needed a fast way to close bags of apples.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "His clip was perfect. He started a company called Kwik Lok.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Soon, bakeries everywhere were using it for bread.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Today, his family's company makes billions of them every year.",
+   "label": null,
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "loaf of sliced bread in a bag closed with a small plastic clip, no text"
+  ],
+  [
+   "one single 1950s businessman in a suit eating nuts on a propeller airliner, no text"
+  ],
+  [
+   "1950s man frowning at an open bag of nuts on a plane tray, no text"
+  ],
+  [
+   "close up of 1950s hands carving a small plastic clip with a pocketknife, no text"
+  ],
+  [
+   "close up of a small plastic clip holding a paper bag closed, no text"
+  ],
+  [
+   "1950s apple packing shed with workers filling bags of red apples, no text"
+  ],
+  [
+   "1950s small factory making plastic clips, no text",
+   "1950s small factory making plastic clips, different angle, close up, no text"
+  ],
+  [
+   "1960s bakery with loaves of bread in bags with clips, no text"
+  ],
+  [
+   "modern factory machine punching out thousands of colorful plastic clips, no text"
+  ]
+ ],
+ "status": "queued",
+ "queue_pos": 7.996,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "YouTube search 2026-12-22: top similar video 1K views"
+}

@@ -1,0 +1,93 @@
+{
+ "slug": "117_fire_extinguisher",
+ "title": "The Fire Extinguisher Was Invented After a Man Watched Firefighters Fail",
+ "desc": "English inventor George William Manby watched firefighters in Edinburgh unable to reach the upper floors of a burning building. In the 1810s he created the first portable pressurised fire extinguisher, a copper vessel of fire-fighting liquid.",
+ "tags": [
+  "#shorts",
+  "#history",
+  "#inventions",
+  "#didyouknow",
+  "#safety"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "The fire extinguisher was invented by a man who watched firefighters fail.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "In the early eighteen hundreds, George Manby, an English inventor, was in Edinburgh.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "He watched a building burn, while firefighters struggled to get water to the upper floors.",
+   "label": null,
+   "fx": "shake"
+  },
+  {
+   "text": "Back then, fires were fought with buckets, and big hand pumps on wheels.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Manby wanted something one person could carry right up to the flames.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "You see, he filled a copper tank with fire-fighting liquid, and pumped air into it under pressure.",
+   "label": null,
+   "fx": "flash"
+  },
+  {
+   "text": "Open the valve, and a jet sprayed out, straight at the fire.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "He patented it in eighteen eighteen.",
+   "label": "1818",
+   "fx": null
+  },
+  {
+   "text": "Two hundred years later, they hang in almost every building.",
+   "label": null,
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "red fire extinguisher on a wall, close up, no text"
+  ],
+  [
+   "one single 1810s english gentleman in a long coat on a cobbled street, no text"
+  ],
+  [
+   "1810s tall stone building on fire at night, firefighters with buckets below, no text"
+  ],
+  [
+   "1810s men in a bucket chain passing water to a fire, no text"
+  ],
+  [
+   "1810s inventor sketching a copper cylinder at a desk, no text"
+  ],
+  [
+   "1810s copper pressure vessel with a hose and nozzle, no text"
+  ],
+  [
+   "1810s man spraying a jet from a copper tank onto flames, no text"
+  ],
+  [
+   "1810s crowd watching a fire extinguisher demonstration, no text"
+  ],
+  [
+   "modern office hallway with a fire extinguisher on the wall, no text"
+  ]
+ ],
+ "status": "queued",
+ "queue_pos": 7.9965,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "YouTube search 2026-12-22: top similar video 65 views"
+}
