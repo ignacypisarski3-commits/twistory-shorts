@@ -1,0 +1,95 @@
+{
+ "slug": "101_dental_floss",
+ "title": "Dental Floss Used to Be Made of Silk",
+ "desc": "New Orleans dentist Levi Spear Parmly told patients to clean between their teeth with waxed silk thread in the early 1800s. Silk floss went on sale in 1882, and nylon replaced silk during World War II.",
+ "tags": [
+  "#shorts",
+  "#history",
+  "#inventions",
+  "#didyouknow",
+  "#health"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "The first dental floss was made of silk.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "In the early eighteen hundreds, a New Orleans dentist named Levi Spear Parmly had an idea.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Brushing wasn't enough. Food got stuck between teeth, and caused disease.",
+   "label": null,
+   "fx": "shake"
+  },
+  {
+   "text": "So he told his patients to pull a waxed silk thread between their teeth.",
+   "label": null,
+   "fx": "flash"
+  },
+  {
+   "text": "For decades, almost nobody listened.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Then in eighteen eighty-two, a company started selling silk floss.",
+   "label": "1882",
+   "fx": null
+  },
+  {
+   "text": "You see, a few years later, a medical company made floss from the same silk surgeons used for stitches.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "But during World War Two, silk was needed for parachutes.",
+   "label": null,
+   "fx": "shake"
+  },
+  {
+   "text": "So floss switched to nylon. And that's mostly what we use today.",
+   "label": null,
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "spool of shiny silk thread, close up, no text"
+  ],
+  [
+   "one single 1810s dentist in a tailcoat in a small dental office, no text"
+  ],
+  [
+   "1810s dinner table with a half eaten roast chicken and bread, candle light, no text",
+   "1810s gentleman with a toothache holding his cheek, grimacing, no text"
+  ],
+  [
+   "1810s woman flossing her teeth with silk thread in a mirror, no text"
+  ],
+  [
+   "1800s gentleman laughing and waving away a dentist, no text"
+  ],
+  [
+   "1880s pharmacy counter with small boxes of silk thread, no readable text, no text"
+  ],
+  [
+   "1890s surgeon holding silk thread in a hospital, no text"
+  ],
+  [
+   "1940s soldiers with silk parachutes, no text"
+  ],
+  [
+   "modern bathroom, person flossing their teeth, no text",
+   "modern bathroom, person flossing their teeth, different angle, close up, no text"
+  ]
+ ],
+ "status": "queued",
+ "queue_pos": 7.982,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "YouTube search 2026-12-22: top similar video 135K views"
+}
