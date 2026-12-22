@@ -27,7 +27,7 @@ with cf.ThreadPoolExecutor(2) as ex:
     for f in cf.as_completed([ex.submit(call, *t) for t in todo]):
         res = f.result()
         if res:
-            n += 1; spend["image_calls"] += 1; spend["est_usd"] = round(spend["est_usd"] + PRICE, 2)
+            n += 1; spend["image_calls"] += 1; spend["est_usd"] = round(spend["est_usd"] + PRICE, 4)
             json.dump(spend, open(LOG, "w"))
             print(f"[{n}] {res} est total ${spend['est_usd']} ({round(time.time()-t0)}s)", flush=True)
 print("ALL DONE", spend, flush=True)

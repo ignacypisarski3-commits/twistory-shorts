@@ -362,8 +362,17 @@ def segments(script, beats):
                 segs[-1]["e"] = be
             continue
         n = len(paths); step = (be - bs) / n
+        cuts = [bs + k * step for k in range(n)] + [be]
+        # one image per sentence: cut where each sentence starts (word timings), not at equal slices
+        try:
+            ws = [w for w in json.load(open(f"{d}/timing.json"))["words"] if w.get("beat") == bi]
+            starts = [ws[0]["s"]] + [ws[i + 1]["s"] for i, w in enumerate(ws[:-1]) if re.search(r"[.!?]['\"]*$", w["w"])]
+            if len(starts) == n and n > 1:
+                cuts = [bs] + starts[1:] + [be]
+        except Exception:
+            pass
         for k, pth in enumerate(paths):
-            segs.append({"s": bs + k * step, "e": bs + (k + 1) * step, "path": pth, "beat": bi,
+            segs.append({"s": cuts[k], "e": cuts[k + 1], "path": pth, "beat": bi,
                          "move": MOVES[(len(segs) * 3 + bi) % len(MOVES)]})
     if script.get("pace") == "fast" or os.environ.get("PACE") == "fast":
         segs = fast_cuts(segs)
