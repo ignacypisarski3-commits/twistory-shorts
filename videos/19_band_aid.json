@@ -1,0 +1,93 @@
+{
+ "slug": "19_band_aid",
+ "title": "The Band-Aid Was Invented for One Clumsy Cook",
+ "desc": "Around 1920 Earle Dickson kept bandaging his wife Josephine's kitchen cuts, so he stuck small squares of gauze onto a strip of tape. His company turned it into the Band-Aid.",
+ "tags": [
+  "#shorts",
+  "#inventions",
+  "#history",
+  "#didyouknow",
+  "#lovestory"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "The Band-Aid exists because one woman kept cutting herself in the kitchen.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Around nineteen twenty, in New Jersey, Josephine Dickson was always getting small cuts and burns while cooking.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Her husband Earle worked as a cotton buyer for Johnson and Johnson.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Every time she got hurt, he made her a bandage from gauze and tape. But she couldn't wrap one by herself, with one hand.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "So Earle had an idea. He laid little squares of gauze along a long strip of sticky tape.",
+   "label": "GAUZE + TAPE",
+   "fx": "flash"
+  },
+  {
+   "text": "Now Josephine could just cut off a piece and stick it on. No help needed.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "You see, Earle showed it to his boss at work. And the company loved it.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "In nineteen twenty-one, Johnson and Johnson started selling it, as the Band-Aid.",
+   "label": "1921",
+   "fx": "boom"
+  },
+  {
+   "text": "Earle became a vice president of the company. All because his wife kept cutting herself in the kitchen.",
+   "label": null,
+   "fx": null
+  }
+ ],
+ "prompts": [
+  [
+   "1920s kitchen, a woman wincing and holding her finger next to a knife and chopped vegetables, no text"
+  ],
+  [
+   "one single 1920s housewife in an apron cooking at an old stove, steam rising, no text"
+  ],
+  [
+   "one single 1920s man in a suit and tie checking bales of white cotton in a warehouse, no text"
+  ],
+  [
+   "1920s husband carefully wrapping gauze around his wife's finger at a kitchen table, no text"
+  ],
+  [
+   "close up of hands placing small white gauze squares along a long strip of tape on a table, no text"
+  ],
+  [
+   "smiling 1920s woman cutting a small piece of bandage tape with scissors, no text"
+  ],
+  [
+   "1920s office, a man showing a strip of bandages to his impressed boss behind a desk, no text"
+  ],
+  [
+   "1920s store shelf full of small tin boxes of bandages, shoppers, no text"
+  ],
+  [
+   "one single 1930s businessman in a fine suit smiling in a big office, with his wife beside him, no text"
+  ]
+ ],
+ "status": "queued",
+ "image_model": "fal-ai/flux-2/klein/4b, 9 images, no hook clip",
+ "view_check": "YouTube search 2026-12-22: top similar video under 1M views",
+ "queue_pos": 7.8
+}

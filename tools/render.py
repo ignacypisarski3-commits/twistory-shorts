@@ -365,7 +365,26 @@ def segments(script, beats):
         for k, pth in enumerate(paths):
             segs.append({"s": bs + k * step, "e": bs + (k + 1) * step, "path": pth, "beat": bi,
                          "move": MOVES[(len(segs) * 3 + bi) % len(MOVES)]})
+    if script.get("pace") == "fast" or os.environ.get("PACE") == "fast":
+        segs = fast_cuts(segs)
     return segs
+
+# "fast" pace: more cuts without more images. A shot longer than the limit is split into sub-shots of the same
+# image, each framed differently (full, then close-ups on different parts). Shorter limit in the first seconds.
+FOCUS = [(0.5, 0.45, 1.3), (0.42, 0.55, 1.38), (0.58, 0.5, 1.35), (0.5, 0.62, 1.3)]
+def fast_cuts(segs):
+    out = []
+    for sg in segs:
+        if sg["move"] == "video": out.append(sg); continue
+        dur = sg["e"] - sg["s"]; lim = 1.25 if sg["s"] < 5.0 else 2.1
+        n = max(1, int(math.ceil(dur / lim)))
+        for j in range(n):
+            x = dict(sg, s=sg["s"] + dur * j / n, e=sg["s"] + dur * (j + 1) / n)
+            if j > 0:
+                fx_, fy_, zm = FOCUS[(j - 1 + len(out)) % len(FOCUS)]
+                x.update(focus=(fx_, fy_), zoom=zm, move=MOVES[(len(out) * 5 + j) % len(MOVES)])
+            out.append(x)
+    return out
 
 class ClipReader:
     """Sequential frame reader for a video clip, resampled to 30 fps and cropped to 1080x1920."""
@@ -444,9 +463,10 @@ def render(script, index, preview=None):
           ease = u * u * (3 - 2 * u)
           z = {"in": 1.0 + 0.13 * ease, "out": 1.13 - 0.13 * ease}.get(move, 1.09)
           z *= 1 + 0.07 * math.exp(-st * 11)
+          z *= sg.get("zoom", 1.0)
           ch = IH / z; cw = ch * W / H
           if cw > IW: cw = IW; ch = cw * H / W
-          cx, cy = IW / 2, IH / 2
+          cx, cy = (IW * sg["focus"][0], IH * sg["focus"][1]) if "focus" in sg else (IW / 2, IH / 2)
           mx, my = (IW - cw) / 2, (IH - ch) / 2
           if move == "left": cx += mx * (0.8 - 1.6 * ease)
           elif move == "right": cx -= mx * (0.8 - 1.6 * ease)

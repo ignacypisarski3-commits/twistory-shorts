@@ -6,7 +6,7 @@ REPO_RAW = "https://raw.githubusercontent.com/ignacypisarski3-commits/twistory-s
 slug = sys.argv[1]
 src = f"/home/user/shorts/output/{slug}.mp4"; os.makedirs(f"{ROOT}/media", exist_ok=True)
 dst = f"{ROOT}/media/{slug}.mp4"
-subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", src, "-c:v", "libx264", "-preset", "slow", "-crf", "22",
+subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", src, "-c:v", "libx264", "-preset", "slow", "-crf", os.environ.get("PUB_CRF", "22"),
                 "-pix_fmt", "yuv420p", "-c:a", "copy", "-movflags", "+faststart", dst], check=True)
 mb = os.path.getsize(dst) / 1e6
 assert mb < 95, f"{dst} is {mb:.0f} MB, too big for GitHub"

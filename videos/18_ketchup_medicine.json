@@ -1,0 +1,102 @@
+{
+ "slug": "18_ketchup_medicine",
+ "title": "Ketchup Was Once Sold as Medicine",
+ "desc": "In 1834 a doctor claimed tomatoes could cure diarrhea, indigestion and even cholera. Soon Americans were buying tomato pills, until the craze collapsed.",
+ "tags": [
+  "#shorts",
+  "#history",
+  "#food",
+  "#didyouknow",
+  "#weirdhistory"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "In the eighteen thirties, you didn't put ketchup on your fries. You took it as medicine.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Back then, lots of Americans still thought tomatoes were risky, or even poisonous.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Then, in eighteen thirty-four, a doctor named John Cook Bennett made a wild claim. Tomatoes could cure diarrhea, indigestion, even cholera.",
+   "label": "1834",
+   "fx": null
+  },
+  {
+   "text": "He even shared recipes for tomato ketchup, as a remedy.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "People went crazy for it. And businessmen smelled money.",
+   "label": null,
+   "fx": "flash"
+  },
+  {
+   "text": "By eighteen thirty-seven, you could buy tomato pills. Doctor Miles' Compound Extract of Tomato.",
+   "label": "TOMATO PILLS",
+   "fx": null
+  },
+  {
+   "text": "Soon rivals were selling their own tomato pills, and the companies started attacking each other in the newspapers.",
+   "label": "PILL WAR",
+   "fx": "shake"
+  },
+  {
+   "text": "You see, all that fighting made people look closer. And they started to realize the miracle cure was mostly hype.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "The pill craze collapsed. But tomatoes had become famous. So ketchup left the medicine cabinet, and landed on the dinner table.",
+   "label": null,
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "1830s apothecary shelf with glass medicine bottles full of red tomato sauce, no text",
+   "one single 1830s man in a top hat taking a spoonful of red sauce like medicine, no text"
+  ],
+  [
+   "1830s american farm family staring suspiciously at a basket of red tomatoes, no text",
+   "one single 1830s woman pushing away a plate of tomatoes with a worried face, no text"
+  ],
+  [
+   "one single 1830s doctor with sideburns giving a passionate speech holding a tomato, no text",
+   "1830s newspaper printing press with tomato drawings on the pages, no readable text"
+  ],
+  [
+   "1830s kitchen with an open stone fireplace, a black iron cauldron of red ketchup hanging over the fire, no text",
+   "glass jars of homemade tomato ketchup on a wooden table, 1830s, no text"
+  ],
+  [
+   "crowd of 1830s people lining up at a pharmacy counter, no text",
+   "one single 1830s businessman in a fancy coat grinning and counting gold coins, no text"
+  ],
+  [
+   "small round red pills spilling out of an old glass bottle, 1830s pharmacy counter, no text",
+   "1830s salesman holding up a small bottle of pills to a crowd, no text"
+  ],
+  [
+   "two 1830s businessmen in top hats arguing angrily face to face, no text",
+   "1830s crowd of angry readers in top hats waving newspapers in a town square, blank pages, no letters"
+  ],
+  [
+   "one single 1830s woman squinting suspiciously at a small pill through a magnifying glass, no text",
+   "empty 1830s pharmacy with dusty bottles of tomato pills nobody buys, no text"
+  ],
+  [
+   "1800s family dinner table with a bottle of ketchup, happy family eating, no text",
+   "modern plate of french fries with a pool of ketchup, close up, no text"
+  ]
+ ],
+ "status": "queued",
+ "image_model": "fal-ai/flux-2/klein/4b, 18 images (2 per beat), no hook clip",
+ "view_check": "YouTube search 2026-12-22: top similar video under 1M views",
+ "queue_pos": 7.7
+}

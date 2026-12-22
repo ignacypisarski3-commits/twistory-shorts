@@ -1,0 +1,93 @@
+{
+ "slug": "17_sliced_bread",
+ "title": "The Year America Banned Sliced Bread",
+ "desc": "In January 1943 the US government banned sliced bread to save wax paper and steel for the war. It lasted just 49 days.",
+ "tags": [
+  "#shorts",
+  "#history",
+  "#food",
+  "#didyouknow",
+  "#weirdhistory"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "In nineteen forty-three, the United States government made sliced bread illegal.",
+   "label": null,
+   "fx": "boom"
+  },
+  {
+   "text": "Sliced bread was still new. A jeweler from Missouri, Otto Rohwedder, built the first machine that sliced and wrapped bread in nineteen twenty-eight.",
+   "label": "1928",
+   "fx": null
+  },
+  {
+   "text": "Families loved it. No more crooked slices. No more knives at breakfast.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Then came the war. And on January eighteenth, nineteen forty-three, the Secretary of Agriculture banned it.",
+   "label": "BANNED",
+   "fx": "shake"
+  },
+  {
+   "text": "The reason? Sliced bread needed thicker wax paper to stay fresh, and the slicing machines used steel. Both were needed for the war.",
+   "label": "WAX PAPER + STEEL",
+   "fx": null
+  },
+  {
+   "text": "America was furious. Mothers had to slice every loaf by hand, every single morning, for every single sandwich.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Newspapers printed angry letters. Bakeries kept asking when they could slice again.",
+   "label": "OUTRAGE",
+   "fx": null
+  },
+  {
+   "text": "You see, the plan barely saved anything. Most bakeries already had months of wax paper in storage.",
+   "label": null,
+   "fx": "flash"
+  },
+  {
+   "text": "So after just forty-nine days, the government gave up. Sliced bread was back. The best thing since, well, sliced bread.",
+   "label": "49 DAYS",
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "1940s american kitchen table with a loaf of sliced bread, a big red circle with a diagonal line over it like a prohibition sign, no letters, no text"
+  ],
+  [
+   "one single 1920s inventor with round glasses beside a big metal bread slicing machine, workshop, no text"
+  ],
+  [
+   "happy 1930s family at a breakfast table with neat slices of bread and toast, no text"
+  ],
+  [
+   "one single 1940s government official in a suit signing a document at a big desk, american flag, no text"
+  ],
+  [
+   "1940s bakery worker wrapping a loaf in wax paper beside a steel slicing machine, no text"
+  ],
+  [
+   "tired 1940s mother cutting a loaf of bread by hand while kids wait with empty plates, no text"
+  ],
+  [
+   "1940s man reading a newspaper angrily at breakfast, bread on the table, no readable text"
+  ],
+  [
+   "1940s bakery storeroom stacked high with rolls of wax paper, no text"
+  ],
+  [
+   "1940s grocery store shelf full of wrapped sliced bread loaves, happy shoppers, no text"
+  ]
+ ],
+ "status": "queued",
+ "image_model": "fal-ai/flux-2/klein/4b (quality test for the free Cloudflare route); no hook clip",
+ "view_check": "YouTube search 2026-12-22: top similar video 69K views (under 1M)",
+ "queue_pos": 7.6
+}

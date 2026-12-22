@@ -2,7 +2,7 @@
 import os, sys, json, time, urllib.request, concurrent.futures as cf
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from prompts import PROMPTS, STYLE
-MODEL = "fal-ai/flux-2-pro"; PRICE = 0.03
+MODEL = os.environ.get("IMG_MODEL", "fal-ai/flux-2-pro"); PRICE = float(os.environ.get("IMG_PRICE", "0.03"))   # e.g. IMG_MODEL=fal-ai/flux-2/klein/4b IMG_PRICE=0.01
 LOG = "/home/user/shorts/spend.json"
 spend = json.load(open(LOG))
 def call(slug, bi, k, p):
