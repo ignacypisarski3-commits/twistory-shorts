@@ -1,0 +1,93 @@
+{
+ "slug": "66_shopping_bag",
+ "title": "Shopping Bags Didn't Have Handles Until 1912",
+ "desc": "Walter Deubener, a grocer in St. Paul, Minnesota, saw customers struggling with armfuls of groceries. In 1912 he made a paper bag with cord handles, and by 1915 was selling over a million a year.",
+ "tags": [
+  "#shorts",
+  "#history",
+  "#inventions",
+  "#didyouknow",
+  "#shopping"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "Shopping bags didn't have handles until a grocer got tired of watching people drop his groceries.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "In nineteen twelve, Walter Deubener ran a grocery store in Saint Paul, Minnesota.",
+   "label": "1912",
+   "fx": null
+  },
+  {
+   "text": "He noticed customers could only buy as much as they could carry in their arms.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "If they could carry more, they would buy more.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "So he took a paper bag, and threaded strong cord through it, all the way around the bottom and up into two handles.",
+   "label": null,
+   "fx": "flash"
+  },
+  {
+   "text": "It could carry a big load of groceries, without tearing.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "You see, he realized the bag itself was the product, and started selling them to other stores.",
+   "label": "NEW BUSINESS",
+   "fx": null
+  },
+  {
+   "text": "By nineteen fifteen, he was selling more than a million bags a year.",
+   "label": "1,000,000",
+   "fx": null
+  },
+  {
+   "text": "And now, almost every shopping bag in the world has handles.",
+   "label": null,
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "1910s customer dropping groceries on a sidewalk, oranges rolling, no text"
+  ],
+  [
+   "one single 1910s grocer in an apron behind a wooden counter, no text"
+  ],
+  [
+   "1910s woman struggling to carry a tower of groceries in her arms, no text"
+  ],
+  [
+   "1910s grocer looking thoughtfully at full shelves, no text"
+  ],
+  [
+   "close up of hands threading cord through a paper bag, no text"
+  ],
+  [
+   "1910s customer happily carrying a heavy bag full of groceries, no text"
+  ],
+  [
+   "1910s counter with a stack of paper bags with cord handles, no text"
+  ],
+  [
+   "1910s factory with workers making paper bags with handles, no text"
+  ],
+  [
+   "modern shopper walking down a street with several shopping bags, no text"
+  ]
+ ],
+ "status": "queued",
+ "queue_pos": 7.947,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "YouTube search 2026-12-22: top similar video 3K views"
+}

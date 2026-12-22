@@ -1,0 +1,95 @@
+{
+ "slug": "65_atm_pin",
+ "title": "Your PIN Has 4 Digits Because of One Man's Wife",
+ "desc": "John Shepherd-Barron's cash machine opened at a Barclays branch in Enfield in 1967. He planned a six-digit code, but his wife Caroline said four was all she could remember.",
+ "tags": [
+  "#shorts",
+  "#history",
+  "#inventions",
+  "#didyouknow",
+  "#money"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "Your bank PIN has four digits because of one man's wife.",
+   "label": null,
+   "fx": "boom"
+  },
+  {
+   "text": "In the nineteen sixties, a Scottish inventor named John Shepherd-Barron got annoyed. He couldn't get his money after the bank closed.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "He said the idea came to him in the bath. If a machine could sell chocolate bars, why not cash?",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "In nineteen sixty-seven, the world's first cash machine opened outside a Barclays bank in London.",
+   "label": "1967",
+   "fx": null
+  },
+  {
+   "text": "He wanted every customer to use a secret six-digit code.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "You see, at home, he tested the idea on his wife, Caroline.",
+   "label": null,
+   "fx": "flash"
+  },
+  {
+   "text": "She said she could only remember four numbers.",
+   "label": "4 DIGITS",
+   "fx": null
+  },
+  {
+   "text": "So he went with four.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "And today, billions of people around the world still use a four-digit PIN.",
+   "label": null,
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "hand typing a pin code on a cash machine keypad, close up, no text"
+  ],
+  [
+   "one single 1960s man in a suit rattling the locked door of a bank, no text",
+   "1960s bank with closed sign and shutters, evening, no text"
+  ],
+  [
+   "1960s man in a bath tub thinking, bubbles, no text",
+   "1960s chocolate vending machine on a train platform, no text"
+  ],
+  [
+   "1967 london high street with a crowd around a new cash machine in a bank wall, no text"
+  ],
+  [
+   "1960s man writing six numbers on a notepad, no readable text, no text"
+  ],
+  [
+   "1960s couple at a kitchen table, wife counting on her fingers, no text"
+  ],
+  [
+   "1960s woman laughing and holding up four fingers, no text"
+  ],
+  [
+   "1960s man shrugging and smiling at his wife, no text"
+  ],
+  [
+   "modern city street with people using cash machines at night, no text"
+  ]
+ ],
+ "status": "queued",
+ "queue_pos": 7.946,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "YouTube search 2026-12-22: top similar video 215K views"
+}

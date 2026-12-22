@@ -1,0 +1,98 @@
+{
+ "slug": "67_parking_meter",
+ "title": "The First Parking Meter Got a Pastor a Ticket",
+ "desc": "The world's first parking meter, Park-O-Meter No. 1, was installed in Oklahoma City on July 16, 1935. It cost a nickel an hour, and a local reverend soon got one of the first tickets.",
+ "tags": [
+  "#shorts",
+  "#history",
+  "#inventions",
+  "#didyouknow",
+  "#cars"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "The world's first parking meter went up in Oklahoma City in nineteen thirty-five.",
+   "label": "1935",
+   "fx": "boom"
+  },
+  {
+   "text": "Downtown was a mess. Office workers parked all day, and shoppers had nowhere to stop.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Shops were losing customers.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "A newspaper man named Carl Magee was asked to fix it.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "His idea was simple. Make people pay for the time they park.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "On July sixteenth, nineteen thirty-five, the first meters went in. A nickel for an hour.",
+   "label": "5¢ / HOUR",
+   "fx": null
+  },
+  {
+   "text": "A lot of drivers were furious.",
+   "label": null,
+   "fx": "shake"
+  },
+  {
+   "text": "You see, one of the first people to get a ticket was a local reverend. He said he'd only gone into a shop to get change for the meter.",
+   "label": null,
+   "fx": "flash"
+  },
+  {
+   "text": "But it worked. Cars kept moving, and soon cities everywhere had meters.",
+   "label": null,
+   "fx": null
+  }
+ ],
+ "prompts": [
+  [
+   "1935 parking meter on a city sidewalk next to an old car, no text"
+  ],
+  [
+   "1930s downtown street jammed with parked cars, frustrated shoppers, no text",
+   "1930s downtown street jammed with parked cars, frustrated shoppers, different angle, close up, no text"
+  ],
+  [
+   "1930s shop owner looking out at an empty store, no text"
+  ],
+  [
+   "one single 1930s man in a hat and suit at a desk with newspapers, no readable text, no text"
+  ],
+  [
+   "1930s man sketching a coin machine on a drafting table, no text",
+   "1930s man sketching a coin machine on a drafting table, different angle, close up, no text"
+  ],
+  [
+   "1930s workers installing a row of parking meters on a curb, no text",
+   "1930s workers installing a row of parking meters on a curb, different angle, close up, no text"
+  ],
+  [
+   "1930s angry drivers arguing in front of a parking meter, no text"
+  ],
+  [
+   "1930s policeman writing a ticket next to a car, no text",
+   "1930s priest holding coins and looking shocked at a ticket, no text"
+  ],
+  [
+   "1950s city street lined with parking meters and cars, no text",
+   "1950s city street lined with parking meters and cars, different angle, close up, no text"
+  ]
+ ],
+ "status": "queued",
+ "queue_pos": 7.948,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "YouTube search 2026-12-22: top similar video 177K views"
+}

@@ -1,0 +1,94 @@
+{
+ "slug": "68_credit_card",
+ "title": "The Credit Card Started With a Forgotten Wallet",
+ "desc": "Businessman Frank McNamara was embarrassed after forgetting his wallet at a New York restaurant. In 1950 he and his partners launched Diners Club, the first multipurpose charge card.",
+ "tags": [
+  "#shorts",
+  "#history",
+  "#inventions",
+  "#didyouknow",
+  "#money"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "The credit card exists because a man forgot his wallet at dinner.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "In nineteen forty-nine, businessman Frank McNamara finished a meal at a New York restaurant, and realized he had no money with him.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Depending on who tells the story, his wife paid, or she brought him his wallet.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Either way, he was so embarrassed, he had an idea.",
+   "label": null,
+   "fx": "flash"
+  },
+  {
+   "text": "What if one card could pay at lots of restaurants, and you paid the bill later?",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "You see, in nineteen fifty, he went back to the same restaurant and paid with a small cardboard card.",
+   "label": "1950",
+   "fx": null
+  },
+  {
+   "text": "It was called the Diners Club card.",
+   "label": "DINERS CLUB",
+   "fx": null
+  },
+  {
+   "text": "Within a year, it had about twenty thousand members.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Today, billions of cards are in people's wallets. The ones people do remember to bring.",
+   "label": null,
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "hand placing a credit card on a restaurant bill, no text"
+  ],
+  [
+   "1940s new york restaurant, a waiter holding a bill, a man looking awkward, no text"
+  ],
+  [
+   "1940s elegant woman handing a wallet to her husband at a restaurant table, no text"
+  ],
+  [
+   "1940s man staring into space, lightbulb idea mood, no text"
+  ],
+  [
+   "1940s card with a name on it next to several restaurant doors, no readable text, no text"
+  ],
+  [
+   "close up of a small cardboard card on a white tablecloth, no readable text, no text"
+  ],
+  [
+   "1950s men in suits handing cards to a waiter in a busy restaurant, no text"
+  ],
+  [
+   "1950s office with stacks of membership cards and typists, no text"
+  ],
+  [
+   "modern wallet full of colorful payment cards, no text",
+   "modern wallet full of colorful payment cards, different angle, close up, no text"
+  ]
+ ],
+ "status": "queued",
+ "queue_pos": 7.949,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "YouTube search 2026-12-22: top similar video 53K views"
+}

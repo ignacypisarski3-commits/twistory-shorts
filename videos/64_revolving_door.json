@@ -1,0 +1,97 @@
+{
+ "slug": "64_revolving_door",
+ "title": "Revolving Doors Save Energy, But Most People Avoid Them",
+ "desc": "Theophilus Van Kannel patented his revolving storm door in 1888 to keep out wind, snow and street noise. An MIT study later found most people used the swinging doors instead, wasting heat.",
+ "tags": [
+  "#shorts",
+  "#history",
+  "#inventions",
+  "#didyouknow",
+  "#design"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "Revolving doors were invented to keep buildings warm. And most people refuse to use them.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "In eighteen eighty-eight, Theophilus Van Kannel of Philadelphia patented a revolving storm door.",
+   "label": "1888",
+   "fx": null
+  },
+  {
+   "text": "Normal doors let in a blast of wind, snow and street noise every time they open.",
+   "label": null,
+   "fx": "shake"
+  },
+  {
+   "text": "His door was always closed and always open, at the same time.",
+   "label": null,
+   "fx": "flash"
+  },
+  {
+   "text": "You see, it stops air rushing through the building. That saves a lot of heating.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Years later, students at MIT studied one of their buildings, to see how people actually used the doors.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Only about a quarter of people used the revolving door. The rest used the swinging door next to it.",
+   "label": "23%",
+   "fx": null
+  },
+  {
+   "text": "They worked out that if everyone used the revolving doors, that one building could save thousands of dollars of heating a year.",
+   "label": "$7,500",
+   "fx": null
+  },
+  {
+   "text": "So next time you see a revolving door, give it a spin. It was built to keep the cold out.",
+   "label": null,
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "revolving glass door at a city office building, snowy day, no text",
+   "person walking past a revolving door to use a side door, no text"
+  ],
+  [
+   "one single 1880s gentleman with a mustache standing beside a wooden revolving door, no text"
+  ],
+  [
+   "1880s door blowing open with snow rushing into a hotel lobby, no text"
+  ],
+  [
+   "top down view of a four winged revolving door turning, no text"
+  ],
+  [
+   "warm cozy lobby behind a revolving door, snow outside, no text",
+   "warm cozy lobby behind a revolving door, snow outside, different angle, close up, no text"
+  ],
+  [
+   "students with clipboards watching a building entrance, winter, no text"
+  ],
+  [
+   "people streaming through a swinging door while a revolving door sits empty, no text",
+   "people streaming through a swinging door while a revolving door sits empty, different angle, close up, no text"
+  ],
+  [
+   "stack of dollar bills next to a gas meter, winter, no text"
+  ],
+  [
+   "person smiling while pushing through a revolving door into a warm building, no text",
+   "person smiling while pushing through a revolving door into a warm building, different angle, close up, no text"
+  ]
+ ],
+ "status": "queued",
+ "queue_pos": 7.945,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "YouTube search 2026-12-22: top similar video 282K views"
+}
