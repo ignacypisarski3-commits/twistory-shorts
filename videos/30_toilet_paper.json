@@ -1,0 +1,95 @@
+{
+ "slug": "30_toilet_paper",
+ "title": "The First Toilet Paper Had Its Inventor's Name on Every Sheet",
+ "desc": "In 1857 Joseph Gayetty began selling flat medicated paper sheets with aloe in New York, with his name in every sheet. Paper on a roll soon took over.",
+ "tags": [
+  "#shorts",
+  "#history",
+  "#inventions",
+  "#didyouknow",
+  "#weirdhistory"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "The first toilet paper you could buy in a store had the inventor's name on every sheet.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Before that, people used old newspapers, catalog pages, and even corn cobs.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "In eighteen fifty-seven, a New York man named Joseph Gayetty started selling packs of flat paper sheets just for the bathroom.",
+   "label": "1857",
+   "fx": null
+  },
+  {
+   "text": "He sold it as a medicine. Each sheet had aloe in it, and was meant to help with hemorrhoids.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "And so nobody could copy it, every single sheet carried his name in the paper.",
+   "label": "HIS NAME",
+   "fx": null
+  },
+  {
+   "text": "Then came something better.",
+   "label": null,
+   "fx": "flash"
+  },
+  {
+   "text": "Other inventors started selling paper on a roll.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "It was easier to use, and hung right next to the toilet.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Gayetty's medicated sheets disappeared. But the idea of paper made only for your bathroom never went away.",
+   "label": null,
+   "fx": null
+  }
+ ],
+ "prompts": [
+  [
+   "stack of old flat paper sheets with a faint watermark, 1850s, no text"
+  ],
+  [
+   "1850s outhouse with old newspapers and dried corn cobs on a shelf, no text"
+  ],
+  [
+   "one single 1850s man in a top hat holding a package of paper sheets in a new york street, no text"
+  ],
+  [
+   "1850s pharmacy counter with paper packages, blank labels, no text",
+   "aloe vera plant next to a stack of paper sheets, no text"
+  ],
+  [
+   "close up of a sheet of paper held up to light showing a faint watermark pattern, no letters"
+  ],
+  [
+   "1870s inventor in a workshop holding up a roll of paper, no text"
+  ],
+  [
+   "1880s factory with big rolls of paper on machines, no text"
+  ],
+  [
+   "victorian bathroom with a toilet paper roll on a wooden holder, no text"
+  ],
+  [
+   "dusty old paper package on a forgotten shelf, no text",
+   "modern bathroom shelf stacked with toilet paper rolls, no text"
+  ]
+ ],
+ "status": "queued",
+ "queue_pos": 7.911,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "YouTube search 2026-12-22: top similar video 465K views"
+}

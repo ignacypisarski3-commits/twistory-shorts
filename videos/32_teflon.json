@@ -1,0 +1,98 @@
+{
+ "slug": "32_teflon",
+ "title": "Teflon Was Found Inside a Broken Gas Tank",
+ "desc": "In 1938 DuPont chemist Roy Plunkett opened a gas cylinder that seemed empty and found a slippery white powder inside. It was Teflon.",
+ "tags": [
+  "#shorts",
+  "#history",
+  "#inventions",
+  "#didyouknow",
+  "#science"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "The non-stick pan exists because a gas tank seemed to be empty.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "In nineteen thirty-eight, a young DuPont chemist named Roy Plunkett was trying to make a new gas for refrigerators.",
+   "label": "1938",
+   "fx": null
+  },
+  {
+   "text": "He stored the gas in metal cylinders.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "One morning, he opened a valve, and nothing came out.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "But the cylinder still felt heavy. So he and his assistant cut it open.",
+   "label": null,
+   "fx": "shake"
+  },
+  {
+   "text": "Inside was a strange white powder. It was incredibly slippery, and almost nothing could damage it.",
+   "label": null,
+   "fx": "flash"
+  },
+  {
+   "text": "The gas had turned into a brand new plastic. It was later named Teflon.",
+   "label": "TEFLON",
+   "fx": null
+  },
+  {
+   "text": "You see, at first, Teflon wasn't for kitchens. It was used in the Manhattan Project, because it could survive chemicals that ate through almost everything else.",
+   "label": "MANHATTAN PROJECT",
+   "fx": null
+  },
+  {
+   "text": "Only years later did it end up on frying pans. All because one gas tank wasn't actually empty.",
+   "label": null,
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "frying pan with an egg sliding across a shiny non-stick surface, no text"
+  ],
+  [
+   "one single young 1930s chemist in a lab coat with glasses among glass tubes and cylinders, no text"
+  ],
+  [
+   "row of metal gas cylinders in a 1930s laboratory, no text"
+  ],
+  [
+   "1930s chemist opening a valve on a gas cylinder, confused face, no text"
+  ],
+  [
+   "two 1930s lab workers lifting a heavy metal cylinder, puzzled, no text",
+   "1930s lab workers sawing a metal cylinder open, sparks, no text"
+  ],
+  [
+   "close up of white waxy powder inside a cut open metal cylinder, no text",
+   "1930s chemist rubbing white powder between his fingers, amazed, no text"
+  ],
+  [
+   "glowing white plastic material on a lab table, scientific mood, no text",
+   "glowing white plastic material on a lab table, scientific mood, different angle, close up, no text"
+  ],
+  [
+   "1940s secret industrial plant with huge pipes and scientists, no text",
+   "1940s scientist in protective gear holding a white plastic pipe, no text"
+  ],
+  [
+   "1960s kitchen, a housewife flipping a pancake in a shiny pan, no text",
+   "modern pan with eggs sliding easily, close up, no text"
+  ]
+ ],
+ "status": "queued",
+ "queue_pos": 7.913,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "YouTube search 2026-12-22: top similar video 336K views"
+}

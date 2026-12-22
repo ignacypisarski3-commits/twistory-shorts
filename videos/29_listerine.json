@@ -1,0 +1,98 @@
+{
+ "slug": "29_listerine",
+ "title": "Listerine Made Bad Breath a Disease",
+ "desc": "Listerine began in 1879 as a surgical antiseptic. In the 1920s its makers popularised the medical word halitosis and turned bad breath into something to fear.",
+ "tags": [
+  "#shorts",
+  "#history",
+  "#inventions",
+  "#didyouknow",
+  "#marketing"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "Listerine wasn't invented for bad breath. It was a surgical antiseptic.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "In eighteen seventy-nine, a doctor in Saint Louis, Joseph Lawrence, made a germ killer for operations.",
+   "label": "1879",
+   "fx": null
+  },
+  {
+   "text": "He named it after Joseph Lister, the surgeon who pioneered clean surgery.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Over the years, it was sold for all kinds of things. Cleaning floors, washing feet, even treating diseases.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "But it still wasn't selling the way the Lambert family wanted.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "So in the nineteen twenties, they made people afraid of a word. Halitosis.",
+   "label": "HALITOSIS",
+   "fx": "boom"
+  },
+  {
+   "text": "It was an old medical word for bad breath. But the ads made it sound like a disease that ruined lives.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "You see, one ad showed a woman who was always a bridesmaid, never a bride.",
+   "label": null,
+   "fx": "flash"
+  },
+  {
+   "text": "Sales exploded. And the whole world started worrying about bad breath.",
+   "label": null,
+   "fx": null
+  }
+ ],
+ "prompts": [
+  [
+   "bottle of amber mouthwash on a bathroom sink, blank label, no text",
+   "1870s operating room with doctors in aprons and glass bottles, no text"
+  ],
+  [
+   "one single 1870s doctor mixing liquids in glass bottles in a laboratory, no text"
+  ],
+  [
+   "portrait of a dignified victorian surgeon with sideburns, oil painting style, no text"
+  ],
+  [
+   "1890s pharmacy shelf with amber bottles, blank labels, no text",
+   "1890s woman scrubbing a wooden floor with a bucket, no text"
+  ],
+  [
+   "1910s businessman frowning at a sales chart on the wall, no readable text, no text"
+  ],
+  [
+   "1920s advertising office, men around a table brainstorming, no text",
+   "1920s woman covering her mouth in embarrassment at a party, no text"
+  ],
+  [
+   "old medical book open on a desk, blank pages, no text",
+   "1920s man leaning away from a friend with a disgusted face, no text"
+  ],
+  [
+   "1920s sad woman in a bridesmaid dress holding flowers at a wedding, no text"
+  ],
+  [
+   "1920s store with towers of amber mouthwash bottles, crowds buying, no text",
+   "modern person checking their breath in their hand, worried, no text"
+  ]
+ ],
+ "status": "queued",
+ "queue_pos": 7.91,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "YouTube search 2026-12-22: top similar video 272K views"
+}

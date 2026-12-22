@@ -1,0 +1,96 @@
+{
+ "slug": "31_zipper",
+ "title": "The Zipper Is Named After a Rubber Boot",
+ "desc": "Gideon Sundback's 1913 hookless fastener got its famous name in 1923, when B.F. Goodrich put it on rubber boots called Zippers.",
+ "tags": [
+  "#shorts",
+  "#history",
+  "#inventions",
+  "#didyouknow",
+  "#words"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "The zipper wasn't called a zipper for its first ten years. It was called a hookless fastener.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Engineers had been trying for years to make a better fastener than buttons and hooks.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "In nineteen thirteen, a Swedish-American engineer named Gideon Sundback finally cracked it. Rows of little metal teeth that locked together.",
+   "label": "1913",
+   "fx": null
+  },
+  {
+   "text": "It was clever, but its name was terrible. The Hookless Fastener.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Then, in nineteen twenty-three, the Goodrich rubber company put them on a new kind of rubber boots.",
+   "label": "1923",
+   "fx": null
+  },
+  {
+   "text": "Goodrich called them Zipper Boots.",
+   "label": "ZIPPER BOOTS",
+   "fx": null
+  },
+  {
+   "text": "You see, people loved the word so much, they started calling the fastener itself a zipper.",
+   "label": null,
+   "fx": "flash"
+  },
+  {
+   "text": "Goodrich tried to keep the name to itself, but it only got to keep it for its boots.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "So the next time you zip up a jacket, you're saying the name of a rubber boot.",
+   "label": null,
+   "fx": null
+  }
+ ],
+ "prompts": [
+  [
+   "close up of a metal zipper on a jacket being zipped, no text",
+   "1910s factory worker holding up a long metal fastener strip, no text"
+  ],
+  [
+   "1900s tailor struggling with buttons and hooks on a coat, no text"
+  ],
+  [
+   "one single 1910s engineer with glasses examining a metal fastener at a workbench, no text",
+   "extreme close up of zipper teeth locking together, no text"
+  ],
+  [
+   "1910s salesman yawning, customers looking bored at a fastener display, no text",
+   "small vintage box with a metal fastener inside, blank label, no text"
+  ],
+  [
+   "1920s black rubber galoshes with a metal zipper up the side, no text"
+  ],
+  [
+   "1920s store window display of rubber boots, people admiring, blank signs, no text"
+  ],
+  [
+   "1930s people zipping up jackets and bags, cheerful street, no text"
+  ],
+  [
+   "1930s lawyers in a courtroom with a pair of rubber boots on the table, no text"
+  ],
+  [
+   "modern person zipping up a winter jacket in the snow, no text"
+  ]
+ ],
+ "status": "queued",
+ "queue_pos": 7.912,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "YouTube search 2026-12-22: top similar video 53K views"
+}

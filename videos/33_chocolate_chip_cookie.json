@@ -1,0 +1,95 @@
+{
+ "slug": "33_chocolate_chip_cookie",
+ "title": "She Traded the Chocolate Chip Cookie for Free Chocolate",
+ "desc": "Ruth Wakefield's Toll House cookie recipe appeared in her 1938 cookbook. Nestlé put it on its chocolate bars, reportedly in exchange for a lifetime supply of chocolate.",
+ "tags": [
+  "#shorts",
+  "#history",
+  "#inventions",
+  "#didyouknow",
+  "#food"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "The woman who created the chocolate chip cookie reportedly traded it for free chocolate.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Ruth Wakefield ran a restaurant called the Toll House Inn, in Massachusetts.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "She was famous for her desserts. And in the nineteen thirties, she created a new cookie, with chunks of chocolate inside.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "In nineteen thirty-eight, the recipe went into her cookbook.",
+   "label": "1938",
+   "fx": null
+  },
+  {
+   "text": "People loved it so much that sales of Nestlé's chocolate bars started to rise.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "So Nestlé made her a deal. They printed her recipe on their chocolate.",
+   "label": "THE DEAL",
+   "fx": "flash"
+  },
+  {
+   "text": "You see, the story goes that she was paid one dollar, and a lifetime supply of chocolate.",
+   "label": "$1 + CHOCOLATE",
+   "fx": null
+  },
+  {
+   "text": "She later said she never even got the dollar.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "But her recipe went on to become one of the most famous cookies in the world.",
+   "label": null,
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "plate of warm chocolate chip cookies on a kitchen table, no text"
+  ],
+  [
+   "1930s cozy roadside inn in new england, warm windows, blank sign, no text"
+  ],
+  [
+   "1930s restaurant dining room with guests eating desserts, no text",
+   "1930s woman chopping a chocolate bar into chunks on a wooden board, no text"
+  ],
+  [
+   "1930s cookbook open on a kitchen counter next to cookies, no readable text, no text"
+  ],
+  [
+   "1930s grocery store shelf with chocolate bars, shoppers buying, blank wrappers, no text"
+  ],
+  [
+   "1930s businessman and woman baker shaking hands in a kitchen, no text",
+   "chocolate bar wrapper with a recipe printed on the back, no readable text, no text"
+  ],
+  [
+   "one single silver dollar coin next to a huge pile of chocolate bars, no text"
+  ],
+  [
+   "older woman laughing in a kitchen holding an empty hand out, 1960s, no text"
+  ],
+  [
+   "modern bakery with trays of chocolate chip cookies, warm light, no text"
+  ]
+ ],
+ "status": "queued",
+ "queue_pos": 7.914,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "YouTube search 2026-12-22: top similar video 391K views"
+}
