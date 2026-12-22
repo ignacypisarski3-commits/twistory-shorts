@@ -1,0 +1,98 @@
+{
+ "slug": "39_ivory_soap",
+ "title": "The Famous Story About Floating Soap Was a Lie",
+ "desc": "For over a century, Ivory's floating soap was said to be a lucky accident by a worker who left a mixer running. In 2004 a Procter & Gamble archivist found records showing it was deliberate.",
+ "tags": [
+  "#shorts",
+  "#history",
+  "#inventions",
+  "#didyouknow",
+  "#weirdhistory"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "For over a hundred years, a famous soap told the world it was invented by accident. It wasn't.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Ivory soap was famous for one thing. It floats.",
+   "label": "IT FLOATS",
+   "fx": null
+  },
+  {
+   "text": "And there was a great story behind it.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "A worker at Procter and Gamble went to lunch and left a soap mixer running too long.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Extra air got whipped into the soap. They sold it anyway, and customers loved that it floated.",
+   "label": null,
+   "fx": "flash"
+  },
+  {
+   "text": "For generations, the company told that story.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "You see, in two thousand four, the company's own archivist looked through old records.",
+   "label": "2004",
+   "fx": null
+  },
+  {
+   "text": "And the papers showed it was planned. The company had worked on making soap that floats, on purpose.",
+   "label": null,
+   "fx": "boom"
+  },
+  {
+   "text": "The lucky accident was just a good story. Which is exactly what made it such good marketing.",
+   "label": null,
+   "fx": null
+  }
+ ],
+ "prompts": [
+  [
+   "white bar of soap floating in a bathtub, no text",
+   "1880s soap factory with steam and big vats, no text"
+  ],
+  [
+   "white soap bar bobbing on bath water, bubbles, no text",
+   "white soap bar bobbing on bath water, bubbles, different angle, close up, no text"
+  ],
+  [
+   "old man telling a story by a fireplace, 1900s, no text"
+  ],
+  [
+   "1870s factory worker walking away from a big soap mixing machine, clock on the wall, no text"
+  ],
+  [
+   "frothy white soap whipping in a big metal vat, no text",
+   "1880s woman delighted to see soap floating in her washtub, no text"
+  ],
+  [
+   "1950s advertisement style illustration of floating soap, no letters"
+  ],
+  [
+   "archivist in glasses reading old documents in a dusty archive room, no text"
+  ],
+  [
+   "old handwritten notes and soap formulas on a desk, no readable text, no text",
+   "1870s chemist in a lab holding up a white bar of soap, no text"
+  ],
+  [
+   "modern bathroom with a bar of white soap on the edge of a tub, no text",
+   "modern bathroom with a bar of white soap on the edge of a tub, different angle, close up, no text"
+  ]
+ ],
+ "status": "queued",
+ "queue_pos": 7.92,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "YouTube search 2026-12-22: top similar video 136K views"
+}

@@ -1,0 +1,97 @@
+{
+ "slug": "41_paperclip",
+ "title": "The Paperclip Was a Secret Symbol Against the Nazis",
+ "desc": "During the German occupation of Norway, people were banned from wearing patriotic pins. So they wore paperclips on their lapels as a quiet symbol of resistance.",
+ "tags": [
+  "#shorts",
+  "#history",
+  "#inventions",
+  "#didyouknow",
+  "#ww2"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "During World War Two, wearing a paperclip could get you arrested.",
+   "label": null,
+   "fx": "boom"
+  },
+  {
+   "text": "In nineteen forty, Germany invaded and occupied Norway.",
+   "label": "1940",
+   "fx": null
+  },
+  {
+   "text": "Norwegians were banned from wearing pins with their king's initials or national symbols.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "So they found something the occupiers wouldn't notice. A paperclip.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "People wore them on their jackets, as a quiet way of saying, we stick together.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "You see, it worked for a while. Then the occupiers caught on, and wearing one could get you in serious trouble.",
+   "label": null,
+   "fx": "flash"
+  },
+  {
+   "text": "Later, a myth spread that the paperclip was invented by a Norwegian, Johan Vaaler.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "He did patent a clip. But the classic paperclip design was already being made in Britain.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Still, Norway later built a giant statue of a paperclip. A tiny piece of wire that became a symbol of standing together.",
+   "label": null,
+   "fx": null
+  }
+ ],
+ "prompts": [
+  [
+   "close up of a silver paperclip pinned to a coat lapel, dramatic light, no text"
+  ],
+  [
+   "1940 snowy norwegian town with soldiers marching through the street, no text"
+  ],
+  [
+   "1940s soldier pointing angrily at a pin on a civilian's coat, no text"
+  ],
+  [
+   "single paperclip on an old wooden desk, soft light, no text",
+   "single paperclip on an old wooden desk, soft light, different angle, close up, no text"
+  ],
+  [
+   "1940s norwegian students in coats with paperclips on their lapels, smiling secretly, no text"
+  ],
+  [
+   "1940s soldiers inspecting a line of people's coats on a street, no text",
+   "1940s soldier holding up a confiscated paperclip, angry, no text"
+  ],
+  [
+   "1900s norwegian patent clerk at a desk with a wire clip design, no readable text, no text"
+  ],
+  [
+   "old patent drawing of a simple wire clip, no readable text, no text",
+   "1900s british factory bending wire into paperclips, no text"
+  ],
+  [
+   "giant metal paperclip statue in a park in norway, people looking up at it, no text",
+   "giant metal paperclip statue in a park in norway, people looking up at it, different angle, close up, no text"
+  ]
+ ],
+ "status": "queued",
+ "queue_pos": 7.922,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "YouTube search 2026-12-22: top similar video 152K views"
+}

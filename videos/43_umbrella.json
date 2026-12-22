@@ -1,0 +1,96 @@
+{
+ "slug": "43_umbrella",
+ "title": "The First Man to Carry an Umbrella in London Got Bullied",
+ "desc": "In the 1750s Jonas Hanway carried an umbrella around London, which people saw as something for women. Carriage drivers, who made money from rainy days, abused him.",
+ "tags": [
+  "#shorts",
+  "#history",
+  "#inventions",
+  "#didyouknow",
+  "#london"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "The first man to carry an umbrella around London was mocked in the streets.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "In the seventeen fifties, a traveller named Jonas Hanway came back from abroad with a strange habit.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "When it rained, he opened an umbrella.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "In London, umbrellas were seen as something for women. A real gentleman took a carriage.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "You see, the people who hated him most were the carriage drivers.",
+   "label": null,
+   "fx": "flash"
+  },
+  {
+   "text": "Every rainy day meant more customers for them. And this man was walking for free.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "They shouted insults at him, and some even tried to run him down.",
+   "label": null,
+   "fx": "shake"
+  },
+  {
+   "text": "Hanway kept carrying it anyway, for years.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Slowly, more men started copying him. Today, almost everyone in London owns one.",
+   "label": null,
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "1750s london street in the rain, one single gentleman with an umbrella while people point and laugh, no text"
+  ],
+  [
+   "1750s gentleman in a tricorn hat stepping off a ship with an umbrella, no text"
+  ],
+  [
+   "1750s man opening an umbrella on a muddy london street, rain falling, no text"
+  ],
+  [
+   "1750s ladies with parasols on a london street, no text",
+   "1750s gentleman climbing into a horse drawn carriage in the rain, no text"
+  ],
+  [
+   "1750s angry carriage drivers shaking their fists from their seats, no text"
+  ],
+  [
+   "1750s rainy street full of horse carriages with waiting passengers, no text",
+   "1750s man walking happily under his umbrella past the carriages, no text"
+  ],
+  [
+   "1750s horse carriage splashing mud at a man with an umbrella, no text"
+  ],
+  [
+   "older 1770s gentleman with an umbrella walking calmly through the rain, no text"
+  ],
+  [
+   "1780s london street with several men carrying umbrellas, no text",
+   "modern london street full of people with black umbrellas in the rain, no text"
+  ]
+ ],
+ "status": "queued",
+ "queue_pos": 7.924,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "YouTube search 2026-12-22: top similar video 633K views"
+}

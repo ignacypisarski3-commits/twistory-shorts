@@ -1,0 +1,96 @@
+{
+ "slug": "42_ballpoint_pen",
+ "title": "The Ballpoint Pen Took Off Because of Fighter Pilots",
+ "desc": "Hungarian journalist László Bíró noticed newspaper ink dried quickly. He and his brother moved to Argentina and patented their pen in 1943, and the RAF ordered thousands because fountain pens leaked at altitude.",
+ "tags": [
+  "#shorts",
+  "#history",
+  "#inventions",
+  "#didyouknow",
+  "#ww2"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "The ballpoint pen took off because of pilots flying thousands of feet in the air.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "László Bíró was a Hungarian newspaper editor, and he hated fountain pens.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "They had to be refilled all the time, and the wet ink smudged everywhere.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "But he noticed that the ink used to print newspapers dried almost instantly.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "So he and his brother designed a pen with a tiny ball at the tip, rolling that thick ink onto paper.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Then, with war spreading across Europe, the brothers moved to Argentina. There, in nineteen forty-three, they patented their pen.",
+   "label": "1943",
+   "fx": null
+  },
+  {
+   "text": "You see, the British Royal Air Force had a problem. Fountain pens leaked at high altitude.",
+   "label": null,
+   "fx": "flash"
+  },
+  {
+   "text": "The new ballpoint didn't. So the air force ordered thousands of them.",
+   "label": "30,000 PENS",
+   "fx": null
+  },
+  {
+   "text": "Today, in many countries, people still call a ballpoint pen a biro.",
+   "label": null,
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "world war two pilot writing in a notebook in a cockpit, clouds outside, no text"
+  ],
+  [
+   "one single 1930s hungarian man in a suit frowning at an ink stained page in a newsroom, no text"
+  ],
+  [
+   "close up of a fountain pen leaking ink onto paper, smudged lines, no text"
+  ],
+  [
+   "1930s printing press rolling out newspapers, no readable text, no text"
+  ],
+  [
+   "1930s brothers at a workbench building a small pen, sketches around them, no text"
+  ],
+  [
+   "1940s ocean liner arriving at a sunny south american port, no text",
+   "1940s office in buenos aires, two brothers signing a document, no text"
+  ],
+  [
+   "world war two bomber flying high above the clouds, no text",
+   "fountain pen leaking ink inside a pilot's leather jacket pocket, no text"
+  ],
+  [
+   "1940s crates of pens being loaded into an airbase hangar, no text",
+   "1940s crates of pens being loaded into an airbase hangar, different angle, close up, no text"
+  ],
+  [
+   "modern hand writing with a cheap plastic ballpoint pen on paper, no text"
+  ]
+ ],
+ "status": "queued",
+ "queue_pos": 7.923,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "YouTube search 2026-12-22: top similar video 9K views"
+}

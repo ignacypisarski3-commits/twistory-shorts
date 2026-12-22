@@ -1,0 +1,97 @@
+{
+ "slug": "40_corn_flakes",
+ "title": "Corn Flakes Started as an Accident in a Health Spa",
+ "desc": "In 1894 the Kellogg brothers left a batch of cooked wheat sitting too long at the Battle Creek Sanitarium. Rolling it anyway made flakes, the start of breakfast cereal.",
+ "tags": [
+  "#shorts",
+  "#history",
+  "#inventions",
+  "#didyouknow",
+  "#food"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "Your breakfast cereal started with a mistake in a health spa.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "In the eighteen nineties, the Battle Creek Sanitarium in Michigan was run by Doctor John Harvey Kellogg.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Patients there ate very plain, healthy food.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "He and his younger brother Will were trying to make an easy to digest kind of bread.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "In eighteen ninety-four, a batch of cooked wheat was left sitting too long.",
+   "label": "1894",
+   "fx": null
+  },
+  {
+   "text": "Instead of throwing it out, they pushed it through the rollers anyway.",
+   "label": null,
+   "fx": "flash"
+  },
+  {
+   "text": "Out came thin flakes. They toasted them, and the patients loved them.",
+   "label": "FLAKES",
+   "fx": null
+  },
+  {
+   "text": "You see, later, Will tried the same trick with corn. The flakes were even crispier.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "He started his own company. And the world got a brand new meal. Breakfast cereal.",
+   "label": null,
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "bowl of corn flakes with milk on a sunny breakfast table, no text"
+  ],
+  [
+   "one single 1890s doctor in a white suit with round glasses standing in a sanitarium hall, no text"
+  ],
+  [
+   "1890s patients eating plain food at long white tables, no text"
+  ],
+  [
+   "two 1890s brothers in a kitchen working with dough and rollers, no text"
+  ],
+  [
+   "pot of cooked wheat sitting forgotten on a kitchen counter overnight, no text"
+  ],
+  [
+   "1890s men feeding wheat dough through big metal rollers, no text"
+  ],
+  [
+   "thin toasted flakes coming out of rollers onto a tray, no text",
+   "1890s patients happily eating flakes from bowls, no text"
+  ],
+  [
+   "1900s man holding up a handful of golden corn flakes, delighted, no text",
+   "1900s man holding up a handful of golden corn flakes, delighted, different angle, close up, no text"
+  ],
+  [
+   "1900s factory with boxes of cereal on a conveyor, blank boxes, no text",
+   "modern family eating cereal at breakfast, no text",
+   "modern family eating cereal at breakfast, different angle, close up, no text"
+  ]
+ ],
+ "status": "queued",
+ "queue_pos": 7.921,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "YouTube search 2026-12-22: top similar video 6K views"
+}
