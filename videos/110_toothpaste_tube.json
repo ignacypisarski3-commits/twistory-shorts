@@ -1,0 +1,94 @@
+{
+ "slug": "110_toothpaste_tube",
+ "title": "Toothpaste Used to Come in Jars",
+ "desc": "Before the 1890s, toothpaste was sold in jars or as powder, and families dipped their brushes into the same pot. Connecticut dentist Washington Sheffield put it in a collapsible metal tube, like those used for artists' paint.",
+ "tags": [
+  "#shorts",
+  "#history",
+  "#inventions",
+  "#didyouknow",
+  "#health"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "Toothpaste used to come in a jar, and the whole family dipped their brushes in it.",
+   "label": null,
+   "fx": "shake"
+  },
+  {
+   "text": "For centuries, people cleaned their teeth with powders, often made from chalk, salt or even crushed bones.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "By the eighteen hundreds, you could buy tooth paste in little jars.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "But dipping wet brushes in a shared pot wasn't very clean.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Washington Sheffield was a dentist in Connecticut who made his own toothpaste.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "You see, artists had metal tubes for paint, that you could squeeze.",
+   "label": null,
+   "fx": "flash"
+  },
+  {
+   "text": "Sheffield put his toothpaste in tubes like that. Clean, simple and easy to share.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Other companies soon copied the idea, and the jar disappeared.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "His family's company still makes toothpaste today.",
+   "label": null,
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "1880s porcelain jar of tooth powder with toothbrushes around it, no text"
+  ],
+  [
+   "1800s bowl of white tooth powder and a wooden toothbrush, no text"
+  ],
+  [
+   "1800s pharmacy shelf with small ceramic jars, no text"
+  ],
+  [
+   "1880s family taking turns dipping toothbrushes in a jar, funny, no text"
+  ],
+  [
+   "one single 1880s dentist with a beard in his small dental office, no text"
+  ],
+  [
+   "1880s painter squeezing paint from a small metal tube, no text"
+  ],
+  [
+   "1890s metal toothpaste tube being squeezed onto a brush, no text",
+   "1890s metal toothpaste tube being squeezed onto a brush, different angle, close up, no text"
+  ],
+  [
+   "1900s shop counter with rows of toothpaste tubes, no readable text, no text"
+  ],
+  [
+   "modern bathroom with toothpaste tube and toothbrush, no text"
+  ]
+ ],
+ "status": "queued",
+ "queue_pos": 7.991,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "YouTube search 2026-12-22: top similar video 17K views"
+}

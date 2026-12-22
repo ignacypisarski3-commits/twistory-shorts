@@ -1,0 +1,96 @@
+{
+ "slug": "106_sneakers",
+ "title": "Sneakers Are Named for Being Quiet",
+ "desc": "Rubber-soled canvas shoes were already nicknamed 'sneakers' by the 1880s because you could sneak around in them silently. Advertisers for Keds later made the name famous.",
+ "tags": [
+  "#shorts",
+  "#history",
+  "#inventions",
+  "#didyouknow",
+  "#fashion"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "Sneakers got their name because you could sneak up on people in them.",
+   "label": null,
+   "fx": "boom"
+  },
+  {
+   "text": "In the eighteen hundreds, most shoes had hard leather soles that clacked on the floor.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Then rubber soles came along. Soft, bouncy, and almost silent.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "By the eighteen eighties, boys had a nickname for them. Sneakers.",
+   "label": "1880s",
+   "fx": null
+  },
+  {
+   "text": "You see, because you could sneak around without a sound.",
+   "label": null,
+   "fx": "flash"
+  },
+  {
+   "text": "Some prison guards even wore them, so inmates couldn't hear them coming.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "In nineteen sixteen, a rubber company launched a brand of canvas shoes called Keds.",
+   "label": "1916",
+   "fx": null
+  },
+  {
+   "text": "Their ads made the word sneakers famous across America.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Today, sneakers are anything but quiet. Some sell for thousands of dollars.",
+   "label": null,
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "pair of white canvas sneakers on a wooden floor, no text"
+  ],
+  [
+   "1800s gentleman's leather shoes clacking on a wooden floor, no text"
+  ],
+  [
+   "close up of a rubber shoe sole stepping softly, no text",
+   "close up of a rubber shoe sole stepping softly, different angle, close up, no text"
+  ],
+  [
+   "1880s boys in canvas shoes tiptoeing behind a teacher, mischievous, no text",
+   "1880s boys in canvas shoes tiptoeing behind a teacher, mischievous, different angle, close up, no text"
+  ],
+  [
+   "1880s boy sneaking up on a sleeping cat in rubber soled shoes, no text"
+  ],
+  [
+   "1890s prison corridor, a guard walking quietly in soft shoes, no text"
+  ],
+  [
+   "1910s shoe store window with rows of canvas shoes, no readable text, no text"
+  ],
+  [
+   "1910s magazine ad of kids running in canvas shoes, no letters"
+  ],
+  [
+   "modern sneaker shop wall full of colorful sneakers, no text",
+   "modern sneaker shop wall full of colorful sneakers, different angle, close up, no text"
+  ]
+ ],
+ "status": "queued",
+ "queue_pos": 7.987,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "YouTube search 2026-12-22: top similar video 777K views"
+}

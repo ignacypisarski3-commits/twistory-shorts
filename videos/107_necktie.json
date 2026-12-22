@@ -1,0 +1,94 @@
+{
+ "slug": "107_necktie",
+ "title": "The Necktie Came From Croatian Soldiers",
+ "desc": "In the 1600s, Croatian mercenaries fighting for France wore knotted scarves around their necks. Parisians copied the look, calling it 'à la Croate', which became the word cravat, the ancestor of the necktie.",
+ "tags": [
+  "#shorts",
+  "#history",
+  "#inventions",
+  "#didyouknow",
+  "#fashion"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "The necktie exists because of Croatian soldiers.",
+   "label": null,
+   "fx": "boom"
+  },
+  {
+   "text": "In the sixteen hundreds, France hired soldiers from Croatia to fight in a long war.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "They wore colorful scarves knotted around their necks.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "When they arrived in Paris, people loved the look.",
+   "label": null,
+   "fx": "flash"
+  },
+  {
+   "text": "You see, the French called it à la Croate. In the Croatian style.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Over time, Croate turned into the word cravat.",
+   "label": "CRAVAT",
+   "fx": null
+  },
+  {
+   "text": "The young King Louis the Fourteenth wore one, and every noble in Europe copied him.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Over the centuries, the cravat slowly turned into the necktie we wear today.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Croatia even celebrates a Cravat Day every October.",
+   "label": null,
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "man tying a silk necktie in a mirror, close up, no text"
+  ],
+  [
+   "17th century croatian cavalry soldiers riding in formation, no text"
+  ],
+  [
+   "close up of a 17th century soldier with a red knotted scarf at his neck, no text"
+  ],
+  [
+   "17th century paris street, nobles admiring soldiers' neck scarves, no text"
+  ],
+  [
+   "17th century french nobleman tying a lace neck scarf, no text",
+   "17th century french nobleman tying a lace neck scarf, different angle, close up, no text"
+  ],
+  [
+   "17th century tailor's shop with lace neckcloths on display, no text"
+  ],
+  [
+   "young 17th century french king in a lace cravat and curly wig, no text"
+  ],
+  [
+   "1920s businessmen in suits and neckties, no text"
+  ],
+  [
+   "modern croatian city square with a giant red tie decoration, no text"
+  ]
+ ],
+ "status": "queued",
+ "queue_pos": 7.988,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "YouTube search 2026-12-22: top similar video 61K views"
+}

@@ -1,0 +1,94 @@
+{
+ "slug": "108_vaseline",
+ "title": "Vaseline Came From Gunk on Oil Rigs",
+ "desc": "Chemist Robert Chesebrough noticed oil workers using 'rod wax', a gooey residue from pump rods, on cuts and burns. He purified it and patented Vaseline in 1872, and claimed he ate a spoonful a day. He lived to 96.",
+ "tags": [
+  "#shorts",
+  "#history",
+  "#inventions",
+  "#didyouknow",
+  "#science"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "Vaseline was made from gunk that clogged oil pumps.",
+   "label": null,
+   "fx": "boom"
+  },
+  {
+   "text": "In the eighteen sixties, Robert Chesebrough, a young chemist, visited the oil fields of Pennsylvania.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Workers hated a waxy goo that built up on their pump rods. They called it rod wax.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "But they rubbed it on their cuts and burns, and said it helped them heal.",
+   "label": null,
+   "fx": "flash"
+  },
+  {
+   "text": "You see, Chesebrough took some home, and spent years purifying it into a clear jelly.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "In eighteen seventy-two, he patented it as Vaseline.",
+   "label": "1872",
+   "fx": null
+  },
+  {
+   "text": "To prove it was safe, he tested it on his own cuts and burns, in front of crowds.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "He also claimed he ate a spoonful of it every day.",
+   "label": null,
+   "fx": "shake"
+  },
+  {
+   "text": "He lived to be ninety-six.",
+   "label": "96",
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "small jar of clear petroleum jelly, close up, no text"
+  ],
+  [
+   "one single 1860s chemist in a top hat at wooden oil derricks in pennsylvania, no text"
+  ],
+  [
+   "1860s oil worker scraping black goo off a pump rod, no text",
+   "1860s oil worker scraping black goo off a pump rod, different angle, close up, no text"
+  ],
+  [
+   "1860s oil worker rubbing goo on a burned hand, no text"
+  ],
+  [
+   "1860s laboratory with glass jars of clear jelly, no text"
+  ],
+  [
+   "1870s small glass jars of jelly on a shop counter, no readable text, no text"
+  ],
+  [
+   "1870s man showing a crowd a healed burn on his arm, no text"
+  ],
+  [
+   "1890s old man eating a spoonful of jelly at breakfast, funny, no text"
+  ],
+  [
+   "modern bathroom shelf with a jar of petroleum jelly, no text"
+  ]
+ ],
+ "status": "queued",
+ "queue_pos": 7.989,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "YouTube search 2026-12-22: top similar video 930K views"
+}
