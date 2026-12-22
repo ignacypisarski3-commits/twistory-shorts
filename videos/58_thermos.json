@@ -1,0 +1,96 @@
+{
+ "slug": "58_thermos",
+ "title": "The Thermos Was Invented for Science, Not Soup",
+ "desc": "Scientist James Dewar created the vacuum flask in the 1890s to store super cold liquefied gases and never patented it. German glassblowers turned it into the Thermos, which later lost its trademark in the US.",
+ "tags": [
+  "#shorts",
+  "#history",
+  "#inventions",
+  "#didyouknow",
+  "#science"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "The flask that keeps your soup hot was invented to keep gases freezing cold.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "In the eighteen nineties, Scottish scientist James Dewar was working with liquid gases, hundreds of degrees below zero.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "He needed a container that stopped heat getting in.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "So he made a glass bottle inside a glass bottle, with a vacuum in between.",
+   "label": null,
+   "fx": "flash"
+  },
+  {
+   "text": "Heat can't easily cross a vacuum. It worked brilliantly. And he never patented it.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "You see, two German glassblowers saw it, and made a version for everyday drinks.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "In nineteen oh four, they named it Thermos, from the Greek word for heat.",
+   "label": "1904",
+   "fx": null
+  },
+  {
+   "text": "Dewar later sued over it, and lost.",
+   "label": null,
+   "fx": "shake"
+  },
+  {
+   "text": "Then in nineteen sixty-three, a US court decided thermos had become an everyday word. Just like the escalator.",
+   "label": "1963",
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "steaming soup poured from a vacuum flask on a picnic table, no text"
+  ],
+  [
+   "one single 1890s scottish scientist with a beard in a laboratory with frosty glassware, no text"
+  ],
+  [
+   "1890s scientist frowning at frost melting off a glass container, no text"
+  ],
+  [
+   "cutaway illustration of a double walled glass flask with empty space between, no text"
+  ],
+  [
+   "1890s scientist holding up a silver glass flask proudly, no text",
+   "empty patent form on a desk, no readable text, no text",
+   "empty patent form on a desk, no readable text, different angle, close up, no text"
+  ],
+  [
+   "1900s german glassblowers shaping glass flasks in a workshop, no text"
+  ],
+  [
+   "1900s metal vacuum flasks on a shop shelf, blank labels, no text"
+  ],
+  [
+   "1900s courtroom, a bearded scientist looking disappointed, no text"
+  ],
+  [
+   "1960s judge banging a gavel in a courtroom, no text",
+   "1960s schoolkids with lunch boxes and flasks, no text"
+  ]
+ ],
+ "status": "queued",
+ "queue_pos": 7.939,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "YouTube search 2026-12-22: top similar video 1K views"
+}

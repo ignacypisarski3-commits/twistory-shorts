@@ -1,0 +1,97 @@
+{
+ "slug": "54_tea_bag",
+ "title": "The Famous Tea Bag Accident Might Not Be True",
+ "desc": "Tea merchant Thomas Sullivan is often said to have invented the tea bag by accident in 1908 with silk sample bags. But two women had already patented a tea leaf holder in 1901.",
+ "tags": [
+  "#shorts",
+  "#history",
+  "#inventions",
+  "#didyouknow",
+  "#tea"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "There's a famous story about how the tea bag was invented by accident. But it might not be the whole truth.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Around nineteen oh eight, a New York tea merchant named Thomas Sullivan sent free samples to customers.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Instead of expensive tins, he packed the tea in small silk bags.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Customers didn't open them. They dropped the whole bag into hot water.",
+   "label": null,
+   "fx": "flash"
+  },
+  {
+   "text": "They loved it, and asked for more tea in bags.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "You see, that's the story everybody tells. But years earlier, in nineteen oh one, two women in Wisconsin had already patented a tea leaf holder.",
+   "label": "1901",
+   "fx": null
+  },
+  {
+   "text": "Their names were Roberta Lawson and Mary Molaren.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "So Sullivan may have made the tea bag popular. But he probably wasn't the first.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Today, most of the tea in many countries is made with tea bags.",
+   "label": null,
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "tea bag steeping in a cup of hot water, no text",
+   "1900s tea merchant's shop with crates of tea, no text"
+  ],
+  [
+   "one single 1900s tea merchant in a waistcoat packing small samples at a counter, no text"
+  ],
+  [
+   "small silk bags of tea leaves tied with string on a table, no text"
+  ],
+  [
+   "1900s woman dropping a silk tea bag into a teapot, no text",
+   "1900s woman dropping a silk tea bag into a teapot, different angle, close up, no text"
+  ],
+  [
+   "1900s customers crowding a tea shop counter, no text"
+  ],
+  [
+   "1900s patent drawing of a small cloth tea pouch, no readable text, no text",
+   "two 1900s women in a parlor sewing small cloth pouches, smiling, no text"
+  ],
+  [
+   "two 1900s women posing proudly for a portrait, no text"
+  ],
+  [
+   "1900s tea merchant shrugging behind his counter, funny, no text",
+   "1900s tea merchant shrugging behind his counter, funny, different angle, close up, no text"
+  ],
+  [
+   "modern kitchen with a mug of tea and a box of tea bags, no text"
+  ]
+ ],
+ "status": "queued",
+ "queue_pos": 7.935,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "YouTube search 2026-12-22: top similar video 772K views"
+}

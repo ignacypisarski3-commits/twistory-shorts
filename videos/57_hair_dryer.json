@@ -1,0 +1,96 @@
+{
+ "slug": "57_hair_dryer",
+ "title": "People Used to Dry Their Hair With a Vacuum Cleaner",
+ "desc": "Early vacuum cleaners blew air out of the back, and some owners attached a hose there to dry their hair. Some early vacuums were even advertised as doubling as hair dryers.",
+ "tags": [
+  "#shorts",
+  "#history",
+  "#inventions",
+  "#didyouknow",
+  "#weirdhistory"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "Before hair dryers, some people dried their hair with a vacuum cleaner.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Early vacuum cleaners didn't just suck air in. They blew it out of the back.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "So people attached a hose to the exhaust, and pointed it at their wet hair.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "It was loud, it was slow, and it probably smelled a bit dusty.",
+   "label": null,
+   "fx": "shake"
+  },
+  {
+   "text": "You see, some vacuum makers even advertised that their machines could dry your hair too.",
+   "label": null,
+   "fx": "flash"
+  },
+  {
+   "text": "Salons had a different trick. Big dryers heated by gas or a furnace.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Electric hand-held dryers came along in the early nineteen hundreds, but they were heavy and weak.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "It took decades before they were light enough to use easily.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "So next time you grab your hair dryer, remember. It used to be a vacuum cleaner.",
+   "label": null,
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "1910s woman with wet hair holding a vacuum cleaner hose to her head, funny, no text"
+  ],
+  [
+   "1910s upright vacuum cleaner with air blowing out the back, no text",
+   "1910s upright vacuum cleaner with air blowing out the back, different angle, close up, no text"
+  ],
+  [
+   "close up of a hose attached to the back of an old vacuum cleaner, no text"
+  ],
+  [
+   "1910s woman wincing at a loud vacuum blowing her hair, dust in the air, no text"
+  ],
+  [
+   "1910s magazine illustration of a smiling woman using a vacuum to dry hair, no letters"
+  ],
+  [
+   "1890s beauty salon with a big metal hood dryer over a woman's head, no text",
+   "1890s beauty salon with a big metal hood dryer over a woman's head, different angle, close up, no text"
+  ],
+  [
+   "1920s woman holding a heavy metal hand dryer, arm tired, no text"
+  ],
+  [
+   "1960s woman in a bonnet hair dryer at home reading, no text"
+  ],
+  [
+   "modern woman using a sleek hair dryer in a bright bathroom, no text",
+   "modern woman using a sleek hair dryer in a bright bathroom, different angle, close up, no text"
+  ]
+ ],
+ "status": "queued",
+ "queue_pos": 7.938,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "YouTube search 2026-12-22: top similar video 449K views"
+}

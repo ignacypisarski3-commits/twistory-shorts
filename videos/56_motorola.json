@@ -1,0 +1,98 @@
+{
+ "slug": "56_motorola",
+ "title": "Motorola Started as a Car Radio",
+ "desc": "In 1930 Paul Galvin's company sold its first car radio and named it Motorola, mixing motor with the ending of Victrola.",
+ "tags": [
+  "#shorts",
+  "#history",
+  "#inventions",
+  "#didyouknow",
+  "#tech"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "Motorola is a mash-up of two words. Motor, and Victrola.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "In nineteen twenty-eight, Paul Galvin and his brother started a small electronics company in Chicago.",
+   "label": "1928",
+   "fx": null
+  },
+  {
+   "text": "Then the stock market crashed, and their business nearly went under.",
+   "label": null,
+   "fx": "shake"
+  },
+  {
+   "text": "Galvin needed something new. And he noticed that cars didn't have radios.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "So his company built a radio that could fit in most popular cars.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "You see, it needed a name. Victrola was a famous brand of record player, so the ending sounded like music.",
+   "label": null,
+   "fx": "flash"
+  },
+  {
+   "text": "Put motor and ola together, and you get Motorola. Sound in motion.",
+   "label": "MOTOROLA",
+   "fx": null
+  },
+  {
+   "text": "In nineteen thirty, the first Motorola car radio went on sale.",
+   "label": "1930",
+   "fx": null
+  },
+  {
+   "text": "The name became so famous, the company later named itself after its radio. And decades later, it built some of the first mobile phones.",
+   "label": null,
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "1930s car dashboard with a glowing radio, no text",
+   "1930s wind up record player with a big horn, no text"
+  ],
+  [
+   "two 1920s brothers in suits in a small chicago workshop with radios, no text"
+  ],
+  [
+   "1929 crowd of worried people on a city street, newspapers flying, no text"
+  ],
+  [
+   "1930s man looking thoughtfully at a car parked on a street, no text",
+   "1930s man looking thoughtfully at a car parked on a street, different angle, close up, no text"
+  ],
+  [
+   "1930s mechanics installing a radio under a car dashboard, no text"
+  ],
+  [
+   "1930s man writing names on a notepad, no readable text, no text",
+   "1930s family listening to music from a record player, no text"
+  ],
+  [
+   "1930s car driving down a country road with musical notes in the air, no text",
+   "1930s car driving down a country road with musical notes in the air, different angle, close up, no text"
+  ],
+  [
+   "1930s car showroom with a radio on display, customers, no text"
+  ],
+  [
+   "1940s factory building with workers making radios, no text",
+   "1980s businessman holding a huge brick shaped mobile phone, no text"
+  ]
+ ],
+ "status": "queued",
+ "queue_pos": 7.937,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "YouTube search 2026-12-22: top similar video 6K views"
+}

@@ -1,0 +1,94 @@
+{
+ "slug": "55_lawn_mower",
+ "title": "The Lawn Mower Came From a Cloth Factory",
+ "desc": "In 1830 English engineer Edwin Budding adapted a machine that trimmed the fuzz off woollen cloth into the first lawn mower. Before that, lawns were cut with scythes or grazed by sheep.",
+ "tags": [
+  "#shorts",
+  "#history",
+  "#inventions",
+  "#didyouknow",
+  "#garden"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "The lawn mower was copied from a machine that gave cloth a haircut.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Before eighteen thirty, if you wanted a neat lawn, you needed a man with a scythe, or a flock of sheep.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Edwin Budding was an engineer in Gloucestershire, England.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "In a local cloth mill, he saw a machine with spinning blades that trimmed the fuzz off woollen cloth.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "He thought, what if those blades cut grass instead?",
+   "label": null,
+   "fx": "flash"
+  },
+  {
+   "text": "In eighteen thirty, he patented the first lawn mower. A heavy iron machine with a spinning blade.",
+   "label": "1830",
+   "fx": null
+  },
+  {
+   "text": "Legend says he tested it at night, so nobody would laugh at him.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "You see, some of the first ones were sold to London's zoo and to Oxford colleges.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "And the sheep finally lost their jobs.",
+   "label": null,
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "green striped lawn being mowed, sunny garden, no text"
+  ],
+  [
+   "1820s gardeners swinging scythes on a grand estate lawn, no text"
+  ],
+  [
+   "one single 1830s english engineer in a waistcoat in a workshop, no text"
+  ],
+  [
+   "close up of spinning cylinder blades trimming fuzz from cloth, 1830s, no text"
+  ],
+  [
+   "1830s man looking from a cloth machine out the window at a grassy field, idea, no text"
+  ],
+  [
+   "heavy 1830s cast iron lawn mower with a spinning cylinder blade, on grass, no text",
+   "heavy 1830s cast iron lawn mower with a spinning cylinder blade, on grass, different angle, close up, no text"
+  ],
+  [
+   "1830s man pushing a strange machine across a lawn by moonlight, no text"
+  ],
+  [
+   "1830s gardeners pushing an early mower on a college lawn, no text"
+  ],
+  [
+   "confused sheep watching a man push a lawn mower, funny, no text"
+  ]
+ ],
+ "status": "queued",
+ "queue_pos": 7.936,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "YouTube search 2026-12-22: top similar video 29K views"
+}
