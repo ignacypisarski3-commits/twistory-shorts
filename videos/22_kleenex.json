@@ -1,0 +1,98 @@
+{
+ "slug": "22_kleenex",
+ "title": "Tissues Weren't Invented for Your Nose",
+ "desc": "During World War I Kimberly-Clark made Cellucotton for bandages and gas mask filters. After the war it was sold as a makeup remover called Kleenex, until people started blowing their noses in it.",
+ "tags": [
+  "#shorts",
+  "#history",
+  "#inventions",
+  "#didyouknow",
+  "#ww1"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "Tissues weren't invented for your nose. They started in a war.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "During World War One, there wasn't enough cotton for bandages.",
+   "label": "WW1",
+   "fx": null
+  },
+  {
+   "text": "So an American paper company, Kimberly-Clark, made a cotton substitute out of wood. They called it Cellucotton.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "It became bandages for wounded soldiers, and filters inside gas masks.",
+   "label": "GAS MASKS",
+   "fx": null
+  },
+  {
+   "text": "Then the war ended, and the company was stuck with warehouses full of it.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "So in nineteen twenty-four, they sold thin sheets of it as a way to wipe off makeup. They called it Kleenex.",
+   "label": "1924",
+   "fx": null
+  },
+  {
+   "text": "But people kept using it for something else.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "You see, they were blowing their noses in it. So the company changed the ads. A disposable handkerchief.",
+   "label": null,
+   "fx": "flash"
+  },
+  {
+   "text": "Today, millions of people just call any tissue a Kleenex.",
+   "label": null,
+   "fx": null
+  }
+ ],
+ "prompts": [
+  [
+   "box of white tissues on a nightstand, soft morning light, no text",
+   "world war one trenches with soldiers in helmets, smoky sky, no text"
+  ],
+  [
+   "world war one field hospital with nurses and empty bandage shelves, no text"
+  ],
+  [
+   "1910s paper mill with big rolls of soft white material, workers, no text",
+   "close up of soft white crepe wadding being lifted by gloved hands, no text"
+  ],
+  [
+   "world war one nurse wrapping a soft white bandage around a soldier's arm, no text"
+  ],
+  [
+   "huge 1920s warehouse stacked to the ceiling with white bales, no text"
+  ],
+  [
+   "1920s glamorous actress wiping cold cream off her face at a mirror, no text",
+   "1920s vanity table with a small box of tissues and makeup, blank box, no text"
+  ],
+  [
+   "1920s man looking at a tissue curiously at a breakfast table, no text"
+  ],
+  [
+   "1920s man with a red nose blowing loudly into a tissue, funny, no text",
+   "1920s advertising artist painting a poster of a woman with a tissue, no letters",
+   "1930s family happily using tissues with a cold, living room, no text"
+  ],
+  [
+   "modern person sneezing into a white tissue, cozy living room, no text"
+  ]
+ ],
+ "status": "queued",
+ "queue_pos": 7.903,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "YouTube search 2026-12-22: top similar video 14K views"
+}

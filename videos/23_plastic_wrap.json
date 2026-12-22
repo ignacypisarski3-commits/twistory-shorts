@@ -1,0 +1,97 @@
+{
+ "slug": "23_plastic_wrap",
+ "title": "Plastic Wrap Was Made for Fighter Planes",
+ "desc": "In 1933 a Dow lab worker found a film he couldn't scrub out of a vial. It was sprayed on fighter planes and car seats before it became Saran Wrap for food.",
+ "tags": [
+  "#shorts",
+  "#history",
+  "#inventions",
+  "#didyouknow",
+  "#science"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "Plastic wrap wasn't made for your leftovers. It was made for fighter planes.",
+   "label": null,
+   "fx": "boom"
+  },
+  {
+   "text": "In nineteen thirty-three, a young lab worker at Dow Chemical, Ralph Wiley, was cleaning glassware.",
+   "label": "1933",
+   "fx": null
+  },
+  {
+   "text": "One vial had a film stuck inside that he just couldn't scrub off.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "He nicknamed it eonite, after an indestructible material in a comic strip.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "The company turned it into a greasy, dark green film. It smelled awful.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "The military sprayed it on fighter planes to protect them from salty sea spray. Car makers used it on seats.",
+   "label": "FIGHTER PLANES",
+   "fx": "shake"
+  },
+  {
+   "text": "You see, after the war, Dow got rid of the green color and the smell.",
+   "label": null,
+   "fx": "flash"
+  },
+  {
+   "text": "Suddenly the clingy film was perfect for food. They called it Saran Wrap.",
+   "label": "SARAN WRAP",
+   "fx": null
+  },
+  {
+   "text": "The stuff nobody could scrub off became the thing that seals your leftovers.",
+   "label": null,
+   "fx": null
+  }
+ ],
+ "prompts": [
+  [
+   "bowl of leftovers covered in clear plastic wrap in a fridge, no text",
+   "world war two fighter plane with a shiny coating on an aircraft carrier deck, no text"
+  ],
+  [
+   "one single young 1930s lab worker in a white coat washing glass beakers at a sink, no text"
+  ],
+  [
+   "close up of a glass vial with a stubborn shiny film inside, brush scrubbing, no text"
+  ],
+  [
+   "one single 1930s lab worker laughing while reading a comic book at his desk, no readable text, no text"
+  ],
+  [
+   "1930s chemistry lab with a big sheet of dark green plastic film hanging, no text",
+   "1930s scientist holding his nose near a green film, funny, no text"
+  ],
+  [
+   "world war two mechanics spraying a coating on a fighter plane near the ocean, no text",
+   "1940s car interior with shiny green coated seats, no text"
+  ],
+  [
+   "1940s scientists holding up a clear transparent plastic film, amazed, no text"
+  ],
+  [
+   "1950s housewife wrapping a bowl with clear plastic film in a bright kitchen, no text",
+   "1950s fridge full of neatly wrapped food, cheerful, no text"
+  ],
+  [
+   "modern kitchen counter with a roll of plastic wrap and covered leftovers, no text"
+  ]
+ ],
+ "status": "queued",
+ "queue_pos": 7.904,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "YouTube search 2026-12-22: top similar video 3K views"
+}

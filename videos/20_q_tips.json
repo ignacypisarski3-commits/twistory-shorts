@@ -1,0 +1,99 @@
+{
+ "slug": "20_q_tips",
+ "title": "Q-Tips Were First Called Baby Gays",
+ "desc": "In 1923 Leo Gerstenzang watched his wife clean their baby with cotton on a toothpick, and made a ready-made swab. Its first name was Baby Gays.",
+ "tags": [
+  "#shorts",
+  "#history",
+  "#inventions",
+  "#didyouknow",
+  "#weirdhistory"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "Q-tips weren't always called Q-tips. Their first name was Baby Gays.",
+   "label": null,
+   "fx": "boom"
+  },
+  {
+   "text": "In nineteen twenty-three, a Polish-American inventor named Leo Gerstenzang watched his wife clean their baby.",
+   "label": "1923",
+   "fx": null
+  },
+  {
+   "text": "She stuck a wad of cotton on the end of a toothpick. It was fiddly, and a little dangerous.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Leo thought, what if the swab came ready-made, and safe?",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "So he built a machine to make them. A small stick, with cotton tips on both ends.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "He called them Baby Gays. Back then, gay just meant happy.",
+   "label": "BABY GAYS",
+   "fx": null
+  },
+  {
+   "text": "A few years later, the box got a new word, Q-tips. The company says the Q stands for quality.",
+   "label": "Q = QUALITY",
+   "fx": null
+  },
+  {
+   "text": "You see, the swab was made for babies. Today, the box tells you not to put it in your ears.",
+   "label": null,
+   "fx": "flash"
+  },
+  {
+   "text": "And the name Baby Gays quietly disappeared from the box for good.",
+   "label": null,
+   "fx": null
+  }
+ ],
+ "prompts": [
+  [
+   "a vintage cardboard box of cotton swabs on a 1920s bathroom shelf, blank label, no text",
+   "close up of a single cotton swab with fluffy white tips, soft light, no text"
+  ],
+  [
+   "1920s father in a vest watching his wife bathe a baby in a small tub, no text"
+  ],
+  [
+   "close up of hands wrapping cotton around a wooden toothpick, 1920s, no text",
+   "1920s mother looking worried holding a toothpick with cotton near a baby, no text"
+  ],
+  [
+   "one single 1920s man with a mustache having an idea, lightbulb mood, workshop, no text"
+  ],
+  [
+   "1920s inventor workshop with a strange machine making cotton swabs, no text",
+   "rows of cotton swabs with tips on both ends lined up on a table, no text"
+  ],
+  [
+   "1920s smiling baby holding a cotton swab, cheerful nursery, no text",
+   "1920s happy family laughing together in a living room, no text"
+  ],
+  [
+   "1920s factory workers packing small boxes of cotton swabs, blank labels, no text",
+   "one single 1920s businessman in a suit proudly holding up a small box, blank label, no text"
+  ],
+  [
+   "happy baby being gently cleaned by a mother with a cotton swab, 1920s, no text",
+   "modern bathroom, a man about to put a cotton swab in his ear, worried face, no text"
+  ],
+  [
+   "old cardboard box fading away on a dusty shelf, vintage, blank label, no text"
+  ]
+ ],
+ "status": "queued",
+ "queue_pos": 7.901,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "YouTube search 2026-12-22: top similar video 37K views"
+}

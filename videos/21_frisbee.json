@@ -1,0 +1,98 @@
+{
+ "slug": "21_frisbee",
+ "title": "The Frisbee Is Named After a Pie Company",
+ "desc": "Students in New England threw empty pie tins from the Frisbie Pie Company and shouted its name. Years later Wham-O renamed its Pluto Platter after them.",
+ "tags": [
+  "#shorts",
+  "#history",
+  "#inventions",
+  "#didyouknow",
+  "#toys"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "The Frisbee is named after a pie company.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "In eighteen seventy-one, William Frisbie opened a bakery in Connecticut. The Frisbie Pie Company.",
+   "label": "1871",
+   "fx": null
+  },
+  {
+   "text": "His pies came in light metal tins.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "College students in New England found out something fun. The empty tins could fly.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "They threw them across campus, shouting the company's name as a warning. Frisbie!",
+   "label": null,
+   "fx": "shake"
+  },
+  {
+   "text": "Decades later, a man named Fred Morrison invented a plastic flying disc. He sold it to a toy company called Wham-O, as the Pluto Platter.",
+   "label": "PLUTO PLATTER",
+   "fx": null
+  },
+  {
+   "text": "Then Wham-O heard what college kids were calling it.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "You see, they renamed it, but changed the spelling, to Frisbee with two E's.",
+   "label": null,
+   "fx": "flash"
+  },
+  {
+   "text": "The pie company is long gone. But every time someone throws a Frisbee, they're still shouting its name.",
+   "label": null,
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "a flying disc soaring over a sunny park, a pie on a picnic blanket below, no text"
+  ],
+  [
+   "1870s bakery with a man in an apron pulling pies from a brick oven, no text",
+   "1870s new england street with a small bakery storefront, blank sign, no text"
+  ],
+  [
+   "stack of shiny round metal pie tins on a bakery counter, 1800s, no text"
+  ],
+  [
+   "1920s college students on a green campus lawn eating pie, no text",
+   "one single empty metal pie tin spinning through the air over a campus lawn, no text"
+  ],
+  [
+   "1920s college students throwing metal pie tins to each other on a campus lawn, no text",
+   "one single 1920s student ducking as a metal pie tin flies at his head, funny, no text"
+  ],
+  [
+   "one single 1950s man holding a plastic flying disc proudly in a garage workshop, no text",
+   "1950s toy company office, two men shaking hands over a plastic disc, no text"
+  ],
+  [
+   "1950s college students throwing a plastic disc and laughing on a lawn, no text"
+  ],
+  [
+   "colorful plastic flying discs stacked in a 1950s toy store, blank packaging, no text"
+  ],
+  [
+   "old abandoned bakery building with faded paint, empty, no text",
+   "modern dog leaping to catch a flying disc in a sunny park, no text"
+  ]
+ ],
+ "status": "queued",
+ "queue_pos": 7.902,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "YouTube search 2026-12-22: top similar video 69K views"
+}
