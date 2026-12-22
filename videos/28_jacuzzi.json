@@ -1,0 +1,96 @@
+{
+ "slug": "28_jacuzzi",
+ "title": "The Jacuzzi Was Invented for a Little Boy in Pain",
+ "desc": "Candido Jacuzzi's son Kenneth had rheumatoid arthritis and needed hydrotherapy. Candido realized the hospital machine was basically a pump, and built one for the family bathtub.",
+ "tags": [
+  "#shorts",
+  "#history",
+  "#inventions",
+  "#didyouknow",
+  "#lovestory"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "The Jacuzzi wasn't invented for parties. It was invented for a little boy in pain.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "The Jacuzzi brothers were Italian immigrants in California who built pumps for farms.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Candido Jacuzzi's young son Kenneth had rheumatoid arthritis.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "His treatment was hydrotherapy, at a hospital far from home.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Candido looked at the hospital's equipment and realized something. It was basically just a water pump.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "So he built a small pump that could turn the family bathtub into a whirlpool.",
+   "label": null,
+   "fx": "flash"
+  },
+  {
+   "text": "Kenneth could have his treatment at home.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "You see, the family started selling the pump, and in nineteen fifty-six, it went on sale to the public.",
+   "label": "1956",
+   "fx": null
+  },
+  {
+   "text": "Years later, the family turned the idea into the hot tubs we know today. And Kenneth went on to run the company.",
+   "label": null,
+   "fx": null
+  }
+ ],
+ "prompts": [
+  [
+   "bubbling hot tub on a deck at sunset, no text",
+   "one single little 1940s boy sitting sadly in a chair, holding his knees, no text"
+  ],
+  [
+   "1940s california farm with brothers in work clothes next to a water pump, no text"
+  ],
+  [
+   "1940s father kneeling beside his small son in a kitchen, worried, no text"
+  ],
+  [
+   "1940s hospital room with a whirlpool bath and a nurse, no text"
+  ],
+  [
+   "1940s man crouching to inspect a hospital whirlpool machine, no text",
+   "close up of a simple metal water pump with pipes, no text"
+  ],
+  [
+   "1940s workshop, a man building a small portable pump on a workbench, no text"
+  ],
+  [
+   "small boy smiling in a bubbling bathtub at home, father watching, 1940s, no text"
+  ],
+  [
+   "1950s store display of a small bathtub pump, curious shoppers, no text"
+  ],
+  [
+   "1970s backyard with a wooden hot tub and friends relaxing, no text",
+   "one single grown man in a suit smiling in an office, 1980s, no text"
+  ]
+ ],
+ "status": "queued",
+ "queue_pos": 7.909,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "YouTube search 2026-12-22: top similar video 14K views"
+}

@@ -1,0 +1,104 @@
+{
+ "slug": "24_dishwasher",
+ "title": "The Dishwasher Was Invented to Save One Woman's China",
+ "desc": "Josephine Cochrane was tired of hand-washing her fine china after dinner parties, so she built a machine. It won an award at the 1893 World's Fair.",
+ "tags": [
+  "#shorts",
+  "#history",
+  "#inventions",
+  "#didyouknow",
+  "#kitchen"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "The dishwasher wasn't invented by an engineer. It was invented by a woman who was tired of washing her fancy china.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Josephine Cochrane lived in Illinois, and she loved hosting dinner parties.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "But afterwards came hours of washing her family's fine china by hand.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "So she decided to build a machine to do it. She measured every plate, cup and saucer.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Her design held the dishes in wire racks, while a wheel turned and hot soapy water sprayed up from below.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "In eighteen eighty-six, she got a patent.",
+   "label": "1886",
+   "fx": null
+  },
+  {
+   "text": "At the eighteen ninety-three World's Fair in Chicago, her machine won an award for best mechanical construction.",
+   "label": "1893",
+   "fx": "flash"
+  },
+  {
+   "text": "Hotels and restaurants started buying them.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "You see, her little company didn't disappear. It eventually became part of the company behind KitchenAid.",
+   "label": null,
+   "fx": "boom"
+  },
+  {
+   "text": "So every time you load a dishwasher, you're using an idea from a woman who just wanted to save her china.",
+   "label": null,
+   "fx": null
+  }
+ ],
+ "prompts": [
+  [
+   "modern kitchen with an open dishwasher full of clean plates, no text",
+   "one single 1880s woman in a fancy dress sighing at a huge pile of dirty china plates, no text"
+  ],
+  [
+   "1880s elegant dinner party with candles, guests and fine china plates, no text"
+  ],
+  [
+   "1880s kitchen at night, a woman washing delicate china plates in a basin, tired, no text"
+  ],
+  [
+   "one single 1880s woman in a workshop sketching a machine design at a table, no text",
+   "1880s woman measuring a china plate with a ruler, focused, no text"
+  ],
+  [
+   "1880s wooden and copper machine with wire racks full of plates, water spraying inside, no text"
+  ],
+  [
+   "1880s patent document with a drawing of a dish washing machine and a red wax seal, no readable text, no text"
+  ],
+  [
+   "1893 world's fair exhibition hall with grand white buildings and crowds, a dish machine on display, no text"
+  ],
+  [
+   "busy 1890s hotel kitchen with a large dish washing machine and cooks, no text"
+  ],
+  [
+   "1890s small factory building with workers assembling machines, no text",
+   "1950s showroom with shiny new kitchen appliances, blank logos, no text"
+  ],
+  [
+   "modern family loading plates into a dishwasher, smiling, no text"
+  ]
+ ],
+ "status": "queued",
+ "queue_pos": 7.905,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "YouTube search 2026-12-22: top similar video 693K views"
+}

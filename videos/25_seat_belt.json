@@ -1,0 +1,97 @@
+{
+ "slug": "25_seat_belt",
+ "title": "Volvo Gave Away the Seat Belt for Free",
+ "desc": "In 1959 Volvo engineer Nils Bohlin's three-point seat belt went into Volvo cars. Volvo let every car maker use the design, and it has been credited with saving at least a million lives.",
+ "tags": [
+  "#shorts",
+  "#history",
+  "#inventions",
+  "#didyouknow",
+  "#cars"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "One invention may have saved a million lives. And its owner gave it away for free.",
+   "label": null,
+   "fx": "boom"
+  },
+  {
+   "text": "In the nineteen fifties, car seat belts were just a strap across your lap.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "In a bad crash, that wasn't nearly enough.",
+   "label": null,
+   "fx": "shake"
+  },
+  {
+   "text": "Volvo hired an engineer named Nils Bohlin, who had worked on ejection seats for fighter jets.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "He came up with a simple design. One strap across the chest, one across the hips, clicked together at your side.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "In nineteen fifty-nine, Volvo put it in its cars. The three-point seat belt.",
+   "label": "1959",
+   "fx": null
+  },
+  {
+   "text": "You see, Volvo could have kept the patent and made a fortune. Instead, it let every car maker use it for free.",
+   "label": "FREE",
+   "fx": "flash"
+  },
+  {
+   "text": "Today, that same belt is in almost every car on Earth.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "And Volvo says it has saved at least a million lives.",
+   "label": "1,000,000 LIVES",
+   "fx": null
+  }
+ ],
+ "prompts": [
+  [
+   "close up of a hand clicking a car seat belt buckle, no text",
+   "one single 1950s businessman handing a blueprint to another man, generous smile, no text"
+  ],
+  [
+   "1950s car interior with a simple lap belt across a driver, no text"
+  ],
+  [
+   "1950s cars in a dramatic crash on a country road, dust flying, no text"
+  ],
+  [
+   "one single 1950s swedish engineer in a white shirt next to a fighter jet cockpit seat, no text"
+  ],
+  [
+   "1950s engineer drawing a seat belt diagram on a drafting table, no text",
+   "1950s driver wearing a three point seat belt across chest and hips, no text"
+  ],
+  [
+   "1959 rounded swedish family car on a snowy road, no text",
+   "inside a 1959 car, a smiling family all buckled in, no text"
+  ],
+  [
+   "pile of gold coins next to a patent document, 1960s office, no text",
+   "1960s car factories around the world installing seat belts, no text"
+  ],
+  [
+   "modern busy highway full of cars at sunset, no text"
+  ],
+  [
+   "modern family stepping out of a car safely, hugging, warm light, no text"
+  ]
+ ],
+ "status": "queued",
+ "queue_pos": 7.906,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "YouTube search 2026-12-22: top similar video 248K views"
+}

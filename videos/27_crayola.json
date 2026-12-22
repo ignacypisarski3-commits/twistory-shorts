@@ -1,0 +1,96 @@
+{
+ "slug": "27_crayola",
+ "title": "Crayola Is a Made-Up Word That Means Oily Chalk",
+ "desc": "Binney & Smith started selling wax crayons in 1903. Alice Binney, a former schoolteacher, named them by mixing the French word for chalk with oleaginous.",
+ "tags": [
+  "#shorts",
+  "#history",
+  "#inventions",
+  "#didyouknow",
+  "#art"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "Crayola is a made-up word. And it was invented by a schoolteacher.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Binney and Smith was a company that made black pigment and chalk.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Then, in nineteen oh three, they started selling wax crayons for kids.",
+   "label": "1903",
+   "fx": null
+  },
+  {
+   "text": "The first box had eight colors and cost a nickel.",
+   "label": "5¢",
+   "fx": null
+  },
+  {
+   "text": "But the crayons needed a name.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Edwin Binney's wife, Alice, had been a schoolteacher, and she came up with one.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "She took craie, the French word for chalk, and mixed it with oleaginous, which means oily.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "You see, Crayola literally means oily chalk.",
+   "label": "OILY CHALK",
+   "fx": "flash"
+  },
+  {
+   "text": "And those first eight colors? Black, brown, blue, red, violet, orange, yellow and green. They're still in the box today.",
+   "label": null,
+   "fx": null
+  }
+ ],
+ "prompts": [
+  [
+   "box of colorful wax crayons spilling on a school desk, no text",
+   "one single 1900s schoolteacher in a long dress at a chalkboard, no text"
+  ],
+  [
+   "1900s factory with workers, black soot and white chalk sticks, no text"
+  ],
+  [
+   "1900s children drawing with colorful wax crayons at a wooden table, no text"
+  ],
+  [
+   "small vintage box with eight colorful crayons and a nickel coin beside it, blank box, no text"
+  ],
+  [
+   "1900s businessmen scratching their heads around a table of crayons, no text"
+  ],
+  [
+   "one single 1900s woman in an elegant dress smiling with an idea, holding a crayon, no text"
+  ],
+  [
+   "stick of white chalk next to a drop of golden oil, vintage illustration, no text"
+  ],
+  [
+   "close up of a colorful wax crayon drawing a bright line on paper, no text"
+  ],
+  [
+   "eight crayons in a row: black, brown, blue, red, violet, orange, yellow, green, no text",
+   "close up of a rainbow of crayons laid out, no text",
+   "modern child happily coloring with crayons, no text"
+  ]
+ ],
+ "status": "queued",
+ "queue_pos": 7.908,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "YouTube search 2026-12-22: top similar video 232K views"
+}

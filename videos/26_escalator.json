@@ -1,0 +1,98 @@
+{
+ "slug": "26_escalator",
+ "title": "The Word Escalator Used to Be a Brand Name",
+ "desc": "Charles Seeberger coined the word escalator around 1900 and sold it to Otis. Otis used it as an everyday word so often that in 1950 it lost the trademark.",
+ "tags": [
+  "#shorts",
+  "#history",
+  "#inventions",
+  "#didyouknow",
+  "#words"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "The word escalator used to be a brand name. And the company that owned it lost it.",
+   "label": null,
+   "fx": "boom"
+  },
+  {
+   "text": "Around nineteen hundred, an inventor named Charles Seeberger built a moving staircase.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "He made up a name for it. Escalator, from the French word for climbing, and elevator.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "One of his moving staircases was shown at the nineteen hundred Paris World's Fair.",
+   "label": "1900",
+   "fx": null
+  },
+  {
+   "text": "Then he sold the name to the Otis Elevator Company.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Otis used it everywhere, in ads, and even in its own patents, as if escalator was just a normal word.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "You see, that was the mistake. In nineteen fifty, a rival company argued escalator had become an ordinary word.",
+   "label": "1950",
+   "fx": "flash"
+  },
+  {
+   "text": "And the patent office agreed. Otis lost its trademark.",
+   "label": "TRADEMARK LOST",
+   "fx": null
+  },
+  {
+   "text": "Now anyone can call a moving staircase an escalator. Because Otis used the name a little too well.",
+   "label": null,
+   "fx": null
+  }
+ ],
+ "prompts": [
+  [
+   "shiny modern escalator in a busy shopping mall, no text",
+   "one single 1950s businessman in a suit holding his head in despair, no text"
+  ],
+  [
+   "one single 1900s inventor with a mustache standing proudly next to an early wooden moving staircase, no text"
+  ],
+  [
+   "1900s inventor writing in a notebook at a desk, lamp light, no readable text, no text",
+   "early 1900s elevator cage next to a staircase, no text"
+  ],
+  [
+   "1900 paris world's fair, crowd in victorian clothes riding a wooden moving staircase, no text"
+  ],
+  [
+   "1900s two men in suits shaking hands in an office, no text"
+  ],
+  [
+   "1930s department store with escalators and shoppers, no text"
+  ],
+  [
+   "1950s office, a smug businessman pointing at a document on a desk, no text",
+   "1950s hearing room with officials at a long table, no text"
+  ],
+  [
+   "1950s official at a desk pressing a big rubber stamp onto a blank folder, no letters, no text",
+   "1950s executive staring at a letter in shock, no text"
+  ],
+  [
+   "modern airport with people riding long escalators, no text",
+   "close up of escalator steps moving, modern, no text"
+  ]
+ ],
+ "status": "queued",
+ "queue_pos": 7.907,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "YouTube search 2026-12-22: top similar video 13K views"
+}
