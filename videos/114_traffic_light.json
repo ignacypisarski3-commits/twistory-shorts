@@ -1,0 +1,97 @@
+{
+ "slug": "114_traffic_light",
+ "title": "The First Traffic Light Exploded",
+ "desc": "The world's first traffic signal was installed outside the Houses of Parliament in London in December 1868. It used gas lamps at night, and within weeks a gas leak made it explode, injuring the policeman operating it.",
+ "tags": [
+  "#shorts",
+  "#history",
+  "#inventions",
+  "#didyouknow",
+  "#london"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "The world's first traffic light exploded.",
+   "label": null,
+   "fx": "boom"
+  },
+  {
+   "text": "In the eighteen sixties, the streets of London were chaos. Horses, carts and people everywhere.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Outside Parliament, accidents happened all the time.",
+   "label": null,
+   "fx": "shake"
+  },
+  {
+   "text": "A railway engineer named John Peake Knight had an idea. Use railway signals for roads.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "In December eighteen sixty-eight, the first traffic signal went up outside Parliament.",
+   "label": "1868",
+   "fx": null
+  },
+  {
+   "text": "By day it used moving arms. At night, red and green gas lamps.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "A policeman stood below it, turning a handle to change the signal.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "You see, just weeks later, a gas leak made the lamp explode, injuring the policeman.",
+   "label": null,
+   "fx": "flash"
+  },
+  {
+   "text": "It was taken down. Electric traffic lights only arrived decades later.",
+   "label": null,
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "red traffic light glowing at night, close up, no text"
+  ],
+  [
+   "1860s london street jammed with horse carriages and pedestrians, no text",
+   "1860s london street jammed with horse carriages and pedestrians, different angle, close up, no text"
+  ],
+  [
+   "1860s horse carriage crashing near the houses of parliament, no text"
+  ],
+  [
+   "one single 1860s victorian engineer with sideburns beside a railway signal, no text",
+   "one single 1860s victorian engineer with sideburns beside a railway signal, different angle, close up, no text"
+  ],
+  [
+   "1868 tall iron signal post with arms and lamps outside a gothic building, no text"
+  ],
+  [
+   "1860s signal post at night with a red gas lamp glowing, no text",
+   "1860s signal post at night with a red gas lamp glowing, different angle, close up, no text"
+  ],
+  [
+   "1860s victorian policeman in a tall helmet turning a lever at a signal post, no text"
+  ],
+  [
+   "1860s gas lamp bursting into flames above a startled policeman, no text"
+  ],
+  [
+   "1920s city intersection with an electric traffic light, no text",
+   "modern busy intersection with traffic lights at dusk, no text"
+  ]
+ ],
+ "status": "queued",
+ "queue_pos": 7.995,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "YouTube search 2026-12-22: top similar video 13K views"
+}

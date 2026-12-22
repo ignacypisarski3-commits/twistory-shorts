@@ -1,0 +1,97 @@
+{
+ "slug": "111_qr_code",
+ "title": "The QR Code Was Inspired by a Board Game",
+ "desc": "Engineer Masahiro Hara at Denso Wave designed the QR code in the early 1990s to track car parts. He has said the black and white stones of the board game Go gave him the idea. The company chose not to enforce its patent.",
+ "tags": [
+  "#shorts",
+  "#history",
+  "#inventions",
+  "#didyouknow",
+  "#tech"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "The QR code was inspired by a board game.",
+   "label": null,
+   "fx": "boom"
+  },
+  {
+   "text": "In the early nineteen nineties, Masahiro Hara worked at a car parts company in Japan.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Factory workers had to scan lots of barcodes on every box, one after another.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Barcodes could only hold a few numbers. He wanted something that held much more.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "You see, he played the board game Go at lunch. Black and white stones on a grid.",
+   "label": null,
+   "fx": "flash"
+  },
+  {
+   "text": "That gave him the idea. A square grid of black and white dots that could store lots of information.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "He added three big squares in the corners, so a scanner could read it from any angle.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "His company decided not to charge anyone for using it.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "So now QR codes are everywhere. Menus, tickets and payments.",
+   "label": null,
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "smartphone scanning a black and white square code, no letters"
+  ],
+  [
+   "one single 1990s japanese engineer in a factory with car parts, no text"
+  ],
+  [
+   "1990s factory worker scanning barcodes on boxes, tired, no text"
+  ],
+  [
+   "close up of a simple striped barcode, no numbers, no text",
+   "close up of a simple striped barcode, no numbers, different angle, close up, no text"
+  ],
+  [
+   "japanese go board with black and white stones, close up, no text",
+   "japanese go board with black and white stones, close up, different angle, close up, no text"
+  ],
+  [
+   "1990s computer screen with a black and white square pattern, no text",
+   "1990s computer screen with a black and white square pattern, different angle, close up, no text"
+  ],
+  [
+   "close up of three square corner markers on a code, no letters"
+  ],
+  [
+   "1990s businessmen in suits agreeing at a meeting table, no text"
+  ],
+  [
+   "modern restaurant table with a QR code stand and a phone, no text",
+   "modern restaurant table with a QR code stand and a phone, different angle, close up, no text"
+  ]
+ ],
+ "status": "queued",
+ "queue_pos": 7.992,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "YouTube search 2026-12-22: top similar video 907K views"
+}

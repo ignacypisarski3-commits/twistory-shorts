@@ -1,0 +1,93 @@
+{
+ "slug": "112_emoji",
+ "title": "The First Emoji Were Designed in a Month",
+ "desc": "In 1999 Shigetaka Kurita designed a set of 176 tiny 12-by-12 pixel emoji for Japanese mobile company NTT Docomo. The original set is now in the collection of the Museum of Modern Art in New York.",
+ "tags": [
+  "#shorts",
+  "#history",
+  "#inventions",
+  "#didyouknow",
+  "#tech"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "The first emoji were just one hundred and seventy-six tiny pictures.",
+   "label": "176",
+   "fx": "boom"
+  },
+  {
+   "text": "In nineteen ninety-nine, Japanese phones could send short messages, but only text.",
+   "label": "1999",
+   "fx": null
+  },
+  {
+   "text": "Short messages could easily sound rude or cold.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "A young designer named Shigetaka Kurita was asked to fix that.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "You see, he had just a few weeks, and each picture had to fit in a grid of twelve by twelve pixels.",
+   "label": null,
+   "fx": "flash"
+  },
+  {
+   "text": "He drew hearts, weather, food, and faces, inspired by manga and street signs.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "They became a hit in Japan almost overnight.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Years later, smartphones brought emoji to the whole world.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "And his original set now sits in the Museum of Modern Art in New York.",
+   "label": null,
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "phone screen full of colorful smiley faces, no letters"
+  ],
+  [
+   "1990s japanese flip phone with a small screen, no readable text, no text"
+  ],
+  [
+   "1990s person frowning at a message on a flip phone, no text"
+  ],
+  [
+   "one single 1990s japanese designer at a desk with a computer, no text"
+  ],
+  [
+   "close up of a tiny pixelated heart on a grid, no text"
+  ],
+  [
+   "1990s sketchbook with simple pixel drawings of a sun, umbrella and heart, no text"
+  ],
+  [
+   "1990s tokyo street, young people texting on flip phones, smiling, no text"
+  ],
+  [
+   "2010s smartphones showing emoji keyboards, no letters"
+  ],
+  [
+   "modern art museum wall displaying small pixel icons, no text"
+  ]
+ ],
+ "status": "queued",
+ "queue_pos": 7.993,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "YouTube search 2026-12-22: top similar video 126 views"
+}

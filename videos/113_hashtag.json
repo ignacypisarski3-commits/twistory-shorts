@@ -1,0 +1,96 @@
+{
+ "slug": "113_hashtag",
+ "title": "Twitter Didn't Want the Hashtag",
+ "desc": "In August 2007 designer Chris Messina suggested using the # symbol to group conversations on Twitter. The company was reportedly unconvinced, but users adopted it, and Twitter made hashtags clickable in 2009.",
+ "tags": [
+  "#shorts",
+  "#history",
+  "#inventions",
+  "#didyouknow",
+  "#internet"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "Twitter didn't want the hashtag.",
+   "label": null,
+   "fx": "boom"
+  },
+  {
+   "text": "In August two thousand seven, Twitter was still small and messy.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "There was no way to follow a topic, like a conference or an event.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "A designer named Chris Messina had an idea. Put a pound sign in front of a word.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "You see, he said Twitter told him it was too nerdy, and would never catch on.",
+   "label": null,
+   "fx": "shake"
+  },
+  {
+   "text": "So he just started using it himself. And other users copied him.",
+   "label": null,
+   "fx": "flash"
+  },
+  {
+   "text": "During wildfires in California, people used it to share news.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "In two thousand nine, Twitter finally made hashtags clickable.",
+   "label": "2009",
+   "fx": null
+  },
+  {
+   "text": "Now hashtags are everywhere. Even on this video.",
+   "label": null,
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "phone screen with a big glowing blue grid of two vertical and two horizontal lines, no letters, no numbers"
+  ],
+  [
+   "2000s laptop on a desk showing a simple message feed, no readable text, no text"
+  ],
+  [
+   "2000s crowded tech conference, people typing on laptops, no text"
+  ],
+  [
+   "one single 2000s young designer with glasses at a laptop in a cafe, no text",
+   "one single 2000s young designer with glasses at a laptop in a cafe, different angle, close up, no text"
+  ],
+  [
+   "2000s office, people shaking their heads at a meeting, no text"
+  ],
+  [
+   "2000s laptop screens with pound signs spreading, no readable words, no text",
+   "2000s laptop screens with pound signs spreading, no readable words, different angle, close up, no text"
+  ],
+  [
+   "2000s california wildfire seen from a distance, people on phones, no text"
+  ],
+  [
+   "2009 computer screen with a clickable blue link, no readable text, no text"
+  ],
+  [
+   "modern phone screen with social media posts, no readable text, no text",
+   "modern phone screen with social media posts, no readable text, different angle, close up, no text"
+  ]
+ ],
+ "status": "queued",
+ "queue_pos": 7.994,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "YouTube search 2026-12-22: top similar video 1K views"
+}
