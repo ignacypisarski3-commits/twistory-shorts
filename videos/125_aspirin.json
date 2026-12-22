@@ -1,0 +1,94 @@
+{
+ "slug": "125_aspirin",
+ "title": "Aspirin Started as Tree Bark",
+ "desc": "For thousands of years people chewed willow bark for pain. In 1897 chemists at Bayer made a gentler version, acetylsalicylic acid, sold as Aspirin. After World War One, Bayer lost the Aspirin trademark in several countries.",
+ "tags": [
+  "#shorts",
+  "#history",
+  "#inventions",
+  "#didyouknow",
+  "#medicine"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "Aspirin started as tree bark.",
+   "label": null,
+   "fx": "boom"
+  },
+  {
+   "text": "For thousands of years, people chewed willow bark, or drank it in tea, to ease pain and fever.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Scientists later found the active ingredient. It worked, but it was harsh on the stomach.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "In eighteen ninety-seven, chemists at the German company Bayer made a gentler version.",
+   "label": "1897",
+   "fx": null
+  },
+  {
+   "text": "You see, they called it Aspirin, and sold it as a powder, then as tablets.",
+   "label": null,
+   "fx": "flash"
+  },
+  {
+   "text": "It became one of the best selling medicines in the world.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Then Germany lost World War One.",
+   "label": null,
+   "fx": "shake"
+  },
+  {
+   "text": "After the war, Bayer lost its Aspirin trademark in several countries.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "That's why, in places like America, anyone can sell aspirin today.",
+   "label": null,
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "white pills next to a piece of willow bark on a table, no text"
+  ],
+  [
+   "ancient healer peeling bark from a willow tree by a river, no text"
+  ],
+  [
+   "1800s chemist frowning at a beaker, holding his stomach, no text",
+   "1800s chemist frowning at a beaker, holding his stomach, different angle, close up, no text"
+  ],
+  [
+   "one single 1890s german chemist in a lab coat with glassware, no text"
+  ],
+  [
+   "1900s pharmacy counter with small glass bottles of white tablets, no readable text, no text"
+  ],
+  [
+   "1910s busy pharmacy with customers lined up, no text"
+  ],
+  [
+   "1919 diplomats signing a treaty in a grand hall, no text"
+  ],
+  [
+   "1920s factories in different countries making white tablets, no text"
+  ],
+  [
+   "modern supermarket shelf of pain relief medicine, no text"
+  ]
+ ],
+ "status": "queued",
+ "queue_pos": 7.9992,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "YouTube search 2026-12-22: top similar video 5K views"
+}

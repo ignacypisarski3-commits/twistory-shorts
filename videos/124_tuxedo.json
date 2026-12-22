@@ -1,0 +1,94 @@
+{
+ "slug": "124_tuxedo",
+ "title": "The Tuxedo Is Named After a Town",
+ "desc": "The tuxedo takes its name from Tuxedo Park, a wealthy enclave in New York. At its 1886 Autumn Ball, some young men turned up in short, tailless dinner jackets, a British style, and the look became known as the tuxedo.",
+ "tags": [
+  "#shorts",
+  "#history",
+  "#inventions",
+  "#didyouknow",
+  "#fashion"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "The tuxedo is named after a town in New York.",
+   "label": null,
+   "fx": "boom"
+  },
+  {
+   "text": "In the eighteen eighties, rich men wore long tailcoats to formal dinners.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "In England, the Prince of Wales liked a shorter, more comfortable jacket for evenings at home.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Some rich Americans brought the style back to a private club town called Tuxedo Park.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "In October eighteen eighty-six, the club held its first big Autumn Ball.",
+   "label": "1886",
+   "fx": null
+  },
+  {
+   "text": "You see, some young men turned up without tails on their jackets.",
+   "label": null,
+   "fx": "flash"
+  },
+  {
+   "text": "The newspapers wrote about the scandal.",
+   "label": null,
+   "fx": "shake"
+  },
+  {
+   "text": "People started calling the short jacket after the place where it caused a stir. The tuxedo.",
+   "label": "TUXEDO",
+   "fx": null
+  },
+  {
+   "text": "Now it's worn at weddings and award shows around the world.",
+   "label": null,
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "black tuxedo with a bow tie on a mannequin, close up, no text"
+  ],
+  [
+   "1880s gentlemen in long black tailcoats at a grand dinner, no text"
+  ],
+  [
+   "1880s english prince in a short black dinner jacket relaxing in a library, no text"
+  ],
+  [
+   "1880s autumn mansions in the woods of a private estate, new york, no text"
+  ],
+  [
+   "1880s grand ballroom with chandeliers and elegant couples, no text"
+  ],
+  [
+   "1880s young men in short black jackets walking into a ballroom, guests staring, no text"
+  ],
+  [
+   "1880s society ladies whispering behind fans, no text"
+  ],
+  [
+   "1890s tailor fitting a gentleman in a short black jacket, no text",
+   "1890s tailor fitting a gentleman in a short black jacket, different angle, close up, no text"
+  ],
+  [
+   "modern groom in a tuxedo at a wedding, no text"
+  ]
+ ],
+ "status": "queued",
+ "queue_pos": 7.999,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "YouTube search 2026-12-22: top similar video 1K views"
+}
