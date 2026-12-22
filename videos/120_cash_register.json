@@ -1,0 +1,94 @@
+{
+ "slug": "120_cash_register",
+ "title": "The Cash Register Was Invented to Catch Thieving Bartenders",
+ "desc": "Dayton saloon owner James Ritty suspected his staff of pocketing money. Inspired by a counter on a ship's propeller, he and his brother patented 'Ritty's Incorruptible Cashier' in 1879. The business later became NCR.",
+ "tags": [
+  "#shorts",
+  "#history",
+  "#inventions",
+  "#didyouknow",
+  "#business"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "The cash register was invented to catch bartenders stealing.",
+   "label": null,
+   "fx": "boom"
+  },
+  {
+   "text": "In the eighteen seventies, James Ritty owned a saloon in Dayton, Ohio.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Business was good, but the money kept disappearing.",
+   "label": null,
+   "fx": "shake"
+  },
+  {
+   "text": "He was so stressed, he went on a steamship trip to Europe to relax.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "You see, on board he saw a machine that counted how many times the propeller turned.",
+   "label": null,
+   "fx": "flash"
+  },
+  {
+   "text": "What if a machine could count every sale, out in the open?",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Back home, he and his brother built it. Every sale rang a bell, and showed the amount.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "In eighteen seventy-nine, they patented it as Ritty's Incorruptible Cashier.",
+   "label": "1879",
+   "fx": null
+  },
+  {
+   "text": "He sold the business, and it grew into a company that sold cash registers around the world.",
+   "label": null,
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "old brass cash register with a drawer open, close up, no text"
+  ],
+  [
+   "one single 1870s saloon owner with a mustache behind a wooden bar, no text"
+  ],
+  [
+   "1870s bartender secretly slipping coins into his pocket, no text"
+  ],
+  [
+   "1870s steamship crossing the ocean, a man on deck, no text"
+  ],
+  [
+   "1870s ship engine room with a brass counting dial, no text"
+  ],
+  [
+   "1870s man sketching a machine design on paper, no text"
+  ],
+  [
+   "1870s workshop, two brothers building a brass machine with number tabs, no text",
+   "1870s workshop, two brothers building a brass machine with number tabs, different angle, close up, no text"
+  ],
+  [
+   "1870s saloon with a new brass register on the bar, customers watching, no text"
+  ],
+  [
+   "1900s big factory building with workers making cash registers, no text"
+  ]
+ ],
+ "status": "queued",
+ "queue_pos": 7.998,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "YouTube search 2026-12-22: top similar video 39K views"
+}

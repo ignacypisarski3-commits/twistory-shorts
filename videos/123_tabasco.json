@@ -1,0 +1,94 @@
+{
+ "slug": "123_tabasco",
+ "title": "Tabasco Was First Sold in Old Cologne Bottles",
+ "desc": "Edmund McIlhenny grew peppers on Avery Island, Louisiana, and sold his first bottles of Tabasco sauce in 1869. The company's story says the early sauce went into used cologne bottles.",
+ "tags": [
+  "#shorts",
+  "#history",
+  "#inventions",
+  "#didyouknow",
+  "#food"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "The first Tabasco sauce was sold in cologne bottles.",
+   "label": null,
+   "fx": "boom"
+  },
+  {
+   "text": "After the American Civil War, Edmund McIlhenny lived on Avery Island in Louisiana.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Food there was bland, and he wanted something with a kick.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "He grew hot red peppers, and mashed them with salt from the island.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Then he let the mash age, and mixed it with vinegar.",
+   "label": null,
+   "fx": "flash"
+  },
+  {
+   "text": "You see, he had no proper bottles. So the story goes, he used small cologne bottles.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "In eighteen sixty-nine, he sold his first batch.",
+   "label": "1869",
+   "fx": null
+  },
+  {
+   "text": "People loved it, and soon it was sold across the country.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Today, it's still made on the same island, by the same family.",
+   "label": null,
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "small bottle of red hot sauce on a table, close up, no text"
+  ],
+  [
+   "one single 1860s southern gentleman in a waistcoat on a misty louisiana island, no text"
+  ],
+  [
+   "1860s plate of plain rice and beans on a wooden table, no text"
+  ],
+  [
+   "1860s man mashing red peppers with salt in a wooden barrel, no text"
+  ],
+  [
+   "1860s wooden barrels of red pepper mash in a dark shed, no text"
+  ],
+  [
+   "1860s small glass perfume bottles filled with red sauce, no labels, no text",
+   "1860s small glass perfume bottles filled with red sauce, no labels, different angle, close up, no text"
+  ],
+  [
+   "1860s market stall with tiny bottles of red sauce, no readable text, no text"
+  ],
+  [
+   "1890s grocery store shelf with small bottles of hot sauce, no text"
+  ],
+  [
+   "modern pepper field on a sunny louisiana island, no text"
+  ]
+ ],
+ "status": "queued",
+ "queue_pos": 7.9986,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "YouTube search 2026-12-22: top similar video 5K views"
+}

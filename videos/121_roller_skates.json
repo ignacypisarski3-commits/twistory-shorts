@@ -1,0 +1,94 @@
+{
+ "slug": "121_roller_skates",
+ "title": "The Inventor of Roller Skates Crashed Into a Mirror",
+ "desc": "Belgian inventor John Joseph Merlin is credited with early inline roller skates. At a 1760s masquerade at Carlisle House in London, he rolled in playing a violin, couldn't stop, and smashed into a huge, expensive mirror.",
+ "tags": [
+  "#shorts",
+  "#history",
+  "#inventions",
+  "#didyouknow",
+  "#weirdhistory"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "The man credited with inventing roller skates crashed into a mirror at a party.",
+   "label": null,
+   "fx": "boom"
+  },
+  {
+   "text": "John Joseph Merlin was a Belgian inventor living in London in the seventeen hundreds.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "He made clocks, musical instruments, and strange machines.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "He also built boots with small metal wheels in a line underneath.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "You see, he decided to show them off at a fancy masked ball in London.",
+   "label": null,
+   "fx": "flash"
+  },
+  {
+   "text": "He rolled in, playing a violin.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "But he had never learned how to stop, or turn.",
+   "label": null,
+   "fx": "shake"
+  },
+  {
+   "text": "He smashed straight into a huge, very expensive mirror. The violin and the mirror were destroyed.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "It took nearly a century before skates you could actually steer took off.",
+   "label": null,
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "vintage roller skates on a wooden floor, close up, no text"
+  ],
+  [
+   "one single 1760s inventor in a powdered wig in a workshop full of gadgets, no text"
+  ],
+  [
+   "1760s workshop with clocks, violins and gears, no text"
+  ],
+  [
+   "close up of 1760s leather boots with metal wheels in a row, no text"
+  ],
+  [
+   "1760s grand ballroom with chandeliers and guests in masks, no text"
+  ],
+  [
+   "1760s man in a wig gliding on wheeled boots while playing a violin, guests staring, no text"
+  ],
+  [
+   "1760s man on wheels speeding toward a giant mirror, panicked, no text"
+  ],
+  [
+   "1760s shattered ornate mirror, broken violin on the floor, shocked guests, no text",
+   "1760s shattered ornate mirror, broken violin on the floor, shocked guests, different angle, close up, no text"
+  ],
+  [
+   "1880s roller skating rink full of people, no text"
+  ]
+ ],
+ "status": "queued",
+ "queue_pos": 7.9982,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "YouTube search 2026-12-22: top similar video 26K views"
+}

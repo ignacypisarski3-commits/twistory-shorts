@@ -1,0 +1,97 @@
+{
+ "slug": "122_tenpin_bowling",
+ "title": "Bowling Has Ten Pins Because of a Ban",
+ "desc": "In 1841 Connecticut banned ninepin bowling alleys because of gambling. A popular story says alley owners simply added a tenth pin to get around the law, and ten-pin bowling was born.",
+ "tags": [
+  "#shorts",
+  "#history",
+  "#inventions",
+  "#didyouknow",
+  "#sports"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "Bowling might have ten pins because of a ban.",
+   "label": null,
+   "fx": "boom"
+  },
+  {
+   "text": "In the early eighteen hundreds, Americans played ninepins, with nine pins in a diamond.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "It was hugely popular in taverns. And so was betting on it.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Lawmakers said it led to gambling and drinking.",
+   "label": null,
+   "fx": "shake"
+  },
+  {
+   "text": "In eighteen forty-one, Connecticut banned ninepin alleys.",
+   "label": "1841",
+   "fx": null
+  },
+  {
+   "text": "You see, the story goes that tavern owners found a loophole.",
+   "label": null,
+   "fx": "flash"
+  },
+  {
+   "text": "The law said ninepins. So they added a tenth pin.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Historians aren't sure it really happened that way. But ten pins became the standard.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Today, millions of people go tenpin bowling. Maybe thanks to a loophole.",
+   "label": null,
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "ten white bowling pins standing on a polished lane, no text"
+  ],
+  [
+   "1830s tavern bowling lane with nine wooden pins in a diamond shape, no text"
+  ],
+  [
+   "1830s tavern crowd betting coins on a bowling game, no text",
+   "1830s tavern crowd betting coins on a bowling game, different angle, close up, no text"
+  ],
+  [
+   "1840s stern lawmakers in top hats in a meeting hall, no text"
+  ],
+  [
+   "1840s tavern owner reading a notice, upset, no readable text, no text"
+  ],
+  [
+   "1840s tavern owner grinning and holding up one extra wooden pin, no text"
+  ],
+  [
+   "1840s bowling lane with ten pins arranged in a triangle, no text",
+   "1840s bowling lane with ten pins arranged in a triangle, different angle, close up, no text"
+  ],
+  [
+   "1900s bowling alley with men in waistcoats bowling, no text",
+   "1900s bowling alley with men in waistcoats bowling, different angle, close up, no text"
+  ],
+  [
+   "modern bowling alley with neon lights and friends cheering a strike, no text",
+   "modern bowling alley with neon lights and friends cheering a strike, different angle, close up, no text"
+  ]
+ ],
+ "status": "queued",
+ "queue_pos": 7.9984,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "YouTube search 2026-12-22: top similar video 4K views"
+}
