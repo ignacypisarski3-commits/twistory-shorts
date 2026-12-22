@@ -1,0 +1,95 @@
+{
+ "slug": "61_traffic_cone",
+ "title": "The Traffic Cone Was Invented by a Street Painter",
+ "desc": "Street painter Charles Scanlon was tired of his freshly painted road lines being run over. In 1943 he patented a rubber safety marker, the traffic cone.",
+ "tags": [
+  "#shorts",
+  "#history",
+  "#inventions",
+  "#didyouknow",
+  "#roads"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "The traffic cone was invented by a man who was tired of cars ruining his paint.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Charles Scanlon painted lines on streets.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "But drivers kept driving right over his fresh paint.",
+   "label": null,
+   "fx": "shake"
+  },
+  {
+   "text": "The warning signs back then were heavy wooden barriers, or concrete blocks that wrecked cars that hit them.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "So he made something bright, cheap and soft. A hollow rubber cone.",
+   "label": null,
+   "fx": "flash"
+  },
+  {
+   "text": "If a car hit it, it just bent and bounced back.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "You see, he patented it in nineteen forty-three, in the middle of World War Two.",
+   "label": "1943",
+   "fx": null
+  },
+  {
+   "text": "A few years later, a rubber company started making them by the thousands.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Today, there are millions of them. All because one painter was fed up.",
+   "label": null,
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "orange traffic cones on a road with fresh white lines, no text"
+  ],
+  [
+   "one single 1940s worker in overalls painting a white line on a city street, no text"
+  ],
+  [
+   "1940s car driving through wet paint, worker throwing up his hands, no text"
+  ],
+  [
+   "1940s heavy wooden road barrier and a dented car, no text"
+  ],
+  [
+   "1940s man holding up a bright rubber cone in his garage workshop, no text",
+   "1940s man holding up a bright rubber cone in his garage workshop, different angle, close up, no text"
+  ],
+  [
+   "rubber cone bending under a car bumper and popping back up, no text"
+  ],
+  [
+   "1940s patent office clerk stamping papers, no readable text, no text"
+  ],
+  [
+   "1950s rubber factory with rows of cones, no text"
+  ],
+  [
+   "modern highway work zone with a long line of orange cones, no text",
+   "modern highway work zone with a long line of orange cones, different angle, close up, no text"
+  ]
+ ],
+ "status": "queued",
+ "queue_pos": 7.942,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "YouTube search 2026-12-22: top similar video 21K views"
+}

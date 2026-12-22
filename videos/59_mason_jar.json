@@ -1,0 +1,96 @@
+{
+ "slug": "59_mason_jar",
+ "title": "The Mason Jar Inventor Died Poor",
+ "desc": "Tinsmith John Landis Mason patented his screw-top canning jar in 1858. Competitors made millions from it after his patent ended, and Mason reportedly died a pauper in 1902.",
+ "tags": [
+  "#shorts",
+  "#history",
+  "#inventions",
+  "#didyouknow",
+  "#food"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "Millions of jars carry his name. But the man who invented the Mason jar reportedly died poor.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Before him, keeping food in jars was messy. Lids were sealed with wax, and often failed.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "John Landis Mason was a tinsmith in New York.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "In eighteen fifty-eight, he patented a glass jar with a screw-on metal lid.",
+   "label": "1858",
+   "fx": null
+  },
+  {
+   "text": "It sealed tight, and kept food safe for months.",
+   "label": null,
+   "fx": "flash"
+  },
+  {
+   "text": "You see, his patent didn't last forever. Once it ended, other companies started making his jars too.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Five brothers named Ball built a huge business making them.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Mason never got rich from it, and reportedly died a pauper in nineteen oh two.",
+   "label": "1902",
+   "fx": null
+  },
+  {
+   "text": "But every jar is still called a Mason jar.",
+   "label": null,
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "row of glass mason jars full of colorful preserves on a shelf, no text",
+   "old man sitting alone in a small 1900s room, no text"
+  ],
+  [
+   "1850s kitchen with jars sealed with wax, some spoiled and moldy, no text",
+   "1850s kitchen with jars sealed with wax, some spoiled and moldy, different angle, close up, no text"
+  ],
+  [
+   "one single 1850s tinsmith in an apron hammering metal in a workshop, no text"
+  ],
+  [
+   "close up of a metal lid screwing onto a glass jar thread, 1850s, no text"
+  ],
+  [
+   "1850s family pantry full of jars of fruit and vegetables, no text"
+  ],
+  [
+   "1880s glass factory with workers making jars by the thousands, no text",
+   "1880s glass factory with workers making jars by the thousands, different angle, close up, no text"
+  ],
+  [
+   "five 1880s brothers in suits standing proudly in front of a glass factory, no text"
+  ],
+  [
+   "simple 1900s grave in a small cemetery, autumn, no text"
+  ],
+  [
+   "modern cafe serving drinks in mason jars, sunny, no text"
+  ]
+ ],
+ "status": "queued",
+ "queue_pos": 7.94,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "YouTube search 2026-12-22: top similar video 6K views"
+}

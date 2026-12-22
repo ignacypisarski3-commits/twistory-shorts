@@ -1,0 +1,96 @@
+{
+ "slug": "60_elevator_brake",
+ "title": "The Man Who Made Elevators Safe Had Them Cut His Rope",
+ "desc": "In the 1850s Elisha Otis demonstrated his safety brake at the Crystal Palace in New York by riding a platform up and having the rope cut. The brake caught it, and tall buildings became practical.",
+ "tags": [
+  "#shorts",
+  "#history",
+  "#inventions",
+  "#didyouknow",
+  "#engineering"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "To prove elevators were safe, one man had someone cut the rope holding him in the air.",
+   "label": null,
+   "fx": "boom"
+  },
+  {
+   "text": "In the eighteen fifties, people were afraid of elevators.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "If the rope snapped, the platform would crash to the ground.",
+   "label": null,
+   "fx": "shake"
+  },
+  {
+   "text": "An inventor named Elisha Otis designed a safety brake. If the rope broke, metal teeth would catch the platform.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "But nobody believed it would work.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "So at the Crystal Palace in New York, he stood on a platform high above a crowd. And ordered the rope cut.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "You see, the platform dropped only a few inches, and stopped.",
+   "label": null,
+   "fx": "flash"
+  },
+  {
+   "text": "He reportedly called out to the crowd, all safe, gentlemen.",
+   "label": "ALL SAFE",
+   "fx": null
+  },
+  {
+   "text": "Safe elevators meant buildings could keep going up. And skyscrapers were next.",
+   "label": null,
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "1850s man standing on a raised wooden platform, crowd gasping below, no text"
+  ],
+  [
+   "1850s workers nervously watching a crate lifted by a rope hoist, no text"
+  ],
+  [
+   "1850s rope snapping above a falling wooden platform, workers shouting, no text"
+  ],
+  [
+   "one single 1850s inventor with a beard examining a metal ratchet brake, no text",
+   "close up of metal teeth catching on a toothed rail, no text"
+  ],
+  [
+   "1850s businessmen shaking their heads, unconvinced, no text"
+  ],
+  [
+   "1850s grand glass exhibition hall full of people, no text",
+   "1850s assistant swinging an axe at a thick rope, no text"
+  ],
+  [
+   "wooden platform caught safely a few inches lower, man raising his hat, no text"
+  ],
+  [
+   "1850s crowd cheering and clapping in a glass hall, no text"
+  ],
+  [
+   "1890s city skyline with tall buildings under construction, no text",
+   "modern city skyline full of skyscrapers at sunset, no text"
+  ]
+ ],
+ "status": "queued",
+ "queue_pos": 7.941,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "YouTube search 2026-12-22: top similar video 750K views"
+}

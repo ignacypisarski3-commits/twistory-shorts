@@ -1,0 +1,94 @@
+{
+ "slug": "62_coat_hanger",
+ "title": "The Wire Coat Hanger Was Invented Because the Hooks Were Full",
+ "desc": "The popular story says Albert Parkhouse, a worker at a wire company in Jackson, Michigan, bent a wire into a hanger in 1903 because all the coat hooks were taken. The patent went to someone else.",
+ "tags": [
+  "#shorts",
+  "#history",
+  "#inventions",
+  "#didyouknow",
+  "#weirdhistory"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "The wire coat hanger was invented because all the coat hooks were taken.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "In nineteen oh three, Albert Parkhouse worked at a wire company in Jackson, Michigan.",
+   "label": "1903",
+   "fx": null
+  },
+  {
+   "text": "The story goes that one cold morning, he arrived at work and every single hook was full.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "So he grabbed a piece of wire and bent it.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Two loops for the shoulders, and a hook on top.",
+   "label": null,
+   "fx": "flash"
+  },
+  {
+   "text": "He hung his coat on it, and got back to work.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "You see, his boss noticed. And a patent for a wire hanger was later filed, but not in Albert's name.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "The company started making them by the thousands.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "And according to the story, Albert never made a penny from it.",
+   "label": null,
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "wire coat hangers on a closet rail, no text"
+  ],
+  [
+   "one single 1900s factory worker in a cap arriving at work, cold morning, no text"
+  ],
+  [
+   "1900s worker holding his coat, staring at full coat hooks, no text"
+  ],
+  [
+   "close up of hands bending a piece of wire with pliers, no text"
+  ],
+  [
+   "simple bent wire hanger with a coat hanging on it, 1900s, no text"
+  ],
+  [
+   "1900s worker hanging his coat on a wire hanger on a pipe, no text"
+  ],
+  [
+   "1900s factory boss in a suit holding the wire hanger, smiling greedily, no text",
+   "1900s patent document with a hanger drawing, no readable text, no text"
+  ],
+  [
+   "1900s factory with piles of wire coat hangers, no text"
+  ],
+  [
+   "modern closet full of wire hangers, no text"
+  ]
+ ],
+ "status": "queued",
+ "queue_pos": 7.943,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "YouTube search 2026-12-22: top similar video 2K views"
+}

@@ -1,0 +1,95 @@
+{
+ "slug": "63_rubber_band",
+ "title": "The Rubber Band Was Patented to Hold Paper Together",
+ "desc": "On 17 March 1845, Stephen Perry of Messers Perry and Co, a London rubber company, patented elastic bands made from vulcanised rubber.",
+ "tags": [
+  "#shorts",
+  "#history",
+  "#inventions",
+  "#didyouknow",
+  "#london"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "The rubber band is older than the light bulb.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Before vulcanized rubber, natural rubber went sticky in the heat and cracked in the cold.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Then inventors learned to cook it with sulfur, making it strong and stretchy.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "In London, a company called Perry and Co made pens and office supplies.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "You see, Stephen Perry saw what the new rubber could do. He cut it into loops, to hold papers and envelopes together.",
+   "label": null,
+   "fx": "flash"
+  },
+  {
+   "text": "On the seventeenth of March, eighteen forty-five, he patented the rubber band.",
+   "label": "1845",
+   "fx": null
+  },
+  {
+   "text": "Offices loved it. No more string, no more pins.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Today, billions of them are made every year.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "And they're still holding things together, almost two hundred years later.",
+   "label": null,
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "pile of colorful rubber bands on a desk, no text"
+  ],
+  [
+   "melting sticky rubber in summer heat, no text"
+  ],
+  [
+   "1840s workers heating rubber in a big iron pot with yellow sulfur, no text"
+  ],
+  [
+   "1840s london office supply shop with pens and paper, no text"
+  ],
+  [
+   "1840s man cutting a rubber tube into thin rings, no text",
+   "stack of victorian letters held together with a rubber band, no text"
+  ],
+  [
+   "1845 patent document with a seal, no readable text, no text"
+  ],
+  [
+   "victorian clerks bundling papers with rubber bands at desks, no text",
+   "victorian clerks bundling papers with rubber bands at desks, different angle, close up, no text"
+  ],
+  [
+   "factory machine cutting thousands of rubber bands, no text"
+  ],
+  [
+   "modern hand wrapping a rubber band around a bunch of pencils, no text"
+  ]
+ ],
+ "status": "queued",
+ "queue_pos": 7.944,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "YouTube search 2026-12-22: top similar video 25K views"
+}
