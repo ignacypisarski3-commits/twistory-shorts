@@ -1,0 +1,96 @@
+{
+ "slug": "70_safety_pin",
+ "title": "The Safety Pin Was Invented to Pay Off a $15 Debt",
+ "desc": "Walter Hunt patented the safety pin on April 10, 1849, reportedly after twisting a piece of wire for a few hours to settle a $15 debt. He sold the rights for $400.",
+ "tags": [
+  "#shorts",
+  "#history",
+  "#inventions",
+  "#didyouknow",
+  "#money"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "The safety pin was invented by a man trying to pay off a fifteen dollar debt.",
+   "label": null,
+   "fx": "boom"
+  },
+  {
+   "text": "Walter Hunt was a New York inventor with lots of ideas, and very little money.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "He owed fifteen dollars to a man who drew his patent drawings. And the man wanted it back.",
+   "label": null,
+   "fx": "shake"
+  },
+  {
+   "text": "So Hunt sat down with a piece of brass wire, and started twisting.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Within a few hours, he had made a pin with a coil spring, and a little cap to cover the sharp point.",
+   "label": null,
+   "fx": "flash"
+  },
+  {
+   "text": "No more stabbing yourself on a loose pin.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "In eighteen forty-nine, he patented it.",
+   "label": "1849",
+   "fx": null
+  },
+  {
+   "text": "You see, then he sold all the rights for four hundred dollars. He paid the debt, and had money left over.",
+   "label": "$400",
+   "fx": null
+  },
+  {
+   "text": "Since then, billions of safety pins have been made. And Hunt never got another cent from them.",
+   "label": null,
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "close up of a shiny safety pin on fabric, no text"
+  ],
+  [
+   "one single 1840s inventor in a waistcoat in a cluttered new york workshop, no text"
+  ],
+  [
+   "1840s draftsman in a top hat knocking impatiently at a workshop door, no text",
+   "1840s draftsman in a top hat knocking impatiently at a workshop door, different angle, close up, no text"
+  ],
+  [
+   "close up of 1840s hands twisting a piece of brass wire, no text"
+  ],
+  [
+   "close up of an early brass safety pin with a coil and a clasp, 1840s workbench, no text"
+  ],
+  [
+   "1840s woman pinning fabric without pricking her finger, smiling, no text"
+  ],
+  [
+   "1849 patent drawing of a pin on old paper, no readable text, no text"
+  ],
+  [
+   "1840s man handing over a small bag of coins to the draftsman, no text",
+   "1840s man handing over a small bag of coins to the draftsman, different angle, close up, no text"
+  ],
+  [
+   "huge pile of safety pins in a factory bin, no text",
+   "modern baby nappy fastened with a safety pin, no text"
+  ]
+ ],
+ "status": "queued",
+ "queue_pos": 7.951,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "YouTube search 2026-12-22: top similar video 84K views"
+}

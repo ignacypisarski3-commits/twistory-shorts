@@ -1,0 +1,97 @@
+{
+ "slug": "73_alarm_clock",
+ "title": "The First American Alarm Clock Could Only Ring at 4 AM",
+ "desc": "In 1787 Levi Hutchins of Concord, New Hampshire built an alarm clock for himself. It rang only at 4 a.m., his wake-up time, and he never patented it.",
+ "tags": [
+  "#shorts",
+  "#history",
+  "#inventions",
+  "#didyouknow",
+  "#weirdhistory"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "The first alarm clock in America could only ring at one time. Four in the morning.",
+   "label": "4:00 AM",
+   "fx": "boom"
+  },
+  {
+   "text": "In seventeen eighty-seven, Levi Hutchins was a clockmaker in Concord, New Hampshire.",
+   "label": "1787",
+   "fx": null
+  },
+  {
+   "text": "He had a strict rule. Wake up before the sun.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "But he kept sleeping in.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "So he built a clock with a bell inside, set to ring at four AM.",
+   "label": null,
+   "fx": "flash"
+  },
+  {
+   "text": "You see, it couldn't be changed. Four o'clock, every single day.",
+   "label": null,
+   "fx": "shake"
+  },
+  {
+   "text": "He never patented it, and never sold it. He just wanted to get up on time.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "About sixty years later, a Frenchman patented an alarm you could set to any time.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "And today, most of us just hit snooze.",
+   "label": null,
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "old wooden clock showing four o'clock in a dark bedroom, no text",
+   "old wooden clock showing four o'clock in a dark bedroom, different angle, close up, no text"
+  ],
+  [
+   "one single 1780s american clockmaker in a waistcoat in a candle lit workshop, no text"
+  ],
+  [
+   "1780s man sitting up in bed in the dark, candle on the table, no text",
+   "1780s man sitting up in bed in the dark, candle on the table, different angle, close up, no text"
+  ],
+  [
+   "1780s man asleep in bed with sunlight streaming in, late, no text"
+  ],
+  [
+   "inside of a wooden clock with gears and a small bell, 1780s, no text"
+  ],
+  [
+   "1780s man jumping out of bed as a bell clangs in the dark, no text",
+   "1780s man jumping out of bed as a bell clangs in the dark, different angle, close up, no text"
+  ],
+  [
+   "1780s man happily working in his workshop at dawn, no text",
+   "1780s man happily working in his workshop at dawn, different angle, close up, no text"
+  ],
+  [
+   "1840s french clockmaker with a small brass alarm clock, no text"
+  ],
+  [
+   "modern person in bed slapping a phone alarm, funny, no text"
+  ]
+ ],
+ "status": "queued",
+ "queue_pos": 7.954,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "YouTube search 2026-12-22: top similar video 24K views"
+}

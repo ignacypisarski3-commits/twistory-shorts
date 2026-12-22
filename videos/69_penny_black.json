@@ -1,0 +1,98 @@
+{
+ "slug": "69_penny_black",
+ "title": "Before Stamps, the Person Receiving a Letter Paid",
+ "desc": "Before 1840, British letters were usually paid for by the receiver, priced by distance. Rowland Hill's reform brought a flat penny rate and the world's first stamp, the Penny Black.",
+ "tags": [
+  "#shorts",
+  "#history",
+  "#inventions",
+  "#didyouknow",
+  "#uk"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "Before stamps, you paid to receive a letter, not to send one.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "In Britain, the price depended on how far the letter traveled, and how many sheets it had.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "A long letter from far away could cost a lot. And many people couldn't afford their own mail.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "A teacher named Rowland Hill had a radical idea.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "One cheap price for everywhere in the country. Paid by the sender, in advance.",
+   "label": null,
+   "fx": "flash"
+  },
+  {
+   "text": "You see, to prove it was paid, you'd stick a little printed label on the letter.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "In eighteen forty, the world's first stamp went on sale. The Penny Black.",
+   "label": "1840",
+   "fx": null
+  },
+  {
+   "text": "There was one problem. The red ink used to cancel it was hard to see, and easy to clean off, so people reused stamps.",
+   "label": null,
+   "fx": "shake"
+  },
+  {
+   "text": "So the next year, Britain switched to red stamps. But the idea had already gone around the world.",
+   "label": null,
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "1830s postman handing a letter to a man counting coins at his door, no text"
+  ],
+  [
+   "1830s post office clerk weighing letters on a brass scale, no text"
+  ],
+  [
+   "1830s poor family looking sadly at a letter they can't pay for, no text",
+   "1830s pile of undelivered letters in a post office, no text"
+  ],
+  [
+   "one single 1830s english gentleman with a long face writing at a desk, no text"
+  ],
+  [
+   "map of victorian britain with letters flying between towns, no text",
+   "map of victorian britain with letters flying between towns, no text, different angle, close up"
+  ],
+  [
+   "close up of a hand sticking a small black stamp on an envelope, no text"
+  ],
+  [
+   "sheet of small black stamps with a queen's profile, no readable text, no text",
+   "sheet of small black stamps with a queen's profile, no readable text, different angle, close up, no text"
+  ],
+  [
+   "victorian man secretly washing a used stamp in a bowl of water, no text",
+   "victorian man secretly washing a used stamp in a bowl of water, different angle, close up, no text"
+  ],
+  [
+   "sheet of small red stamps, victorian, no text",
+   "modern mailbox full of letters with stamps, no text"
+  ]
+ ],
+ "status": "queued",
+ "queue_pos": 7.95,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "YouTube search 2026-12-22: top similar video 23K views"
+}

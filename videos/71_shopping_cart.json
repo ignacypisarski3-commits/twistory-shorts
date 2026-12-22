@@ -1,0 +1,96 @@
+{
+ "slug": "71_shopping_cart",
+ "title": "Nobody Wanted to Use the First Shopping Cart",
+ "desc": "Sylvan Goldman, who owned Humpty Dumpty supermarkets in Oklahoma City, built the first shopping cart in 1937 from a folding chair. Shoppers refused to use it, so he hired people to push carts around the store.",
+ "tags": [
+  "#shorts",
+  "#history",
+  "#inventions",
+  "#didyouknow",
+  "#shopping"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "When the shopping cart was invented, nobody wanted to use it.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "In the nineteen thirties, shoppers carried hand baskets. When the basket was full, they stopped buying.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Sylvan Goldman owned grocery stores in Oklahoma City, and he wanted people to buy more.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "One night, he looked at a folding chair, and had an idea.",
+   "label": null,
+   "fx": "flash"
+  },
+  {
+   "text": "Put wheels on the legs, and two baskets on the seat.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "In nineteen thirty-seven, his shopping carts rolled into his stores.",
+   "label": "1937",
+   "fx": null
+  },
+  {
+   "text": "But men said it made them look weak. Women said it looked like pushing a baby carriage.",
+   "label": null,
+   "fx": "shake"
+  },
+  {
+   "text": "You see, so Goldman hired people to push carts around the store, pretending to shop.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Real shoppers copied them. Today, it's hard to imagine a supermarket without carts.",
+   "label": null,
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "1930s grocery store aisle with an empty metal shopping cart, shoppers ignoring it, no text"
+  ],
+  [
+   "1930s woman carrying a heavy full wicker basket in a grocery store, no text",
+   "1930s woman carrying a heavy full wicker basket in a grocery store, different angle, close up, no text"
+  ],
+  [
+   "one single 1930s businessman in a suit standing in his grocery store, no text"
+  ],
+  [
+   "1930s office at night, a man staring at a wooden folding chair, no text"
+  ],
+  [
+   "1930s workshop, a folding chair frame with wheels and two wire baskets, no text"
+  ],
+  [
+   "row of 1930s folding shopping carts at a grocery store entrance, no text"
+  ],
+  [
+   "1930s man frowning at a shopping cart, no text",
+   "1930s woman shaking her head at a cart, no text"
+  ],
+  [
+   "1930s actors happily pushing full shopping carts in a grocery store, no text"
+  ],
+  [
+   "1950s supermarket full of shoppers with carts, no text",
+   "modern supermarket parking lot full of shopping carts, no text"
+  ]
+ ],
+ "status": "queued",
+ "queue_pos": 7.952,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "YouTube search 2026-12-22: top similar video 387K views"
+}

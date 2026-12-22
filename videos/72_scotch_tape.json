@@ -1,0 +1,95 @@
+{
+ "slug": "72_scotch_tape",
+ "title": "Scotch Tape Got Its Name From an Insult",
+ "desc": "In the 1920s, 3M engineer Richard Drew made masking tape for car painters. A frustrated painter told him to take it back to his 'Scotch' bosses, meaning cheap, and the name stuck.",
+ "tags": [
+  "#shorts",
+  "#history",
+  "#inventions",
+  "#didyouknow",
+  "#brands"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "Scotch tape was named after an insult.",
+   "label": null,
+   "fx": "boom"
+  },
+  {
+   "text": "In the nineteen twenties, two-tone cars were all the rage.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "But painting them was a nightmare. The tape painters used ripped the old paint off with it.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "A young lab worker at the 3M company named Richard Drew saw this, and made a gentler tape.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "To save money, it only had glue on the edges.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "You see, it fell straight off the car.",
+   "label": null,
+   "fx": "shake"
+  },
+  {
+   "text": "The story goes that the painter snapped, take this tape back to your Scotch bosses, and tell them to put more glue on it.",
+   "label": null,
+   "fx": "flash"
+  },
+  {
+   "text": "Back then, Scotch was a slang word for cheap.",
+   "label": "CHEAP",
+   "fx": null
+  },
+  {
+   "text": "3M fixed the tape, and kept the name. Scotch tape is still sold today.",
+   "label": null,
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "roll of clear sticky tape on a desk, no text"
+  ],
+  [
+   "1920s shiny two tone car in cream and red, no text"
+  ],
+  [
+   "1920s car painter angrily peeling tape that pulls paint off a car, no text",
+   "1920s car painter angrily peeling tape that pulls paint off a car, different angle, close up, no text"
+  ],
+  [
+   "one single 1920s young man in a lab coat testing tape on a metal panel, no text"
+  ],
+  [
+   "close up of a wide paper tape with glue only along the edges, no text"
+  ],
+  [
+   "1920s strip of tape falling off a car door, painter frowning, no text"
+  ],
+  [
+   "1920s angry car painter shouting and pointing, holding a roll of tape, no text"
+  ],
+  [
+   "1920s businessmen in suits looking embarrassed in an office, no text"
+  ],
+  [
+   "1930s roll of clear tape in a tartan box, no readable text, no text",
+   "modern hands wrapping a present with clear tape, no text"
+  ]
+ ],
+ "status": "queued",
+ "queue_pos": 7.953,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "YouTube search 2026-12-22: top similar video 858K views"
+}
