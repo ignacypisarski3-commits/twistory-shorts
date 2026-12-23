@@ -90,8 +90,9 @@
    "modern busy intersection with traffic lights at dusk, no text"
   ]
  ],
- "status": "queued",
+ "status": "duplicate",
  "queue_pos": 7.995,
  "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
- "view_check": "YouTube search 2026-12-22: top similar video 13K views"
+ "view_check": "YouTube search 2026-12-22: top similar video 13K views",
+ "note": "duplicate of an earlier Twistory video; not posted"
 }
