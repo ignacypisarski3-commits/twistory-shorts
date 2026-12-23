@@ -372,8 +372,9 @@ def segments(script, beats):
         except Exception:
             pass
         for k, pth in enumerate(paths):
+            # no hook clip: the opening shot gets a stronger "fake hook" camera move instead
             segs.append({"s": cuts[k], "e": cuts[k + 1], "path": pth, "beat": bi,
-                         "move": MOVES[(len(segs) * 3 + bi) % len(MOVES)]})
+                         "move": "hook" if (bi == 0 and k == 0) else MOVES[(len(segs) * 3 + bi) % len(MOVES)]})
     if script.get("pace") == "fast" or os.environ.get("PACE") == "fast":
         segs = fast_cuts(segs)
     return segs
@@ -471,12 +472,19 @@ def render(script, index, preview=None):
           move = sg["move"]; u = clamp(st / max(sdur, 0.1))
           ease = u * u * (3 - 2 * u)
           z = {"in": 1.0 + 0.13 * ease, "out": 1.13 - 0.13 * ease}.get(move, 1.09)
+          if move == "hook":
+              # fake hook clip: fast-then-settling push-in, slow drift and a light handheld sway
+              hk = 1 - (1 - clamp(st / max(sdur, 0.1))) ** 2.2
+              z = 1.0 + 0.34 * hk
           z *= 1 + 0.07 * math.exp(-st * 11)
           z *= sg.get("zoom", 1.0)
           ch = IH / z; cw = ch * W / H
           if cw > IW: cw = IW; ch = cw * H / W
           cx, cy = (IW * sg["focus"][0], IH * sg["focus"][1]) if "focus" in sg else (IW / 2, IH / 2)
           mx, my = (IW - cw) / 2, (IH - ch) / 2
+          if move == "hook":
+              cx += IW * (0.035 * hk + 0.012 * math.sin(st * 1.7))
+              cy += IH * (-0.02 * hk + 0.008 * math.cos(st * 1.3))
           if move == "left": cx += mx * (0.8 - 1.6 * ease)
           elif move == "right": cx -= mx * (0.8 - 1.6 * ease)
           elif move == "up": cy += my * (0.8 - 1.6 * ease)
