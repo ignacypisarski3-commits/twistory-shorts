@@ -1,0 +1,86 @@
+{
+ "slug": "si227_joker",
+ "title": "The Joker Card Was Invented for One Game",
+ "desc": "Standard decks had no joker until Americans added one in the 1860s for the game Euchre, as the highest trump, the 'best bower'. The name may come from 'Juker', an old name for euchre.",
+ "tags": [
+  "#shorts",
+  "#didyouknow",
+  "#history",
+  "#games",
+  "#cards"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "The joker card was invented for just one game.",
+   "label": null,
+   "fx": "boom"
+  },
+  {
+   "text": "For centuries, decks had fifty-two cards. No joker.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "In the eighteen sixties, Americans loved a game called Euchre.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Euchre needed an extra top card, the best bower.",
+   "label": null,
+   "fx": "flash"
+  },
+  {
+   "text": "You see, card makers added a special fifty-third card.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Its name may come from Juker, an old name for Euchre.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Later, it became a jester, a joker.",
+   "label": null,
+   "fx": "shake"
+  },
+  {
+   "text": "Now it's in almost every deck, even if many games ignore it.",
+   "label": null,
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "joker playing card on a table, close up, no letters"
+  ],
+  [
+   "1700s deck of cards spread on a table, no text",
+   "1700s deck of cards spread on a table, different angle, close up, no text"
+  ],
+  [
+   "1860s men playing cards in a saloon, no text"
+  ],
+  [
+   "1860s card held up triumphantly, no text"
+  ],
+  [
+   "1860s card printer adding a new design, no text"
+  ],
+  [
+   "1860s handwritten score card, no readable text, no text"
+  ],
+  [
+   "old jester illustration on a card, no text"
+  ],
+  [
+   "modern deck with two jokers set aside, no text"
+  ]
+ ],
+ "status": "draft",
+ "queue_pos": 227,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "Sounds of Insomnia new topic; YouTube search 2026-12-24: top similar video 638K views (euchre how-to) (under 1M)"
+}

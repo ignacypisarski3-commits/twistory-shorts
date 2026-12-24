@@ -1,0 +1,85 @@
+{
+ "slug": "si220_chess_queen",
+ "title": "The Chess Queen Was Once the Weakest Piece",
+ "desc": "In medieval chess, the piece beside the king was a counsellor that moved one square diagonally. Around the late 1400s in Spain, the queen gained her modern powers; some historians link this to Queen Isabella of Castile.",
+ "tags": [
+  "#shorts",
+  "#didyouknow",
+  "#history",
+  "#games",
+  "#chess"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "The queen used to be the weakest piece in chess.",
+   "label": null,
+   "fx": "boom"
+  },
+  {
+   "text": "Chess came to Europe from Persia.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "The piece next to the king was an advisor.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "It could only move one square diagonally.",
+   "label": null,
+   "fx": "shake"
+  },
+  {
+   "text": "In Europe, it became a queen, but stayed weak.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "You see, in the late fourteen hundreds in Spain, the queen suddenly got huge powers.",
+   "label": null,
+   "fx": "flash"
+  },
+  {
+   "text": "Some historians link it to the powerful Queen Isabella of Castile.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Players called it mad queen chess, and it stuck.",
+   "label": null,
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "chess queen piece glowing on a board, dramatic light, no text"
+  ],
+  [
+   "medieval persian men playing chess on a carpet, no text"
+  ],
+  [
+   "medieval chess advisor piece on a board, no text"
+  ],
+  [
+   "chess piece moving one small step, no text"
+  ],
+  [
+   "medieval nobles playing chess in a castle, no text"
+  ],
+  [
+   "1400s spanish court, chess queen sweeping across the board, no text"
+  ],
+  [
+   "one single 1400s spanish queen in a crown on a throne, no text"
+  ],
+  [
+   "modern chess tournament, queen capturing a piece, no text"
+  ]
+ ],
+ "status": "draft",
+ "queue_pos": 220,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "Sounds of Insomnia new topic; YouTube search 2026-12-24: top similar video 1K views (under 1M)"
+}

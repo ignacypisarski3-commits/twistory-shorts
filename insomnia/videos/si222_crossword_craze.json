@@ -1,0 +1,86 @@
+{
+ "slug": "si222_crossword_craze",
+ "title": "America Once Panicked About Crosswords",
+ "desc": "In 1924, Simon & Schuster's first crossword book started a craze. Dictionary sales soared, a railroad put dictionaries on its trains, and The New York Times sneered at the fad, not publishing its own crossword until 1942.",
+ "tags": [
+  "#shorts",
+  "#didyouknow",
+  "#history",
+  "#games",
+  "#puzzles"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "In the nineteen twenties, America panicked about crossword puzzles.",
+   "label": null,
+   "fx": "boom"
+  },
+  {
+   "text": "In nineteen twenty-four, a new publisher printed a book of crosswords.",
+   "label": "1924",
+   "fx": null
+  },
+  {
+   "text": "It was a huge hit.",
+   "label": null,
+   "fx": "flash"
+  },
+  {
+   "text": "People solved them everywhere. On trains, at work, at dinner.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Dictionary sales shot up, and one railroad put dictionaries on its trains.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "You see, critics called it a silly waste of time.",
+   "label": null,
+   "fx": "shake"
+  },
+  {
+   "text": "The New York Times sneered, and didn't run its own crossword until nineteen forty-two.",
+   "label": "1942",
+   "fx": null
+  },
+  {
+   "text": "Now its crossword is one of the most famous in the world.",
+   "label": null,
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "1920s people on a train all solving crosswords, no text"
+  ],
+  [
+   "1920s small publishing office with stacks of books, no text"
+  ],
+  [
+   "1920s bookshop with crowds buying puzzle books, no text"
+  ],
+  [
+   "1920s office workers solving puzzles at their desks, no text",
+   "1920s office workers solving puzzles at their desks, different angle, close up, no text"
+  ],
+  [
+   "1920s train carriage with dictionaries on a shelf, no text"
+  ],
+  [
+   "1920s stern newspaper editor shaking his head, no text"
+  ],
+  [
+   "1940s newspaper with a crossword grid, no readable text, no text"
+  ],
+  [
+   "person solving a crossword with coffee, no text"
+  ]
+ ],
+ "status": "draft",
+ "queue_pos": 222,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "Sounds of Insomnia new topic; YouTube search 2026-12-24: top similar video 4K views (under 1M)"
+}

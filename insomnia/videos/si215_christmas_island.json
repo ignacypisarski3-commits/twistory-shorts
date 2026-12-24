@@ -1,0 +1,85 @@
+{
+ "slug": "si215_christmas_island",
+ "title": "Christmas Island Was Named on Christmas Day",
+ "desc": "Captain William Mynors of the East India Company ship Royal Mary named Christmas Island in the Indian Ocean when he sailed past on Christmas Day 1643. It's now famous for the migration of tens of millions of red crabs.",
+ "tags": [
+  "#shorts",
+  "#didyouknow",
+  "#christmas",
+  "#history",
+  "#nature"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "There's an island named after Christmas, and it's covered in red crabs.",
+   "label": null,
+   "fx": "boom"
+  },
+  {
+   "text": "On Christmas Day, sixteen forty-three, a ship sailed through the Indian Ocean.",
+   "label": "1643",
+   "fx": null
+  },
+  {
+   "text": "Its captain, William Mynors, saw an island nobody had named.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "You see, because it was Christmas, he called it Christmas Island.",
+   "label": null,
+   "fx": "flash"
+  },
+  {
+   "text": "Today, it's famous for something amazing.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Every year, tens of millions of red crabs march from the forest to the sea.",
+   "label": null,
+   "fx": "shake"
+  },
+  {
+   "text": "Roads close, and bridges are built just for crabs.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "A Christmas island that turns red every year.",
+   "label": null,
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "millions of red crabs crossing a road on a tropical island, no text"
+  ],
+  [
+   "1600s sailing ship on a tropical ocean, no text"
+  ],
+  [
+   "one single 1600s english captain with a spyglass on deck, no text"
+  ],
+  [
+   "1600s ship passing a green jungle island, no text"
+  ],
+  [
+   "jungle island coastline at sunrise, no text"
+  ],
+  [
+   "red crabs covering a beach and rocks, no text"
+  ],
+  [
+   "small crab bridge over a road, crabs crossing, no text"
+  ],
+  [
+   "aerial view of red crabs carpeting the island, no text"
+  ]
+ ],
+ "status": "draft",
+ "queue_pos": 215,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "Sounds of Insomnia new topic; YouTube search 2026-12-24: top similar video 64K views (under 1M)"
+}

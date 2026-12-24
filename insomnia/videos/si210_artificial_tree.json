@@ -1,0 +1,85 @@
+{
+ "slug": "si210_artificial_tree",
+ "title": "Artificial Christmas Trees Were Made by a Toilet Brush Company",
+ "desc": "In 1800s Germany, deforestation inspired trees of dyed goose feathers. In the 1930s, Britain's Addis brush company used its toilet brush machinery to make artificial trees from green bristles.",
+ "tags": [
+  "#shorts",
+  "#didyouknow",
+  "#christmas",
+  "#history",
+  "#christmas"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "Artificial Christmas trees were made by a toilet brush company.",
+   "label": null,
+   "fx": "boom"
+  },
+  {
+   "text": "In eighteen hundreds Germany, so many trees were cut that forests suffered.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "So people made trees out of goose feathers dyed green.",
+   "label": null,
+   "fx": "flash"
+  },
+  {
+   "text": "You see, in the nineteen thirties, a British brush company had an idea.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "They used their toilet brush machines to make trees.",
+   "label": null,
+   "fx": "shake"
+  },
+  {
+   "text": "Green bristles twisted onto wire branches.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "They were cheaper, and didn't drop needles.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Now millions of fake trees go up every December.",
+   "label": null,
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "green bristle christmas tree with ornaments, no text"
+  ],
+  [
+   "1800s german forest with many stumps, no text"
+  ],
+  [
+   "1800s small feather tree with tiny ornaments, no text"
+  ],
+  [
+   "one single 1930s english factory manager among brush machines, no text"
+  ],
+  [
+   "1930s machine twisting green bristles onto wire, no text"
+  ],
+  [
+   "close up of green bristle branches, no text"
+  ],
+  [
+   "1930s family decorating a bristle tree, no text"
+  ],
+  [
+   "modern artificial christmas tree glowing in a living room, no text"
+  ]
+ ],
+ "status": "draft",
+ "queue_pos": 210,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "Sounds of Insomnia new topic; YouTube search 2026-12-24: top similar video 191K views (under 1M)"
+}

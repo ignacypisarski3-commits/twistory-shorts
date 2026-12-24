@@ -1,0 +1,85 @@
+{
+ "slug": "si204_tinsel",
+ "title": "Tinsel Used to Be Real Silver",
+ "desc": "Tinsel was invented in Nuremberg around 1610 from thin strips of real silver. It tarnished in candle smoke, so cheaper metals replaced it, including lead, which the US pushed out in the 1970s.",
+ "tags": [
+  "#shorts",
+  "#didyouknow",
+  "#christmas",
+  "#history",
+  "#christmas"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "Christmas tinsel used to be made of real silver.",
+   "label": null,
+   "fx": "boom"
+  },
+  {
+   "text": "Around sixteen ten, craftsmen in Nuremberg, Germany hammered silver into thin strips.",
+   "label": "1610",
+   "fx": null
+  },
+  {
+   "text": "They hung them on trees to sparkle in the candlelight.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "You see, real silver turned black from candle smoke.",
+   "label": null,
+   "fx": "shake"
+  },
+  {
+   "text": "So makers tried cheaper metals.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "For a while, tinsel was even made with lead.",
+   "label": null,
+   "fx": "flash"
+  },
+  {
+   "text": "In the nineteen seventies, lead tinsel was pushed out in America.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Now it's plastic, and nobody worries about tarnish.",
+   "label": null,
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "shimmering silver tinsel on a christmas tree, no text"
+  ],
+  [
+   "1600s german craftsman hammering silver into ribbons, no text"
+  ],
+  [
+   "1600s candlelit tree with silver strands, no text"
+  ],
+  [
+   "tarnished blackened tinsel on old branches, no text"
+  ],
+  [
+   "1900s factory making shiny strands, no text"
+  ],
+  [
+   "heavy grey tinsel hanging straight, no text"
+  ],
+  [
+   "1970s shop shelves with boxes of tinsel, no text"
+  ],
+  [
+   "family throwing tinsel on a tree, laughing, no text"
+  ]
+ ],
+ "status": "draft",
+ "queue_pos": 204,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "Sounds of Insomnia new topic; YouTube search 2026-12-24: top similar video under 1K views (under 1M)"
+}

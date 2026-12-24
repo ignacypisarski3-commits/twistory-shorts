@@ -1,0 +1,85 @@
+{
+ "slug": "si226_ace_of_spades",
+ "title": "The Ace of Spades Was a Tax Stamp",
+ "desc": "In England, playing cards were taxed, and the ace of spades was printed by the government to show the duty had been paid, giving it an ornate design. Forging it was punishable by death.",
+ "tags": [
+  "#shorts",
+  "#didyouknow",
+  "#history",
+  "#games",
+  "#cards"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "The ace of spades is fancy because it was a tax stamp.",
+   "label": null,
+   "fx": "boom"
+  },
+  {
+   "text": "In England, playing cards were taxed for centuries.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "You see, the government printed the ace of spades to prove the tax was paid.",
+   "label": null,
+   "fx": "flash"
+  },
+  {
+   "text": "That's why it got such an elaborate design.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Card makers had to buy their aces from the government.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Forging one could get you executed.",
+   "label": null,
+   "fx": "shake"
+  },
+  {
+   "text": "At least one forger was hanged for it.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "The tax is gone, but the fancy ace remains.",
+   "label": null,
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "ornate ace of spades playing card on a dark table, no letters"
+  ],
+  [
+   "1700s card players in a tavern, no text"
+  ],
+  [
+   "1700s official printing press with card sheets, no text"
+  ],
+  [
+   "close up of an ornate spade design, no text"
+  ],
+  [
+   "1700s card maker buying sheets at a tax office, no text"
+  ],
+  [
+   "1800s dark prison corridor, no text"
+  ],
+  [
+   "1800s courtroom with a forger on trial, no text"
+  ],
+  [
+   "deck of cards with the ace of spades on top, no text"
+  ]
+ ],
+ "status": "draft",
+ "queue_pos": 226,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "Sounds of Insomnia new topic; YouTube search 2026-12-24: top similar video under 1M (unrelated top results) (under 1M)"
+}

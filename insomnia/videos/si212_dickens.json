@@ -1,0 +1,86 @@
+{
+ "slug": "si212_dickens",
+ "title": "A Broke Dickens Wrote A Christmas Carol in Six Weeks",
+ "desc": "In 1843, Charles Dickens, short of money, wrote A Christmas Carol in about six weeks. Published on 19 December, its first printing sold out by Christmas Eve, but costly production left him little profit.",
+ "tags": [
+  "#shorts",
+  "#didyouknow",
+  "#christmas",
+  "#history",
+  "#books"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "Charles Dickens wrote A Christmas Carol because he needed money.",
+   "label": null,
+   "fx": "boom"
+  },
+  {
+   "text": "In eighteen forty-three, Dickens was famous, but in debt.",
+   "label": "1843",
+   "fx": null
+  },
+  {
+   "text": "His latest book wasn't selling well.",
+   "label": null,
+   "fx": "shake"
+  },
+  {
+   "text": "So he wrote a Christmas story, fast. About six weeks.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "You see, he insisted on a fancy edition with colour pictures and a gold cover.",
+   "label": null,
+   "fx": "flash"
+  },
+  {
+   "text": "It came out on December nineteenth, and sold out by Christmas Eve.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "But it was so expensive to make, he earned little from it.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "It's never been out of print since.",
+   "label": null,
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "victorian book with a gold cover on a desk by candlelight, no text"
+  ],
+  [
+   "one single 1840s victorian author worrying over bills at his desk, no text"
+  ],
+  [
+   "1840s bookshop with unsold books, no text"
+  ],
+  [
+   "1840s author writing furiously by candlelight, no text",
+   "1840s author writing furiously by candlelight, different angle, close up, no text"
+  ],
+  [
+   "1840s printer holding an ornate small book, no text"
+  ],
+  [
+   "1840s crowd buying books in the snow, no text"
+  ],
+  [
+   "1840s author staring at a small pile of coins, no text"
+  ],
+  [
+   "modern family watching a christmas carol play on stage, no text"
+  ]
+ ],
+ "status": "draft",
+ "queue_pos": 212,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "Sounds of Insomnia new topic; YouTube search 2026-12-24: top similar video 113K views (under 1M)"
+}

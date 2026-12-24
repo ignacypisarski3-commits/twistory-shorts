@@ -1,0 +1,85 @@
+{
+ "slug": "si224_clue",
+ "title": "Cluedo Was Invented During Air Raids",
+ "desc": "During World War Two air raids, English musician Anthony Pratt invented a murder mystery board game inspired by country house party games. Patented in 1947, it was released in 1949 as Cluedo, later Clue.",
+ "tags": [
+  "#shorts",
+  "#didyouknow",
+  "#history",
+  "#games",
+  "#games"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "The board game Clue was invented during wartime air raids.",
+   "label": null,
+   "fx": "boom"
+  },
+  {
+   "text": "In World War Two England, families spent long nights in shelters.",
+   "label": null,
+   "fx": "shake"
+  },
+  {
+   "text": "Anthony Pratt was a musician who missed party games.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Before the war, guests at country houses played murder mystery games.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "You see, he turned it into a board game you could play anywhere.",
+   "label": null,
+   "fx": "flash"
+  },
+  {
+   "text": "A body, a mansion, six suspects and six weapons.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "It was released in nineteen forty-nine.",
+   "label": "1949",
+   "fx": null
+  },
+  {
+   "text": "Families have been accusing each other ever since.",
+   "label": null,
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "mansion floor plan board game with tiny weapons, no text"
+  ],
+  [
+   "1940s family huddled in an air raid shelter with candles, no text"
+  ],
+  [
+   "one single 1940s english musician at a piano, no text"
+  ],
+  [
+   "1930s elegant guests in a mansion pretending to investigate, no text"
+  ],
+  [
+   "1940s man drawing a mansion floor plan on paper, no text"
+  ],
+  [
+   "tiny candlestick, rope and wrench on a game board, no text"
+  ],
+  [
+   "1940s game box on a toy shop shelf, no text"
+  ],
+  [
+   "family playing a mystery board game, pointing at each other, no text"
+  ]
+ ],
+ "status": "draft",
+ "queue_pos": 224,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "Sounds of Insomnia new topic; YouTube search 2026-12-24: top similar video 106K views (under 1M)"
+}

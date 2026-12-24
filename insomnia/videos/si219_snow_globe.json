@@ -1,0 +1,86 @@
+{
+ "slug": "si219_snow_globe",
+ "title": "The Snow Globe Was a Failed Surgery Lamp",
+ "desc": "Around 1900 in Vienna, surgical instrument mechanic Erwin Perzy tried to brighten an electric lamp with a water-filled glass globe and particles. The flakes drifted like snow, so he put a tiny church inside and created the snow globe. His family firm still makes them.",
+ "tags": [
+  "#shorts",
+  "#didyouknow",
+  "#history",
+  "#games",
+  "#christmas"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "The snow globe was a failed attempt to make a brighter surgery lamp.",
+   "label": null,
+   "fx": "boom"
+  },
+  {
+   "text": "Around nineteen hundred in Vienna, Erwin Perzy repaired surgical instruments.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Surgeons wanted brighter light in the operating room.",
+   "label": null,
+   "fx": "shake"
+  },
+  {
+   "text": "He put a glass globe of water in front of a lamp, with tiny flakes to reflect the light.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "You see, it didn't help much. But the flakes drifted down like snow.",
+   "label": null,
+   "fx": "flash"
+  },
+  {
+   "text": "So he made a tiny church and put it inside.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "People loved it.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "His family still makes snow globes in Vienna today.",
+   "label": null,
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "snow globe with a tiny church and falling snow, no text"
+  ],
+  [
+   "one single 1900s austrian mechanic in a workshop with medical tools, no text"
+  ],
+  [
+   "1900s dim operating room with doctors squinting, no text"
+  ],
+  [
+   "1900s glass globe of water in front of a lamp, no text"
+  ],
+  [
+   "white flakes drifting slowly in a water globe, no text",
+   "white flakes drifting slowly in a water globe, different angle, close up, no text"
+  ],
+  [
+   "1900s hands placing a miniature church inside a glass globe, no text"
+  ],
+  [
+   "1900s shop window full of snow globes, no text"
+  ],
+  [
+   "shelf of snow globes glowing in a cosy shop, no text"
+  ]
+ ],
+ "status": "draft",
+ "queue_pos": 219,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "Sounds of Insomnia new topic; YouTube search 2026-12-24: top similar video under 1K views (under 1M)"
+}

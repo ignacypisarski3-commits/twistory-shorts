@@ -1,0 +1,85 @@
+{
+ "slug": "si229_kaleidoscope",
+ "title": "The Kaleidoscope Made Its Inventor Almost Nothing",
+ "desc": "Scottish scientist David Brewster invented the kaleidoscope in 1816 while studying light, and patented it in 1817. Copies spread so fast that huge numbers sold while he earned very little.",
+ "tags": [
+  "#shorts",
+  "#didyouknow",
+  "#history",
+  "#games",
+  "#science"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "The kaleidoscope was a huge hit, and its inventor got almost nothing.",
+   "label": null,
+   "fx": "boom"
+  },
+  {
+   "text": "In eighteen sixteen, Scottish scientist David Brewster was studying light.",
+   "label": "1816",
+   "fx": null
+  },
+  {
+   "text": "He arranged mirrors in a tube, with coloured glass at one end.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "You see, turning it made endless beautiful patterns.",
+   "label": null,
+   "fx": "flash"
+  },
+  {
+   "text": "He patented it in eighteen seventeen.",
+   "label": "1817",
+   "fx": null
+  },
+  {
+   "text": "But copies spread through London and Paris almost instantly.",
+   "label": null,
+   "fx": "shake"
+  },
+  {
+   "text": "Huge numbers sold, and he earned very little.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Kids still look through them today.",
+   "label": null,
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "colourful kaleidoscope pattern, symmetrical, no text"
+  ],
+  [
+   "one single 1810s scottish scientist with mirrors and prisms, no text"
+  ],
+  [
+   "1810s brass tube with mirrors and coloured glass pieces, no text"
+  ],
+  [
+   "kaleidoscope view shifting colours, no text"
+  ],
+  [
+   "1810s patent papers on a desk, no text"
+  ],
+  [
+   "1810s street sellers with dozens of kaleidoscopes, no text"
+  ],
+  [
+   "1810s scientist frowning at a shop window, no text"
+  ],
+  [
+   "child looking into a kaleidoscope, delighted, no text"
+  ]
+ ],
+ "status": "draft",
+ "queue_pos": 229,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "Sounds of Insomnia new topic; YouTube search 2026-12-24: top similar video 30K views (under 1M)"
+}

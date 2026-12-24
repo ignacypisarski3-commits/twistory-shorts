@@ -1,0 +1,85 @@
+{
+ "slug": "si216_christmas_pickle",
+ "title": "Most Germans Have Never Heard of the Christmas Pickle",
+ "desc": "Americans call the pickle ornament an old German tradition: whoever finds it gets an extra gift. But most Germans have never heard of it. It may come from marketing of imported German glass ornaments in the late 1800s.",
+ "tags": [
+  "#shorts",
+  "#didyouknow",
+  "#christmas",
+  "#history",
+  "#christmas"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "The Christmas pickle is called a German tradition, but most Germans have never heard of it.",
+   "label": null,
+   "fx": "boom"
+  },
+  {
+   "text": "In America, families hide a glass pickle in the tree.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Whoever finds it first gets an extra present.",
+   "label": null,
+   "fx": "flash"
+  },
+  {
+   "text": "It's said to be an old German custom.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "You see, ask people in Germany, and most have no idea what you mean.",
+   "label": null,
+   "fx": "shake"
+  },
+  {
+   "text": "In the late eighteen hundreds, America imported glass ornaments from Germany.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Some were shaped like fruit and vegetables, and stores needed a story to sell them.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Real or not, families still hunt for it.",
+   "label": null,
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "green glass pickle ornament hanging on a christmas tree, no text"
+  ],
+  [
+   "family searching a christmas tree, children pointing, no text"
+  ],
+  [
+   "child holding a glass pickle ornament, delighted, no text"
+  ],
+  [
+   "1800s german village at christmas, no text"
+  ],
+  [
+   "german family looking confused at a pickle ornament, no text"
+  ],
+  [
+   "1880s crates of glass ornaments being unloaded, no text"
+  ],
+  [
+   "1890s store display of glass fruit ornaments, no text"
+  ],
+  [
+   "kids searching a lit tree on christmas morning, no text"
+  ]
+ ],
+ "status": "draft",
+ "queue_pos": 216,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "Sounds of Insomnia new topic; YouTube search 2026-12-24: top similar video 149K views (general myths video) (under 1M)"
+}

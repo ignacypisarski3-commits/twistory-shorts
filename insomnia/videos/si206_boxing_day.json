@@ -1,0 +1,86 @@
+{
+ "slug": "si206_boxing_day",
+ "title": "Boxing Day Has Nothing to Do With Boxing",
+ "desc": "In Britain, servants and tradespeople who worked on Christmas Day received 'Christmas boxes' of gifts or money from employers on the 26th. Churches also opened alms boxes for the poor.",
+ "tags": [
+  "#shorts",
+  "#didyouknow",
+  "#christmas",
+  "#history",
+  "#christmas"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "Boxing Day has nothing to do with boxing.",
+   "label": null,
+   "fx": "boom"
+  },
+  {
+   "text": "In old Britain, servants worked hard on Christmas Day.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "They cooked and served while their employers celebrated.",
+   "label": null,
+   "fx": "shake"
+  },
+  {
+   "text": "You see, the next day, they got the day off, and a gift.",
+   "label": null,
+   "fx": "flash"
+  },
+  {
+   "text": "It was called a Christmas box. Money, food or presents.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Churches also opened their alms boxes and gave to the poor.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "So December twenty-sixth became Boxing Day.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Today, it's mostly about sales.",
+   "label": null,
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "victorian gift box tied with ribbon on a table, no text"
+  ],
+  [
+   "1800s servants serving a big christmas dinner, no text"
+  ],
+  [
+   "1800s busy kitchen on christmas day, no text"
+  ],
+  [
+   "1800s employer handing a box to a maid, no text"
+  ],
+  [
+   "1800s box with coins and food inside, no text",
+   "1800s box with coins and food inside, different angle, close up, no text"
+  ],
+  [
+   "1800s priest giving coins to poor families, no text"
+  ],
+  [
+   "1800s servants walking home with boxes in the snow, no text"
+  ],
+  [
+   "busy shopping street with sale crowds, no text"
+  ]
+ ],
+ "status": "draft",
+ "queue_pos": 206,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "Sounds of Insomnia new topic; YouTube search 2026-12-24: top similar video 232K views (under 1M)"
+}

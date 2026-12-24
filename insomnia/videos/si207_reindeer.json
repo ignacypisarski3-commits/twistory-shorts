@@ -1,0 +1,87 @@
+{
+ "slug": "si207_reindeer",
+ "title": "Santa's Reindeer Came From an 1823 Poem",
+ "desc": "The 1823 poem 'A Visit from St. Nicholas' named Santa's eight reindeer. Two were first 'Dunder and Blixem', Dutch for thunder and lightning, later becoming Donder and Blitzen. Rudolph joined in 1939.",
+ "tags": [
+  "#shorts",
+  "#didyouknow",
+  "#christmas",
+  "#history",
+  "#poetry"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "Santa's reindeer were named in a poem in eighteen twenty-three.",
+   "label": "1823",
+   "fx": "boom"
+  },
+  {
+   "text": "Before that, Santa didn't have named reindeer at all.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "A poem called A Visit from Saint Nicholas was printed in a New York newspaper.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "You see, it named eight of them. Dasher, Dancer, Prancer, Vixen, Comet, Cupid.",
+   "label": null,
+   "fx": "flash"
+  },
+  {
+   "text": "The last two were first called Dunder and Blixem. Dutch for thunder and lightning.",
+   "label": null,
+   "fx": "shake"
+  },
+  {
+   "text": "Later they became Donder and Blitzen.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Rudolph only joined in nineteen thirty-nine.",
+   "label": "1939",
+   "fx": null
+  },
+  {
+   "text": "And the poem is better known as The Night Before Christmas.",
+   "label": null,
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "eight reindeer pulling a sleigh across a moonlit sky, no text"
+  ],
+  [
+   "1800s old painting of saint nicholas walking alone, no text"
+  ],
+  [
+   "1820s newspaper printing press at night, no text"
+  ],
+  [
+   "six reindeer with names glowing above, no readable text, no text",
+   "six reindeer with names glowing above, no readable text, different angle, close up, no text"
+  ],
+  [
+   "lightning and thunder clouds with two reindeer, no text",
+   "lightning and thunder clouds with two reindeer, different angle, close up, no text"
+  ],
+  [
+   "two reindeer leaping through snowy clouds, no text"
+  ],
+  [
+   "reindeer with a glowing red nose leading a team, no text"
+  ],
+  [
+   "family reading a book by the fire on christmas eve, no text"
+  ]
+ ],
+ "status": "draft",
+ "queue_pos": 207,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "Sounds of Insomnia new topic; YouTube search 2026-12-24: top similar video 199K views (under 1M)"
+}

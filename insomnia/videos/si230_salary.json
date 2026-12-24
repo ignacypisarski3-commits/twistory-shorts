@@ -1,0 +1,88 @@
+{
+ "slug": "si230_salary",
+ "title": "Roman Soldiers Probably Weren't Paid in Salt",
+ "desc": "The word salary comes from Latin salarium, linked to salt. A popular story says Roman soldiers were paid in salt, but historians have found no evidence for it.",
+ "tags": [
+  "#shorts",
+  "#didyouknow",
+  "#words",
+  "#history",
+  "#etymology"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "You've probably heard Roman soldiers were paid in salt. They probably weren't.",
+   "label": null,
+   "fx": "boom"
+  },
+  {
+   "text": "The word salary comes from the Latin salarium.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "And that word is linked to sal, meaning salt.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "You see, that's where the story comes from.",
+   "label": null,
+   "fx": "flash"
+  },
+  {
+   "text": "Salt was valuable. It kept food from rotting.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "But historians have found no records of soldiers paid in salt.",
+   "label": null,
+   "fx": "shake"
+  },
+  {
+   "text": "They were paid in coins.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "The salt link is real. The salt paycheque probably isn't.",
+   "label": null,
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "roman soldier holding a small sack of salt, no text",
+   "roman soldier holding a small sack of salt, different angle, close up, no text"
+  ],
+  [
+   "carved latin letters on a stone tablet, no readable text, no text"
+  ],
+  [
+   "white salt crystals in an ancient bowl, no text"
+  ],
+  [
+   "roman legion marching along a road, no text"
+  ],
+  [
+   "ancient romans salting fish in barrels, no text",
+   "ancient romans salting fish in barrels, different angle, close up, no text"
+  ],
+  [
+   "historian searching ancient scrolls, no text"
+  ],
+  [
+   "roman silver coins in a soldier's hand, no text"
+  ],
+  [
+   "modern payslip beside a salt shaker, no text",
+   "modern payslip beside a salt shaker, different angle, close up, no text"
+  ]
+ ],
+ "status": "draft",
+ "queue_pos": 230,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "Sounds of Insomnia new topic; YouTube search 2026-12-24: top similar video 2K views (under 1M)"
+}

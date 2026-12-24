@@ -1,0 +1,85 @@
+{
+ "slug": "si209_poinsettia",
+ "title": "The Poinsettia Is Named After a Diplomat",
+ "desc": "Joel Roberts Poinsett, the first US minister to Mexico, was an amateur botanist who sent cuttings of the red plant home to South Carolina in the 1820s. In Mexico it's called the flower of Christmas Eve.",
+ "tags": [
+  "#shorts",
+  "#didyouknow",
+  "#christmas",
+  "#history",
+  "#plants"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "The red Christmas plant is named after an American diplomat.",
+   "label": null,
+   "fx": "boom"
+  },
+  {
+   "text": "In the eighteen twenties, Joel Poinsett became America's first minister to Mexico.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "He loved plants.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "You see, in Mexico he saw a shrub with bright red leaves blooming in winter.",
+   "label": null,
+   "fx": "flash"
+  },
+  {
+   "text": "In Mexico it's called the flower of Christmas Eve.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "He sent cuttings home to South Carolina.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Americans named it after him.",
+   "label": null,
+   "fx": "shake"
+  },
+  {
+   "text": "Now millions are sold every December.",
+   "label": null,
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "bright red poinsettia plant in a pot by a window, no text"
+  ],
+  [
+   "one single 1820s american diplomat in a tailcoat in mexico, no text"
+  ],
+  [
+   "1820s man examining flowers in a garden, no text"
+  ],
+  [
+   "tall red leafed shrub on a mexican hillside, no text"
+  ],
+  [
+   "mexican church decorated with red plants, no text"
+  ],
+  [
+   "1820s greenhouse with small red plants, no text"
+  ],
+  [
+   "1830s botanical illustration of a red plant, no text"
+  ],
+  [
+   "shop full of red poinsettias, no text"
+  ]
+ ],
+ "status": "draft",
+ "queue_pos": 209,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "Sounds of Insomnia new topic; YouTube search 2026-12-24: top similar video 408K views (under 1M)"
+}

@@ -1,0 +1,85 @@
+{
+ "slug": "si223_trivial_pursuit",
+ "title": "Missing Scrabble Pieces Created Trivial Pursuit",
+ "desc": "In December 1979 in Montreal, Chris Haney and Scott Abbott found their Scrabble set missing pieces and invented their own trivia game instead. Trivial Pursuit launched in 1981 and became a huge hit.",
+ "tags": [
+  "#shorts",
+  "#didyouknow",
+  "#history",
+  "#games",
+  "#games"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "Trivial Pursuit exists because a Scrabble set was missing pieces.",
+   "label": null,
+   "fx": "boom"
+  },
+  {
+   "text": "In nineteen seventy-nine in Montreal, two friends sat down to play Scrabble.",
+   "label": "1979",
+   "fx": null
+  },
+  {
+   "text": "You see, some of the tiles were missing.",
+   "label": null,
+   "fx": "shake"
+  },
+  {
+   "text": "So they decided to invent their own game.",
+   "label": null,
+   "fx": "flash"
+  },
+  {
+   "text": "A game full of trivia questions.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "They borrowed money from friends and family to make it.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "It launched in nineteen eighty-one, and a few years later sold millions.",
+   "label": "1981",
+   "fx": null
+  },
+  {
+   "text": "All thanks to a few lost tiles.",
+   "label": null,
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "board game with colourful wedges and question cards, no text"
+  ],
+  [
+   "two 1970s canadian men at a kitchen table in winter, no text"
+  ],
+  [
+   "1970s open game box with missing tiles, no text"
+  ],
+  [
+   "1970s men sketching a game board on paper, no text"
+  ],
+  [
+   "1970s stack of handwritten question cards, no text"
+  ],
+  [
+   "1980s small workshop assembling game boxes, no text"
+  ],
+  [
+   "1980s toy store shelves stacked with the game, no text"
+  ],
+  [
+   "friends laughing over a trivia board game, no text"
+  ]
+ ],
+ "status": "draft",
+ "queue_pos": 223,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "Sounds of Insomnia new topic; YouTube search 2026-12-24: top similar video under 1K views (under 1M)"
+}

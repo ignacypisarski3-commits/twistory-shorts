@@ -1,0 +1,86 @@
+{
+ "slug": "si231_quarantine",
+ "title": "Quarantine Means Forty Days",
+ "desc": "During the plague of the 1300s, Ragusa (Dubrovnik) and then Venice made ships from infected areas wait before landing. Venice used forty days, quaranta giorni, giving us quarantine.",
+ "tags": [
+  "#shorts",
+  "#didyouknow",
+  "#words",
+  "#history",
+  "#etymology"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "The word quarantine means forty days.",
+   "label": "40 DAYS",
+   "fx": "boom"
+  },
+  {
+   "text": "In the thirteen hundreds, the Black Death swept across Europe.",
+   "label": null,
+   "fx": "shake"
+  },
+  {
+   "text": "Port cities were terrified of ships bringing it in.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Ragusa, now Dubrovnik, made ships wait thirty days before landing.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "You see, Venice made it forty. Quaranta giorni.",
+   "label": null,
+   "fx": "flash"
+  },
+  {
+   "text": "Sailors and goods had to sit out the wait on an island.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "From quaranta came the word quarantine.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Six hundred years later, the whole world learned it again.",
+   "label": null,
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "1300s ships anchored outside a walled harbour city, no text"
+  ],
+  [
+   "1300s plague doctors in beaked masks in a city street, no text"
+  ],
+  [
+   "1300s sailors arriving at a crowded harbour, no text"
+  ],
+  [
+   "1300s walled city of dubrovnik on the sea, no text"
+  ],
+  [
+   "1300s venice canals with ships waiting offshore, no text",
+   "1300s venice canals with ships waiting offshore, different angle, close up, no text"
+  ],
+  [
+   "1300s small island with buildings for waiting sailors, no text"
+  ],
+  [
+   "old italian manuscript, no readable text, no text"
+  ],
+  [
+   "empty modern city street, no text"
+  ]
+ ],
+ "status": "draft",
+ "queue_pos": 231,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "Sounds of Insomnia new topic; YouTube search 2026-12-24: top similar video 1K views (under 1M)"
+}

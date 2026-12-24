@@ -1,0 +1,85 @@
+{
+ "slug": "si217_national_tree",
+ "title": "Coolidge Lit the First National Christmas Tree",
+ "desc": "In 1923, President Calvin Coolidge lit the first National Christmas Tree on the Ellipse near the White House, a tall fir from his home state of Vermont, by pressing a button.",
+ "tags": [
+  "#shorts",
+  "#didyouknow",
+  "#christmas",
+  "#history",
+  "#history"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "America's National Christmas Tree began with one button press in nineteen twenty-three.",
+   "label": "1923",
+   "fx": "boom"
+  },
+  {
+   "text": "Before that, there was no national tree.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "A tall fir was brought from Vermont, President Calvin Coolidge's home state.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "It was set up near the White House.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "You see, the President walked out and pressed a button.",
+   "label": null,
+   "fx": "flash"
+  },
+  {
+   "text": "Thousands of electric bulbs lit up at once.",
+   "label": null,
+   "fx": "shake"
+  },
+  {
+   "text": "Crowds sang carols in the cold.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "The tree has been lit nearly every year since.",
+   "label": null,
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "1920s huge lit christmas tree on a lawn at night, crowd, no text"
+  ],
+  [
+   "1920s quiet snowy park near a white mansion, no text"
+  ],
+  [
+   "1920s large fir tree on a truck, no text"
+  ],
+  [
+   "1920s workers raising a giant tree, no text"
+  ],
+  [
+   "one single 1920s president in a coat pressing a button, no text"
+  ],
+  [
+   "1920s tree bursting into light, crowd cheering, no text"
+  ],
+  [
+   "1920s carolers in hats and coats, no text"
+  ],
+  [
+   "modern national christmas tree glowing at night, no text"
+  ]
+ ],
+ "status": "draft",
+ "queue_pos": 217,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "Sounds of Insomnia new topic; YouTube search 2026-12-24: top similar video 98K views (modern ceremony) (under 1M)"
+}

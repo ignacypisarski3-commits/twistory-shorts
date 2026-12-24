@@ -1,0 +1,85 @@
+{
+ "slug": "si218_white_house_lights",
+ "title": "The White House Got Electric Tree Lights in the 1890s",
+ "desc": "In the 1890s, President Grover Cleveland's family put up a Christmas tree with electric lights in the White House family quarters, one of the first electrically lit presidential trees.",
+ "tags": [
+  "#shorts",
+  "#didyouknow",
+  "#christmas",
+  "#history",
+  "#history"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "The first electric Christmas lights in the White House were for the President's kids.",
+   "label": null,
+   "fx": "boom"
+  },
+  {
+   "text": "In the eighteen nineties, electric lights were still a luxury.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Most trees were lit with candles, a big fire risk.",
+   "label": null,
+   "fx": "shake"
+  },
+  {
+   "text": "President Grover Cleveland had young daughters.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "You see, the family put up a tree with electric lights.",
+   "label": null,
+   "fx": "flash"
+  },
+  {
+   "text": "Bright, safe, and modern.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Soon, wealthy families everywhere wanted the same.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Now the White House shows off dozens of trees.",
+   "label": null,
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "1890s christmas tree with small electric bulbs in an elegant room, no text"
+  ],
+  [
+   "1890s family staring at an electric lamp, no text"
+  ],
+  [
+   "1890s candle lit tree with a bucket of water nearby, no text"
+  ],
+  [
+   "one single 1890s president with a moustache with two small girls, no text"
+  ],
+  [
+   "1890s girls gasping at a tree with glowing bulbs, no text"
+  ],
+  [
+   "close up of old glass bulbs glowing, no text"
+  ],
+  [
+   "1900s mansion parlour with an electric lit tree, no text"
+  ],
+  [
+   "white house decorated for christmas at night, no text"
+  ]
+ ],
+ "status": "draft",
+ "queue_pos": 218,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "Sounds of Insomnia new topic; YouTube search 2026-12-24: top similar video under 1K views (origin) (under 1M)"
+}
