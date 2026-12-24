@@ -1,0 +1,85 @@
+{
+ "slug": "si123_aspirin",
+ "title": "Aspirin Came From Willow Bark",
+ "desc": "People used willow bark for pain for millennia. In 1897 Bayer chemists made gentler acetylsalicylic acid, sold as Aspirin. After World War One, Bayer lost the trademark in several countries.",
+ "tags": [
+  "#shorts",
+  "#didyouknow",
+  "#history",
+  "#facts",
+  "#medicine"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "Aspirin started as tree bark.",
+   "label": null,
+   "fx": "boom"
+  },
+  {
+   "text": "For thousands of years, people chewed willow bark to ease pain.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "The active ingredient worked, but hurt the stomach.",
+   "label": null,
+   "fx": "shake"
+  },
+  {
+   "text": "In eighteen ninety-seven, chemists at Bayer made a gentler version.",
+   "label": "1897",
+   "fx": null
+  },
+  {
+   "text": "You see, they called it Aspirin.",
+   "label": null,
+   "fx": "flash"
+  },
+  {
+   "text": "It became one of the world's best selling medicines.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Then Germany lost World War One, and Bayer lost the trademark in several countries.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "That's why anyone can sell aspirin in America today.",
+   "label": null,
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "white pills beside a strip of willow bark, no text"
+  ],
+  [
+   "ancient healer peeling willow bark by a river, no text"
+  ],
+  [
+   "1800s chemist holding his stomach beside a beaker, no text"
+  ],
+  [
+   "one single 1890s german chemist with glassware, no text"
+  ],
+  [
+   "1900s pharmacy with small glass bottles of tablets, no text"
+  ],
+  [
+   "1910s crowded pharmacy, no text"
+  ],
+  [
+   "1919 diplomats signing a treaty, no text"
+  ],
+  [
+   "supermarket shelf of pain relief tablets, no text"
+  ]
+ ],
+ "status": "draft",
+ "queue_pos": 123,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "Sounds of Insomnia; topic reused from Twistory (user allowed repeats); Twistory check 2026-12-22 under 1M views"
+}

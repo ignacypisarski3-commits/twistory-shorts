@@ -1,6 +1,6 @@
 # Sounds of Insomnia: Shorts ready to upload
 
-230 videos. For each one: download it, upload it in YouTube Studio, paste the title and description, set **No, it's not made for kids**, and schedule it. Two a day (for example 5 PM and 11 PM) matches Twistory.
+232 videos. For each one: download it, upload it in YouTube Studio, paste the title and description, set **No, it's not made for kids**, and schedule it. Two a day (for example 5 PM and 11 PM) matches Twistory.
 
 ## 1. The Window Shape That Saved Air Travel #shorts
 [Download video](https://raw.githubusercontent.com/ignacypisarski3-commits/twistory-shorts/main/insomnia/media/si001_round_windows.mp4)
@@ -1100,7 +1100,16 @@ Tuxedo Park, a private club town in New York, held its first Autumn Ball in Octo
 #shorts #didyouknow #history #facts #fashion
 ```
 
-## 123. A Dog's Walk Invented Velcro #shorts
+## 123. Aspirin Came From Willow Bark #shorts
+[Download video](https://raw.githubusercontent.com/ignacypisarski3-commits/twistory-shorts/main/insomnia/media/si123_aspirin.mp4)
+
+```
+People used willow bark for pain for millennia. In 1897 Bayer chemists made gentler acetylsalicylic acid, sold as Aspirin. After World War One, Bayer lost the trademark in several countries.
+
+#shorts #didyouknow #history #facts #medicine
+```
+
+## 124. A Dog's Walk Invented Velcro #shorts
 [Download video](https://raw.githubusercontent.com/ignacypisarski3-commits/twistory-shorts/main/insomnia/media/si124_velcro.mp4)
 
 ```
@@ -1109,7 +1118,7 @@ In 1941, Swiss engineer George de Mestral found burdock burrs stuck to his dog a
 #shorts #didyouknow #history #facts #inventions
 ```
 
-## 124. A Cat's Eyes Lit Up the Roads #shorts
+## 125. A Cat's Eyes Lit Up the Roads #shorts
 [Download video](https://raw.githubusercontent.com/ignacypisarski3-commits/twistory-shorts/main/insomnia/media/si125_cats_eyes.mp4)
 
 ```
@@ -1118,7 +1127,7 @@ Yorkshire inventor Percy Shaw patented reflecting road studs in 1934. Legend say
 #shorts #didyouknow #history #facts #roads
 ```
 
-## 125. The Wrong Part Created the Pacemaker #shorts
+## 126. The Wrong Part Created the Pacemaker #shorts
 [Download video](https://raw.githubusercontent.com/ignacypisarski3-commits/twistory-shorts/main/insomnia/media/si126_pacemaker.mp4)
 
 ```
@@ -1127,7 +1136,7 @@ In 1956, engineer Wilson Greatbatch grabbed the wrong resistor while building a 
 #shorts #didyouknow #history #facts #medicine
 ```
 
-## 126. Nachos Were a Late-Night Kitchen Fix #shorts
+## 127. Nachos Were a Late-Night Kitchen Fix #shorts
 [Download video](https://raw.githubusercontent.com/ignacypisarski3-commits/twistory-shorts/main/insomnia/media/si127_nachos.mp4)
 
 ```
@@ -1136,7 +1145,7 @@ In 1943 in Piedras Negras, Mexico, maître d' Ignacio 'Nacho' Anaya served wives
 #shorts #didyouknow #history #facts #food
 ```
 
-## 127. Super Glue Was Rejected Twice #shorts
+## 128. Super Glue Was Rejected Twice #shorts
 [Download video](https://raw.githubusercontent.com/ignacypisarski3-commits/twistory-shorts/main/insomnia/media/si128_super_glue.mp4)
 
 ```
@@ -1145,7 +1154,7 @@ In 1942, Kodak chemist Harry Coover found cyanoacrylates while seeking clear pla
 #shorts #didyouknow #history #facts #inventions
 ```
 
-## 128. The Lava Lamp Came From a Pub Egg Timer #shorts
+## 129. The Lava Lamp Came From a Pub Egg Timer #shorts
 [Download video](https://raw.githubusercontent.com/ignacypisarski3-commits/twistory-shorts/main/insomnia/media/si129_lava_lamp.mp4)
 
 ```
@@ -1154,7 +1163,7 @@ British accountant Edward Craven Walker saw a homemade liquid egg timer in a Dor
 #shorts #didyouknow #history #facts #design
 ```
 
-## 129. The Ferris Wheel Was Built to Beat the Eiffel Tower #shorts
+## 130. The Ferris Wheel Was Built to Beat the Eiffel Tower #shorts
 [Download video](https://raw.githubusercontent.com/ignacypisarski3-commits/twistory-shorts/main/insomnia/media/si130_ferris_wheel.mp4)
 
 ```
@@ -1163,7 +1172,7 @@ For the 1893 Chicago World's Fair, organizers wanted something to outdo Paris's 
 #shorts #didyouknow #history #facts #engineering
 ```
 
-## 130. The First Speeding Ticket Was for 8 MPH #shorts
+## 131. The First Speeding Ticket Was for 8 MPH #shorts
 [Download video](https://raw.githubusercontent.com/ignacypisarski3-commits/twistory-shorts/main/insomnia/media/si131_speeding_ticket.mp4)
 
 ```
@@ -1172,7 +1181,7 @@ On 28 January 1896 in Kent, England, Walter Arnold was caught driving about 8 mp
 #shorts #didyouknow #history #facts #cars
 ```
 
-## 131. Shopping for Yourself Was Once Revolutionary #shorts
+## 132. Shopping for Yourself Was Once Revolutionary #shorts
 [Download video](https://raw.githubusercontent.com/ignacypisarski3-commits/twistory-shorts/main/insomnia/media/si132_piggly_wiggly.mp4)
 
 ```
@@ -1181,7 +1190,7 @@ Before 1916, grocery clerks fetched every item. In Memphis, Clarence Saunders op
 #shorts #didyouknow #history #facts #business
 ```
 
-## 132. Basketball Started With Peach Baskets #shorts
+## 133. Basketball Started With Peach Baskets #shorts
 [Download video](https://raw.githubusercontent.com/ignacypisarski3-commits/twistory-shorts/main/insomnia/media/si133_basketball.mp4)
 
 ```
@@ -1190,7 +1199,7 @@ In December 1891, James Naismith invented basketball at a Springfield, Massachus
 #shorts #didyouknow #history #facts #sports
 ```
 
-## 133. Volleyball Was Invented for Tired Businessmen #shorts
+## 134. Volleyball Was Invented for Tired Businessmen #shorts
 [Download video](https://raw.githubusercontent.com/ignacypisarski3-commits/twistory-shorts/main/insomnia/media/si134_volleyball.mp4)
 
 ```
@@ -1199,7 +1208,7 @@ In 1895 at a YMCA in Holyoke, Massachusetts, William G. Morgan created a gentler
 #shorts #didyouknow #history #facts #sports
 ```
 
-## 134. The Marathon Is 26.2 Miles Because of Royals #shorts
+## 135. The Marathon Is 26.2 Miles Because of Royals #shorts
 [Download video](https://raw.githubusercontent.com/ignacypisarski3-commits/twistory-shorts/main/insomnia/media/si135_marathon.mp4)
 
 ```
@@ -1208,7 +1217,7 @@ At the 1908 London Olympics, the marathon ran from Windsor Castle to the royal b
 #shorts #didyouknow #history #facts #sports
 ```
 
-## 135. The Trampoline Was Sold With a Kangaroo #shorts
+## 136. The Trampoline Was Sold With a Kangaroo #shorts
 [Download video](https://raw.githubusercontent.com/ignacypisarski3-commits/twistory-shorts/main/insomnia/media/si136_trampoline.mp4)
 
 ```
@@ -1217,7 +1226,7 @@ In the 1930s, Iowa gymnast George Nissen, inspired by trapeze artists bouncing i
 #shorts #didyouknow #history #facts #sports
 ```
 
-## 136. Barbed Wire Was Made With a Coffee Grinder #shorts
+## 137. Barbed Wire Was Made With a Coffee Grinder #shorts
 [Download video](https://raw.githubusercontent.com/ignacypisarski3-commits/twistory-shorts/main/insomnia/media/si137_barbed_wire.mp4)
 
 ```
@@ -1226,7 +1235,7 @@ Illinois farmer Joseph Glidden patented barbed wire in 1874, reportedly using a 
 #shorts #didyouknow #history #facts #history
 ```
 
-## 137. Dom Pérignon Tried to Remove the Bubbles #shorts
+## 138. Dom Pérignon Tried to Remove the Bubbles #shorts
 [Download video](https://raw.githubusercontent.com/ignacypisarski3-commits/twistory-shorts/main/insomnia/media/si138_dom_perignon.mp4)
 
 ```
@@ -1235,7 +1244,7 @@ Benedictine monk Dom Pérignon of Hautvillers Abbey worked to improve wine in th
 #shorts #didyouknow #history #facts #history
 ```
 
-## 138. A Mexican General Brought Us Chewing Gum #shorts
+## 139. A Mexican General Brought Us Chewing Gum #shorts
 [Download video](https://raw.githubusercontent.com/ignacypisarski3-commits/twistory-shorts/main/insomnia/media/si139_chewing_gum.mp4)
 
 ```
@@ -1244,7 +1253,7 @@ Exiled Mexican general Antonio López de Santa Anna brought chicle to inventor T
 #shorts #didyouknow #history #facts #history
 ```
 
-## 139. The Pencil Eraser Patent Was Thrown Out #shorts
+## 140. The Pencil Eraser Patent Was Thrown Out #shorts
 [Download video](https://raw.githubusercontent.com/ignacypisarski3-commits/twistory-shorts/main/insomnia/media/si140_pencil_eraser.mp4)
 
 ```
@@ -1253,7 +1262,7 @@ In 1858, Hymen Lipman patented a pencil with an attached eraser and sold the pat
 #shorts #didyouknow #history #facts #inventions
 ```
 
-## 140. Lego's Name Means Play Well #shorts
+## 141. Lego's Name Means Play Well #shorts
 [Download video](https://raw.githubusercontent.com/ignacypisarski3-commits/twistory-shorts/main/insomnia/media/si141_lego.mp4)
 
 ```
@@ -1262,7 +1271,7 @@ Danish carpenter Ole Kirk Christiansen began making wooden toys in Billund in th
 #shorts #didyouknow #history #facts #toys
 ```
 
-## 141. Caesar Salad Was Invented in Mexico #shorts
+## 142. Caesar Salad Was Invented in Mexico #shorts
 [Download video](https://raw.githubusercontent.com/ignacypisarski3-commits/twistory-shorts/main/insomnia/media/si142_caesar_salad.mp4)
 
 ```
@@ -1271,7 +1280,7 @@ The Caesar salad is credited to Italian immigrant Caesar Cardini at his restaura
 #shorts #didyouknow #history #facts #food
 ```
 
-## 142. A Chemist's Dirty Hands Found Saccharin #shorts
+## 143. A Chemist's Dirty Hands Found Saccharin #shorts
 [Download video](https://raw.githubusercontent.com/ignacypisarski3-commits/twistory-shorts/main/insomnia/media/si143_saccharin.mp4)
 
 ```
@@ -1280,7 +1289,7 @@ In 1879, chemist Constantin Fahlberg, working in Ira Remsen's lab at Johns Hopki
 #shorts #didyouknow #history #facts #science
 ```
 
-## 143. Kevlar Came From a Mixture Others Would Toss #shorts
+## 144. Kevlar Came From a Mixture Others Would Toss #shorts
 [Download video](https://raw.githubusercontent.com/ignacypisarski3-commits/twistory-shorts/main/insomnia/media/si144_kevlar.mp4)
 
 ```
@@ -1289,7 +1298,7 @@ In 1965, DuPont chemist Stephanie Kwolek, seeking a light fibre for tyres, made 
 #shorts #didyouknow #history #facts #science
 ```
 
-## 144. The First Flight Passengers Were a Sheep, a Duck and a Rooster #shorts
+## 145. The First Flight Passengers Were a Sheep, a Duck and a Rooster #shorts
 [Download video](https://raw.githubusercontent.com/ignacypisarski3-commits/twistory-shorts/main/insomnia/media/si145_balloon_animals.mp4)
 
 ```
@@ -1298,7 +1307,7 @@ On 19 September 1783 at Versailles, the Montgolfier brothers sent a sheep, a duc
 #shorts #didyouknow #history #facts #history
 ```
 
-## 145. 25 Million Hula Hoops in Four Months #shorts
+## 146. 25 Million Hula Hoops in Four Months #shorts
 [Download video](https://raw.githubusercontent.com/ignacypisarski3-commits/twistory-shorts/main/insomnia/media/si146_hula_hoop.mp4)
 
 ```
@@ -1307,7 +1316,7 @@ Hoops are ancient, but in 1958 Wham-O's founders made a plastic version inspired
 #shorts #didyouknow #history #facts #toys
 ```
 
-## 146. The First Christmas Card Caused a Scandal #shorts
+## 147. The First Christmas Card Caused a Scandal #shorts
 [Download video](https://raw.githubusercontent.com/ignacypisarski3-commits/twistory-shorts/main/insomnia/media/si147_christmas_card.mp4)
 
 ```
@@ -1316,7 +1325,7 @@ In 1843, London's Henry Cole, too busy to write Christmas letters, had artist Jo
 #shorts #didyouknow #history #facts #christmas
 ```
 
-## 147. Christmas Lights Began in 1882 #shorts
+## 148. Christmas Lights Began in 1882 #shorts
 [Download video](https://raw.githubusercontent.com/ignacypisarski3-commits/twistory-shorts/main/insomnia/media/si148_christmas_lights.mp4)
 
 ```
@@ -1325,7 +1334,7 @@ Christmas trees were once lit with candles, which caused fires. In 1882, Edison 
 #shorts #didyouknow #history #facts #christmas
 ```
 
-## 148. Rudolph Was Created to Sell a Store #shorts
+## 149. Rudolph Was Created to Sell a Store #shorts
 [Download video](https://raw.githubusercontent.com/ignacypisarski3-commits/twistory-shorts/main/insomnia/media/si149_rudolph.mp4)
 
 ```
@@ -1334,7 +1343,7 @@ In 1939, Montgomery Ward copywriter Robert L. May wrote Rudolph the Red-Nosed Re
 #shorts #didyouknow #history #facts #christmas
 ```
 
-## 149. Christmas Crackers Started as Sweet Wrappers #shorts
+## 150. Christmas Crackers Started as Sweet Wrappers #shorts
 [Download video](https://raw.githubusercontent.com/ignacypisarski3-commits/twistory-shorts/main/insomnia/media/si150_crackers.mp4)
 
 ```
@@ -1343,7 +1352,7 @@ London confectioner Tom Smith saw French bonbons wrapped in paper and in the 184
 #shorts #didyouknow #history #facts #christmas
 ```
 
-## 150. The Times Square Ball Replaced Banned Fireworks #shorts
+## 151. The Times Square Ball Replaced Banned Fireworks #shorts
 [Download video](https://raw.githubusercontent.com/ignacypisarski3-commits/twistory-shorts/main/insomnia/media/si151_ball_drop.mp4)
 
 ```
@@ -1352,7 +1361,7 @@ New York's Times Square New Year celebrations began with fireworks in 1904. When
 #shorts #didyouknow #history #facts #newyear
 ```
 
-## 151. Every Town Once Had Its Own Time #shorts
+## 152. Every Town Once Had Its Own Time #shorts
 [Download video](https://raw.githubusercontent.com/ignacypisarski3-commits/twistory-shorts/main/insomnia/media/si152_railroad_time.mp4)
 
 ```
@@ -1361,7 +1370,7 @@ Before 1883, American towns set clocks by local solar noon, giving railroads doz
 #shorts #didyouknow #history #facts #history
 ```
 
-## 152. Mayonnaise May Be Named After a Battle #shorts
+## 153. Mayonnaise May Be Named After a Battle #shorts
 [Download video](https://raw.githubusercontent.com/ignacypisarski3-commits/twistory-shorts/main/insomnia/media/si153_mayonnaise.mp4)
 
 ```
@@ -1370,7 +1379,7 @@ A popular story says mayonnaise was created after France captured Port Mahón on
 #shorts #didyouknow #history #facts #food
 ```
 
-## 153. Pretzels Were a Reward for Praying #shorts
+## 154. Pretzels Were a Reward for Praying #shorts
 [Download video](https://raw.githubusercontent.com/ignacypisarski3-commits/twistory-shorts/main/insomnia/media/si154_pretzel.mp4)
 
 ```
@@ -1379,7 +1388,7 @@ A popular legend says an early medieval monk shaped leftover dough into folded a
 #shorts #didyouknow #history #facts #food
 ```
 
-## 154. The Toothbrush Was Invented in Prison #shorts
+## 155. The Toothbrush Was Invented in Prison #shorts
 [Download video](https://raw.githubusercontent.com/ignacypisarski3-commits/twistory-shorts/main/insomnia/media/si155_toothbrush.mp4)
 
 ```
@@ -1388,7 +1397,7 @@ In 1770, William Addis was jailed in England for causing a riot. Bored with clea
 #shorts #didyouknow #history #facts #inventions
 ```
 
-## 155. Maybelline Is Named After a Sister and Vaseline #shorts
+## 156. Maybelline Is Named After a Sister and Vaseline #shorts
 [Download video](https://raw.githubusercontent.com/ignacypisarski3-commits/twistory-shorts/main/insomnia/media/si156_maybelline.mp4)
 
 ```
@@ -1397,7 +1406,7 @@ In 1915, Mabel Williams mixed Vaseline with coal dust to darken her lashes. Her 
 #shorts #didyouknow #history #facts #beauty
 ```
 
-## 156. Candy Land Was Made in a Polio Ward #shorts
+## 157. Candy Land Was Made in a Polio Ward #shorts
 [Download video](https://raw.githubusercontent.com/ignacypisarski3-commits/twistory-shorts/main/insomnia/media/si157_candy_land.mp4)
 
 ```
@@ -1406,7 +1415,7 @@ In 1948, San Diego schoolteacher Eleanor Abbott, recovering from polio, designed
 #shorts #didyouknow #history #facts #games
 ```
 
-## 157. The First Computer Mouse Was Made of Wood #shorts
+## 158. The First Computer Mouse Was Made of Wood #shorts
 [Download video](https://raw.githubusercontent.com/ignacypisarski3-commits/twistory-shorts/main/insomnia/media/si158_computer_mouse.mp4)
 
 ```
@@ -1415,7 +1424,7 @@ In 1964, Douglas Engelbart and Bill English at the Stanford Research Institute b
 #shorts #didyouknow #history #facts #tech
 ```
 
-## 158. The First Spam Email Was Sent in 1978 #shorts
+## 159. The First Spam Email Was Sent in 1978 #shorts
 [Download video](https://raw.githubusercontent.com/ignacypisarski3-commits/twistory-shorts/main/insomnia/media/si159_first_spam.mp4)
 
 ```
@@ -1424,7 +1433,7 @@ On 3 May 1978, DEC marketer Gary Thuerk sent an unsolicited message to about 400
 #shorts #didyouknow #history #facts #internet
 ```
 
-## 159. Why Email Addresses Use the @ Sign #shorts
+## 160. Why Email Addresses Use the @ Sign #shorts
 [Download video](https://raw.githubusercontent.com/ignacypisarski3-commits/twistory-shorts/main/insomnia/media/si160_at_symbol.mp4)
 
 ```
@@ -1433,7 +1442,7 @@ In 1971, Ray Tomlinson sent the first networked email between two computers side
 #shorts #didyouknow #history #facts #internet
 ```
 
-## 160. Wi-Fi Came From Hunting Black Holes #shorts
+## 161. Wi-Fi Came From Hunting Black Holes #shorts
 [Download video](https://raw.githubusercontent.com/ignacypisarski3-commits/twistory-shorts/main/insomnia/media/si161_wifi.mp4)
 
 ```
@@ -1442,7 +1451,7 @@ Australian radio astronomer John O'Sullivan at CSIRO searched for signals from e
 #shorts #didyouknow #history #facts #science
 ```
 
-## 161. A Minister Nearly Hit by a Car Gave Us Crossings #shorts
+## 162. A Minister Nearly Hit by a Car Gave Us Crossings #shorts
 [Download video](https://raw.githubusercontent.com/ignacypisarski3-commits/twistory-shorts/main/insomnia/media/si162_zebra_crossing.mp4)
 
 ```
@@ -1451,7 +1460,7 @@ British transport minister Leslie Hore-Belisha introduced pedestrian crossings w
 #shorts #didyouknow #history #facts #roads
 ```
 
-## 162. A Nobel Prize Winner Invented the Speed Bump #shorts
+## 163. A Nobel Prize Winner Invented the Speed Bump #shorts
 [Download video](https://raw.githubusercontent.com/ignacypisarski3-commits/twistory-shorts/main/insomnia/media/si163_speed_bump.mp4)
 
 ```
@@ -1460,7 +1469,7 @@ Physicist Arthur Holly Compton, winner of the 1927 Nobel Prize, designed 'traffi
 #shorts #didyouknow #history #facts #science
 ```
 
-## 163. The Rear-View Mirror Won the First Indy 500 #shorts
+## 164. The Rear-View Mirror Won the First Indy 500 #shorts
 [Download video](https://raw.githubusercontent.com/ignacypisarski3-commits/twistory-shorts/main/insomnia/media/si164_rearview_mirror.mp4)
 
 ```
@@ -1469,7 +1478,7 @@ At the first Indianapolis 500 in 1911, drivers carried riding mechanics to watch
 #shorts #didyouknow #history #facts #cars
 ```
 
-## 164. A Movie Star Invented the Turn Signal #shorts
+## 165. A Movie Star Invented the Turn Signal #shorts
 [Download video](https://raw.githubusercontent.com/ignacypisarski3-commits/twistory-shorts/main/insomnia/media/si165_turn_signal.mp4)
 
 ```
@@ -1478,7 +1487,7 @@ Florence Lawrence, an early film star known as the Biograph Girl, designed an 'a
 #shorts #didyouknow #history #facts #cars
 ```
 
-## 165. A Route 66 Diner Opened an Early Drive-Through #shorts
+## 166. A Route 66 Diner Opened an Early Drive-Through #shorts
 [Download video](https://raw.githubusercontent.com/ignacypisarski3-commits/twistory-shorts/main/insomnia/media/si166_drive_through.mp4)
 
 ```
@@ -1487,7 +1496,7 @@ In 1947, Sheldon 'Red' Chaney's Red's Giant Hamburg in Springfield, Missouri, on
 #shorts #didyouknow #history #facts #food
 ```
 
-## 166. Napoleon's Surgeon Invented the Ambulance #shorts
+## 167. Napoleon's Surgeon Invented the Ambulance #shorts
 [Download video](https://raw.githubusercontent.com/ignacypisarski3-commits/twistory-shorts/main/insomnia/media/si167_ambulance.mp4)
 
 ```
@@ -1496,7 +1505,7 @@ In the 1790s, French military surgeon Dominique Jean Larrey created 'flying ambu
 #shorts #didyouknow #history #facts #medicine
 ```
 
-## 167. Soft Contact Lenses Were Made With a Toy Set #shorts
+## 168. Soft Contact Lenses Were Made With a Toy Set #shorts
 [Download video](https://raw.githubusercontent.com/ignacypisarski3-commits/twistory-shorts/main/insomnia/media/si168_contact_lenses.mp4)
 
 ```
@@ -1505,7 +1514,7 @@ Czech chemist Otto Wichterle developed hydrogel for soft lenses. On Christmas 19
 #shorts #didyouknow #history #facts #science
 ```
 
-## 168. Kindergarten Was Once Banned #shorts
+## 169. Kindergarten Was Once Banned #shorts
 [Download video](https://raw.githubusercontent.com/ignacypisarski3-commits/twistory-shorts/main/insomnia/media/si169_kindergarten.mp4)
 
 ```
@@ -1514,7 +1523,7 @@ German educator Friedrich Fröbel opened a school for young children in 1837 and
 #shorts #didyouknow #history #facts #history
 ```
 
-## 169. Why School Buses Are Yellow #shorts
+## 170. Why School Buses Are Yellow #shorts
 [Download video](https://raw.githubusercontent.com/ignacypisarski3-commits/twistory-shorts/main/insomnia/media/si170_school_bus.mp4)
 
 ```
@@ -1523,7 +1532,7 @@ In 1939, Columbia professor Frank Cyr organized a conference that set national s
 #shorts #didyouknow #history #facts #history
 ```
 
-## 170. The Chalkboard Was Invented for Geography #shorts
+## 171. The Chalkboard Was Invented for Geography #shorts
 [Download video](https://raw.githubusercontent.com/ignacypisarski3-commits/twistory-shorts/main/insomnia/media/si171_chalkboard.mp4)
 
 ```
@@ -1532,7 +1541,7 @@ Scottish headmaster James Pillans is credited with joining slates into a large b
 #shorts #didyouknow #history #facts #school
 ```
 
-## 171. High Heels Were Made for Men #shorts
+## 172. High Heels Were Made for Men #shorts
 [Download video](https://raw.githubusercontent.com/ignacypisarski3-commits/twistory-shorts/main/insomnia/media/si172_high_heels.mp4)
 
 ```
@@ -1541,7 +1550,7 @@ Heeled shoes were worn by Persian cavalry to keep feet in stirrups. After Persia
 #shorts #didyouknow #history #facts #fashion
 ```
 
-## 172. OK Started as a Bad Joke #shorts
+## 173. OK Started as a Bad Joke #shorts
 [Download video](https://raw.githubusercontent.com/ignacypisarski3-commits/twistory-shorts/main/insomnia/media/si173_ok.mp4)
 
 ```
@@ -1550,7 +1559,7 @@ In 1839, Boston newspapers had a fad for joke abbreviations of misspellings. 'O.
 #shorts #didyouknow #history #facts #words
 ```
 
-## 173. The First Photo Took Hours to Take #shorts
+## 174. The First Photo Took Hours to Take #shorts
 [Download video](https://raw.githubusercontent.com/ignacypisarski3-commits/twistory-shorts/main/insomnia/media/si174_first_photo.mp4)
 
 ```
@@ -1559,7 +1568,7 @@ Around 1826–1827, Nicéphore Niépce captured 'View from the Window at Le Gras
 #shorts #didyouknow #history #facts #photography
 ```
 
-## 174. The First Selfie Was Taken in 1839 #shorts
+## 175. The First Selfie Was Taken in 1839 #shorts
 [Download video](https://raw.githubusercontent.com/ignacypisarski3-commits/twistory-shorts/main/insomnia/media/si175_first_selfie.mp4)
 
 ```
@@ -1568,7 +1577,7 @@ In 1839, Philadelphia chemist and lamp maker Robert Cornelius set up a camera ou
 #shorts #didyouknow #history #facts #photography
 ```
 
-## 175. Coffee Was Discovered by Dancing Goats #shorts
+## 176. Coffee Was Discovered by Dancing Goats #shorts
 [Download video](https://raw.githubusercontent.com/ignacypisarski3-commits/twistory-shorts/main/insomnia/media/si176_coffee_goats.mp4)
 
 ```
@@ -1577,7 +1586,7 @@ A legend says Ethiopian goat herder Kaldi saw his goats dancing after eating red
 #shorts #didyouknow #history #facts #coffee
 ```
 
-## 176. Tea Was Discovered by Accident, Says Legend #shorts
+## 177. Tea Was Discovered by Accident, Says Legend #shorts
 [Download video](https://raw.githubusercontent.com/ignacypisarski3-commits/twistory-shorts/main/insomnia/media/si177_tea_legend.mp4)
 
 ```
@@ -1586,7 +1595,7 @@ Chinese legend says that in 2737 BC Emperor Shen Nong was boiling drinking water
 #shorts #didyouknow #history #facts #tea
 ```
 
-## 177. The Sundae May Have Dodged a Sunday Law #shorts
+## 178. The Sundae May Have Dodged a Sunday Law #shorts
 [Download video](https://raw.githubusercontent.com/ignacypisarski3-commits/twistory-shorts/main/insomnia/media/si178_sundae.mp4)
 
 ```
@@ -1595,7 +1604,7 @@ Several towns claim the ice cream sundae. One story says Evanston, Illinois laws
 #shorts #didyouknow #history #facts #food
 ```
 
-## 178. Chocolate Was a Drink for Centuries #shorts
+## 179. Chocolate Was a Drink for Centuries #shorts
 [Download video](https://raw.githubusercontent.com/ignacypisarski3-commits/twistory-shorts/main/insomnia/media/si179_chocolate_bar.mp4)
 
 ```
@@ -1604,7 +1613,7 @@ For centuries chocolate was drunk, not eaten. In 1847, J.S. Fry & Sons of Bristo
 #shorts #didyouknow #history #facts #food
 ```
 
-## 179. Headphones Were Built in a Kitchen #shorts
+## 180. Headphones Were Built in a Kitchen #shorts
 [Download video](https://raw.githubusercontent.com/ignacypisarski3-commits/twistory-shorts/main/insomnia/media/si180_headphones.mp4)
 
 ```
@@ -1613,7 +1622,7 @@ In 1910, Nathaniel Baldwin built headphones at his kitchen table in Utah and sen
 #shorts #didyouknow #history #facts #tech
 ```
 
-## 180. The Walkman Was Made for Long Flights #shorts
+## 181. The Walkman Was Made for Long Flights #shorts
 [Download video](https://raw.githubusercontent.com/ignacypisarski3-commits/twistory-shorts/main/insomnia/media/si181_walkman.mp4)
 
 ```
@@ -1622,7 +1631,7 @@ Sony co-founder Masaru Ibuka wanted to listen to music on long flights, so engin
 #shorts #didyouknow #history #facts #tech
 ```
 
-## 181. A Three-Year-Old Inspired the Polaroid #shorts
+## 182. A Three-Year-Old Inspired the Polaroid #shorts
 [Download video](https://raw.githubusercontent.com/ignacypisarski3-commits/twistory-shorts/main/insomnia/media/si182_polaroid.mp4)
 
 ```
@@ -1631,7 +1640,7 @@ In 1943, Edwin Land's young daughter asked why she couldn't see a photo right aw
 #shorts #didyouknow #history #facts #photography
 ```
 
-## 182. The Zamboni Was Built From a Jeep #shorts
+## 183. The Zamboni Was Built From a Jeep #shorts
 [Download video](https://raw.githubusercontent.com/ignacypisarski3-commits/twistory-shorts/main/insomnia/media/si183_zamboni.mp4)
 
 ```
@@ -1640,7 +1649,7 @@ Frank Zamboni ran an ice rink in Paramount, California, where resurfacing took s
 #shorts #didyouknow #history #facts #sports
 ```
 
-## 183. Neon Signs Came From Making Oxygen #shorts
+## 184. Neon Signs Came From Making Oxygen #shorts
 [Download video](https://raw.githubusercontent.com/ignacypisarski3-commits/twistory-shorts/main/insomnia/media/si184_neon.mp4)
 
 ```
@@ -1649,7 +1658,7 @@ French engineer Georges Claude ran a business liquefying air to make oxygen; neo
 #shorts #didyouknow #history #facts #science
 ```
 
-## 184. The Inventor Who Hid Behind an Actor #shorts
+## 185. The Inventor Who Hid Behind an Actor #shorts
 [Download video](https://raw.githubusercontent.com/ignacypisarski3-commits/twistory-shorts/main/insomnia/media/si185_garrett_morgan.mp4)
 
 ```
@@ -1658,7 +1667,7 @@ Garrett Morgan patented a safety hood, an early gas mask, in 1914. In 1916 he us
 #shorts #didyouknow #history #facts #inventions
 ```
 
-## 185. Pink Was Once for Boys #shorts
+## 186. Pink Was Once for Boys #shorts
 [Download video](https://raw.githubusercontent.com/ignacypisarski3-commits/twistory-shorts/main/insomnia/media/si186_pink_blue.mp4)
 
 ```
@@ -1667,7 +1676,16 @@ Babies once wore white. In 1918, a US trade publication advised pink for boys as
 #shorts #didyouknow #history #facts #fashion
 ```
 
-## 186. PEZ Was Invented to Help People Quit Smoking #shorts
+## 187. 7 Up Once Contained a Mood Drug #shorts
+[Download video](https://raw.githubusercontent.com/ignacypisarski3-commits/twistory-shorts/main/insomnia/media/si187_7up.mp4)
+
+```
+Charles Leiper Grigg launched 'Bib-Label Lithiated Lemon-Lime Soda' in 1929, two weeks before the stock market crash. It contained lithium citrate, a mood stabilizer, until around 1948. It became 7 Up.
+
+#shorts #didyouknow #history #facts #food
+```
+
+## 188. PEZ Was Invented to Help People Quit Smoking #shorts
 [Download video](https://raw.githubusercontent.com/ignacypisarski3-commits/twistory-shorts/main/insomnia/media/si188_pez.mp4)
 
 ```
@@ -1676,7 +1694,7 @@ In 1927, Austrian Eduard Haas III created PEZ peppermints as an alternative to s
 #shorts #didyouknow #history #facts #candy
 ```
 
-## 187. The Nerf Ball Was Made for Indoors #shorts
+## 189. The Nerf Ball Was Made for Indoors #shorts
 [Download video](https://raw.githubusercontent.com/ignacypisarski3-commits/twistory-shorts/main/insomnia/media/si189_nerf.mp4)
 
 ```
@@ -1685,7 +1703,7 @@ In 1969, Parker Brothers released the Nerf ball, a foam ball marketed as safe to
 #shorts #didyouknow #history #facts #toys
 ```
 
-## 188. Jenga Came From a Family Game in Ghana #shorts
+## 190. Jenga Came From a Family Game in Ghana #shorts
 [Download video](https://raw.githubusercontent.com/ignacypisarski3-commits/twistory-shorts/main/insomnia/media/si190_jenga.mp4)
 
 ```
@@ -1694,7 +1712,7 @@ Leslie Scott, raised in East Africa, developed Jenga from a wooden block game he
 #shorts #didyouknow #history #facts #games
 ```
 
-## 189. Cracker Jack's Prize Lasted 104 Years #shorts
+## 191. Cracker Jack's Prize Lasted 104 Years #shorts
 [Download video](https://raw.githubusercontent.com/ignacypisarski3-commits/twistory-shorts/main/insomnia/media/si191_cracker_jack.mp4)
 
 ```
@@ -1703,7 +1721,7 @@ Cracker Jack, caramel popcorn with peanuts, began putting a prize in every box i
 #shorts #didyouknow #history #facts #food
 ```
 
-## 190. The View-Master Went to War #shorts
+## 192. The View-Master Went to War #shorts
 [Download video](https://raw.githubusercontent.com/ignacypisarski3-commits/twistory-shorts/main/insomnia/media/si192_view_master.mp4)
 
 ```
@@ -1712,7 +1730,7 @@ Organ maker William Gruber teamed up with Harold Graves to create the View-Maste
 #shorts #didyouknow #history #facts #toys
 ```
 
-## 191. Piggy Banks Might Come From a Type of Clay #shorts
+## 193. Piggy Banks Might Come From a Type of Clay #shorts
 [Download video](https://raw.githubusercontent.com/ignacypisarski3-commits/twistory-shorts/main/insomnia/media/si193_piggy_bank.mp4)
 
 ```
@@ -1721,7 +1739,7 @@ One popular explanation says medieval people kept coins in jars made of an orang
 #shorts #didyouknow #history #facts #words
 ```
 
-## 192. Pinball Was Illegal in New York for 34 Years #shorts
+## 194. Pinball Was Illegal in New York for 34 Years #shorts
 [Download video](https://raw.githubusercontent.com/ignacypisarski3-commits/twistory-shorts/main/insomnia/media/si194_pinball.mp4)
 
 ```
@@ -1730,7 +1748,7 @@ In 1942, Mayor Fiorello La Guardia banned pinball in New York City as gambling, 
 #shorts #didyouknow #history #facts #history
 ```
 
-## 193. Why Taxis Are Yellow #shorts
+## 195. Why Taxis Are Yellow #shorts
 [Download video](https://raw.githubusercontent.com/ignacypisarski3-commits/twistory-shorts/main/insomnia/media/si195_yellow_taxi.mp4)
 
 ```
@@ -1739,7 +1757,7 @@ In 1915, John Hertz founded the Yellow Cab Company in Chicago and painted his ca
 #shorts #didyouknow #history #facts #cars
 ```
 
-## 194. The First Airline Flight Was 23 Minutes Long #shorts
+## 196. The First Airline Flight Was 23 Minutes Long #shorts
 [Download video](https://raw.githubusercontent.com/ignacypisarski3-commits/twistory-shorts/main/insomnia/media/si196_first_airline.mp4)
 
 ```
@@ -1748,7 +1766,7 @@ On 1 January 1914, the St. Petersburg–Tampa Airboat Line made the first schedu
 #shorts #didyouknow #history #facts #aviation
 ```
 
-## 195. The First Parachute Jump Was From a Balloon #shorts
+## 197. The First Parachute Jump Was From a Balloon #shorts
 [Download video](https://raw.githubusercontent.com/ignacypisarski3-commits/twistory-shorts/main/insomnia/media/si197_parachute.mp4)
 
 ```
@@ -1757,7 +1775,7 @@ On 22 October 1797, André-Jacques Garnerin jumped from a hydrogen balloon about
 #shorts #didyouknow #history #facts #history
 ```
 
-## 196. The Smiley :-) Was Invented to Stop a Misunderstanding #shorts
+## 198. The Smiley :-) Was Invented to Stop a Misunderstanding #shorts
 [Download video](https://raw.githubusercontent.com/ignacypisarski3-commits/twistory-shorts/main/insomnia/media/si198_emoticon.mp4)
 
 ```
@@ -1766,7 +1784,7 @@ In September 1982, after a joke about a mercury spill on a Carnegie Mellon messa
 #shorts #didyouknow #history #facts #internet
 ```
 
-## 197. The First Website Is Still Online #shorts
+## 199. The First Website Is Still Online #shorts
 [Download video](https://raw.githubusercontent.com/ignacypisarski3-commits/twistory-shorts/main/insomnia/media/si199_first_website.mp4)
 
 ```
@@ -1775,7 +1793,7 @@ In 1991, Tim Berners-Lee published the first website at CERN, explaining the Wor
 #shorts #didyouknow #history #facts #internet
 ```
 
-## 198. The First Escalator Was an Amusement Ride #shorts
+## 200. The First Escalator Was an Amusement Ride #shorts
 [Download video](https://raw.githubusercontent.com/ignacypisarski3-commits/twistory-shorts/main/insomnia/media/si200_escalator_ride.mp4)
 
 ```
@@ -1784,7 +1802,7 @@ In 1896, Jesse Reno built an 'inclined elevator' at Coney Island as an amusement
 #shorts #didyouknow #history #facts #inventions
 ```
 
-## 199. Jingle Bells Isn't a Christmas Song #shorts
+## 201. Jingle Bells Isn't a Christmas Song #shorts
 [Download video](https://raw.githubusercontent.com/ignacypisarski3-commits/twistory-shorts/main/insomnia/media/si201_jingle_bells.mp4)
 
 ```
@@ -1793,7 +1811,7 @@ James Lord Pierpont published 'One Horse Open Sleigh' in 1857; it never mentions
 #shorts #didyouknow #christmas #history #music
 ```
 
-## 200. The Candy Cane Legend Has No Proof #shorts
+## 202. The Candy Cane Legend Has No Proof #shorts
 [Download video](https://raw.githubusercontent.com/ignacypisarski3-commits/twistory-shorts/main/insomnia/media/si202_candy_cane.mp4)
 
 ```
@@ -1802,7 +1820,7 @@ A popular legend says a Cologne Cathedral choirmaster in 1670 handed out sugar s
 #shorts #didyouknow #christmas #history #candy
 ```
 
-## 201. The Advent Calendar Came From a Mother's Cookies #shorts
+## 203. The Advent Calendar Came From a Mother's Cookies #shorts
 [Download video](https://raw.githubusercontent.com/ignacypisarski3-commits/twistory-shorts/main/insomnia/media/si203_advent_calendar.mp4)
 
 ```
@@ -1811,7 +1829,7 @@ As a boy in Germany, Gerhard Lang's mother made him a countdown with 24 treats o
 #shorts #didyouknow #christmas #history #christmas
 ```
 
-## 202. Tinsel Used to Be Real Silver #shorts
+## 204. Tinsel Used to Be Real Silver #shorts
 [Download video](https://raw.githubusercontent.com/ignacypisarski3-commits/twistory-shorts/main/insomnia/media/si204_tinsel.mp4)
 
 ```
@@ -1820,7 +1838,7 @@ Tinsel was invented in Nuremberg around 1610 from thin strips of real silver. It
 #shorts #didyouknow #christmas #history #christmas
 ```
 
-## 203. Christmas Stockings Come From a Gold Legend #shorts
+## 205. Christmas Stockings Come From a Gold Legend #shorts
 [Download video](https://raw.githubusercontent.com/ignacypisarski3-commits/twistory-shorts/main/insomnia/media/si205_stockings.mp4)
 
 ```
@@ -1829,7 +1847,7 @@ Legend says Saint Nicholas secretly dropped gold coins down the chimney of a poo
 #shorts #didyouknow #christmas #history #christmas
 ```
 
-## 204. Boxing Day Has Nothing to Do With Boxing #shorts
+## 206. Boxing Day Has Nothing to Do With Boxing #shorts
 [Download video](https://raw.githubusercontent.com/ignacypisarski3-commits/twistory-shorts/main/insomnia/media/si206_boxing_day.mp4)
 
 ```
@@ -1838,7 +1856,7 @@ In Britain, servants and tradespeople who worked on Christmas Day received 'Chri
 #shorts #didyouknow #christmas #history #christmas
 ```
 
-## 205. Santa's Reindeer Came From an 1823 Poem #shorts
+## 207. Santa's Reindeer Came From an 1823 Poem #shorts
 [Download video](https://raw.githubusercontent.com/ignacypisarski3-commits/twistory-shorts/main/insomnia/media/si207_reindeer.mp4)
 
 ```
@@ -1847,7 +1865,7 @@ The 1823 poem 'A Visit from St. Nicholas' named Santa's eight reindeer. Two were
 #shorts #didyouknow #christmas #history #poetry
 ```
 
-## 206. The Christmas Tree Candle Legend #shorts
+## 208. The Christmas Tree Candle Legend #shorts
 [Download video](https://raw.githubusercontent.com/ignacypisarski3-commits/twistory-shorts/main/insomnia/media/si208_luther_tree.mp4)
 
 ```
@@ -1856,7 +1874,7 @@ A popular legend says Martin Luther, walking at night, saw stars shining through
 #shorts #didyouknow #christmas #history #christmas
 ```
 
-## 207. The Poinsettia Is Named After a Diplomat #shorts
+## 209. The Poinsettia Is Named After a Diplomat #shorts
 [Download video](https://raw.githubusercontent.com/ignacypisarski3-commits/twistory-shorts/main/insomnia/media/si209_poinsettia.mp4)
 
 ```
@@ -1865,7 +1883,7 @@ Joel Roberts Poinsett, the first US minister to Mexico, was an amateur botanist 
 #shorts #didyouknow #christmas #history #plants
 ```
 
-## 208. Artificial Christmas Trees Were Made by a Toilet Brush Company #shorts
+## 210. Artificial Christmas Trees Were Made by a Toilet Brush Company #shorts
 [Download video](https://raw.githubusercontent.com/ignacypisarski3-commits/twistory-shorts/main/insomnia/media/si210_artificial_tree.mp4)
 
 ```
@@ -1874,7 +1892,7 @@ In 1800s Germany, deforestation inspired trees of dyed goose feathers. In the 19
 #shorts #didyouknow #christmas #history #christmas
 ```
 
-## 209. A Typo Created the Santa Tracker #shorts
+## 211. A Typo Created the Santa Tracker #shorts
 [Download video](https://raw.githubusercontent.com/ignacypisarski3-commits/twistory-shorts/main/insomnia/media/si211_norad_santa.mp4)
 
 ```
@@ -1883,7 +1901,7 @@ In 1955, a Sears ad in Colorado Springs misprinted a phone number for kids to ca
 #shorts #didyouknow #christmas #history #military
 ```
 
-## 210. A Broke Dickens Wrote A Christmas Carol in Six Weeks #shorts
+## 212. A Broke Dickens Wrote A Christmas Carol in Six Weeks #shorts
 [Download video](https://raw.githubusercontent.com/ignacypisarski3-commits/twistory-shorts/main/insomnia/media/si212_dickens.mp4)
 
 ```
@@ -1892,7 +1910,7 @@ In 1843, Charles Dickens, short of money, wrote A Christmas Carol in about six w
 #shorts #didyouknow #christmas #history #books
 ```
 
-## 211. Silent Night Was First Played on a Guitar #shorts
+## 213. Silent Night Was First Played on a Guitar #shorts
 [Download video](https://raw.githubusercontent.com/ignacypisarski3-commits/twistory-shorts/main/insomnia/media/si213_silent_night.mp4)
 
 ```
@@ -1901,7 +1919,7 @@ On Christmas Eve 1818 in Oberndorf, Austria, priest Joseph Mohr and teacher Fran
 #shorts #didyouknow #christmas #history #music
 ```
 
-## 212. The First Christmas Movie Was From 1898 #shorts
+## 214. The First Christmas Movie Was From 1898 #shorts
 [Download video](https://raw.githubusercontent.com/ignacypisarski3-commits/twistory-shorts/main/insomnia/media/si214_first_christmas_film.mp4)
 
 ```
@@ -1910,7 +1928,7 @@ In 1898, British filmmaker George Albert Smith made 'Santa Claus', about a minut
 #shorts #didyouknow #christmas #history #film
 ```
 
-## 213. Christmas Island Was Named on Christmas Day #shorts
+## 215. Christmas Island Was Named on Christmas Day #shorts
 [Download video](https://raw.githubusercontent.com/ignacypisarski3-commits/twistory-shorts/main/insomnia/media/si215_christmas_island.mp4)
 
 ```
@@ -1919,7 +1937,7 @@ Captain William Mynors of the East India Company ship Royal Mary named Christmas
 #shorts #didyouknow #christmas #history #nature
 ```
 
-## 214. Most Germans Have Never Heard of the Christmas Pickle #shorts
+## 216. Most Germans Have Never Heard of the Christmas Pickle #shorts
 [Download video](https://raw.githubusercontent.com/ignacypisarski3-commits/twistory-shorts/main/insomnia/media/si216_christmas_pickle.mp4)
 
 ```
@@ -1928,7 +1946,7 @@ Americans call the pickle ornament an old German tradition: whoever finds it get
 #shorts #didyouknow #christmas #history #christmas
 ```
 
-## 215. Coolidge Lit the First National Christmas Tree #shorts
+## 217. Coolidge Lit the First National Christmas Tree #shorts
 [Download video](https://raw.githubusercontent.com/ignacypisarski3-commits/twistory-shorts/main/insomnia/media/si217_national_tree.mp4)
 
 ```
@@ -1937,7 +1955,7 @@ In 1923, President Calvin Coolidge lit the first National Christmas Tree on the 
 #shorts #didyouknow #christmas #history #history
 ```
 
-## 216. The White House Got Electric Tree Lights in the 1890s #shorts
+## 218. The White House Got Electric Tree Lights in the 1890s #shorts
 [Download video](https://raw.githubusercontent.com/ignacypisarski3-commits/twistory-shorts/main/insomnia/media/si218_white_house_lights.mp4)
 
 ```
@@ -1946,7 +1964,7 @@ In the 1890s, President Grover Cleveland's family put up a Christmas tree with e
 #shorts #didyouknow #christmas #history #history
 ```
 
-## 217. The Snow Globe Was a Failed Surgery Lamp #shorts
+## 219. The Snow Globe Was a Failed Surgery Lamp #shorts
 [Download video](https://raw.githubusercontent.com/ignacypisarski3-commits/twistory-shorts/main/insomnia/media/si219_snow_globe.mp4)
 
 ```
@@ -1955,7 +1973,7 @@ Around 1900 in Vienna, surgical instrument mechanic Erwin Perzy tried to brighte
 #shorts #didyouknow #history #games #christmas
 ```
 
-## 218. The Chess Queen Was Once the Weakest Piece #shorts
+## 220. The Chess Queen Was Once the Weakest Piece #shorts
 [Download video](https://raw.githubusercontent.com/ignacypisarski3-commits/twistory-shorts/main/insomnia/media/si220_chess_queen.mp4)
 
 ```
@@ -1964,7 +1982,7 @@ In medieval chess, the piece beside the king was a counsellor that moved one squ
 #shorts #didyouknow #history #games #chess
 ```
 
-## 219. Why the King of Hearts Stabs Himself #shorts
+## 221. Why the King of Hearts Stabs Himself #shorts
 [Download video](https://raw.githubusercontent.com/ignacypisarski3-commits/twistory-shorts/main/insomnia/media/si221_suicide_king.mp4)
 
 ```
@@ -1973,7 +1991,7 @@ The king of hearts appears to push a sword into his head and has no moustache. C
 #shorts #didyouknow #history #games #cards
 ```
 
-## 220. America Once Panicked About Crosswords #shorts
+## 222. America Once Panicked About Crosswords #shorts
 [Download video](https://raw.githubusercontent.com/ignacypisarski3-commits/twistory-shorts/main/insomnia/media/si222_crossword_craze.mp4)
 
 ```
@@ -1982,7 +2000,7 @@ In 1924, Simon & Schuster's first crossword book started a craze. Dictionary sal
 #shorts #didyouknow #history #games #puzzles
 ```
 
-## 221. Missing Scrabble Pieces Created Trivial Pursuit #shorts
+## 223. Missing Scrabble Pieces Created Trivial Pursuit #shorts
 [Download video](https://raw.githubusercontent.com/ignacypisarski3-commits/twistory-shorts/main/insomnia/media/si223_trivial_pursuit.mp4)
 
 ```
@@ -1991,7 +2009,7 @@ In December 1979 in Montreal, Chris Haney and Scott Abbott found their Scrabble 
 #shorts #didyouknow #history #games #games
 ```
 
-## 222. Cluedo Was Invented During Air Raids #shorts
+## 224. Cluedo Was Invented During Air Raids #shorts
 [Download video](https://raw.githubusercontent.com/ignacypisarski3-commits/twistory-shorts/main/insomnia/media/si224_clue.mp4)
 
 ```
@@ -2000,7 +2018,7 @@ During World War Two air raids, English musician Anthony Pratt invented a murder
 #shorts #didyouknow #history #games #games
 ```
 
-## 223. Operation's Inventor Sold It for $500 #shorts
+## 225. Operation's Inventor Sold It for $500 #shorts
 [Download video](https://raw.githubusercontent.com/ignacypisarski3-commits/twistory-shorts/main/insomnia/media/si225_operation.mp4)
 
 ```
@@ -2009,7 +2027,7 @@ In 1964, University of Illinois design student John Spinello built an electric g
 #shorts #didyouknow #history #games #games
 ```
 
-## 224. The Ace of Spades Was a Tax Stamp #shorts
+## 226. The Ace of Spades Was a Tax Stamp #shorts
 [Download video](https://raw.githubusercontent.com/ignacypisarski3-commits/twistory-shorts/main/insomnia/media/si226_ace_of_spades.mp4)
 
 ```
@@ -2018,7 +2036,7 @@ In England, playing cards were taxed, and the ace of spades was printed by the g
 #shorts #didyouknow #history #games #cards
 ```
 
-## 225. The Joker Card Was Invented for One Game #shorts
+## 227. The Joker Card Was Invented for One Game #shorts
 [Download video](https://raw.githubusercontent.com/ignacypisarski3-commits/twistory-shorts/main/insomnia/media/si227_joker.mp4)
 
 ```
@@ -2027,7 +2045,7 @@ Standard decks had no joker until Americans added one in the 1860s for the game 
 #shorts #didyouknow #history #games #cards
 ```
 
-## 226. Kites May Have Started as War Tools #shorts
+## 228. Kites May Have Started as War Tools #shorts
 [Download video](https://raw.githubusercontent.com/ignacypisarski3-commits/twistory-shorts/main/insomnia/media/si228_kite.mp4)
 
 ```
@@ -2036,7 +2054,7 @@ Kites were invented in China over two thousand years ago. Legend says Han dynast
 #shorts #didyouknow #history #games #china
 ```
 
-## 227. The Kaleidoscope Made Its Inventor Almost Nothing #shorts
+## 229. The Kaleidoscope Made Its Inventor Almost Nothing #shorts
 [Download video](https://raw.githubusercontent.com/ignacypisarski3-commits/twistory-shorts/main/insomnia/media/si229_kaleidoscope.mp4)
 
 ```
@@ -2045,7 +2063,7 @@ Scottish scientist David Brewster invented the kaleidoscope in 1816 while studyi
 #shorts #didyouknow #history #games #science
 ```
 
-## 228. Roman Soldiers Probably Weren't Paid in Salt #shorts
+## 230. Roman Soldiers Probably Weren't Paid in Salt #shorts
 [Download video](https://raw.githubusercontent.com/ignacypisarski3-commits/twistory-shorts/main/insomnia/media/si230_salary.mp4)
 
 ```
@@ -2054,7 +2072,7 @@ The word salary comes from Latin salarium, linked to salt. A popular story says 
 #shorts #didyouknow #words #history #etymology
 ```
 
-## 229. Quarantine Means Forty Days #shorts
+## 231. Quarantine Means Forty Days #shorts
 [Download video](https://raw.githubusercontent.com/ignacypisarski3-commits/twistory-shorts/main/insomnia/media/si231_quarantine.mp4)
 
 ```
@@ -2063,7 +2081,7 @@ During the plague of the 1300s, Ragusa (Dubrovnik) and then Venice made ships fr
 #shorts #didyouknow #words #history #etymology
 ```
 
-## 230. Deadline Started as a Line You Couldn't Cross #shorts
+## 232. Deadline Started as a Line You Couldn't Cross #shorts
 [Download video](https://raw.githubusercontent.com/ignacypisarski3-commits/twistory-shorts/main/insomnia/media/si232_deadline.mp4)
 
 ```

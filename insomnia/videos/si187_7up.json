@@ -1,0 +1,86 @@
+{
+ "slug": "si187_7up",
+ "title": "7 Up Once Contained a Mood Drug",
+ "desc": "Charles Leiper Grigg launched 'Bib-Label Lithiated Lemon-Lime Soda' in 1929, two weeks before the stock market crash. It contained lithium citrate, a mood stabilizer, until around 1948. It became 7 Up.",
+ "tags": [
+  "#shorts",
+  "#didyouknow",
+  "#history",
+  "#facts",
+  "#food"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "7 Up used to contain a mood-stabilizing drug.",
+   "label": null,
+   "fx": "boom"
+  },
+  {
+   "text": "In October nineteen twenty-nine, a new lemon-lime soda went on sale.",
+   "label": "1929",
+   "fx": null
+  },
+  {
+   "text": "Its name was Bib-Label Lithiated Lemon-Lime Soda.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "You see, it contained lithium, which doctors later used to treat mood disorders.",
+   "label": null,
+   "fx": "flash"
+  },
+  {
+   "text": "Two weeks after launch, the stock market crashed.",
+   "label": null,
+   "fx": "shake"
+  },
+  {
+   "text": "People bought it anyway. It was sold as a pick-me-up.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "The name was shortened to 7 Up.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "The lithium was removed around nineteen forty-eight.",
+   "label": "1948",
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "green glass soda bottle with bubbles, no text"
+  ],
+  [
+   "1920s soda fountain with a new green bottle, no text"
+  ],
+  [
+   "one single 1920s soda maker holding a bottle proudly, no text"
+  ],
+  [
+   "1920s lab scale with white powder, no text"
+  ],
+  [
+   "1929 panicked crowd on wall street, no text"
+  ],
+  [
+   "1930s people drinking soda at a diner, no text",
+   "1930s people drinking soda at a diner, different angle, close up, no text"
+  ],
+  [
+   "1930s delivery truck loaded with green bottles, no text"
+  ],
+  [
+   "modern glass of lemon lime soda with ice, no text"
+  ]
+ ],
+ "status": "draft",
+ "queue_pos": 187,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "Sounds of Insomnia new topic; YouTube search 2026-12-24: top similar video 54K views (under 1M)"
+}
