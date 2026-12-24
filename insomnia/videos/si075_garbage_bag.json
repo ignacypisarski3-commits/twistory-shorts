@@ -1,0 +1,85 @@
+{
+ "slug": "si075_garbage_bag",
+ "title": "The Garbage Bag Was Made for a Hospital",
+ "desc": "Winnipeg inventor Harry Wasylyk began making polyethylene bags in his kitchen after hospital workers complained about dirty garbage cans. The local hospital was an early customer; the business later became Glad.",
+ "tags": [
+  "#shorts",
+  "#didyouknow",
+  "#history",
+  "#facts",
+  "#inventions"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "The garbage bag was invented for a hospital.",
+   "label": null,
+   "fx": "boom"
+  },
+  {
+   "text": "Before nineteen fifty, trash went straight into metal cans.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "They got filthy and smelly.",
+   "label": null,
+   "fx": "shake"
+  },
+  {
+   "text": "In Winnipeg, Canada, inventor Harry Wasylyk heard hospital workers complain.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "You see, he started making bags from a new plastic, in his own kitchen.",
+   "label": null,
+   "fx": "flash"
+  },
+  {
+   "text": "The local hospital became one of his first customers.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Later, a big company bought it and sold the bags to homes.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Now billions are used every year.",
+   "label": null,
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "black plastic garbage bag tied and standing in an alley, no text"
+  ],
+  [
+   "1940s dented metal trash cans overflowing behind a building, no text"
+  ],
+  [
+   "1940s worker scrubbing a stinking trash can, no text"
+  ],
+  [
+   "one single 1950s canadian inventor talking with nurses, no text"
+  ],
+  [
+   "1950s kitchen with rolls of plastic sheeting and a sealing iron, no text"
+  ],
+  [
+   "1950s hospital corridor with lined bins, no text"
+  ],
+  [
+   "1960s supermarket shelf with boxes of bags, no text"
+  ],
+  [
+   "garbage truck collecting bags on a city street, no text"
+  ]
+ ],
+ "status": "draft",
+ "queue_pos": 75,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "Sounds of Insomnia; topic reused from Twistory (user allowed repeats); Twistory check 2026-12-22 under 1M views"
+}

@@ -1,0 +1,85 @@
+{
+ "slug": "si079_jigsaw",
+ "title": "The First Jigsaw Puzzles Taught Geography",
+ "desc": "In the 1760s, London engraver and mapmaker John Spilsbury glued a map onto wood and cut it along country borders. 'Dissected maps' taught geography; the word jigsaw came in the early 1900s.",
+ "tags": [
+  "#shorts",
+  "#didyouknow",
+  "#history",
+  "#facts",
+  "#history"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "The first jigsaw puzzles were geography lessons.",
+   "label": null,
+   "fx": "boom"
+  },
+  {
+   "text": "In the seventeen sixties, John Spilsbury was a map maker in London.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "He glued a map of Europe onto a thin sheet of wood.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Then he cut it along every country's border.",
+   "label": null,
+   "fx": "flash"
+  },
+  {
+   "text": "You see, children learned geography by putting it back together.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Only rich families could afford them.",
+   "label": null,
+   "fx": "shake"
+  },
+  {
+   "text": "The word jigsaw only came in the early nineteen hundreds, from the saw.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Now millions do them for fun.",
+   "label": null,
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "wooden puzzle map of europe half assembled on a table, no text"
+  ],
+  [
+   "one single 1760s london engraver at a workbench with maps, no text"
+  ],
+  [
+   "1760s hands gluing a map onto wood, no text"
+  ],
+  [
+   "1760s small saw cutting along a map border, no text"
+  ],
+  [
+   "1760s children assembling a map puzzle by candlelight, no text"
+  ],
+  [
+   "1760s grand drawing room with a wealthy family, no text"
+  ],
+  [
+   "1900s jigsaw tool cutting wood, no text"
+  ],
+  [
+   "family doing a big jigsaw puzzle at a table, no text"
+  ]
+ ],
+ "status": "draft",
+ "queue_pos": 79,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "Sounds of Insomnia; topic reused from Twistory (user allowed repeats); Twistory check 2026-12-22 under 1M views"
+}

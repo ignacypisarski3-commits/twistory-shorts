@@ -1,0 +1,85 @@
+{
+ "slug": "si077_kool_aid",
+ "title": "Kool-Aid Exists Because Bottles Broke",
+ "desc": "Edwin Perkins of Hastings, Nebraska sold Fruit Smack syrup by mail in glass bottles that leaked and broke. In 1927 he turned it into a powder in envelopes: Kool-Aid.",
+ "tags": [
+  "#shorts",
+  "#didyouknow",
+  "#history",
+  "#facts",
+  "#food"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "Kool-Aid was invented because glass bottles kept breaking.",
+   "label": null,
+   "fx": "boom"
+  },
+  {
+   "text": "In the nineteen twenties, Edwin Perkins ran a mail order business in Nebraska.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "His best seller was a fruit syrup in glass bottles.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "They were heavy, leaked, and broke in the mail.",
+   "label": null,
+   "fx": "shake"
+  },
+  {
+   "text": "He'd seen gelatin desserts sold as powder.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "You see, in nineteen twenty-seven, he dried his syrup into a powder.",
+   "label": "1927",
+   "fx": "flash"
+  },
+  {
+   "text": "Packed in little envelopes, light enough to mail anywhere.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "One packet made a whole jug.",
+   "label": null,
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "broken glass bottle with red syrup spilled on a parcel, no text"
+  ],
+  [
+   "one single 1920s businessman packing parcels in a small office, no text"
+  ],
+  [
+   "1920s row of glass bottles of red syrup, no text"
+  ],
+  [
+   "1920s postman holding a dripping package, no text"
+  ],
+  [
+   "1920s box of powdered dessert on a shelf, no text"
+  ],
+  [
+   "1920s bowl of bright red powder, no text"
+  ],
+  [
+   "1920s small paper envelopes of powder, no text"
+  ],
+  [
+   "pitcher of bright red drink with ice, no text"
+  ]
+ ],
+ "status": "draft",
+ "queue_pos": 77,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "Sounds of Insomnia; topic reused from Twistory (user allowed repeats); Twistory check 2026-12-22 under 1M views"
+}

@@ -1,6 +1,6 @@
 # Sounds of Insomnia: Shorts ready to upload
 
-59 videos. For each one: download it, upload it in YouTube Studio, paste the title and description, set **No, it's not made for kids**, and schedule it. Two a day (for example 5 PM and 11 PM) matches Twistory.
+78 videos. For each one: download it, upload it in YouTube Studio, paste the title and description, set **No, it's not made for kids**, and schedule it. Two a day (for example 5 PM and 11 PM) matches Twistory.
 
 ## 1. The Window Shape That Saved Air Travel #shorts
 [Download video](https://raw.githubusercontent.com/ignacypisarski3-commits/twistory-shorts/main/insomnia/media/si001_round_windows.mp4)
@@ -531,4 +531,175 @@ Listerine was created in 1879 as a surgical antiseptic named after Joseph Lister
 In 1857, New Yorker Joseph Gayetty sold flat packs of medicated toilet paper with aloe, his name printed on every sheet. Rolled paper later replaced it.
 
 #shorts #didyouknow #history #facts #inventions
+```
+
+## 60. The Zipper Got Its Name From Rubber Boots #shorts
+[Download video](https://raw.githubusercontent.com/ignacypisarski3-commits/twistory-shorts/main/insomnia/media/si061_zipper.mp4)
+
+```
+Gideon Sundback perfected the 'hookless fastener' in 1913. In 1923 Goodrich sold rubber 'Zipper Boots', and the public began calling the fastener itself a zipper.
+
+#shorts #didyouknow #history #facts #inventions
+```
+
+## 61. Teflon Was Hiding in an Empty Gas Tank #shorts
+[Download video](https://raw.githubusercontent.com/ignacypisarski3-commits/twistory-shorts/main/insomnia/media/si062_teflon.mp4)
+
+```
+In 1938, DuPont chemist Roy Plunkett opened a gas cylinder that seemed empty but felt heavy. Cutting it open revealed a slippery white powder: PTFE, later named Teflon, first used in the Manhattan Project.
+
+#shorts #didyouknow #history #facts #science
+```
+
+## 62. She Traded a Famous Cookie for Chocolate #shorts
+[Download video](https://raw.githubusercontent.com/ignacypisarski3-commits/twistory-shorts/main/insomnia/media/si063_choc_chip_cookie.mp4)
+
+```
+Ruth Wakefield of the Toll House Inn created the chocolate chip cookie in the 1930s and published it in 1938. Nestlé printed her recipe on its bars; she was reportedly paid a dollar and a lifetime supply of chocolate.
+
+#shorts #didyouknow #history #facts #food
+```
+
+## 63. Kitty Litter Started With Frozen Sand #shorts
+[Download video](https://raw.githubusercontent.com/ignacypisarski3-commits/twistory-shorts/main/insomnia/media/si064_kitty_litter.mp4)
+
+```
+In 1947 in Michigan, Ed Lowe gave neighbour Kay Draper absorbent clay instead of frozen sand for her cat box. It worked, he bagged it as Kitty Litter, and told a pet shop to give it away free until people asked for more.
+
+#shorts #didyouknow #history #facts #cats
+```
+
+## 64. A Cigarette Break Found the Smoke Detector #shorts
+[Download video](https://raw.githubusercontent.com/ignacypisarski3-commits/twistory-shorts/main/insomnia/media/si065_smoke_detector.mp4)
+
+```
+In the late 1930s, Swiss physicist Walter Jaeger's poison-gas sensor failed, but when he lit a cigarette the meter jumped. His discovery led to the ionization smoke detector.
+
+#shorts #didyouknow #history #facts #science
+```
+
+## 65. Monopoly Was Meant to Show Monopolies Are Bad #shorts
+[Download video](https://raw.githubusercontent.com/ignacypisarski3-commits/twistory-shorts/main/insomnia/media/si066_monopoly.mp4)
+
+```
+Lizzie Magie patented The Landlord's Game in 1904 to show how land monopolies impoverish others. Charles Darrow later sold Monopoly to Parker Brothers, which reportedly bought her patent for $500.
+
+#shorts #didyouknow #history #facts #games
+```
+
+## 66. Tupperware Flopped Until One Woman Threw Parties #shorts
+[Download video](https://raw.githubusercontent.com/ignacypisarski3-commits/twistory-shorts/main/insomnia/media/si067_tupperware.mp4)
+
+```
+Earl Tupper's airtight containers didn't sell in stores in the 1940s. Brownie Wise's home Tupperware parties succeeded, Tupper pulled them from shops and put her in charge, then fired her in 1958.
+
+#shorts #didyouknow #history #facts #business
+```
+
+## 67. Real Men Once Refused Wristwatches #shorts
+[Download video](https://raw.githubusercontent.com/ignacypisarski3-commits/twistory-shorts/main/insomnia/media/si068_wristwatch.mp4)
+
+```
+Before World War One, wristwatches were considered women's jewellery while men carried pocket watches. Soldiers needed both hands and precise timing in the trenches, and wristwatches became masculine.
+
+#shorts #didyouknow #history #facts #ww1
+```
+
+## 68. The Floating Soap Accident Never Happened #shorts
+[Download video](https://raw.githubusercontent.com/ignacypisarski3-commits/twistory-shorts/main/insomnia/media/si069_ivory_soap.mp4)
+
+```
+Ivory soap's famous origin story said a worker left a mixer on during lunch, whipping in air that made it float. In 2004, Procter & Gamble's archivist found records showing floating soap was planned.
+
+#shorts #didyouknow #history #facts #marketing
+```
+
+## 69. Corn Flakes Began as a Spa Mistake #shorts
+[Download video](https://raw.githubusercontent.com/ignacypisarski3-commits/twistory-shorts/main/insomnia/media/si070_corn_flakes.mp4)
+
+```
+At the Battle Creek Sanitarium in 1894, Dr John Harvey Kellogg and his brother Will left cooked wheat sitting too long, rolled it anyway, and got flakes. Will later used corn and started his own company.
+
+#shorts #didyouknow #history #facts #food
+```
+
+## 70. Ketchup Was Sold as Medicine #shorts
+[Download video](https://raw.githubusercontent.com/ignacypisarski3-commits/twistory-shorts/main/insomnia/media/si071_ketchup.mp4)
+
+```
+In 1834, Dr John Cook Bennett claimed tomatoes could cure diarrhoea, indigestion and cholera, sharing tomato ketchup recipes. By 1837 tomato pills were sold; rival pill makers' feuds exposed the hype.
+
+#shorts #didyouknow #history #facts #food
+```
+
+## 71. Shampoo Started as a Massage #shorts
+[Download video](https://raw.githubusercontent.com/ignacypisarski3-commits/twistory-shorts/main/insomnia/media/si072_shampoo.mp4)
+
+```
+The word shampoo comes from Hindi, meaning to press or massage. Around 1814, Sake Dean Mahomed opened a bath house in Brighton offering 'shampooing' massages and became shampooing surgeon to the King.
+
+#shorts #didyouknow #history #facts #words
+```
+
+## 72. One Ad Made Women Worry About Sweat #shorts
+[Download video](https://raw.githubusercontent.com/ignacypisarski3-commits/twistory-shorts/main/insomnia/media/si073_deodorant.mp4)
+
+```
+Edna Murphey sold the antiperspirant Odorono but sales were slow. In 1919 James Webb Young wrote a magazine ad suggesting women might smell without knowing; readers were outraged, but sales rose 112 percent.
+
+#shorts #didyouknow #history #facts #marketing
+```
+
+## 73. The First Dark Glasses Hid Judges' Eyes #shorts
+[Download video](https://raw.githubusercontent.com/ignacypisarski3-commits/twistory-shorts/main/insomnia/media/si074_sunglasses.mp4)
+
+```
+Around a thousand years ago in China, smoky quartz lenses were made; historian Joseph Needham wrote that some judges wore them to hide their expressions. In 1929 Sam Foster sold cheap sunglasses in Atlantic City.
+
+#shorts #didyouknow #history #facts #fashion
+```
+
+## 74. The Garbage Bag Was Made for a Hospital #shorts
+[Download video](https://raw.githubusercontent.com/ignacypisarski3-commits/twistory-shorts/main/insomnia/media/si075_garbage_bag.mp4)
+
+```
+Winnipeg inventor Harry Wasylyk began making polyethylene bags in his kitchen after hospital workers complained about dirty garbage cans. The local hospital was an early customer; the business later became Glad.
+
+#shorts #didyouknow #history #facts #inventions
+```
+
+## 75. The Plastic Bag Was Meant to Save Trees #shorts
+[Download video](https://raw.githubusercontent.com/ignacypisarski3-commits/twistory-shorts/main/insomnia/media/si076_plastic_bag.mp4)
+
+```
+Around 1959, Swedish engineer Sten Gustaf Thulin designed the one-piece plastic shopping bag. His son said it was meant to be reused to replace paper bags, but people threw them away.
+
+#shorts #didyouknow #history #facts #environment
+```
+
+## 76. Kool-Aid Exists Because Bottles Broke #shorts
+[Download video](https://raw.githubusercontent.com/ignacypisarski3-commits/twistory-shorts/main/insomnia/media/si077_kool_aid.mp4)
+
+```
+Edwin Perkins of Hastings, Nebraska sold Fruit Smack syrup by mail in glass bottles that leaked and broke. In 1927 he turned it into a powder in envelopes: Kool-Aid.
+
+#shorts #didyouknow #history #facts #food
+```
+
+## 77. A Light Switch Gave Us the Etch A Sketch #shorts
+[Download video](https://raw.githubusercontent.com/ignacypisarski3-commits/twistory-shorts/main/insomnia/media/si078_etch_a_sketch.mp4)
+
+```
+In the 1950s, French electrician André Cassagnes noticed a pencil mark on a light switch cover showed through as a line, thanks to metal powder. He built a two-knob drawing toy, sold in the US from 1960.
+
+#shorts #didyouknow #history #facts #toys
+```
+
+## 78. The First Jigsaw Puzzles Taught Geography #shorts
+[Download video](https://raw.githubusercontent.com/ignacypisarski3-commits/twistory-shorts/main/insomnia/media/si079_jigsaw.mp4)
+
+```
+In the 1760s, London engraver and mapmaker John Spilsbury glued a map onto wood and cut it along country borders. 'Dissected maps' taught geography; the word jigsaw came in the early 1900s.
+
+#shorts #didyouknow #history #facts #history
 ```

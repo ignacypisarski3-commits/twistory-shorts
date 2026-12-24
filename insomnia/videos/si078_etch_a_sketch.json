@@ -1,0 +1,85 @@
+{
+ "slug": "si078_etch_a_sketch",
+ "title": "A Light Switch Gave Us the Etch A Sketch",
+ "desc": "In the 1950s, French electrician André Cassagnes noticed a pencil mark on a light switch cover showed through as a line, thanks to metal powder. He built a two-knob drawing toy, sold in the US from 1960.",
+ "tags": [
+  "#shorts",
+  "#didyouknow",
+  "#history",
+  "#facts",
+  "#toys"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "The Etch A Sketch was discovered on a light switch.",
+   "label": null,
+   "fx": "boom"
+  },
+  {
+   "text": "In the nineteen fifties, André Cassagnes was an electrician in France.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "One day he made a pencil mark on a switch cover.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "You see, the mark showed up as a clear line on the other side.",
+   "label": null,
+   "fx": "flash"
+  },
+  {
+   "text": "The cover was coated with fine metal powder.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "He built a toy where two knobs move a pen behind glass.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Shake it, and the picture disappears.",
+   "label": null,
+   "fx": "shake"
+  },
+  {
+   "text": "In nineteen sixty, it went on sale for Christmas, and it's still in shops.",
+   "label": "1960",
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "red drawing toy with two white knobs and a grey screen, no text"
+  ],
+  [
+   "one single 1950s french electrician installing a light switch, no text"
+  ],
+  [
+   "1950s pencil touching a switch cover, no text"
+  ],
+  [
+   "clear line appearing through grey powder on plastic, no text"
+  ],
+  [
+   "close up of shimmering grey powder, no text"
+  ],
+  [
+   "1950s workshop with a prototype drawing toy, no text"
+  ],
+  [
+   "child shaking a drawing toy, laughing, no text"
+  ],
+  [
+   "1960s christmas tree with a drawing toy gift, no text"
+  ]
+ ],
+ "status": "draft",
+ "queue_pos": 78,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "Sounds of Insomnia; topic reused from Twistory (user allowed repeats); Twistory check 2026-12-22 under 1M views"
+}

@@ -1,0 +1,85 @@
+{
+ "slug": "si076_plastic_bag",
+ "title": "The Plastic Bag Was Meant to Save Trees",
+ "desc": "Around 1959, Swedish engineer Sten Gustaf Thulin designed the one-piece plastic shopping bag. His son said it was meant to be reused to replace paper bags, but people threw them away.",
+ "tags": [
+  "#shorts",
+  "#didyouknow",
+  "#history",
+  "#facts",
+  "#environment"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "The plastic bag was invented to help the environment.",
+   "label": null,
+   "fx": "boom"
+  },
+  {
+   "text": "In the nineteen fifties, groceries went in paper bags.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "They tore easily, and making them meant cutting down trees.",
+   "label": null,
+   "fx": "shake"
+  },
+  {
+   "text": "Around nineteen fifty-nine, Swedish engineer Sten Gustaf Thulin had an idea.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "One single sheet of plastic, folded and sealed, with handles built in.",
+   "label": null,
+   "fx": "flash"
+  },
+  {
+   "text": "You see, his son said the idea was to keep it and reuse it.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Instead, people used them once and threw them away.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "The bag meant to save trees became a pollution problem.",
+   "label": null,
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "plastic shopping bag floating against a blue sky, no text"
+  ],
+  [
+   "1950s shopper with paper grocery bags, no text"
+  ],
+  [
+   "1950s forest being logged, no text"
+  ],
+  [
+   "one single 1950s swedish engineer at a drawing board, no text"
+  ],
+  [
+   "plastic sheet being folded into a bag shape, no text"
+  ],
+  [
+   "1960s man folding a bag into his pocket, no text"
+  ],
+  [
+   "pile of plastic bags in a bin, no text"
+  ],
+  [
+   "plastic bags caught in a tree beside a beach, no text"
+  ]
+ ],
+ "status": "draft",
+ "queue_pos": 76,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "Sounds of Insomnia; topic reused from Twistory (user allowed repeats); Twistory check 2026-12-22 under 1M views"
+}

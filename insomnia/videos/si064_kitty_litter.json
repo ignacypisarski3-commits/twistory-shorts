@@ -1,0 +1,88 @@
+{
+ "slug": "si064_kitty_litter",
+ "title": "Kitty Litter Started With Frozen Sand",
+ "desc": "In 1947 in Michigan, Ed Lowe gave neighbour Kay Draper absorbent clay instead of frozen sand for her cat box. It worked, he bagged it as Kitty Litter, and told a pet shop to give it away free until people asked for more.",
+ "tags": [
+  "#shorts",
+  "#didyouknow",
+  "#history",
+  "#facts",
+  "#cats"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "Kitty litter was invented because a neighbour's sand froze.",
+   "label": null,
+   "fx": "boom"
+  },
+  {
+   "text": "Michigan, nineteen forty-seven. Ed Lowe worked in his father's business selling absorbent clay.",
+   "label": "1947",
+   "fx": null
+  },
+  {
+   "text": "One winter day, his neighbour Kay asked for some sand.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Her sand was frozen, so her cat's box was full of ashes.",
+   "label": null,
+   "fx": "shake"
+  },
+  {
+   "text": "Ed gave her clay instead. It soaked up everything.",
+   "label": null,
+   "fx": "flash"
+  },
+  {
+   "text": "He filled ten bags and wrote Kitty Litter on them.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "You see, the pet shop owner thought nobody would pay for dirt. So Ed said give it away.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "People came back for more, and cats moved indoors for good.",
+   "label": null,
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "cat sitting beside a litter box in a cosy room, no text"
+  ],
+  [
+   "one single 1940s young man loading sacks of clay, no text",
+   "one single 1940s young man loading sacks of clay, different angle, close up, no text"
+  ],
+  [
+   "1940s woman in a winter coat knocking at a door, snow falling, no text"
+  ],
+  [
+   "1940s cat leaving sooty paw prints across a kitchen floor, no text"
+  ],
+  [
+   "1940s pouring grey clay granules into a box, no text",
+   "1940s pouring grey clay granules into a box, different angle, close up, no text"
+  ],
+  [
+   "1940s paper bags of litter on a truck, no text"
+  ],
+  [
+   "1940s skeptical pet shop owner, no text",
+   "1940s skeptical pet shop owner, different angle, close up, no text"
+  ],
+  [
+   "cat sleeping on a sofa in a modern home, no text"
+  ]
+ ],
+ "status": "draft",
+ "queue_pos": 64,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "Sounds of Insomnia; topic reused from Twistory (user allowed repeats); Twistory check 2026-12-22 under 1M views"
+}

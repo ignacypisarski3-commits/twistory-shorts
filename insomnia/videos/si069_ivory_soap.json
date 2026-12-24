@@ -1,0 +1,87 @@
+{
+ "slug": "si069_ivory_soap",
+ "title": "The Floating Soap Accident Never Happened",
+ "desc": "Ivory soap's famous origin story said a worker left a mixer on during lunch, whipping in air that made it float. In 2004, Procter & Gamble's archivist found records showing floating soap was planned.",
+ "tags": [
+  "#shorts",
+  "#didyouknow",
+  "#history",
+  "#facts",
+  "#marketing"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "A famous soap told the world for a hundred years it was an accident. It wasn't.",
+   "label": null,
+   "fx": "boom"
+  },
+  {
+   "text": "Ivory soap was famous for one thing. It floats.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "The story went that a worker left a mixer running during lunch.",
+   "label": null,
+   "fx": "shake"
+  },
+  {
+   "text": "Extra air got whipped in, and customers loved that it floated.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "For generations, the company told that story.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "You see, in two thousand four, the company's archivist checked the old records.",
+   "label": "2004",
+   "fx": "flash"
+  },
+  {
+   "text": "They showed floating soap was planned all along.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "The happy accident was just a great story, and great marketing.",
+   "label": null,
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "bar of white soap floating in a bathtub, no text",
+   "bar of white soap floating in a bathtub, different angle, close up, no text"
+  ],
+  [
+   "1900s child laughing at soap floating in a tub, no text",
+   "1900s child laughing at soap floating in a tub, different angle, close up, no text"
+  ],
+  [
+   "1870s factory mixer churning soap, empty workbench, no text"
+  ],
+  [
+   "1870s customers delighted by floating soap, no text"
+  ],
+  [
+   "1950s magazine advert with soap, no readable text, no text"
+  ],
+  [
+   "archivist in white gloves reading old ledgers, no text"
+  ],
+  [
+   "old handwritten notes and chemical formulas, no text"
+  ],
+  [
+   "white soap bar on a dish, soft light, no text"
+  ]
+ ],
+ "status": "draft",
+ "queue_pos": 69,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "Sounds of Insomnia; topic reused from Twistory (user allowed repeats); Twistory check 2026-12-22 under 1M views"
+}

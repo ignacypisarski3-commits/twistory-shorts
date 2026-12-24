@@ -1,0 +1,85 @@
+{
+ "slug": "si062_teflon",
+ "title": "Teflon Was Hiding in an Empty Gas Tank",
+ "desc": "In 1938, DuPont chemist Roy Plunkett opened a gas cylinder that seemed empty but felt heavy. Cutting it open revealed a slippery white powder: PTFE, later named Teflon, first used in the Manhattan Project.",
+ "tags": [
+  "#shorts",
+  "#didyouknow",
+  "#history",
+  "#facts",
+  "#science"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "Your non-stick pan exists because a gas tank seemed empty.",
+   "label": null,
+   "fx": "boom"
+  },
+  {
+   "text": "In nineteen thirty-eight, DuPont chemist Roy Plunkett was making a new refrigerator gas.",
+   "label": "1938",
+   "fx": null
+  },
+  {
+   "text": "One morning, he opened a cylinder, and nothing came out.",
+   "label": null,
+   "fx": "shake"
+  },
+  {
+   "text": "But it still felt heavy.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "So they cut it open, and found a strange white powder.",
+   "label": null,
+   "fx": "flash"
+  },
+  {
+   "text": "It was incredibly slippery, and almost nothing could damage it.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "You see, it was first used in the Manhattan Project.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Only years later did it reach frying pans.",
+   "label": null,
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "egg sliding across a non stick frying pan, no text"
+  ],
+  [
+   "one single 1930s young chemist in a lab with metal gas cylinders, no text"
+  ],
+  [
+   "1930s chemist turning a valve on a cylinder, puzzled, no text"
+  ],
+  [
+   "1930s two men lifting a metal cylinder, no text"
+  ],
+  [
+   "cylinder cut open with white powder inside, no text"
+  ],
+  [
+   "white powder on a lab glass, drops of liquid sliding off, no text"
+  ],
+  [
+   "1940s secret laboratory with big pipes and scientists, no text"
+  ],
+  [
+   "modern kitchen with non stick pans hanging, no text"
+  ]
+ ],
+ "status": "draft",
+ "queue_pos": 62,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "Sounds of Insomnia; topic reused from Twistory (user allowed repeats); Twistory check 2026-12-22 under 1M views"
+}

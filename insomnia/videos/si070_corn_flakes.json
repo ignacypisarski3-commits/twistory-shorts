@@ -1,0 +1,86 @@
+{
+ "slug": "si070_corn_flakes",
+ "title": "Corn Flakes Began as a Spa Mistake",
+ "desc": "At the Battle Creek Sanitarium in 1894, Dr John Harvey Kellogg and his brother Will left cooked wheat sitting too long, rolled it anyway, and got flakes. Will later used corn and started his own company.",
+ "tags": [
+  "#shorts",
+  "#didyouknow",
+  "#history",
+  "#facts",
+  "#food"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "Your breakfast cereal started as a mistake at a health spa.",
+   "label": null,
+   "fx": "boom"
+  },
+  {
+   "text": "In the eighteen nineties, Doctor John Harvey Kellogg ran a sanitarium in Michigan.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Patients ate very plain food.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "He and his brother Will were trying to make an easy to digest bread.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "In eighteen ninety-four, a batch of cooked wheat was left sitting too long.",
+   "label": "1894",
+   "fx": "shake"
+  },
+  {
+   "text": "They rolled it anyway, and out came thin flakes.",
+   "label": null,
+   "fx": "flash"
+  },
+  {
+   "text": "You see, Will later tried it with corn, and started his own company.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "And the world got a brand new meal. Breakfast cereal.",
+   "label": null,
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "bowl of corn flakes with milk, morning light, no text"
+  ],
+  [
+   "1890s grand health sanitarium building with patients on the lawn, no text"
+  ],
+  [
+   "1890s dining hall with patients eating bland porridge, no text"
+  ],
+  [
+   "two 1890s brothers in a kitchen with dough, no text"
+  ],
+  [
+   "1890s pot of wheat forgotten on a stove, no text"
+  ],
+  [
+   "1890s rollers producing crispy flakes, no text"
+  ],
+  [
+   "one single 1900s businessman with a box of cereal, no text"
+  ],
+  [
+   "family breakfast table with cereal bowls, no text",
+   "family breakfast table with cereal bowls, different angle, close up, no text"
+  ]
+ ],
+ "status": "draft",
+ "queue_pos": 70,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "Sounds of Insomnia; topic reused from Twistory (user allowed repeats); Twistory check 2026-12-22 under 1M views"
+}

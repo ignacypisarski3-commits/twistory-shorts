@@ -1,0 +1,86 @@
+{
+ "slug": "si074_sunglasses",
+ "title": "The First Dark Glasses Hid Judges' Eyes",
+ "desc": "Around a thousand years ago in China, smoky quartz lenses were made; historian Joseph Needham wrote that some judges wore them to hide their expressions. In 1929 Sam Foster sold cheap sunglasses in Atlantic City.",
+ "tags": [
+  "#shorts",
+  "#didyouknow",
+  "#history",
+  "#facts",
+  "#fashion"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "Some of the first dark glasses weren't for the sun. They hid your face.",
+   "label": null,
+   "fx": "boom"
+  },
+  {
+   "text": "About a thousand years ago in China, people made lenses from smoky quartz.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Some judges wore them in court.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "You see, nobody could read their eyes while they heard the evidence.",
+   "label": null,
+   "fx": "flash"
+  },
+  {
+   "text": "For centuries, tinted glasses stayed rare and expensive.",
+   "label": null,
+   "fx": "shake"
+  },
+  {
+   "text": "Then in nineteen twenty-nine, Sam Foster sold cheap sunglasses on the Atlantic City boardwalk.",
+   "label": "1929",
+   "fx": null
+  },
+  {
+   "text": "Beachgoers loved them, and so did movie stars.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "From hiding judges' eyes to everyday fashion.",
+   "label": null,
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "ancient chinese judge wearing smoky quartz lenses in a court, no text",
+   "ancient chinese judge wearing smoky quartz lenses in a court, different angle, close up, no text"
+  ],
+  [
+   "ancient chinese craftsman polishing dark crystal lenses, no text"
+  ],
+  [
+   "ancient chinese courtroom, judge in robes with dark lenses, no text"
+  ],
+  [
+   "close up of dark lenses reflecting a nervous witness, no text"
+  ],
+  [
+   "old velvet box with dark spectacles, no text"
+  ],
+  [
+   "1920s boardwalk shop selling sunglasses, beachgoers, no text"
+  ],
+  [
+   "1930s glamorous movie star in sunglasses, no text"
+  ],
+  [
+   "modern sunglasses on a sunny beach towel, no text"
+  ]
+ ],
+ "status": "draft",
+ "queue_pos": 74,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "Sounds of Insomnia; topic reused from Twistory (user allowed repeats); Twistory check 2026-12-22 under 1M views"
+}

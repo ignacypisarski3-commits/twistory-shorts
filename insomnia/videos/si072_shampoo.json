@@ -1,0 +1,87 @@
+{
+ "slug": "si072_shampoo",
+ "title": "Shampoo Started as a Massage",
+ "desc": "The word shampoo comes from Hindi, meaning to press or massage. Around 1814, Sake Dean Mahomed opened a bath house in Brighton offering 'shampooing' massages and became shampooing surgeon to the King.",
+ "tags": [
+  "#shorts",
+  "#didyouknow",
+  "#history",
+  "#facts",
+  "#words"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "Shampoo didn't start as soap. It started as a massage.",
+   "label": null,
+   "fx": "boom"
+  },
+  {
+   "text": "The word comes from Hindi, meaning to press or massage.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Sake Dean Mahomed was born in India and moved to Britain.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Around eighteen fourteen, he opened a bath house by the sea in Brighton.",
+   "label": "1814",
+   "fx": null
+  },
+  {
+   "text": "You see, he offered steam baths with oils, and a massage called shampooing.",
+   "label": null,
+   "fx": "flash"
+  },
+  {
+   "text": "Rich English people loved it. He became shampooing surgeon to the King.",
+   "label": null,
+   "fx": "shake"
+  },
+  {
+   "text": "Over time, the word came to mean washing your hair.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "And it all started with a massage in Brighton.",
+   "label": null,
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "bottle of shampoo and soap foam on a bathroom shelf, no text",
+   "bottle of shampoo and soap foam on a bathroom shelf, no text, different angle, close up"
+  ],
+  [
+   "hands giving a head massage, warm light, no text"
+  ],
+  [
+   "one single 1800s indian gentleman in regency clothing on an english seafront, no text"
+  ],
+  [
+   "1810s regency bath house on brighton seafront, no text"
+  ],
+  [
+   "1810s steam room with a gentleman receiving a massage, no text"
+  ],
+  [
+   "1820s royal palace with a man bowing to the king, no text",
+   "1820s royal palace with a man bowing to the king, different angle, close up, no text"
+  ],
+  [
+   "1920s woman washing her hair in a basin, no text"
+  ],
+  [
+   "brighton pier at sunset, no text"
+  ]
+ ],
+ "status": "draft",
+ "queue_pos": 72,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "Sounds of Insomnia; topic reused from Twistory (user allowed repeats); Twistory check 2026-12-22 under 1M views"
+}

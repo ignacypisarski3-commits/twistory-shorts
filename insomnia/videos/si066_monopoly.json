@@ -1,0 +1,85 @@
+{
+ "slug": "si066_monopoly",
+ "title": "Monopoly Was Meant to Show Monopolies Are Bad",
+ "desc": "Lizzie Magie patented The Landlord's Game in 1904 to show how land monopolies impoverish others. Charles Darrow later sold Monopoly to Parker Brothers, which reportedly bought her patent for $500.",
+ "tags": [
+  "#shorts",
+  "#didyouknow",
+  "#history",
+  "#facts",
+  "#games"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "Monopoly was invented to show why monopolies are bad.",
+   "label": null,
+   "fx": "boom"
+  },
+  {
+   "text": "In nineteen oh four, Lizzie Magie patented The Landlord's Game.",
+   "label": "1904",
+   "fx": null
+  },
+  {
+   "text": "Players bought land and charged rent.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "You see, the lesson was that when one player owns everything, everyone else goes broke.",
+   "label": null,
+   "fx": "flash"
+  },
+  {
+   "text": "People copied it by hand for years.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "In the nineteen thirties, Charles Darrow sold a version called Monopoly to a game company.",
+   "label": null,
+   "fx": "shake"
+  },
+  {
+   "text": "They reportedly bought Lizzie's patent for five hundred dollars, and her name faded.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "So every Monopoly winner is proving her point.",
+   "label": null,
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "board game with tiny houses and paper money on a table, no text"
+  ],
+  [
+   "one single 1900s woman inventor with a hand drawn board game, no text"
+  ],
+  [
+   "1900s friends playing a board game by lamplight, no text"
+  ],
+  [
+   "one player with a huge pile of money, others with empty hands, no text"
+  ],
+  [
+   "1920s family drawing a game board on cloth, no text"
+  ],
+  [
+   "1930s businessman shaking hands in a toy company office, no text"
+  ],
+  [
+   "1930s old patent papers in a drawer, no text"
+  ],
+  [
+   "player grinning as others go bankrupt, game night, no text"
+  ]
+ ],
+ "status": "draft",
+ "queue_pos": 66,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "Sounds of Insomnia; topic reused from Twistory (user allowed repeats); Twistory check 2026-12-22 under 1M views"
+}

@@ -1,0 +1,88 @@
+{
+ "slug": "si061_zipper",
+ "title": "The Zipper Got Its Name From Rubber Boots",
+ "desc": "Gideon Sundback perfected the 'hookless fastener' in 1913. In 1923 Goodrich sold rubber 'Zipper Boots', and the public began calling the fastener itself a zipper.",
+ "tags": [
+  "#shorts",
+  "#didyouknow",
+  "#history",
+  "#facts",
+  "#inventions"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "For ten years, the zipper had a terrible name. The hookless fastener.",
+   "label": null,
+   "fx": "boom"
+  },
+  {
+   "text": "Inventors had tried for years to beat buttons and hooks.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "In nineteen thirteen, engineer Gideon Sundback cracked it. Rows of metal teeth that locked together.",
+   "label": "1913",
+   "fx": null
+  },
+  {
+   "text": "Clever. But nobody loved the name.",
+   "label": null,
+   "fx": "shake"
+  },
+  {
+   "text": "Then in nineteen twenty-three, a rubber company put them on boots.",
+   "label": "1923",
+   "fx": null
+  },
+  {
+   "text": "You see, they called them Zipper Boots.",
+   "label": null,
+   "fx": "flash"
+  },
+  {
+   "text": "People loved the word so much, they named the fastener itself a zipper.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "So every time you zip a jacket, you say the name of a rubber boot.",
+   "label": null,
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "close up of a metal zipper half open, no text",
+   "metal zipper on a leather jacket, close up, no text"
+  ],
+  [
+   "1900s woman struggling with a row of tiny hooks on boots, no text"
+  ],
+  [
+   "one single 1910s swedish american engineer examining metal teeth with a magnifier, no text",
+   "one single 1910s swedish american engineer examining metal teeth with a magnifier, different angle, close up, no text"
+  ],
+  [
+   "1910s shop clerk shrugging at a fastener display, no text",
+   "1910s shop clerk shrugging at a fastener display, different angle, close up, no text"
+  ],
+  [
+   "1920s rubber galoshes with metal fasteners, no text"
+  ],
+  [
+   "1920s woman zipping up rubber boots in the rain, no text"
+  ],
+  [
+   "1920s tailor sewing zippers into jackets, no text"
+  ],
+  [
+   "person zipping up a winter jacket outdoors, no text"
+  ]
+ ],
+ "status": "draft",
+ "queue_pos": 61,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "Sounds of Insomnia; topic reused from Twistory (user allowed repeats); Twistory check 2026-12-22 under 1M views"
+}

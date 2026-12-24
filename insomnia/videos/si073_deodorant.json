@@ -1,0 +1,87 @@
+{
+ "slug": "si073_deodorant",
+ "title": "One Ad Made Women Worry About Sweat",
+ "desc": "Edna Murphey sold the antiperspirant Odorono but sales were slow. In 1919 James Webb Young wrote a magazine ad suggesting women might smell without knowing; readers were outraged, but sales rose 112 percent.",
+ "tags": [
+  "#shorts",
+  "#didyouknow",
+  "#history",
+  "#facts",
+  "#marketing"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "Deodorant became big business because of one shocking ad.",
+   "label": null,
+   "fx": "boom"
+  },
+  {
+   "text": "In the early nineteen hundreds, most people didn't use deodorant.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Edna Murphey sold a product to stop sweating, but talking about sweat was too embarrassing.",
+   "label": null,
+   "fx": "shake"
+  },
+  {
+   "text": "In nineteen nineteen, ad writer James Webb Young wrote an ad for a women's magazine.",
+   "label": "1919",
+   "fx": null
+  },
+  {
+   "text": "You see, it suggested women might smell, and not even know it.",
+   "label": null,
+   "fx": "flash"
+  },
+  {
+   "text": "Readers were outraged. Some cancelled their subscriptions.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "But sales jumped a hundred and twelve percent.",
+   "label": "+112%",
+   "fx": null
+  },
+  {
+   "text": "Advertisers learned the lesson. Make people worried, and they buy.",
+   "label": null,
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "1910s magazine page with a woman looking worried, no readable text, no text"
+  ],
+  [
+   "1910s crowded hot ballroom with people fanning themselves, no text"
+  ],
+  [
+   "one single 1910s young woman behind a counter with small bottles, no text"
+  ],
+  [
+   "1910s ad writer typing at a desk, no text"
+  ],
+  [
+   "1910s woman sniffing her sleeve, shocked, no text"
+  ],
+  [
+   "1910s angry women tearing up magazines, no text",
+   "1910s angry women tearing up magazines, different angle, close up, no text"
+  ],
+  [
+   "1910s pharmacy shelves emptying fast, no text"
+  ],
+  [
+   "modern ad billboards glowing in a city, no text",
+   "modern ad billboards glowing in a city, no text, different angle, close up"
+  ]
+ ],
+ "status": "draft",
+ "queue_pos": 73,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "Sounds of Insomnia; topic reused from Twistory (user allowed repeats); Twistory check 2026-12-22 under 1M views"
+}

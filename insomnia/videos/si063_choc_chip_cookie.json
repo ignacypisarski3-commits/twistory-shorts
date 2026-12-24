@@ -1,0 +1,86 @@
+{
+ "slug": "si063_choc_chip_cookie",
+ "title": "She Traded a Famous Cookie for Chocolate",
+ "desc": "Ruth Wakefield of the Toll House Inn created the chocolate chip cookie in the 1930s and published it in 1938. Nestlé printed her recipe on its bars; she was reportedly paid a dollar and a lifetime supply of chocolate.",
+ "tags": [
+  "#shorts",
+  "#didyouknow",
+  "#history",
+  "#facts",
+  "#food"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "The chocolate chip cookie was reportedly traded for free chocolate.",
+   "label": null,
+   "fx": "boom"
+  },
+  {
+   "text": "Ruth Wakefield ran a restaurant in Massachusetts called the Toll House Inn.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "In the nineteen thirties, she made a cookie with chunks of chocolate inside.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "In nineteen thirty-eight, the recipe went into her cookbook.",
+   "label": "1938",
+   "fx": null
+  },
+  {
+   "text": "Sales of chocolate bars started rising.",
+   "label": null,
+   "fx": "flash"
+  },
+  {
+   "text": "So the chocolate company printed her recipe on its wrappers.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "You see, the story goes she got a dollar and a lifetime of chocolate. She said she never got the dollar.",
+   "label": null,
+   "fx": "shake"
+  },
+  {
+   "text": "Her cookie became one of the most famous in the world.",
+   "label": null,
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "warm chocolate chip cookies on a cooling rack, no text"
+  ],
+  [
+   "1930s cosy roadside inn in new england, no text"
+  ],
+  [
+   "one single 1930s woman baker breaking a chocolate bar over cookie dough, no text"
+  ],
+  [
+   "1930s open cookbook on a kitchen table, no readable text, no text"
+  ],
+  [
+   "1930s shop shelves emptying of chocolate bars, no text"
+  ],
+  [
+   "1930s factory wrapping chocolate bars, no text"
+  ],
+  [
+   "1930s woman laughing beside a mountain of chocolate bars, no text",
+   "1930s woman laughing beside a mountain of chocolate bars, different angle, close up, no text"
+  ],
+  [
+   "glass of milk and a stack of cookies, no text"
+  ]
+ ],
+ "status": "draft",
+ "queue_pos": 63,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "Sounds of Insomnia; topic reused from Twistory (user allowed repeats); Twistory check 2026-12-22 under 1M views"
+}

@@ -1,0 +1,87 @@
+{
+ "slug": "si065_smoke_detector",
+ "title": "A Cigarette Break Found the Smoke Detector",
+ "desc": "In the late 1930s, Swiss physicist Walter Jaeger's poison-gas sensor failed, but when he lit a cigarette the meter jumped. His discovery led to the ionization smoke detector.",
+ "tags": [
+  "#shorts",
+  "#didyouknow",
+  "#history",
+  "#facts",
+  "#science"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "The smoke detector exists because a frustrated scientist lit a cigarette.",
+   "label": null,
+   "fx": "boom"
+  },
+  {
+   "text": "In the late nineteen thirties, Swiss physicist Walter Jaeger was building a poison gas sensor.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Gas in the device should move a needle on a meter.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "It didn't work. The needle barely moved.",
+   "label": null,
+   "fx": "shake"
+  },
+  {
+   "text": "Frustrated, he lit a cigarette.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "You see, the needle jumped. It couldn't sense the gas, but it could sense smoke.",
+   "label": null,
+   "fx": "flash"
+  },
+  {
+   "text": "Decades later, that idea became the ionization smoke detector.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Now millions of homes are protected by a failed experiment.",
+   "label": null,
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "smoke curling up toward a ceiling smoke alarm, no text"
+  ],
+  [
+   "one single 1930s swiss physicist with a meter and glass tubes, no text"
+  ],
+  [
+   "1930s meter with a needle on a lab bench, no text"
+  ],
+  [
+   "1930s physicist slumping in frustration, no text",
+   "1930s physicist slumping in frustration, different angle, close up, no text"
+  ],
+  [
+   "1930s man lighting a cigarette in a lab, no text"
+  ],
+  [
+   "meter needle jumping as smoke drifts past, no text",
+   "meter needle jumping as smoke drifts past, different angle, close up, no text"
+  ],
+  [
+   "1970s electrician installing a round smoke alarm on a ceiling, no text"
+  ],
+  [
+   "sleeping family home at night with a small glowing alarm light, no text"
+  ]
+ ],
+ "status": "draft",
+ "queue_pos": 65,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "Sounds of Insomnia; topic reused from Twistory (user allowed repeats); Twistory check 2026-12-22 under 1M views"
+}

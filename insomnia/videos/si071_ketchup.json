@@ -1,0 +1,85 @@
+{
+ "slug": "si071_ketchup",
+ "title": "Ketchup Was Sold as Medicine",
+ "desc": "In 1834, Dr John Cook Bennett claimed tomatoes could cure diarrhoea, indigestion and cholera, sharing tomato ketchup recipes. By 1837 tomato pills were sold; rival pill makers' feuds exposed the hype.",
+ "tags": [
+  "#shorts",
+  "#didyouknow",
+  "#history",
+  "#facts",
+  "#food"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "In the eighteen thirties, ketchup was medicine.",
+   "label": null,
+   "fx": "boom"
+  },
+  {
+   "text": "Many Americans still thought tomatoes might be poisonous.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "In eighteen thirty-four, a doctor claimed tomatoes could cure indigestion and even cholera.",
+   "label": "1834",
+   "fx": null
+  },
+  {
+   "text": "He even shared ketchup recipes as a remedy.",
+   "label": null,
+   "fx": "flash"
+  },
+  {
+   "text": "Soon you could buy tomato pills.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "You see, rival pill makers attacked each other in the newspapers.",
+   "label": null,
+   "fx": "shake"
+  },
+  {
+   "text": "People looked closer, and saw the miracle cure was mostly hype.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "The pills vanished, and ketchup moved to the dinner table.",
+   "label": null,
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "1830s apothecary shelf with bottles of red sauce, no text"
+  ],
+  [
+   "1830s farmer eyeing a tomato suspiciously, no text"
+  ],
+  [
+   "one single 1830s doctor in a frock coat holding up a tomato, no text"
+  ],
+  [
+   "1830s kitchen pot of bubbling red sauce, no text"
+  ],
+  [
+   "1830s pill boxes on a counter, no text"
+  ],
+  [
+   "1830s men in top hats arguing, newspapers flying, no text"
+  ],
+  [
+   "1830s crowd laughing at a pill salesman, no text"
+  ],
+  [
+   "bottle of ketchup beside a plate of fries, no text"
+  ]
+ ],
+ "status": "draft",
+ "queue_pos": 71,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "Sounds of Insomnia; topic reused from Twistory (user allowed repeats); Twistory check 2026-12-22 under 1M views"
+}

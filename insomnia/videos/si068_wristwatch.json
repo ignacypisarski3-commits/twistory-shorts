@@ -1,0 +1,85 @@
+{
+ "slug": "si068_wristwatch",
+ "title": "Real Men Once Refused Wristwatches",
+ "desc": "Before World War One, wristwatches were considered women's jewellery while men carried pocket watches. Soldiers needed both hands and precise timing in the trenches, and wristwatches became masculine.",
+ "tags": [
+  "#shorts",
+  "#didyouknow",
+  "#history",
+  "#facts",
+  "#ww1"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "A hundred years ago, a man in a wristwatch looked ridiculous.",
+   "label": null,
+   "fx": "boom"
+  },
+  {
+   "text": "Real men carried pocket watches on a chain.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Wristwatches were jewellery for women.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Then came World War One.",
+   "label": null,
+   "fx": "shake"
+  },
+  {
+   "text": "You see, in a trench, you can't dig out a pocket watch while holding a rifle.",
+   "label": null,
+   "fx": "flash"
+  },
+  {
+   "text": "Officers needed the exact second to attack.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "So soldiers strapped watches to their wrists, with glowing numbers for the dark.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "After the war, wristwatches were manly, and pocket watches vanished.",
+   "label": null,
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "1910s gentleman embarrassed, hiding a wristwatch under his cuff, no text"
+  ],
+  [
+   "1910s gentleman checking a gold pocket watch, no text"
+  ],
+  [
+   "1910s elegant woman with a dainty wristwatch, no text"
+  ],
+  [
+   "1910s soldiers marching to trenches, no text"
+  ],
+  [
+   "1910s soldier in a muddy trench holding a rifle, no text"
+  ],
+  [
+   "1910s officer glancing at a watch strapped to his wrist, no text"
+  ],
+  [
+   "glowing watch dial at night in a trench, no text"
+  ],
+  [
+   "modern man adjusting a wristwatch, no text"
+  ]
+ ],
+ "status": "draft",
+ "queue_pos": 68,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "Sounds of Insomnia; topic reused from Twistory (user allowed repeats); Twistory check 2026-12-22 under 1M views"
+}

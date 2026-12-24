@@ -1,0 +1,88 @@
+{
+ "slug": "si067_tupperware",
+ "title": "Tupperware Flopped Until One Woman Threw Parties",
+ "desc": "Earl Tupper's airtight containers didn't sell in stores in the 1940s. Brownie Wise's home Tupperware parties succeeded, Tupper pulled them from shops and put her in charge, then fired her in 1958.",
+ "tags": [
+  "#shorts",
+  "#didyouknow",
+  "#history",
+  "#facts",
+  "#business"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "Tupperware flopped in stores. Then one woman saved it with parties.",
+   "label": null,
+   "fx": "boom"
+  },
+  {
+   "text": "In the nineteen forties, Earl Tupper made bowls with airtight lids.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "In stores, they just sat on shelves. Nobody understood the lids.",
+   "label": null,
+   "fx": "shake"
+  },
+  {
+   "text": "Saleswoman Brownie Wise had the answer. Show them at home, with friends.",
+   "label": null,
+   "fx": "flash"
+  },
+  {
+   "text": "Her parties were so successful, Tupper pulled the products from stores.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Thousands of women started selling from their living rooms.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "You see, in nineteen fifty-eight, Tupper fired her.",
+   "label": "1958",
+   "fx": null
+  },
+  {
+   "text": "When he sold the company, she got nothing.",
+   "label": null,
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "colourful plastic food containers stacked on a kitchen counter, no text",
+   "colourful plastic food containers stacked on a kitchen counter, different angle, close up, no text"
+  ],
+  [
+   "one single 1940s inventor holding a plastic bowl, no text"
+  ],
+  [
+   "1940s store shelf with unsold plastic bowls, no text",
+   "1940s store shelf with unsold plastic bowls, different angle, close up, no text"
+  ],
+  [
+   "1950s confident saleswoman demonstrating a bowl in a living room, no text",
+   "1950s confident saleswoman demonstrating a bowl in a living room, different angle, close up, no text"
+  ],
+  [
+   "1950s living room full of women laughing at a home party, no text"
+  ],
+  [
+   "1950s women carrying boxes of containers to cars, no text"
+  ],
+  [
+   "1950s man in an office pointing to the door, no text"
+  ],
+  [
+   "empty office desk with a nameplate face down, no text"
+  ]
+ ],
+ "status": "draft",
+ "queue_pos": 67,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "Sounds of Insomnia; topic reused from Twistory (user allowed repeats); Twistory check 2026-12-22 under 1M views"
+}
