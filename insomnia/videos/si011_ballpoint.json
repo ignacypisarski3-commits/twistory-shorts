@@ -1,0 +1,86 @@
+{
+ "slug": "si011_ballpoint",
+ "title": "Pilots Made the Ballpoint Pen Famous",
+ "desc": "Hungarian editor László Bíró designed a ballpoint pen using quick-drying newspaper ink, patented it in Argentina in 1943, and the RAF ordered thousands because fountain pens leaked at altitude.",
+ "tags": [
+  "#shorts",
+  "#didyouknow",
+  "#history",
+  "#facts",
+  "#inventions"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "Fountain pens leaked in the sky, and that made the ballpoint famous.",
+   "label": null,
+   "fx": "boom"
+  },
+  {
+   "text": "László Bíró was a Hungarian newspaper editor who hated smudgy fountain pens.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "He noticed newspaper ink dried almost instantly.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "So he and his brother built a pen with a tiny rolling ball at the tip.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "War spread across Europe, and they moved to Argentina, patenting the pen in nineteen forty-three.",
+   "label": "1943",
+   "fx": null
+  },
+  {
+   "text": "You see, British air force pilots had a problem.",
+   "label": null,
+   "fx": "flash"
+  },
+  {
+   "text": "High up, their fountain pens leaked everywhere. The ballpoint didn't.",
+   "label": null,
+   "fx": "shake"
+  },
+  {
+   "text": "The air force ordered thousands, and in many countries a pen is still called a biro.",
+   "label": "BIRO",
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "1940s fighter pilot in a cockpit with ink spilled on his map, no text"
+  ],
+  [
+   "one single 1930s hungarian editor at a desk with ink stains on his fingers, no text"
+  ],
+  [
+   "1930s printing press rolling out newspapers, ink drying, no text"
+  ],
+  [
+   "two 1930s brothers in a workshop examining a pen tip with a magnifier, no text"
+  ],
+  [
+   "1940s ship arriving in buenos aires harbour, no text"
+  ],
+  [
+   "1940s royal air force pilots in leather jackets beside planes, no text"
+  ],
+  [
+   "close up of a leaking fountain pen next to a clean ballpoint pen, no text",
+   "close up of a leaking fountain pen next to a clean ballpoint pen, different angle, close up, no text"
+  ],
+  [
+   "pile of modern ballpoint pens on a desk, no text"
+  ]
+ ],
+ "status": "draft",
+ "queue_pos": 11,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "Sounds of Insomnia; topic reused from Twistory (user allowed repeats); Twistory check 2026-12-22 under 1M views"
+}

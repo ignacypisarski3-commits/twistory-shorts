@@ -1,0 +1,87 @@
+{
+ "slug": "si006_barcode",
+ "title": "The Barcode Began on a Beach",
+ "desc": "Joe Woodland came up with the barcode idea on Miami Beach in the late 1940s by dragging his fingers through sand, inspired by Morse code. Patented in 1952, it was first scanned in 1974 on a pack of Juicy Fruit gum in Ohio.",
+ "tags": [
+  "#shorts",
+  "#didyouknow",
+  "#history",
+  "#facts",
+  "#inventions"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "The barcode was invented with four fingers in the sand.",
+   "label": null,
+   "fx": "boom"
+  },
+  {
+   "text": "In the late nineteen forties, a grocery boss complained that checkouts were far too slow.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "A young engineer named Joe Woodland took the problem to Miami Beach.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "He remembered Morse code from the Boy Scouts. Dots and dashes.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "You see, he dragged his fingers through the sand and stretched the dots into lines.",
+   "label": null,
+   "fx": "flash"
+  },
+  {
+   "text": "He patented it in nineteen fifty-two, but no machine could read it.",
+   "label": "1952",
+   "fx": "shake"
+  },
+  {
+   "text": "It took lasers, and more than twenty years.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "In nineteen seventy-four, an Ohio cashier scanned the very first product. A pack of gum.",
+   "label": "1974",
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "fingers dragging long lines through beach sand, close up, sunny, no text"
+  ],
+  [
+   "1940s long grocery checkout line, cashier typing prices by hand, no text"
+  ],
+  [
+   "one single 1940s young man sitting on a beach thinking, palm trees, no text"
+  ],
+  [
+   "1940s boy scout tapping a telegraph key at a campsite, no text",
+   "1940s boy scout tapping a telegraph key at a campsite, different angle, close up, no text"
+  ],
+  [
+   "thin and thick lines drawn in wet sand at sunset, no text"
+  ],
+  [
+   "1950s patent office clerk stamping a document, no text"
+  ],
+  [
+   "red laser beam scanning lines in a dark lab, no text"
+  ],
+  [
+   "1970s supermarket checkout, cashier scanning a small pack of gum, no text",
+   "1970s supermarket checkout, cashier scanning a small pack of gum, different angle, close up, no text"
+  ]
+ ],
+ "status": "draft",
+ "queue_pos": 6,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "Sounds of Insomnia; topic reused from Twistory (user allowed repeats); Twistory check 2026-12-22 under 1M views"
+}

@@ -1,0 +1,87 @@
+{
+ "slug": "si002_plimsoll",
+ "title": "The Line That Stopped Coffin Ships",
+ "desc": "The Plimsoll line on ships' hulls marks the safe loading limit. Samuel Plimsoll campaigned against overloaded, over-insured 'coffin ships', and a load line became law in Britain in 1876.",
+ "tags": [
+  "#shorts",
+  "#didyouknow",
+  "#history",
+  "#facts",
+  "#ships"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "Some ship owners made more money when their ships sank.",
+   "label": null,
+   "fx": "boom"
+  },
+  {
+   "text": "In the eighteen hundreds, some British owners bought rotten old ships and insured them for far more than they were worth.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Then they loaded them until the decks were almost underwater.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Sailors had a name for them. Coffin ships.",
+   "label": null,
+   "fx": "shake"
+  },
+  {
+   "text": "A politician named Samuel Plimsoll was so angry he shouted at Parliament until he had to apologize.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "You see, in eighteen seventy-six, the law changed.",
+   "label": "1876",
+   "fx": "flash"
+  },
+  {
+   "text": "Every ship had to carry a mark on its side. If the water rose above it, the ship couldn't sail.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "It's called the Plimsoll line, and it's still on almost every ship today.",
+   "label": "PLIMSOLL LINE",
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "1800s wooden cargo ship sinking in a stormy sea at night, no text"
+  ],
+  [
+   "1800s ship owner in a top hat counting coins in a dark office, no text"
+  ],
+  [
+   "1800s cargo ship overloaded with crates, sitting dangerously low in harbour water, no text"
+  ],
+  [
+   "1800s worried sailors on a dock looking at a battered ship, no text",
+   "1800s worried sailors on a dock looking at a battered ship, different angle, close up, no text"
+  ],
+  [
+   "one single 1870s bearded victorian politician shouting in a crowded parliament chamber, no text"
+  ],
+  [
+   "1870s victorian officials signing papers at a long table, no text"
+  ],
+  [
+   "close up of a circle and line mark painted on a ship hull at the waterline, no text",
+   "close up of a circle and line mark painted on a ship hull at the waterline, different angle, close up, no text"
+  ],
+  [
+   "huge modern cargo ship in port, painted load line mark visible on red hull, no text"
+  ]
+ ],
+ "status": "draft",
+ "queue_pos": 2,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "Sounds of Insomnia; topic reused from Twistory (user allowed repeats); Twistory check 2026-12-22 under 1M views"
+}

@@ -1,0 +1,95 @@
+{
+ "slug": "si001_round_windows",
+ "title": "The Window Shape That Saved Air Travel",
+ "desc": "Airplane windows are rounded because of the de Havilland Comet. After two Comets broke apart in 1954, tank tests showed cracks starting at the corners of its square windows.",
+ "tags": [
+  "#shorts",
+  "#didyouknow",
+  "#history",
+  "#facts",
+  "#aviation"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "Square windows once ripped planes apart in the sky.",
+   "label": null,
+   "fx": "boom"
+  },
+  {
+   "text": "The plane was the Comet, the first jet airliner, launched by Britain in nineteen fifty-two.",
+   "label": "1952",
+   "fx": null
+  },
+  {
+   "text": "Passengers loved it. It was fast, smooth and quiet.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Then in nineteen fifty-four, two Comets fell out of the sky within months.",
+   "label": "1954",
+   "fx": "shake"
+  },
+  {
+   "text": "Engineers sank a whole plane into a giant water tank to find out why.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "They pressurized it again and again, like flight after flight.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "You see, after about three thousand cycles, the metal tore open at a window corner.",
+   "label": null,
+   "fx": "flash"
+  },
+  {
+   "text": "Sharp corners trap stress. Curves spread it out.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "That's why every window on your flight is rounded.",
+   "label": null,
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "jet airliner with square windows breaking apart high in a blue sky, dramatic, no text"
+  ],
+  [
+   "1950s silver jet airliner on a runway with square cabin windows, crowd watching, no text"
+  ],
+  [
+   "1950s elegant passengers sipping drinks in a jet cabin with big square windows, no text",
+   "1950s elegant passengers sipping drinks in a jet cabin with big square windows, different angle, close up, no text"
+  ],
+  [
+   "1950s newspaper photographers on a rocky coast, wreckage on the sea, no text"
+  ],
+  [
+   "1950s huge water tank in a hangar holding an entire jet fuselage, engineers on scaffolding, no text"
+  ],
+  [
+   "1950s engineers watching pressure gauges beside a giant tank, no text"
+  ],
+  [
+   "close up of torn aluminium skin cracking from the sharp corner of a square window, no text"
+  ],
+  [
+   "glowing stress lines bunching at a square corner and flowing around a round corner, diagram style, no text",
+   "glowing stress lines bunching at a square corner and flowing around a round corner, diagram style, different angle, close up, no text"
+  ],
+  [
+   "modern passenger looking out a rounded airplane window at clouds, no text"
+  ]
+ ],
+ "status": "draft",
+ "queue_pos": 1,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "Sounds of Insomnia; topic reused from Twistory (user allowed repeats); Twistory check 2026-12-22 under 1M views"
+}

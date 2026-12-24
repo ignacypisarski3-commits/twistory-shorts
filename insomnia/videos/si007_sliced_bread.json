@@ -1,0 +1,96 @@
+{
+ "slug": "si007_sliced_bread",
+ "title": "The 49 Days Sliced Bread Was Banned",
+ "desc": "On January 18, 1943, the US Secretary of Agriculture banned sliced bread to save wax paper and steel for the war. Public anger and little real saving ended the ban after about seven weeks.",
+ "tags": [
+  "#shorts",
+  "#didyouknow",
+  "#history",
+  "#facts",
+  "#ww2"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "America once banned sliced bread.",
+   "label": null,
+   "fx": "boom"
+  },
+  {
+   "text": "Bread slicing machines were brand new. A jeweler named Otto Rohwedder built the first in nineteen twenty-eight.",
+   "label": "1928",
+   "fx": null
+  },
+  {
+   "text": "Families loved it.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Then on January eighteenth, nineteen forty-three, the government banned it for the war.",
+   "label": "1943",
+   "fx": "shake"
+  },
+  {
+   "text": "Sliced bread needed thicker wax paper, and the machines needed steel.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Mothers had to slice every loaf by hand, every morning.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "You see, it barely saved anything. Bakeries had months of wax paper in storage.",
+   "label": null,
+   "fx": "flash"
+  },
+  {
+   "text": "After forty-nine days, the government gave up.",
+   "label": "49 DAYS",
+   "fx": null
+  },
+  {
+   "text": "Sliced bread was back. The best thing since, well, itself.",
+   "label": null,
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "1940s loaf of bread on a kitchen table with a big knife, dramatic light, no text"
+  ],
+  [
+   "one single 1920s jeweler beside a strange metal bread slicing machine, no text",
+   "one single 1920s jeweler beside a strange metal bread slicing machine, different angle, close up, no text"
+  ],
+  [
+   "1930s family at breakfast with neat slices of bread, no text"
+  ],
+  [
+   "1940s government official at a desk signing an order, flags behind, no text"
+  ],
+  [
+   "1940s factory stacking steel and rolls of wax paper for war supplies, no text"
+  ],
+  [
+   "1940s tired mother slicing bread at dawn in a small kitchen, no text"
+  ],
+  [
+   "1940s bakery storeroom stacked high with wax paper rolls, no text",
+   "1940s bakery storeroom stacked high with wax paper rolls, different angle, close up, no text"
+  ],
+  [
+   "1940s happy baker slicing bread on a machine again, no text"
+  ],
+  [
+   "neat stack of sliced bread on a wooden board, warm light, no text",
+   "neat stack of sliced bread on a wooden board, warm light, different angle, close up, no text"
+  ]
+ ],
+ "status": "draft",
+ "queue_pos": 7,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "Sounds of Insomnia; topic reused from Twistory (user allowed repeats); Twistory check 2026-12-22 under 1M views"
+}
