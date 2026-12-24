@@ -1,0 +1,86 @@
+{
+ "slug": "si081_earmuffs",
+ "title": "The Earmuff Kid Didn't Invent Earmuffs",
+ "desc": "In 1873, fifteen-year-old Chester Greenwood of Farmington, Maine made fur ear covers with his grandmother. Ear covers already existed, but his hinged design was patented in 1877, and his factory made Farmington the 'earmuff capital of the world'.",
+ "tags": [
+  "#shorts",
+  "#didyouknow",
+  "#history",
+  "#facts",
+  "#inventions"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "A teenager is famous for inventing earmuffs. He didn't.",
+   "label": null,
+   "fx": "boom"
+  },
+  {
+   "text": "In eighteen seventy-three, in Maine, fifteen-year-old Chester Greenwood had freezing ears.",
+   "label": "1873",
+   "fx": null
+  },
+  {
+   "text": "With his grandmother, he made covers from wire and fur.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "You see, ear covers already existed.",
+   "label": null,
+   "fx": "flash"
+  },
+  {
+   "text": "But his had a hinge that kept them snug.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "He patented them in eighteen seventy-seven and built a factory.",
+   "label": "1877",
+   "fx": null
+  },
+  {
+   "text": "It kept his town busy for about sixty years.",
+   "label": null,
+   "fx": "shake"
+  },
+  {
+   "text": "Farmington became the earmuff capital of the world.",
+   "label": null,
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "1870s teenage boy in a snowy field wearing fur earmuffs, no text",
+   "1870s teenage boy in a snowy field wearing fur earmuffs, different angle, close up, no text"
+  ],
+  [
+   "one single 1870s boy ice skating on a frozen pond, red ears, no text"
+  ],
+  [
+   "1870s grandmother sewing fur onto wire loops by the fire, no text"
+  ],
+  [
+   "old fur ear covers in a shop window, no text"
+  ],
+  [
+   "close up of a metal hinge on fur earmuffs, no text"
+  ],
+  [
+   "1870s small wooden factory in a snowy town, no text"
+  ],
+  [
+   "1900s factory workers making earmuffs, no text"
+  ],
+  [
+   "snowy small town main street with a parade, people in earmuffs, no text"
+  ]
+ ],
+ "status": "draft",
+ "queue_pos": 81,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "Sounds of Insomnia; topic reused from Twistory (user allowed repeats); Twistory check 2026-12-22 under 1M views"
+}

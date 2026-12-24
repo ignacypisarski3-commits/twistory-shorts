@@ -1,6 +1,6 @@
 # Sounds of Insomnia: Shorts ready to upload
 
-78 videos. For each one: download it, upload it in YouTube Studio, paste the title and description, set **No, it's not made for kids**, and schedule it. Two a day (for example 5 PM and 11 PM) matches Twistory.
+99 videos. For each one: download it, upload it in YouTube Studio, paste the title and description, set **No, it's not made for kids**, and schedule it. Two a day (for example 5 PM and 11 PM) matches Twistory.
 
 ## 1. The Window Shape That Saved Air Travel #shorts
 [Download video](https://raw.githubusercontent.com/ignacypisarski3-commits/twistory-shorts/main/insomnia/media/si001_round_windows.mp4)
@@ -702,4 +702,193 @@ In the 1950s, French electrician André Cassagnes noticed a pencil mark on a lig
 In the 1760s, London engraver and mapmaker John Spilsbury glued a map onto wood and cut it along country borders. 'Dissected maps' taught geography; the word jigsaw came in the early 1900s.
 
 #shorts #didyouknow #history #facts #history
+```
+
+## 79. An Unemployed Architect Invented Scrabble #shorts
+[Download video](https://raw.githubusercontent.com/ignacypisarski3-commits/twistory-shorts/main/insomnia/media/si080_scrabble.mp4)
+
+```
+During the Great Depression, out-of-work architect Alfred Butts invented a word game, counting letter frequencies in printed text to set tile counts. Companies rejected it until a friend helped make it, renamed Scrabble.
+
+#shorts #didyouknow #history #facts #games
+```
+
+## 80. The Earmuff Kid Didn't Invent Earmuffs #shorts
+[Download video](https://raw.githubusercontent.com/ignacypisarski3-commits/twistory-shorts/main/insomnia/media/si081_earmuffs.mp4)
+
+```
+In 1873, fifteen-year-old Chester Greenwood of Farmington, Maine made fur ear covers with his grandmother. Ear covers already existed, but his hinged design was patented in 1877, and his factory made Farmington the 'earmuff capital of the world'.
+
+#shorts #didyouknow #history #facts #inventions
+```
+
+## 81. The Fire Hydrant's Records Burned in a Fire #shorts
+[Download video](https://raw.githubusercontent.com/ignacypisarski3-commits/twistory-shorts/main/insomnia/media/si082_fire_hydrant.mp4)
+
+```
+Philadelphia engineer Frederick Graff is credited with designing the fire hydrant around 1801. Before that, firefighters drilled into wooden pipes. The 1836 Patent Office fire destroyed many records, so his patent can't be checked.
+
+#shorts #didyouknow #history #facts #history
+```
+
+## 82. Cheese Puffs Came From a Cattle Feed Machine #shorts
+[Download video](https://raw.githubusercontent.com/ignacypisarski3-commits/twistory-shorts/main/insomnia/media/si083_cheese_puffs.mp4)
+
+```
+In the 1930s, Wisconsin animal feed company Flakall's machines extruded puffy corn when hot. Edward Wilson seasoned them, and they became Korn Kurls, ancestors of cheese puffs.
+
+#shorts #didyouknow #history #facts #food
+```
+
+## 83. The Tea Bag Story Has a Twist #shorts
+[Download video](https://raw.githubusercontent.com/ignacypisarski3-commits/twistory-shorts/main/insomnia/media/si084_tea_bag.mp4)
+
+```
+Around 1908, New York tea merchant Thomas Sullivan sent samples in small silk bags that customers brewed whole. But in 1901, Roberta Lawson and Mary Molaren of Wisconsin had already patented a tea leaf holder.
+
+#shorts #didyouknow #history #facts #tea
+```
+
+## 84. The Lawn Mower Was Copied From a Cloth Machine #shorts
+[Download video](https://raw.githubusercontent.com/ignacypisarski3-commits/twistory-shorts/main/insomnia/media/si085_lawn_mower.mp4)
+
+```
+Gloucestershire engineer Edwin Budding saw a cloth-mill machine trimming wool cloth and adapted it, patenting the first lawn mower in 1830. Some early ones went to London Zoo and Oxford colleges.
+
+#shorts #didyouknow #history #facts #inventions
+```
+
+## 85. Motorola Was Named After a Car Radio #shorts
+[Download video](https://raw.githubusercontent.com/ignacypisarski3-commits/twistory-shorts/main/insomnia/media/si086_motorola.mp4)
+
+```
+Paul Galvin's Chicago company nearly failed after the 1929 crash, so it built a car radio. The name joined 'motor' with the 'ola' of the Victrola record player; the first Motorola car radio went on sale in 1930.
+
+#shorts #didyouknow #history #facts #tech
+```
+
+## 86. People Dried Their Hair With Vacuum Cleaners #shorts
+[Download video](https://raw.githubusercontent.com/ignacypisarski3-commits/twistory-shorts/main/insomnia/media/si087_hair_dryer.mp4)
+
+```
+Early vacuum cleaners blew air out of their exhaust, and some people, and even some ads, used them to dry hair. Electric hand-held dryers appeared in the early 1900s but were heavy and weak for decades.
+
+#shorts #didyouknow #history #facts #inventions
+```
+
+## 87. Your Soup Flask Was Built for Freezing Gas #shorts
+[Download video](https://raw.githubusercontent.com/ignacypisarski3-commits/twistory-shorts/main/insomnia/media/si088_thermos.mp4)
+
+```
+In the 1890s, James Dewar created a double-walled vacuum flask for liquid gases and never patented it. German glassblowers made a household version named Thermos in 1904; Dewar sued and lost.
+
+#shorts #didyouknow #history #facts #science
+```
+
+## 88. The Mason Jar's Inventor Died Poor #shorts
+[Download video](https://raw.githubusercontent.com/ignacypisarski3-commits/twistory-shorts/main/insomnia/media/si089_mason_jar.mp4)
+
+```
+New York tinsmith John Landis Mason patented a glass jar with a screw-on lid in 1858. After his patent expired, others including the Ball brothers built huge businesses, and Mason reportedly died poor in 1902.
+
+#shorts #didyouknow #history #facts #inventions
+```
+
+## 89. Full Coat Hooks Invented the Wire Hanger #shorts
+[Download video](https://raw.githubusercontent.com/ignacypisarski3-commits/twistory-shorts/main/insomnia/media/si090_coat_hanger.mp4)
+
+```
+In 1903, Albert Parkhouse of a wire company in Jackson, Michigan reportedly bent a wire into a hanger when all the coat hooks were full. A patent was filed by the company, not him, and he never profited.
+
+#shorts #didyouknow #history #facts #inventions
+```
+
+## 90. The Rubber Band Is Older Than the Light Bulb #shorts
+[Download video](https://raw.githubusercontent.com/ignacypisarski3-commits/twistory-shorts/main/insomnia/media/si091_rubber_band.mp4)
+
+```
+After rubber was vulcanized with sulfur, Stephen Perry of London's Perry and Co cut it into loops to hold papers, patenting the rubber band on 17 March 1845.
+
+#shorts #didyouknow #history #facts #inventions
+```
+
+## 91. Revolving Doors Save Heat, Yet We Avoid Them #shorts
+[Download video](https://raw.githubusercontent.com/ignacypisarski3-commits/twistory-shorts/main/insomnia/media/si092_revolving_door.mp4)
+
+```
+Theophilus Van Kannel patented a revolving storm door in 1888 to keep out wind and noise. MIT students later found only about a quarter of people used a revolving door, while full use would save thousands in heating.
+
+#shorts #didyouknow #history #facts #science
+```
+
+## 92. America's First Alarm Clock Only Rang at 4 AM #shorts
+[Download video](https://raw.githubusercontent.com/ignacypisarski3-commits/twistory-shorts/main/insomnia/media/si093_alarm_clock.mp4)
+
+```
+In 1787, Concord clockmaker Levi Hutchins built an alarm clock fixed to ring at 4 AM so he'd wake before sunrise. He never patented or sold it.
+
+#shorts #didyouknow #history #facts #inventions
+```
+
+## 93. The Mousetrap Has Barely Changed in 125 Years #shorts
+[Download video](https://raw.githubusercontent.com/ignacypisarski3-commits/twistory-shorts/main/insomnia/media/si094_mousetrap.mp4)
+
+```
+William Hooker patented a spring-bar mousetrap in 1894; Englishman James Atkinson made his own version, the Little Nipper, selling the rights in 1913 for a thousand pounds. The design is still common.
+
+#shorts #didyouknow #history #facts #inventions
+```
+
+## 94. Bubble Gum Is Pink by Accident #shorts
+[Download video](https://raw.githubusercontent.com/ignacypisarski3-commits/twistory-shorts/main/insomnia/media/si095_bubble_gum.mp4)
+
+```
+In 1928, Philadelphia candy company accountant Walter Diemer created gum that could blow bubbles. The only colouring at hand was pink. Dubble Bubble sold out its first day.
+
+#shorts #didyouknow #history #facts #candy
+```
+
+## 95. A Sailor Claimed He Invented the Doughnut Hole #shorts
+[Download video](https://raw.githubusercontent.com/ignacypisarski3-commits/twistory-shorts/main/insomnia/media/si096_doughnut_hole.mp4)
+
+```
+Hanson Gregory told reporters that in 1847, as a young sailor, he punched a hole in doughnuts with a pepper box lid so they'd cook evenly. Historians doubt it, but his hometown honours him with a plaque.
+
+#shorts #didyouknow #history #facts #food
+```
+
+## 96. Everyone Used to Share One Cup #shorts
+[Download video](https://raw.githubusercontent.com/ignacypisarski3-commits/twistory-shorts/main/insomnia/media/si097_paper_cup.mp4)
+
+```
+Shared drinking cups were common at stations and schools. Around 1907, Boston inventor Lawrence Luellen made disposable paper cups; with Hugh Moore he sold Health Kups, later renamed Dixie cups after a doll company.
+
+#shorts #didyouknow #history #facts #health
+```
+
+## 97. Paper Towels Were a Factory Mistake #shorts
+[Download video](https://raw.githubusercontent.com/ignacypisarski3-commits/twistory-shorts/main/insomnia/media/si098_paper_towel.mp4)
+
+```
+In 1907, Scott Paper received a train car of paper too thick for toilet rolls. Inspired by a teacher handing out paper to stop colds spreading, Arthur Scott sold it as Sani-Towels.
+
+#shorts #didyouknow #history #facts #inventions
+```
+
+## 98. Cheerios Had to Drop a Word #shorts
+[Download video](https://raw.githubusercontent.com/ignacypisarski3-commits/twistory-shorts/main/insomnia/media/si099_cheerios.mp4)
+
+```
+General Mills launched CheeriOats in 1941, made by a puffing machine built by a physicist. Quaker Oats objected to 'oats' in the name, so in 1945 it became Cheerios.
+
+#shorts #didyouknow #history #facts #food
+```
+
+## 99. Dental Floss Used to Be Silk #shorts
+[Download video](https://raw.githubusercontent.com/ignacypisarski3-commits/twistory-shorts/main/insomnia/media/si100_dental_floss.mp4)
+
+```
+New Orleans dentist Levi Spear Parmly recommended waxed silk thread in the early 1800s. Silk floss was sold from 1882; in World War Two silk went to parachutes, and floss switched to nylon.
+
+#shorts #didyouknow #history #facts #health
 ```

@@ -1,0 +1,85 @@
+{
+ "slug": "si080_scrabble",
+ "title": "An Unemployed Architect Invented Scrabble",
+ "desc": "During the Great Depression, out-of-work architect Alfred Butts invented a word game, counting letter frequencies in printed text to set tile counts. Companies rejected it until a friend helped make it, renamed Scrabble.",
+ "tags": [
+  "#shorts",
+  "#didyouknow",
+  "#history",
+  "#facts",
+  "#games"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "Scrabble was invented by an architect who lost his job.",
+   "label": null,
+   "fx": "boom"
+  },
+  {
+   "text": "In the Great Depression, Alfred Butts was out of work.",
+   "label": null,
+   "fx": "shake"
+  },
+  {
+   "text": "With time on his hands, he decided to invent a game.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "You see, he counted how often each letter appeared in printed text.",
+   "label": null,
+   "fx": "flash"
+  },
+  {
+   "text": "That's why there are lots of E's, and only one Z.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "He made the boards by hand, and game companies rejected him again and again.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Years later, a friend helped make it, and named it Scrabble.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Today it's sold in more than a hundred countries.",
+   "label": null,
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "wooden letter tiles on a game board, no readable words, no text"
+  ],
+  [
+   "one single 1930s architect sitting at an empty drafting table, no text"
+  ],
+  [
+   "1930s man sketching game boards at a kitchen table, no text"
+  ],
+  [
+   "1930s man counting letters in a newspaper with a pencil, no text"
+  ],
+  [
+   "pile of wooden tiles, many alike, one standing apart, no text"
+  ],
+  [
+   "1930s man receiving letters and looking disappointed, no text"
+  ],
+  [
+   "1940s small workshop stamping wooden tiles, no text"
+  ],
+  [
+   "friends playing a word board game at night, no text"
+  ]
+ ],
+ "status": "draft",
+ "queue_pos": 80,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "Sounds of Insomnia; topic reused from Twistory (user allowed repeats); Twistory check 2026-12-22 under 1M views"
+}

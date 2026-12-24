@@ -1,0 +1,85 @@
+{
+ "slug": "si087_hair_dryer",
+ "title": "People Dried Their Hair With Vacuum Cleaners",
+ "desc": "Early vacuum cleaners blew air out of their exhaust, and some people, and even some ads, used them to dry hair. Electric hand-held dryers appeared in the early 1900s but were heavy and weak for decades.",
+ "tags": [
+  "#shorts",
+  "#didyouknow",
+  "#history",
+  "#facts",
+  "#inventions"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "Before hair dryers, some people used a vacuum cleaner.",
+   "label": null,
+   "fx": "boom"
+  },
+  {
+   "text": "Early vacuums blew air out of the back.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "So people pointed the exhaust hose at their wet hair.",
+   "label": null,
+   "fx": "flash"
+  },
+  {
+   "text": "It was loud, slow, and probably a bit dusty.",
+   "label": null,
+   "fx": "shake"
+  },
+  {
+   "text": "You see, some vacuum makers even advertised it.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Salons used big dryers heated by gas.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Electric hand dryers came in the early nineteen hundreds, heavy and weak.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "So your hair dryer used to be a vacuum cleaner.",
+   "label": null,
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "1910s woman pointing a vacuum cleaner hose at her wet hair, no text"
+  ],
+  [
+   "1910s vacuum cleaner with air blowing out the exhaust, no text"
+  ],
+  [
+   "1910s bathroom, woman drying hair with a hose, no text"
+  ],
+  [
+   "1910s woman coughing in a puff of dust, no text"
+  ],
+  [
+   "1910s magazine advert with a vacuum and a smiling woman, no text"
+  ],
+  [
+   "1910s salon with large hood dryers, no text"
+  ],
+  [
+   "1920s woman holding a heavy metal hair dryer, no text"
+  ],
+  [
+   "modern hair dryer blowing hair, no text"
+  ]
+ ],
+ "status": "draft",
+ "queue_pos": 87,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "Sounds of Insomnia; topic reused from Twistory (user allowed repeats); Twistory check 2026-12-22 under 1M views"
+}

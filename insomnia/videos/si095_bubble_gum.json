@@ -1,0 +1,86 @@
+{
+ "slug": "si095_bubble_gum",
+ "title": "Bubble Gum Is Pink by Accident",
+ "desc": "In 1928, Philadelphia candy company accountant Walter Diemer created gum that could blow bubbles. The only colouring at hand was pink. Dubble Bubble sold out its first day.",
+ "tags": [
+  "#shorts",
+  "#didyouknow",
+  "#history",
+  "#facts",
+  "#candy"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "Bubble gum is pink because it was the only colour left.",
+   "label": null,
+   "fx": "boom"
+  },
+  {
+   "text": "In nineteen twenty-eight, Walter Diemer was an accountant at a candy company.",
+   "label": "1928",
+   "fx": null
+  },
+  {
+   "text": "He wasn't a chemist. He just played with gum recipes in his spare time.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Ordinary gum was too sticky to blow bubbles.",
+   "label": null,
+   "fx": "shake"
+  },
+  {
+   "text": "After months of failures, one batch finally stretched into a bubble.",
+   "label": null,
+   "fx": "flash"
+  },
+  {
+   "text": "You see, the gum was dull grey, and the only food colouring around was pink.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "It sold out on its first day.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "A hundred years later, most bubble gum is still pink.",
+   "label": null,
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "pink bubble gum bubble about to pop, no text"
+  ],
+  [
+   "one single 1920s accountant with glasses at a desk of ledgers, no text"
+  ],
+  [
+   "1920s man mixing gum in a small factory kitchen, no text",
+   "1920s man mixing gum in a small factory kitchen, different angle, close up, no text"
+  ],
+  [
+   "1920s gum stuck to a man's face, no text"
+  ],
+  [
+   "1920s man blowing a bubble, coworkers amazed, no text"
+  ],
+  [
+   "grey gum next to a bottle of pink colouring, no text"
+  ],
+  [
+   "1920s candy shop with children crowding the counter, no text"
+  ],
+  [
+   "jar full of pink gum balls, no text"
+  ]
+ ],
+ "status": "draft",
+ "queue_pos": 95,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "Sounds of Insomnia; topic reused from Twistory (user allowed repeats); Twistory check 2026-12-22 under 1M views"
+}

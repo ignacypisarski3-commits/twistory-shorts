@@ -1,0 +1,85 @@
+{
+ "slug": "si088_thermos",
+ "title": "Your Soup Flask Was Built for Freezing Gas",
+ "desc": "In the 1890s, James Dewar created a double-walled vacuum flask for liquid gases and never patented it. German glassblowers made a household version named Thermos in 1904; Dewar sued and lost.",
+ "tags": [
+  "#shorts",
+  "#didyouknow",
+  "#history",
+  "#facts",
+  "#science"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "The flask that keeps soup hot was invented to keep gases freezing cold.",
+   "label": null,
+   "fx": "boom"
+  },
+  {
+   "text": "In the eighteen nineties, Scottish scientist James Dewar worked with liquid gases far below zero.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "He needed a container that stopped heat getting in.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "So he made a glass bottle inside a glass bottle, with a vacuum between.",
+   "label": null,
+   "fx": "flash"
+  },
+  {
+   "text": "It worked brilliantly, and he never patented it.",
+   "label": null,
+   "fx": "shake"
+  },
+  {
+   "text": "You see, German glassblowers made a version for drinks and named it Thermos in nineteen oh four.",
+   "label": "1904",
+   "fx": null
+  },
+  {
+   "text": "Dewar sued, and lost.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Now it keeps your coffee hot.",
+   "label": null,
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "steel flask pouring steaming soup into a cup on a snowy hike, no text"
+  ],
+  [
+   "one single 1890s scottish scientist with frosty glass flasks, no text"
+  ],
+  [
+   "1890s lab with steaming cold vapour, no text"
+  ],
+  [
+   "cutaway of a double walled glass flask glowing, no text"
+  ],
+  [
+   "1890s scientist shrugging beside his invention, no text"
+  ],
+  [
+   "1900s german glassblowers shaping a flask, no text"
+  ],
+  [
+   "1900s courtroom with a disappointed scientist, no text"
+  ],
+  [
+   "flask of coffee on a picnic blanket, no text"
+  ]
+ ],
+ "status": "draft",
+ "queue_pos": 88,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "Sounds of Insomnia; topic reused from Twistory (user allowed repeats); Twistory check 2026-12-22 under 1M views"
+}

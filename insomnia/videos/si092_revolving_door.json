@@ -1,0 +1,85 @@
+{
+ "slug": "si092_revolving_door",
+ "title": "Revolving Doors Save Heat, Yet We Avoid Them",
+ "desc": "Theophilus Van Kannel patented a revolving storm door in 1888 to keep out wind and noise. MIT students later found only about a quarter of people used a revolving door, while full use would save thousands in heating.",
+ "tags": [
+  "#shorts",
+  "#didyouknow",
+  "#history",
+  "#facts",
+  "#science"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "Revolving doors were invented to keep buildings warm, and most people avoid them.",
+   "label": null,
+   "fx": "boom"
+  },
+  {
+   "text": "In eighteen eighty-eight, Theophilus Van Kannel patented a revolving storm door.",
+   "label": "1888",
+   "fx": null
+  },
+  {
+   "text": "Normal doors let in a blast of wind every time they open.",
+   "label": null,
+   "fx": "shake"
+  },
+  {
+   "text": "His door was always closed and always open at once.",
+   "label": null,
+   "fx": "flash"
+  },
+  {
+   "text": "You see, MIT students later watched how people used one building's doors.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Only about a quarter used the revolving door.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "If everyone did, that one building could save thousands on heating a year.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "So next time, give it a spin.",
+   "label": null,
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "revolving glass door at a building entrance in winter, no text"
+  ],
+  [
+   "one single 1880s inventor beside a wooden revolving door, no text"
+  ],
+  [
+   "1880s door blown open, snow rushing into a lobby, no text"
+  ],
+  [
+   "revolving door turning, air staying still, no text"
+  ],
+  [
+   "students with clipboards watching a building entrance, no text"
+  ],
+  [
+   "people choosing a swinging door beside a revolving door, no text"
+  ],
+  [
+   "heating bill and stacks of money, illustration, no text"
+  ],
+  [
+   "person pushing a revolving door, smiling, no text"
+  ]
+ ],
+ "status": "draft",
+ "queue_pos": 92,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "Sounds of Insomnia; topic reused from Twistory (user allowed repeats); Twistory check 2026-12-22 under 1M views"
+}

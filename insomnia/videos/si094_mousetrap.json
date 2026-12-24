@@ -1,0 +1,86 @@
+{
+ "slug": "si094_mousetrap",
+ "title": "The Mousetrap Has Barely Changed in 125 Years",
+ "desc": "William Hooker patented a spring-bar mousetrap in 1894; Englishman James Atkinson made his own version, the Little Nipper, selling the rights in 1913 for a thousand pounds. The design is still common.",
+ "tags": [
+  "#shorts",
+  "#didyouknow",
+  "#history",
+  "#facts",
+  "#inventions"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "The mousetrap you buy today is almost the same as in the eighteen nineties.",
+   "label": null,
+   "fx": "boom"
+  },
+  {
+   "text": "For centuries, traps were clumsy boxes and cages.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "In eighteen ninety-four, William Hooker patented a trap with a spring and snapping bar.",
+   "label": "1894",
+   "fx": null
+  },
+  {
+   "text": "Then in England, James Atkinson made his own version.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "You see, it was cheap, and snapped shut in a split second.",
+   "label": null,
+   "fx": "flash"
+  },
+  {
+   "text": "He called it the Little Nipper.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "In nineteen thirteen, he sold the rights for a thousand pounds.",
+   "label": "1913",
+   "fx": "shake"
+  },
+  {
+   "text": "People keep trying to build a better one. The old one still wins.",
+   "label": null,
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "wooden spring mousetrap with cheese on a kitchen floor, no text"
+  ],
+  [
+   "old wooden box trap in a medieval pantry, no text"
+  ],
+  [
+   "one single 1890s american inventor holding a small wooden trap, no text"
+  ],
+  [
+   "one single 1890s english ironmonger in a hardware shop, no text"
+  ],
+  [
+   "mousetrap snapping shut, motion blur, no text"
+  ],
+  [
+   "1900s box of small wooden traps, no text"
+  ],
+  [
+   "1910s handshake over a desk, no text"
+  ],
+  [
+   "mouse sniffing near a trap, cheese glowing, no text",
+   "cartoon mouse sitting on a kitchen floor beside a wooden trap, no text"
+  ]
+ ],
+ "status": "draft",
+ "queue_pos": 94,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "Sounds of Insomnia; topic reused from Twistory (user allowed repeats); Twistory check 2026-12-22 under 1M views"
+}

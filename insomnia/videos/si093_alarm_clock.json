@@ -1,0 +1,86 @@
+{
+ "slug": "si093_alarm_clock",
+ "title": "America's First Alarm Clock Only Rang at 4 AM",
+ "desc": "In 1787, Concord clockmaker Levi Hutchins built an alarm clock fixed to ring at 4 AM so he'd wake before sunrise. He never patented or sold it.",
+ "tags": [
+  "#shorts",
+  "#didyouknow",
+  "#history",
+  "#facts",
+  "#inventions"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "The first alarm clock in America could only ring at four in the morning.",
+   "label": null,
+   "fx": "boom"
+  },
+  {
+   "text": "In seventeen eighty-seven, Levi Hutchins was a clockmaker in New Hampshire.",
+   "label": "1787",
+   "fx": null
+  },
+  {
+   "text": "His rule was to wake before the sun.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "But he kept sleeping in.",
+   "label": null,
+   "fx": "shake"
+  },
+  {
+   "text": "So he built a clock with a bell set for four AM.",
+   "label": null,
+   "fx": "flash"
+  },
+  {
+   "text": "You see, it couldn't be changed. Four o'clock, every day.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "He never patented it or sold it.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Now most of us just hit snooze.",
+   "label": null,
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "old wooden clock with a bell showing four o'clock in a dark room, no text"
+  ],
+  [
+   "one single 1780s clockmaker at a workbench with gears, no text"
+  ],
+  [
+   "1780s farmhouse at dawn, no text"
+  ],
+  [
+   "1780s man asleep in bed with sunlight on his face, no text"
+  ],
+  [
+   "1780s clock with a brass bell ringing, no text"
+  ],
+  [
+   "1780s man groaning awake in the dark, no text",
+   "1780s man groaning awake in the dark, different angle, close up, no text"
+  ],
+  [
+   "1780s clock on a shelf in a quiet home, no text"
+  ],
+  [
+   "hand slapping a modern alarm clock, no text"
+  ]
+ ],
+ "status": "draft",
+ "queue_pos": 93,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "Sounds of Insomnia; topic reused from Twistory (user allowed repeats); Twistory check 2026-12-22 under 1M views"
+}

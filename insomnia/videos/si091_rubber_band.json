@@ -1,0 +1,86 @@
+{
+ "slug": "si091_rubber_band",
+ "title": "The Rubber Band Is Older Than the Light Bulb",
+ "desc": "After rubber was vulcanized with sulfur, Stephen Perry of London's Perry and Co cut it into loops to hold papers, patenting the rubber band on 17 March 1845.",
+ "tags": [
+  "#shorts",
+  "#didyouknow",
+  "#history",
+  "#facts",
+  "#inventions"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "The rubber band is older than the light bulb.",
+   "label": null,
+   "fx": "boom"
+  },
+  {
+   "text": "Natural rubber used to go sticky in heat and crack in the cold.",
+   "label": null,
+   "fx": "shake"
+  },
+  {
+   "text": "Then inventors cooked it with sulfur, making it strong and stretchy.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "In London, Stephen Perry sold pens and office supplies.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "You see, he cut the new rubber into loops, to hold papers together.",
+   "label": null,
+   "fx": "flash"
+  },
+  {
+   "text": "He patented it on the seventeenth of March, eighteen forty-five.",
+   "label": "1845",
+   "fx": null
+  },
+  {
+   "text": "Offices loved it. No more string, no more pins.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Billions are made every year, still holding things together.",
+   "label": null,
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "pile of colourful rubber bands on a desk, no text"
+  ],
+  [
+   "melting sticky rubber on a hot windowsill, no text"
+  ],
+  [
+   "1840s chemist heating rubber in a pot, no text"
+  ],
+  [
+   "one single 1840s london stationer behind a shop counter, no text"
+  ],
+  [
+   "1840s hands cutting rubber tube into rings, no text"
+  ],
+  [
+   "1840s patent office clerk stamping a form, no text"
+  ],
+  [
+   "1840s clerks bundling letters with rubber bands, no text",
+   "1840s clerks bundling letters with rubber bands, different angle, close up, no text"
+  ],
+  [
+   "rolled papers held with a rubber band, no text"
+  ]
+ ],
+ "status": "draft",
+ "queue_pos": 91,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "Sounds of Insomnia; topic reused from Twistory (user allowed repeats); Twistory check 2026-12-22 under 1M views"
+}

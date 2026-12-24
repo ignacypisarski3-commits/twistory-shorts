@@ -1,0 +1,85 @@
+{
+ "slug": "si083_cheese_puffs",
+ "title": "Cheese Puffs Came From a Cattle Feed Machine",
+ "desc": "In the 1930s, Wisconsin animal feed company Flakall's machines extruded puffy corn when hot. Edward Wilson seasoned them, and they became Korn Kurls, ancestors of cheese puffs.",
+ "tags": [
+  "#shorts",
+  "#didyouknow",
+  "#history",
+  "#facts",
+  "#food"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "Cheese puffs were found inside a machine that made food for cows.",
+   "label": null,
+   "fx": "boom"
+  },
+  {
+   "text": "In the nineteen thirties, a Wisconsin company made animal feed.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Its machines pressed moist corn into flakes for livestock.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "When the machine got hot, puffy strings of corn shot out.",
+   "label": null,
+   "fx": "flash"
+  },
+  {
+   "text": "A worker named Edward Wilson took some home.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "You see, he seasoned them, and they made a great snack.",
+   "label": null,
+   "fx": "shake"
+  },
+  {
+   "text": "They were sold as Korn Kurls.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Later came the orange cheese dust.",
+   "label": null,
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "orange cheese puffs spilling from a bowl, no text"
+  ],
+  [
+   "1930s farm feed mill with sacks of corn, no text"
+  ],
+  [
+   "1930s machine pressing corn, cows outside the window, no text"
+  ],
+  [
+   "1930s machine shooting out puffy corn curls, no text"
+  ],
+  [
+   "one single 1930s worker carrying a paper bag home, no text"
+  ],
+  [
+   "1930s family tasting corn curls at a kitchen table, no text"
+  ],
+  [
+   "1930s shop jars of corn curls, no text"
+  ],
+  [
+   "hand with orange cheese dust on fingers, no text"
+  ]
+ ],
+ "status": "draft",
+ "queue_pos": 83,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "Sounds of Insomnia; topic reused from Twistory (user allowed repeats); Twistory check 2026-12-22 under 1M views"
+}

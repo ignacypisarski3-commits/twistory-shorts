@@ -1,0 +1,85 @@
+{
+ "slug": "si096_doughnut_hole",
+ "title": "A Sailor Claimed He Invented the Doughnut Hole",
+ "desc": "Hanson Gregory told reporters that in 1847, as a young sailor, he punched a hole in doughnuts with a pepper box lid so they'd cook evenly. Historians doubt it, but his hometown honours him with a plaque.",
+ "tags": [
+  "#shorts",
+  "#didyouknow",
+  "#history",
+  "#facts",
+  "#food"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "A teenage sailor says he invented the hole in the doughnut.",
+   "label": null,
+   "fx": "boom"
+  },
+  {
+   "text": "Back in the eighteen forties, doughnuts were solid balls of fried dough.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "The outside cooked fast, but the middle stayed raw.",
+   "label": null,
+   "fx": "shake"
+  },
+  {
+   "text": "Hanson Gregory was a young sailor off the coast of Maine.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "He said in eighteen forty-seven, he punched a hole through one with a pepper box lid.",
+   "label": "1847",
+   "fx": "flash"
+  },
+  {
+   "text": "You see, with no middle, it cooked evenly.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Historians aren't sure it's true, but his hometown put up a plaque.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Now almost every doughnut has a hole.",
+   "label": null,
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "ring doughnut held up to the sky, no text"
+  ],
+  [
+   "1840s plate of round fried dough balls, no text"
+  ],
+  [
+   "doughnut cut open with a gooey raw centre, no text"
+  ],
+  [
+   "one single 1840s teenage sailor on a ship deck, no text"
+  ],
+  [
+   "1840s ship galley, boy pressing a tin lid into dough, no text"
+  ],
+  [
+   "golden ring doughnuts frying in oil, no text"
+  ],
+  [
+   "bronze plaque on a stone in a small seaside town, no text"
+  ],
+  [
+   "box of colourful ring doughnuts, no text"
+  ]
+ ],
+ "status": "draft",
+ "queue_pos": 96,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "Sounds of Insomnia; topic reused from Twistory (user allowed repeats); Twistory check 2026-12-22 under 1M views"
+}

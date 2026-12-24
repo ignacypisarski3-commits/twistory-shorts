@@ -1,0 +1,85 @@
+{
+ "slug": "si089_mason_jar",
+ "title": "The Mason Jar's Inventor Died Poor",
+ "desc": "New York tinsmith John Landis Mason patented a glass jar with a screw-on lid in 1858. After his patent expired, others including the Ball brothers built huge businesses, and Mason reportedly died poor in 1902.",
+ "tags": [
+  "#shorts",
+  "#didyouknow",
+  "#history",
+  "#facts",
+  "#inventions"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "Millions of jars carry his name, but he reportedly died poor.",
+   "label": null,
+   "fx": "boom"
+  },
+  {
+   "text": "Before him, jars were sealed with wax, and often failed.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "John Landis Mason was a tinsmith in New York.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "In eighteen fifty-eight, he patented a glass jar with a screw-on lid.",
+   "label": "1858",
+   "fx": "flash"
+  },
+  {
+   "text": "It sealed tight and kept food safe for months.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "You see, when his patent ended, others made his jars too.",
+   "label": null,
+   "fx": "shake"
+  },
+  {
+   "text": "Five brothers built a huge business making them.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Mason died broke, but every jar still bears his name.",
+   "label": null,
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "shelf of glass mason jars filled with preserves, no text"
+  ],
+  [
+   "1850s jar with cracked wax seal and spoiled food, no text"
+  ],
+  [
+   "one single 1850s tinsmith hammering metal in a workshop, no text"
+  ],
+  [
+   "1850s glass jar with a metal screw lid, no text"
+  ],
+  [
+   "1850s pantry full of preserved fruit, no text"
+  ],
+  [
+   "1880s factory producing glass jars, no text"
+  ],
+  [
+   "1890s five brothers in front of a glass factory, no text"
+  ],
+  [
+   "mason jar with flowers on a sunny windowsill, no text"
+  ]
+ ],
+ "status": "draft",
+ "queue_pos": 89,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "Sounds of Insomnia; topic reused from Twistory (user allowed repeats); Twistory check 2026-12-22 under 1M views"
+}

@@ -1,0 +1,85 @@
+{
+ "slug": "si082_fire_hydrant",
+ "title": "The Fire Hydrant's Records Burned in a Fire",
+ "desc": "Philadelphia engineer Frederick Graff is credited with designing the fire hydrant around 1801. Before that, firefighters drilled into wooden pipes. The 1836 Patent Office fire destroyed many records, so his patent can't be checked.",
+ "tags": [
+  "#shorts",
+  "#didyouknow",
+  "#history",
+  "#facts",
+  "#history"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "Nobody can prove who invented the fire hydrant, because the records burned.",
+   "label": null,
+   "fx": "boom"
+  },
+  {
+   "text": "In eighteen oh one, Philadelphia was building one of America's first big water systems.",
+   "label": "1801",
+   "fx": null
+  },
+  {
+   "text": "Its chief engineer, Frederick Graff, is credited with the hydrant.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Before that, firefighters dug down and drilled into wooden pipes.",
+   "label": null,
+   "fx": "shake"
+  },
+  {
+   "text": "The hydrant put water right there, ready to go.",
+   "label": null,
+   "fx": "flash"
+  },
+  {
+   "text": "You see, the story says Graff patented it.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "But in eighteen thirty-six, the Patent Office caught fire, and thousands of records burned.",
+   "label": "1836",
+   "fx": null
+  },
+  {
+   "text": "The invention that fights fires may have lost its records to fire.",
+   "label": null,
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "old fire hydrant on a city street with smoke in the background, no text"
+  ],
+  [
+   "1800s workers laying wooden water pipes in a street, no text"
+  ],
+  [
+   "one single 1800s engineer in a tailcoat beside a cast iron hydrant, no text"
+  ],
+  [
+   "1800s firefighters digging up a street during a fire, no text"
+  ],
+  [
+   "water gushing from an old hydrant, no text"
+  ],
+  [
+   "1800s patent drawings on a desk, no text"
+  ],
+  [
+   "1830s government building in flames at night, no text"
+  ],
+  [
+   "charred papers drifting in the air, no text"
+  ]
+ ],
+ "status": "draft",
+ "queue_pos": 82,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "Sounds of Insomnia; topic reused from Twistory (user allowed repeats); Twistory check 2026-12-22 under 1M views"
+}

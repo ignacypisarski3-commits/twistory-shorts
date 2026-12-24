@@ -1,0 +1,86 @@
+{
+ "slug": "si100_dental_floss",
+ "title": "Dental Floss Used to Be Silk",
+ "desc": "New Orleans dentist Levi Spear Parmly recommended waxed silk thread in the early 1800s. Silk floss was sold from 1882; in World War Two silk went to parachutes, and floss switched to nylon.",
+ "tags": [
+  "#shorts",
+  "#didyouknow",
+  "#history",
+  "#facts",
+  "#health"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "The first dental floss was made of silk.",
+   "label": null,
+   "fx": "boom"
+  },
+  {
+   "text": "In the early eighteen hundreds, New Orleans dentist Levi Parmly had an idea.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Brushing wasn't enough. Food got stuck between teeth.",
+   "label": null,
+   "fx": "shake"
+  },
+  {
+   "text": "So he told patients to pull waxed silk thread between their teeth.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "For decades, almost no one listened.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "In eighteen eighty-two, a company started selling silk floss.",
+   "label": "1882",
+   "fx": "flash"
+  },
+  {
+   "text": "You see, in World War Two, silk was needed for parachutes.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "So floss switched to nylon, and mostly still is.",
+   "label": null,
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "shiny silk thread on a wooden spool, no text"
+  ],
+  [
+   "one single 1810s dentist in a frock coat in a clinic, no text"
+  ],
+  [
+   "close up of food stuck between cartoon teeth, no text",
+   "close up of food stuck between cartoon teeth, different angle, close up, no text"
+  ],
+  [
+   "1810s patient flossing with silk thread, dentist watching, no text"
+  ],
+  [
+   "1820s patients shrugging, no text"
+  ],
+  [
+   "1880s small boxes of silk thread on a pharmacy counter, no text"
+  ],
+  [
+   "1940s parachutes opening in the sky, no text"
+  ],
+  [
+   "modern floss container on a bathroom sink, no text"
+  ]
+ ],
+ "status": "draft",
+ "queue_pos": 100,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "Sounds of Insomnia; topic reused from Twistory (user allowed repeats); Twistory check 2026-12-22 under 1M views"
+}

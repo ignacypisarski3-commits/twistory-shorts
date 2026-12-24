@@ -1,0 +1,87 @@
+{
+ "slug": "si086_motorola",
+ "title": "Motorola Was Named After a Car Radio",
+ "desc": "Paul Galvin's Chicago company nearly failed after the 1929 crash, so it built a car radio. The name joined 'motor' with the 'ola' of the Victrola record player; the first Motorola car radio went on sale in 1930.",
+ "tags": [
+  "#shorts",
+  "#didyouknow",
+  "#history",
+  "#facts",
+  "#tech"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "Motorola is two words mashed together. Motor, and Victrola.",
+   "label": null,
+   "fx": "boom"
+  },
+  {
+   "text": "In nineteen twenty-eight, Paul Galvin and his brother started an electronics company in Chicago.",
+   "label": "1928",
+   "fx": null
+  },
+  {
+   "text": "Then the stock market crashed, and they nearly went under.",
+   "label": null,
+   "fx": "shake"
+  },
+  {
+   "text": "Galvin noticed cars had no radios.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "So they built one that fit most popular cars.",
+   "label": null,
+   "fx": "flash"
+  },
+  {
+   "text": "You see, Victrola was a famous record player, so ola sounded like music.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Motor plus ola. Sound in motion.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Decades later, that company built some of the first mobile phones.",
+   "label": null,
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "1930s car dashboard with a glowing radio dial, no text",
+   "1930s car dashboard with a glowing radio dial, different angle, close up, no text"
+  ],
+  [
+   "one single 1920s businessman in a small electronics workshop, no text"
+  ],
+  [
+   "1929 crowd panicking outside a stock exchange, no text"
+  ],
+  [
+   "1930s family in a silent car on a long road, no text"
+  ],
+  [
+   "1930s mechanic fitting a radio into a car, no text"
+  ],
+  [
+   "1920s wooden record player with a horn, no text"
+  ],
+  [
+   "1930s couple smiling while driving with the radio on, no text",
+   "1930s couple smiling while driving with the radio on, different angle, close up, no text"
+  ],
+  [
+   "chunky early mobile phone on a desk, no text"
+  ]
+ ],
+ "status": "draft",
+ "queue_pos": 86,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "Sounds of Insomnia; topic reused from Twistory (user allowed repeats); Twistory check 2026-12-22 under 1M views"
+}

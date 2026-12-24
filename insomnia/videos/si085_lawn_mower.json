@@ -1,0 +1,85 @@
+{
+ "slug": "si085_lawn_mower",
+ "title": "The Lawn Mower Was Copied From a Cloth Machine",
+ "desc": "Gloucestershire engineer Edwin Budding saw a cloth-mill machine trimming wool cloth and adapted it, patenting the first lawn mower in 1830. Some early ones went to London Zoo and Oxford colleges.",
+ "tags": [
+  "#shorts",
+  "#didyouknow",
+  "#history",
+  "#facts",
+  "#inventions"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "The lawn mower was copied from a machine that gave cloth a haircut.",
+   "label": null,
+   "fx": "boom"
+  },
+  {
+   "text": "Before eighteen thirty, a neat lawn needed a man with a scythe, or sheep.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Engineer Edwin Budding visited a cloth mill in England.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "He saw spinning blades trimming fuzz off cloth.",
+   "label": null,
+   "fx": "flash"
+  },
+  {
+   "text": "You see, he thought, why not cut grass instead?",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "In eighteen thirty, he patented the first lawn mower.",
+   "label": "1830",
+   "fx": null
+  },
+  {
+   "text": "Legend says he tested it at night so no one would laugh.",
+   "label": null,
+   "fx": "shake"
+  },
+  {
+   "text": "Some of the first went to London's zoo and Oxford colleges.",
+   "label": null,
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "old iron lawn mower on a neat striped lawn, no text"
+  ],
+  [
+   "1820s gardener with a scythe and sheep on a lawn, no text"
+  ],
+  [
+   "one single 1820s english engineer in a woollen mill, no text"
+  ],
+  [
+   "1820s rotating blades shaving fuzz from cloth, no text"
+  ],
+  [
+   "1820s inventor gazing at grass, lightbulb moment, no text"
+  ],
+  [
+   "1830s heavy iron mower with a spinning cylinder, no text"
+  ],
+  [
+   "1830s man pushing a mower by moonlight, no text"
+  ],
+  [
+   "1830s college quad lawn being mowed, no text"
+  ]
+ ],
+ "status": "draft",
+ "queue_pos": 85,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "Sounds of Insomnia; topic reused from Twistory (user allowed repeats); Twistory check 2026-12-22 under 1M views"
+}

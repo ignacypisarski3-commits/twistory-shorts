@@ -1,0 +1,85 @@
+{
+ "slug": "si099_cheerios",
+ "title": "Cheerios Had to Drop a Word",
+ "desc": "General Mills launched CheeriOats in 1941, made by a puffing machine built by a physicist. Quaker Oats objected to 'oats' in the name, so in 1945 it became Cheerios.",
+ "tags": [
+  "#shorts",
+  "#didyouknow",
+  "#history",
+  "#facts",
+  "#food"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "Cheerios changed their name because another company owned oats.",
+   "label": null,
+   "fx": "boom"
+  },
+  {
+   "text": "In nineteen forty-one, a cereal company wanted a ready to eat oat cereal.",
+   "label": "1941",
+   "fx": null
+  },
+  {
+   "text": "A physicist built a machine that puffed oat dough into little rings.",
+   "label": null,
+   "fx": "flash"
+  },
+  {
+   "text": "They called it CheeriOats.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "You see, a rival oats company wasn't happy.",
+   "label": null,
+   "fx": "shake"
+  },
+  {
+   "text": "They said oats in the name was too close to their brand.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Instead of fighting in court, in nineteen forty-five they dropped the oats.",
+   "label": "1945",
+   "fx": null
+  },
+  {
+   "text": "CheeriOats became Cheerios, one of America's top cereals.",
+   "label": null,
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "bowl of little oat rings with milk, no text"
+  ],
+  [
+   "1940s cereal factory office meeting, no text"
+  ],
+  [
+   "one single 1940s physicist beside a machine puffing rings, no text"
+  ],
+  [
+   "1940s cereal boxes on a shelf, no text"
+  ],
+  [
+   "1940s angry executives reading a letter, no text"
+  ],
+  [
+   "1940s lawyers at a long table, no text"
+  ],
+  [
+   "1940s designer erasing part of a box label, no text"
+  ],
+  [
+   "child eating cereal at a sunny breakfast table, no text"
+  ]
+ ],
+ "status": "draft",
+ "queue_pos": 99,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "Sounds of Insomnia; topic reused from Twistory (user allowed repeats); Twistory check 2026-12-22 under 1M views"
+}

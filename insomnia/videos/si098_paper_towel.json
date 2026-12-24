@@ -1,0 +1,85 @@
+{
+ "slug": "si098_paper_towel",
+ "title": "Paper Towels Were a Factory Mistake",
+ "desc": "In 1907, Scott Paper received a train car of paper too thick for toilet rolls. Inspired by a teacher handing out paper to stop colds spreading, Arthur Scott sold it as Sani-Towels.",
+ "tags": [
+  "#shorts",
+  "#didyouknow",
+  "#history",
+  "#facts",
+  "#inventions"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "Paper towels started as a mistake at a toilet paper factory.",
+   "label": null,
+   "fx": "boom"
+  },
+  {
+   "text": "In nineteen oh seven, a paper company got a whole train car of paper.",
+   "label": "1907",
+   "fx": null
+  },
+  {
+   "text": "It was too thick and heavy for toilet paper.",
+   "label": null,
+   "fx": "shake"
+  },
+  {
+   "text": "Arthur Scott could throw it away, or find a use.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "You see, he heard of a teacher worried about colds spreading in class.",
+   "label": null,
+   "fx": "flash"
+  },
+  {
+   "text": "All the kids dried their hands on one cloth towel, so she gave them paper instead.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Scott cut his thick paper into towels and sold them.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Now almost every kitchen has a roll.",
+   "label": null,
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "roll of paper towels on a kitchen holder, no text"
+  ],
+  [
+   "1900s train freight car loaded with giant paper rolls, no text"
+  ],
+  [
+   "1900s workers frowning at a thick paper roll, no text"
+  ],
+  [
+   "one single 1900s businessman thinking in a warehouse, no text"
+  ],
+  [
+   "1900s classroom of children sneezing, no text"
+  ],
+  [
+   "1900s teacher handing soft paper to children, no text"
+  ],
+  [
+   "1900s factory cutting paper into towel sheets, no text"
+  ],
+  [
+   "paper towel wiping up a spill, no text"
+  ]
+ ],
+ "status": "draft",
+ "queue_pos": 98,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "Sounds of Insomnia; topic reused from Twistory (user allowed repeats); Twistory check 2026-12-22 under 1M views"
+}

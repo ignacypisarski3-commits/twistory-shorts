@@ -1,0 +1,85 @@
+{
+ "slug": "si090_coat_hanger",
+ "title": "Full Coat Hooks Invented the Wire Hanger",
+ "desc": "In 1903, Albert Parkhouse of a wire company in Jackson, Michigan reportedly bent a wire into a hanger when all the coat hooks were full. A patent was filed by the company, not him, and he never profited.",
+ "tags": [
+  "#shorts",
+  "#didyouknow",
+  "#history",
+  "#facts",
+  "#inventions"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "The wire hanger was invented because every coat hook was taken.",
+   "label": null,
+   "fx": "boom"
+  },
+  {
+   "text": "In nineteen oh three, Albert Parkhouse worked at a wire company in Michigan.",
+   "label": "1903",
+   "fx": null
+  },
+  {
+   "text": "The story goes, he arrived one cold morning and every hook was full.",
+   "label": null,
+   "fx": "shake"
+  },
+  {
+   "text": "So he grabbed a piece of wire and bent it.",
+   "label": null,
+   "fx": "flash"
+  },
+  {
+   "text": "Two loops for the shoulders and a hook on top.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "You see, his boss noticed.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "A patent was filed, but not in Albert's name.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Thousands were made, and Albert reportedly never made a penny.",
+   "label": null,
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "wire coat hanger on a hook, close up, no text"
+  ],
+  [
+   "one single 1900s worker arriving at a factory on a cold morning, no text"
+  ],
+  [
+   "1900s row of coat hooks all full, no text"
+  ],
+  [
+   "1900s hands bending wire into a hanger shape, no text"
+  ],
+  [
+   "1900s coat hanging on a bent wire, no text"
+  ],
+  [
+   "1900s boss in a waistcoat looking at the hanger, no text"
+  ],
+  [
+   "1900s patent papers on a manager's desk, no text"
+  ],
+  [
+   "closet full of wire hangers, no text"
+  ]
+ ],
+ "status": "draft",
+ "queue_pos": 90,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "Sounds of Insomnia; topic reused from Twistory (user allowed repeats); Twistory check 2026-12-22 under 1M views"
+}

@@ -1,0 +1,85 @@
+{
+ "slug": "si097_paper_cup",
+ "title": "Everyone Used to Share One Cup",
+ "desc": "Shared drinking cups were common at stations and schools. Around 1907, Boston inventor Lawrence Luellen made disposable paper cups; with Hugh Moore he sold Health Kups, later renamed Dixie cups after a doll company.",
+ "tags": [
+  "#shorts",
+  "#didyouknow",
+  "#history",
+  "#facts",
+  "#health"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "A hundred years ago, everyone drank from the same cup.",
+   "label": null,
+   "fx": "boom"
+  },
+  {
+   "text": "At stations and schools, one shared cup sat by the water.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Healthy or sick, everyone used it.",
+   "label": null,
+   "fx": "shake"
+  },
+  {
+   "text": "Around nineteen oh seven, inventor Lawrence Luellen made a paper cup you threw away.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "With his partner, he sold them from water machines, a penny a drink.",
+   "label": null,
+   "fx": "flash"
+  },
+  {
+   "text": "You see, a doll company in their building was called Dixie, so they borrowed the name.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "During flu outbreaks, people wanted paper cups even more.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "The shared cup slowly disappeared.",
+   "label": null,
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "1900s tin cup chained to a water barrel at a train station, no text"
+  ],
+  [
+   "1900s children lining up to drink from one cup, no text"
+  ],
+  [
+   "1900s man coughing then drinking from the shared cup, no text"
+  ],
+  [
+   "one single 1900s inventor holding a paper cup, no text"
+  ],
+  [
+   "1900s water vending machine with paper cups, no text"
+  ],
+  [
+   "1910s office building with a doll shop downstairs, no text"
+  ],
+  [
+   "1910s nurses handing out paper cups, no text"
+  ],
+  [
+   "stack of paper cups beside a water cooler, no text"
+  ]
+ ],
+ "status": "draft",
+ "queue_pos": 97,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "Sounds of Insomnia; topic reused from Twistory (user allowed repeats); Twistory check 2026-12-22 under 1M views"
+}

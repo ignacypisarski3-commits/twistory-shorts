@@ -1,0 +1,86 @@
+{
+ "slug": "si084_tea_bag",
+ "title": "The Tea Bag Story Has a Twist",
+ "desc": "Around 1908, New York tea merchant Thomas Sullivan sent samples in small silk bags that customers brewed whole. But in 1901, Roberta Lawson and Mary Molaren of Wisconsin had already patented a tea leaf holder.",
+ "tags": [
+  "#shorts",
+  "#didyouknow",
+  "#history",
+  "#facts",
+  "#tea"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "The famous tea bag accident might not be the whole truth.",
+   "label": null,
+   "fx": "boom"
+  },
+  {
+   "text": "Around nineteen oh eight, a New York merchant named Thomas Sullivan sent free tea samples.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Instead of tins, he used small silk bags.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Customers didn't open them. They dropped them straight in hot water.",
+   "label": null,
+   "fx": "flash"
+  },
+  {
+   "text": "They loved it.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "You see, in nineteen oh one, two women in Wisconsin had already patented a tea leaf holder.",
+   "label": "1901",
+   "fx": "shake"
+  },
+  {
+   "text": "So Sullivan made it popular, but probably wasn't first.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Today most tea in many countries comes in bags.",
+   "label": null,
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "tea bag steeping in a glass cup, no text"
+  ],
+  [
+   "one single 1900s tea merchant packing small silk pouches, no text"
+  ],
+  [
+   "1900s silk pouches of tea on a counter, no text"
+  ],
+  [
+   "1900s woman dropping a silk pouch into a teapot, no text",
+   "1900s woman dropping a silk pouch into a teapot, different angle, close up, no text"
+  ],
+  [
+   "1900s ladies enjoying tea in a parlour, no text"
+  ],
+  [
+   "two 1900s women with a patent document at a kitchen table, no text"
+  ],
+  [
+   "1900s tea shop with customers, no text"
+  ],
+  [
+   "box of tea bags on a modern counter, no text"
+  ]
+ ],
+ "status": "draft",
+ "queue_pos": 84,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "Sounds of Insomnia; topic reused from Twistory (user allowed repeats); Twistory check 2026-12-22 under 1M views"
+}
