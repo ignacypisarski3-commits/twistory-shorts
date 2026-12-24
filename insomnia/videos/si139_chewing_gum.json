@@ -1,0 +1,87 @@
+{
+ "slug": "si139_chewing_gum",
+ "title": "A Mexican General Brought Us Chewing Gum",
+ "desc": "Exiled Mexican general Antonio López de Santa Anna brought chicle to inventor Thomas Adams in New York around 1869, hoping to make rubber. It failed as rubber, so Adams sold it as chewing gum.",
+ "tags": [
+  "#shorts",
+  "#didyouknow",
+  "#history",
+  "#facts",
+  "#history"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "Chewing gum came to America thanks to a Mexican general.",
+   "label": null,
+   "fx": "boom"
+  },
+  {
+   "text": "Antonio López de Santa Anna once ruled Mexico. Later he lived in exile in New York.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "He brought a tree sap called chicle.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "You see, he hoped inventor Thomas Adams could turn it into rubber.",
+   "label": null,
+   "fx": "flash"
+  },
+  {
+   "text": "It didn't work. It was useless as rubber.",
+   "label": null,
+   "fx": "shake"
+  },
+  {
+   "text": "Then Adams noticed people liked to chew it.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "He rolled it into sticks and sold it.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "A failed rubber became the world's favourite chew.",
+   "label": null,
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "pack of chewing gum sticks, close up, no text"
+  ],
+  [
+   "one single 1860s elderly mexican general in uniform in a new york house, no text",
+   "one single 1860s elderly mexican general in uniform in a new york house, different angle, close up, no text"
+  ],
+  [
+   "1860s lump of tree sap on a table, no text"
+  ],
+  [
+   "1860s inventor stretching sap in a workshop, no text"
+  ],
+  [
+   "1860s failed rubber boots, disappointed inventor, no text",
+   "1860s failed rubber boots, disappointed inventor, different angle, close up, no text"
+  ],
+  [
+   "1860s boy chewing a piece of sap, no text"
+  ],
+  [
+   "1870s shop selling small balls of gum, no text"
+  ],
+  [
+   "person blowing a small gum bubble, no text"
+  ]
+ ],
+ "status": "draft",
+ "queue_pos": 139,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "Sounds of Insomnia new topic; YouTube search 2026-12-24: top similar video 16K views (under 1M)"
+}

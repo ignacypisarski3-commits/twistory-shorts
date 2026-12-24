@@ -1,0 +1,85 @@
+{
+ "slug": "si125_cats_eyes",
+ "title": "A Cat's Eyes Lit Up the Roads",
+ "desc": "Yorkshire inventor Percy Shaw patented reflecting road studs in 1934. Legend says he was inspired by a cat's eyes shining in his headlights. The studs became vital in Britain's wartime blackouts.",
+ "tags": [
+  "#shorts",
+  "#didyouknow",
+  "#history",
+  "#facts",
+  "#roads"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "Those glowing studs on the road are named after a cat.",
+   "label": null,
+   "fx": "boom"
+  },
+  {
+   "text": "In nineteen thirties England, country roads at night were pitch black.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Percy Shaw from Halifax drove those roads home in the dark.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "The legend says his headlights caught a cat's eyes shining on the road.",
+   "label": null,
+   "fx": "flash"
+  },
+  {
+   "text": "You see, he built studs with glass beads that bounced light straight back.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "He patented them in nineteen thirty-four.",
+   "label": "1934",
+   "fx": null
+  },
+  {
+   "text": "When wartime blackouts turned off the streetlights, they were everywhere.",
+   "label": null,
+   "fx": "shake"
+  },
+  {
+   "text": "Today they still guide drivers home.",
+   "label": null,
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "road at night with glowing reflector studs along the centre line, no text"
+  ],
+  [
+   "1930s dark winding road in fog, one car's headlights, no text"
+  ],
+  [
+   "one single 1930s yorkshire man driving an old car at night, no text"
+  ],
+  [
+   "cat's eyes glowing in headlights on a foggy road, no text"
+  ],
+  [
+   "1930s workshop with rubber road studs and glass reflectors, no text"
+  ],
+  [
+   "1930s patent drawing of a road stud, no text"
+  ],
+  [
+   "1940s blackout road with glowing studs guiding a car, no text"
+  ],
+  [
+   "modern highway at night lined with reflectors, no text"
+  ]
+ ],
+ "status": "draft",
+ "queue_pos": 125,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "Sounds of Insomnia new topic; YouTube search 2026-12-24: top similar video 858K views (under 1M)"
+}

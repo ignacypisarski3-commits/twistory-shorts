@@ -1,0 +1,85 @@
+{
+ "slug": "si147_christmas_card",
+ "title": "The First Christmas Card Caused a Scandal",
+ "desc": "In 1843, London's Henry Cole, too busy to write Christmas letters, had artist John Callcott Horsley design a printed card. About a thousand were printed, and some critics objected because it showed a child drinking wine.",
+ "tags": [
+  "#shorts",
+  "#didyouknow",
+  "#history",
+  "#facts",
+  "#christmas"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "The first Christmas card caused a scandal.",
+   "label": null,
+   "fx": "boom"
+  },
+  {
+   "text": "In eighteen forty-three, Henry Cole of London was too busy to write all his Christmas letters.",
+   "label": "1843",
+   "fx": null
+  },
+  {
+   "text": "So he asked an artist friend to design a card he could print.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "It showed a family raising a toast.",
+   "label": null,
+   "fx": "flash"
+  },
+  {
+   "text": "About a thousand were printed.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "You see, one child in the picture was drinking wine.",
+   "label": null,
+   "fx": "shake"
+  },
+  {
+   "text": "Some people were outraged.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Now billions of Christmas cards are sent every year.",
+   "label": null,
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "victorian christmas card on a snowy windowsill, no text"
+  ],
+  [
+   "one single 1840s victorian gentleman buried in letters at a desk, no text"
+  ],
+  [
+   "1840s artist painting a festive family scene, no text"
+  ],
+  [
+   "1840s painted card of a victorian family toasting with wine, no text"
+  ],
+  [
+   "1840s printing press producing small cards, no text"
+  ],
+  [
+   "1840s close up of a small child holding a glass of wine, no text"
+  ],
+  [
+   "1840s stern ladies frowning at a card, no text"
+  ],
+  [
+   "mantelpiece covered in christmas cards, fireplace glowing, no text"
+  ]
+ ],
+ "status": "draft",
+ "queue_pos": 147,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "Sounds of Insomnia new topic; YouTube search 2026-12-24: top similar video 21K views (under 1M)"
+}

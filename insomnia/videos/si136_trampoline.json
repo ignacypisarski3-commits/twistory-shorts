@@ -1,0 +1,85 @@
+{
+ "slug": "si136_trampoline",
+ "title": "The Trampoline Was Sold With a Kangaroo",
+ "desc": "In the 1930s, Iowa gymnast George Nissen, inspired by trapeze artists bouncing into safety nets, built the first modern trampoline with Larry Griswold. The name came from the Spanish 'trampolín'. He once promoted it bouncing with a kangaroo.",
+ "tags": [
+  "#shorts",
+  "#didyouknow",
+  "#history",
+  "#facts",
+  "#sports"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "To sell the trampoline, its inventor bounced with a kangaroo.",
+   "label": null,
+   "fx": "boom"
+  },
+  {
+   "text": "In the nineteen thirties, George Nissen was a young gymnast in Iowa.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "At the circus, he watched trapeze artists drop into the safety net.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "You see, they bounced back up, and he wanted to keep bouncing.",
+   "label": null,
+   "fx": "flash"
+  },
+  {
+   "text": "With his coach, he built a frame with canvas stretched across it.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "He named it after the Spanish word for diving board.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Then he rented a kangaroo to show it off.",
+   "label": null,
+   "fx": "shake"
+  },
+  {
+   "text": "Now trampolines are in backyards and the Olympics.",
+   "label": null,
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "man and a kangaroo bouncing together on a trampoline in a city, no text"
+  ],
+  [
+   "one single 1930s teenage gymnast in a gym, no text"
+  ],
+  [
+   "1930s circus trapeze artist bouncing in a net, no text"
+  ],
+  [
+   "1930s acrobat flying up from a net, crowd cheering, no text"
+  ],
+  [
+   "1930s garage with a metal frame and canvas, no text"
+  ],
+  [
+   "1930s boy flipping high on a canvas bed, no text"
+  ],
+  [
+   "1960s crowd watching a man and kangaroo bounce, no text"
+  ],
+  [
+   "kids bouncing on a backyard trampoline at sunset, no text"
+  ]
+ ],
+ "status": "draft",
+ "queue_pos": 136,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "Sounds of Insomnia new topic; YouTube search 2026-12-24: top similar video 20K views (under 1M)"
+}

@@ -1,0 +1,85 @@
+{
+ "slug": "si143_saccharin",
+ "title": "A Chemist's Dirty Hands Found Saccharin",
+ "desc": "In 1879, chemist Constantin Fahlberg, working in Ira Remsen's lab at Johns Hopkins, noticed a sweet taste on his unwashed hands at dinner. He traced it to a coal tar compound: saccharin.",
+ "tags": [
+  "#shorts",
+  "#didyouknow",
+  "#history",
+  "#facts",
+  "#science"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "The first artificial sweetener was found because a chemist didn't wash his hands.",
+   "label": null,
+   "fx": "boom"
+  },
+  {
+   "text": "In eighteen seventy-nine, Constantin Fahlberg worked in a lab at Johns Hopkins.",
+   "label": "1879",
+   "fx": null
+  },
+  {
+   "text": "He was studying chemicals from coal tar.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "At dinner, he noticed his bread tasted strangely sweet.",
+   "label": null,
+   "fx": "shake"
+  },
+  {
+   "text": "You see, the sweetness was on his hands.",
+   "label": null,
+   "fx": "flash"
+  },
+  {
+   "text": "He rushed back and tasted the chemicals on his bench.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "He'd found saccharin, hundreds of times sweeter than sugar.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "During sugar shortages in World War One, it took off.",
+   "label": null,
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "small packet of sweetener spilling white powder, no text"
+  ],
+  [
+   "one single 1870s chemist in a lab full of glassware, no text"
+  ],
+  [
+   "1870s beakers of dark liquids, no text"
+  ],
+  [
+   "1870s man at a dinner table tasting bread, puzzled, no text"
+  ],
+  [
+   "1870s man licking his fingertip, no text"
+  ],
+  [
+   "1870s chemist tasting from beakers late at night, no text"
+  ],
+  [
+   "white crystals glowing under a lamp, no text"
+  ],
+  [
+   "1910s family putting sweetener in tea, no text"
+  ]
+ ],
+ "status": "draft",
+ "queue_pos": 143,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "Sounds of Insomnia new topic; YouTube search 2026-12-24: top similar video under 1K views (under 1M)"
+}

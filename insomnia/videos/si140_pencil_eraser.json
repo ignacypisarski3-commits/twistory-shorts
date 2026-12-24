@@ -1,0 +1,86 @@
+{
+ "slug": "si140_pencil_eraser",
+ "title": "The Pencil Eraser Patent Was Thrown Out",
+ "desc": "In 1858, Hymen Lipman patented a pencil with an attached eraser and sold the patent for about $100,000. In 1875 the US Supreme Court ruled it invalid because it merely combined two existing things.",
+ "tags": [
+  "#shorts",
+  "#didyouknow",
+  "#history",
+  "#facts",
+  "#inventions"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "The man who put an eraser on a pencil lost his patent.",
+   "label": null,
+   "fx": "boom"
+  },
+  {
+   "text": "In eighteen fifty-eight, Hymen Lipman patented a pencil with an eraser on the end.",
+   "label": "1858",
+   "fx": null
+  },
+  {
+   "text": "Brilliant. No more hunting for an eraser.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "He sold the patent for about a hundred thousand dollars.",
+   "label": null,
+   "fx": "flash"
+  },
+  {
+   "text": "The buyer sued others for copying it.",
+   "label": null,
+   "fx": "shake"
+  },
+  {
+   "text": "You see, in eighteen seventy-five, the Supreme Court said it wasn't an invention.",
+   "label": "1875",
+   "fx": null
+  },
+  {
+   "text": "Putting two old things together wasn't enough.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Now every pencil maker can do it.",
+   "label": null,
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "yellow pencil with a pink eraser, close up, no text"
+  ],
+  [
+   "one single 1850s philadelphia stationer holding a pencil, no text"
+  ],
+  [
+   "1850s student rubbing out a mistake with a pencil end, no text",
+   "1850s student rubbing out a mistake with a pencil end, different angle, close up, no text"
+  ],
+  [
+   "1850s handshake over stacks of money, no text"
+  ],
+  [
+   "1870s courtroom with lawyers arguing, no text"
+  ],
+  [
+   "1870s supreme court justices in robes, no text"
+  ],
+  [
+   "pencil and eraser side by side, scales of justice, no text"
+  ],
+  [
+   "jar full of pencils with erasers, no text"
+  ]
+ ],
+ "status": "draft",
+ "queue_pos": 140,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "Sounds of Insomnia new topic; YouTube search 2026-12-24: top similar video 28K views (under 1M)"
+}

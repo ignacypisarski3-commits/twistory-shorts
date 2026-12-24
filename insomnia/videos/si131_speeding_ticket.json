@@ -1,0 +1,85 @@
+{
+ "slug": "si131_speeding_ticket",
+ "title": "The First Speeding Ticket Was for 8 MPH",
+ "desc": "On 28 January 1896 in Kent, England, Walter Arnold was caught driving about 8 mph in a 2 mph zone. A policeman chased him on a bicycle, and he was fined.",
+ "tags": [
+  "#shorts",
+  "#didyouknow",
+  "#history",
+  "#facts",
+  "#cars"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "The first speeding ticket was for eight miles an hour.",
+   "label": "8 MPH",
+   "fx": "boom"
+  },
+  {
+   "text": "In eighteen ninety-six England, cars were rare and scary.",
+   "label": "1896",
+   "fx": null
+  },
+  {
+   "text": "In towns, the speed limit was just two miles an hour.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Walter Arnold drove through a village in Kent at about eight.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "You see, a policeman jumped on a bicycle and chased him.",
+   "label": null,
+   "fx": "flash"
+  },
+  {
+   "text": "He caught him.",
+   "label": null,
+   "fx": "shake"
+  },
+  {
+   "text": "Arnold was fined in court.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Today you can get a ticket going ten times faster.",
+   "label": null,
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "1890s horseless carriage puttering down a village road, no text"
+  ],
+  [
+   "1890s villagers staring at an early motor car, no text"
+  ],
+  [
+   "1890s man walking beside a slow car, no text"
+  ],
+  [
+   "one single 1890s driver in goggles in an early motor car, no text"
+  ],
+  [
+   "1890s policeman pedalling hard after a car, no text"
+  ],
+  [
+   "1890s policeman stopping a car, driver sighing, no text"
+  ],
+  [
+   "1890s courtroom, driver standing before a judge, no text"
+  ],
+  [
+   "modern speed camera beside a highway, no text"
+  ]
+ ],
+ "status": "draft",
+ "queue_pos": 131,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "Sounds of Insomnia new topic; YouTube search 2026-12-24: top similar video 72K views (under 1M)"
+}

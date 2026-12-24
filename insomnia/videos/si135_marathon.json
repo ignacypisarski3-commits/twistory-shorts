@@ -1,0 +1,85 @@
+{
+ "slug": "si135_marathon",
+ "title": "The Marathon Is 26.2 Miles Because of Royals",
+ "desc": "At the 1908 London Olympics, the marathon ran from Windsor Castle to the royal box at the stadium, a distance of 26 miles 385 yards, which later became the standard.",
+ "tags": [
+  "#shorts",
+  "#didyouknow",
+  "#history",
+  "#facts",
+  "#sports"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "A marathon is twenty-six point two miles because of a royal family.",
+   "label": "26.2",
+   "fx": "boom"
+  },
+  {
+   "text": "Early marathons were about twenty-five miles, give or take.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Then came the nineteen-oh-eight London Olympics.",
+   "label": "1908",
+   "fx": null
+  },
+  {
+   "text": "The race was planned to start at Windsor Castle.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "You see, and finish right in front of the royal box in the stadium.",
+   "label": null,
+   "fx": "flash"
+  },
+  {
+   "text": "That made it exactly twenty-six miles and three hundred and eighty-five yards.",
+   "label": null,
+   "fx": "shake"
+  },
+  {
+   "text": "Years later, that became the official distance.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Every marathoner since has run those extra miles.",
+   "label": null,
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "marathon runners crossing a finish line, no text"
+  ],
+  [
+   "1890s runners on a dusty road, no text"
+  ],
+  [
+   "1908 stadium packed with spectators, no text"
+  ],
+  [
+   "1908 runners lined up in front of a castle, no text"
+  ],
+  [
+   "1908 royal box with royalty watching a runner finish, no text"
+  ],
+  [
+   "old map with a route drawn from a castle to a stadium, no text"
+  ],
+  [
+   "1920s officials measuring a road with a wheel, no text"
+  ],
+  [
+   "exhausted runner smiling at the finish line, no text"
+  ]
+ ],
+ "status": "draft",
+ "queue_pos": 135,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "Sounds of Insomnia new topic; YouTube search 2026-12-24: top similar video under 1K views (under 1M)"
+}

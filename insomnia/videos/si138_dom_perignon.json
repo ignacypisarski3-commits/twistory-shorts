@@ -1,0 +1,86 @@
+{
+ "slug": "si138_dom_perignon",
+ "title": "Dom Pérignon Tried to Remove the Bubbles",
+ "desc": "Benedictine monk Dom Pérignon of Hautvillers Abbey worked to improve wine in the late 1600s. Bubbles were then a fault that burst bottles, and he tried to prevent them. The 'drinking stars' quote was invented much later.",
+ "tags": [
+  "#shorts",
+  "#didyouknow",
+  "#history",
+  "#facts",
+  "#history"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "The monk famous for champagne actually tried to get rid of the bubbles.",
+   "label": null,
+   "fx": "boom"
+  },
+  {
+   "text": "In the sixteen hundreds, Dom Pérignon ran the cellars of a French abbey.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Bubbles were a fault back then.",
+   "label": null,
+   "fx": "shake"
+  },
+  {
+   "text": "They made bottles burst. People called it the devil's wine.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "You see, he worked hard to stop them.",
+   "label": null,
+   "fx": "flash"
+  },
+  {
+   "text": "He did improve the wine in other ways, blending grapes with great skill.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "His famous line, come quickly, I'm drinking the stars, was invented centuries later.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "The man who fought bubbles became their name.",
+   "label": null,
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "glass of sparkling champagne with rising bubbles, no text"
+  ],
+  [
+   "one single 1600s benedictine monk in a candlelit wine cellar, no text"
+  ],
+  [
+   "1600s wine bottle exploding in a cellar, no text"
+  ],
+  [
+   "1600s cellar floor covered in broken glass, no text",
+   "1600s cellar floor covered in broken glass, different angle, close up, no text"
+  ],
+  [
+   "1600s monk tasting wine and frowning, no text"
+  ],
+  [
+   "1600s monks harvesting grapes in a vineyard, no text"
+  ],
+  [
+   "1800s advertisement poster of a monk, no readable text, no text"
+  ],
+  [
+   "champagne cork popping at a celebration, no text"
+  ]
+ ],
+ "status": "draft",
+ "queue_pos": 138,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "Sounds of Insomnia new topic; YouTube search 2026-12-24: top similar video 104K views (under 1M)"
+}

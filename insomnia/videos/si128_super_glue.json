@@ -1,0 +1,85 @@
+{
+ "slug": "si128_super_glue",
+ "title": "Super Glue Was Rejected Twice",
+ "desc": "In 1942, Kodak chemist Harry Coover found cyanoacrylates while seeking clear plastic for gun sights, but they stuck to everything and were dropped. Rediscovered in 1951, the glue went on sale in 1958.",
+ "tags": [
+  "#shorts",
+  "#didyouknow",
+  "#history",
+  "#facts",
+  "#inventions"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "Super glue was thrown out because it was too sticky.",
+   "label": null,
+   "fx": "boom"
+  },
+  {
+   "text": "In nineteen forty-two, chemist Harry Coover was trying to make clear plastic gun sights.",
+   "label": "1942",
+   "fx": null
+  },
+  {
+   "text": "He found a liquid that stuck to everything it touched.",
+   "label": null,
+   "fx": "shake"
+  },
+  {
+   "text": "Useless for gun sights, so it was dropped.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Nine years later, his team tested it again for jet plane canopies.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "You see, this time Coover realized sticking to everything was the point.",
+   "label": null,
+   "fx": "flash"
+  },
+  {
+   "text": "In nineteen fifty-eight, it went on sale.",
+   "label": "1958",
+   "fx": null
+  },
+  {
+   "text": "The glue nobody wanted now fixes almost anything.",
+   "label": null,
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "small tube of glue on a workbench beside a broken mug, no text"
+  ],
+  [
+   "one single 1940s chemist in a lab with rifle scopes, no text"
+  ],
+  [
+   "1940s lab tools glued together on a bench, no text"
+  ],
+  [
+   "1940s bottle pushed to the back of a shelf, no text"
+  ],
+  [
+   "1950s lab with a jet canopy model, no text"
+  ],
+  [
+   "1950s chemist lifting a heavy object with two glued metal plates, no text"
+  ],
+  [
+   "1950s store display of small glue tubes, no text"
+  ],
+  [
+   "broken mug being glued back together, no text"
+  ]
+ ],
+ "status": "draft",
+ "queue_pos": 128,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "Sounds of Insomnia new topic; YouTube search 2026-12-24: top similar video 14K views (origin story); off-topic results higher (under 1M)"
+}

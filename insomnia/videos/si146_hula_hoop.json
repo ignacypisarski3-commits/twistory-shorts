@@ -1,0 +1,86 @@
+{
+ "slug": "si146_hula_hoop",
+ "title": "25 Million Hula Hoops in Four Months",
+ "desc": "Hoops are ancient, but in 1958 Wham-O's founders made a plastic version inspired by Australian exercise rings and named it after the hula. They sold about 25 million in four months before the fad crashed.",
+ "tags": [
+  "#shorts",
+  "#didyouknow",
+  "#history",
+  "#facts",
+  "#toys"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "In nineteen fifty-eight, America bought twenty-five million hula hoops in four months.",
+   "label": "1958",
+   "fx": "boom"
+  },
+  {
+   "text": "Hoops are ancient. Kids rolled them for thousands of years.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Two toy makers heard of bamboo rings used for exercise in Australia.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "You see, they made one out of cheap, bright plastic.",
+   "label": null,
+   "fx": "flash"
+  },
+  {
+   "text": "They named it after the hula dance, because of the hip movement.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "They handed them out in parks to show kids.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Sales went crazy, then crashed by the end of the year.",
+   "label": null,
+   "fx": "shake"
+  },
+  {
+   "text": "But the hoop never really disappeared.",
+   "label": null,
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "1950s kids spinning colourful plastic hoops on a street, no text"
+  ],
+  [
+   "ancient children rolling hoops with sticks, no text",
+   "ancient children rolling hoops with sticks, different angle, close up, no text"
+  ],
+  [
+   "two 1950s toy makers looking at a bamboo ring, no text"
+  ],
+  [
+   "1950s factory making plastic hoops, no text"
+  ],
+  [
+   "1950s girl swinging a hoop around her hips, no text"
+  ],
+  [
+   "1950s park full of kids with hoops, no text"
+  ],
+  [
+   "1950s warehouse full of unsold hoops, no text"
+  ],
+  [
+   "modern person hula hooping at sunset, no text"
+  ]
+ ],
+ "status": "draft",
+ "queue_pos": 146,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "Sounds of Insomnia new topic; YouTube search 2026-12-24: top similar video 12K views (under 1M)"
+}

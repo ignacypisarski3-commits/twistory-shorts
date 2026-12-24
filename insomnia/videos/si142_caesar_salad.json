@@ -1,0 +1,86 @@
+{
+ "slug": "si142_caesar_salad",
+ "title": "Caesar Salad Was Invented in Mexico",
+ "desc": "The Caesar salad is credited to Italian immigrant Caesar Cardini at his restaurant in Tijuana, Mexico, where Americans flocked during Prohibition. On a busy July 4th in 1924, the story goes, he improvised it with what was left.",
+ "tags": [
+  "#shorts",
+  "#didyouknow",
+  "#history",
+  "#facts",
+  "#food"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "Caesar salad has nothing to do with Julius Caesar. It was invented in Mexico.",
+   "label": null,
+   "fx": "boom"
+  },
+  {
+   "text": "In the nineteen twenties, alcohol was banned in America.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "So Americans crossed the border to Tijuana.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Italian immigrant Caesar Cardini ran a busy restaurant there.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "You see, on July fourth, nineteen twenty-four, the kitchen ran low on food.",
+   "label": "1924",
+   "fx": "shake"
+  },
+  {
+   "text": "He grabbed lettuce, bread, cheese and eggs, and mixed it at the table.",
+   "label": null,
+   "fx": "flash"
+  },
+  {
+   "text": "Guests loved the show.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Now it's on menus everywhere, named after the chef, not the emperor.",
+   "label": null,
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "caesar salad with croutons on a plate, no text",
+   "caesar salad with croutons on a plate, different angle, close up, no text"
+  ],
+  [
+   "1920s police pouring barrels of alcohol into a gutter, no text"
+  ],
+  [
+   "1920s cars crossing into a mexican border town, no text"
+  ],
+  [
+   "one single 1920s italian chef in a restaurant kitchen, no text"
+  ],
+  [
+   "1920s busy restaurant, chef looking at nearly empty shelves, no text"
+  ],
+  [
+   "1920s chef tossing salad tableside for guests, no text"
+  ],
+  [
+   "1920s guests clapping at a dinner table, no text"
+  ],
+  [
+   "modern restaurant menu board, no text"
+  ]
+ ],
+ "status": "draft",
+ "queue_pos": 142,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "Sounds of Insomnia new topic; YouTube search 2026-12-24: top similar video off-topic results only (under 1M)"
+}

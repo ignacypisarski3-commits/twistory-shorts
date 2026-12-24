@@ -1,0 +1,85 @@
+{
+ "slug": "si141_lego",
+ "title": "Lego's Name Means Play Well",
+ "desc": "Danish carpenter Ole Kirk Christiansen began making wooden toys in Billund in the 1930s. In 1934 he named his company Lego, from Danish 'leg godt' (play well). Plastic bricks came in 1949.",
+ "tags": [
+  "#shorts",
+  "#didyouknow",
+  "#history",
+  "#facts",
+  "#toys"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "Lego was started by a carpenter who lost almost everything.",
+   "label": null,
+   "fx": "boom"
+  },
+  {
+   "text": "In the nineteen thirties, Danish carpenter Ole Kirk Christiansen ran out of work.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "So he started making wooden toys.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "You see, in nineteen thirty-four, he named his company from two Danish words, leg godt.",
+   "label": "1934",
+   "fx": "flash"
+  },
+  {
+   "text": "It means play well.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Then in nineteen forty-nine, he started making plastic bricks.",
+   "label": "1949",
+   "fx": null
+  },
+  {
+   "text": "People said plastic toys would never last.",
+   "label": null,
+   "fx": "shake"
+  },
+  {
+   "text": "Today, Lego is the biggest toy company in the world.",
+   "label": null,
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "colourful plastic toy bricks scattered on a floor, no text"
+  ],
+  [
+   "one single 1930s danish carpenter in an empty workshop, no text"
+  ],
+  [
+   "1930s wooden toy ducks and cars on a bench, no text"
+  ],
+  [
+   "1930s carpenter painting a sign, no text"
+  ],
+  [
+   "1930s children playing with wooden toys, no text"
+  ],
+  [
+   "1940s machine making small plastic bricks, no text"
+  ],
+  [
+   "1940s shopkeeper frowning at plastic bricks, no text"
+  ],
+  [
+   "huge brick castle built by children, no text"
+  ]
+ ],
+ "status": "draft",
+ "queue_pos": 141,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "Sounds of Insomnia new topic; YouTube search 2026-12-24: top similar video 691K views (under 1M)"
+}

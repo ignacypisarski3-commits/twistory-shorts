@@ -1,6 +1,6 @@
 # Sounds of Insomnia: Shorts ready to upload
 
-122 videos. For each one: download it, upload it in YouTube Studio, paste the title and description, set **No, it's not made for kids**, and schedule it. Two a day (for example 5 PM and 11 PM) matches Twistory.
+147 videos. For each one: download it, upload it in YouTube Studio, paste the title and description, set **No, it's not made for kids**, and schedule it. Two a day (for example 5 PM and 11 PM) matches Twistory.
 
 ## 1. The Window Shape That Saved Air Travel #shorts
 [Download video](https://raw.githubusercontent.com/ignacypisarski3-commits/twistory-shorts/main/insomnia/media/si001_round_windows.mp4)
@@ -1098,4 +1098,229 @@ Tuxedo Park, a private club town in New York, held its first Autumn Ball in Octo
 In 1941, Swiss engineer George de Mestral found burdock burrs stuck to his dog after a walk. Under a microscope he saw tiny hooks catching loops, which led to Velcro, patented in the 1950s. The name blends velours and crochet.
 
 #shorts #didyouknow #history #facts #inventions
+```
+
+## 123. A Cat's Eyes Lit Up the Roads #shorts
+[Download video](https://raw.githubusercontent.com/ignacypisarski3-commits/twistory-shorts/main/insomnia/media/si125_cats_eyes.mp4)
+
+```
+Yorkshire inventor Percy Shaw patented reflecting road studs in 1934. Legend says he was inspired by a cat's eyes shining in his headlights. The studs became vital in Britain's wartime blackouts.
+
+#shorts #didyouknow #history #facts #roads
+```
+
+## 124. The Wrong Part Created the Pacemaker #shorts
+[Download video](https://raw.githubusercontent.com/ignacypisarski3-commits/twistory-shorts/main/insomnia/media/si126_pacemaker.mp4)
+
+```
+In 1956, engineer Wilson Greatbatch grabbed the wrong resistor while building a heart rhythm recorder. The circuit pulsed like a heartbeat, and he developed it into the implantable pacemaker, first implanted in 1960.
+
+#shorts #didyouknow #history #facts #medicine
+```
+
+## 125. Nachos Were a Late-Night Kitchen Fix #shorts
+[Download video](https://raw.githubusercontent.com/ignacypisarski3-commits/twistory-shorts/main/insomnia/media/si127_nachos.mp4)
+
+```
+In 1943 in Piedras Negras, Mexico, maître d' Ignacio 'Nacho' Anaya served wives of US soldiers after the kitchen had closed, topping tortilla pieces with cheese and jalapeños. The dish took his name.
+
+#shorts #didyouknow #history #facts #food
+```
+
+## 126. Super Glue Was Rejected Twice #shorts
+[Download video](https://raw.githubusercontent.com/ignacypisarski3-commits/twistory-shorts/main/insomnia/media/si128_super_glue.mp4)
+
+```
+In 1942, Kodak chemist Harry Coover found cyanoacrylates while seeking clear plastic for gun sights, but they stuck to everything and were dropped. Rediscovered in 1951, the glue went on sale in 1958.
+
+#shorts #didyouknow #history #facts #inventions
+```
+
+## 127. The Lava Lamp Came From a Pub Egg Timer #shorts
+[Download video](https://raw.githubusercontent.com/ignacypisarski3-commits/twistory-shorts/main/insomnia/media/si129_lava_lamp.mp4)
+
+```
+British accountant Edward Craven Walker saw a homemade liquid egg timer in a Dorset pub and spent years developing it into the Astro lava lamp, launched in 1963.
+
+#shorts #didyouknow #history #facts #design
+```
+
+## 128. The Ferris Wheel Was Built to Beat the Eiffel Tower #shorts
+[Download video](https://raw.githubusercontent.com/ignacypisarski3-commits/twistory-shorts/main/insomnia/media/si130_ferris_wheel.mp4)
+
+```
+For the 1893 Chicago World's Fair, organizers wanted something to outdo Paris's 1889 Eiffel Tower. Engineer George Ferris built a 264-foot wheel with 36 cars, each holding about 60 people.
+
+#shorts #didyouknow #history #facts #engineering
+```
+
+## 129. The First Speeding Ticket Was for 8 MPH #shorts
+[Download video](https://raw.githubusercontent.com/ignacypisarski3-commits/twistory-shorts/main/insomnia/media/si131_speeding_ticket.mp4)
+
+```
+On 28 January 1896 in Kent, England, Walter Arnold was caught driving about 8 mph in a 2 mph zone. A policeman chased him on a bicycle, and he was fined.
+
+#shorts #didyouknow #history #facts #cars
+```
+
+## 130. Shopping for Yourself Was Once Revolutionary #shorts
+[Download video](https://raw.githubusercontent.com/ignacypisarski3-commits/twistory-shorts/main/insomnia/media/si132_piggly_wiggly.mp4)
+
+```
+Before 1916, grocery clerks fetched every item. In Memphis, Clarence Saunders opened Piggly Wiggly, the first self-service grocery, with open aisles, price tags and a checkout, and patented the concept.
+
+#shorts #didyouknow #history #facts #business
+```
+
+## 131. Basketball Started With Peach Baskets #shorts
+[Download video](https://raw.githubusercontent.com/ignacypisarski3-commits/twistory-shorts/main/insomnia/media/si133_basketball.mp4)
+
+```
+In December 1891, James Naismith invented basketball at a Springfield, Massachusetts YMCA to keep students active in winter. Peach baskets were nailed up, and someone fetched the ball after each basket.
+
+#shorts #didyouknow #history #facts #sports
+```
+
+## 132. Volleyball Was Invented for Tired Businessmen #shorts
+[Download video](https://raw.githubusercontent.com/ignacypisarski3-commits/twistory-shorts/main/insomnia/media/si134_volleyball.mp4)
+
+```
+In 1895 at a YMCA in Holyoke, Massachusetts, William G. Morgan created a gentler game than basketball for older men. He called it Mintonette; it was renamed volleyball after a demonstration.
+
+#shorts #didyouknow #history #facts #sports
+```
+
+## 133. The Marathon Is 26.2 Miles Because of Royals #shorts
+[Download video](https://raw.githubusercontent.com/ignacypisarski3-commits/twistory-shorts/main/insomnia/media/si135_marathon.mp4)
+
+```
+At the 1908 London Olympics, the marathon ran from Windsor Castle to the royal box at the stadium, a distance of 26 miles 385 yards, which later became the standard.
+
+#shorts #didyouknow #history #facts #sports
+```
+
+## 134. The Trampoline Was Sold With a Kangaroo #shorts
+[Download video](https://raw.githubusercontent.com/ignacypisarski3-commits/twistory-shorts/main/insomnia/media/si136_trampoline.mp4)
+
+```
+In the 1930s, Iowa gymnast George Nissen, inspired by trapeze artists bouncing into safety nets, built the first modern trampoline with Larry Griswold. The name came from the Spanish 'trampolín'. He once promoted it bouncing with a kangaroo.
+
+#shorts #didyouknow #history #facts #sports
+```
+
+## 135. Barbed Wire Was Made With a Coffee Grinder #shorts
+[Download video](https://raw.githubusercontent.com/ignacypisarski3-commits/twistory-shorts/main/insomnia/media/si137_barbed_wire.mp4)
+
+```
+Illinois farmer Joseph Glidden patented barbed wire in 1874, reportedly using a coffee mill to twist the barbs. Cheap fencing ended the open range of the American West.
+
+#shorts #didyouknow #history #facts #history
+```
+
+## 136. Dom Pérignon Tried to Remove the Bubbles #shorts
+[Download video](https://raw.githubusercontent.com/ignacypisarski3-commits/twistory-shorts/main/insomnia/media/si138_dom_perignon.mp4)
+
+```
+Benedictine monk Dom Pérignon of Hautvillers Abbey worked to improve wine in the late 1600s. Bubbles were then a fault that burst bottles, and he tried to prevent them. The 'drinking stars' quote was invented much later.
+
+#shorts #didyouknow #history #facts #history
+```
+
+## 137. A Mexican General Brought Us Chewing Gum #shorts
+[Download video](https://raw.githubusercontent.com/ignacypisarski3-commits/twistory-shorts/main/insomnia/media/si139_chewing_gum.mp4)
+
+```
+Exiled Mexican general Antonio López de Santa Anna brought chicle to inventor Thomas Adams in New York around 1869, hoping to make rubber. It failed as rubber, so Adams sold it as chewing gum.
+
+#shorts #didyouknow #history #facts #history
+```
+
+## 138. The Pencil Eraser Patent Was Thrown Out #shorts
+[Download video](https://raw.githubusercontent.com/ignacypisarski3-commits/twistory-shorts/main/insomnia/media/si140_pencil_eraser.mp4)
+
+```
+In 1858, Hymen Lipman patented a pencil with an attached eraser and sold the patent for about $100,000. In 1875 the US Supreme Court ruled it invalid because it merely combined two existing things.
+
+#shorts #didyouknow #history #facts #inventions
+```
+
+## 139. Lego's Name Means Play Well #shorts
+[Download video](https://raw.githubusercontent.com/ignacypisarski3-commits/twistory-shorts/main/insomnia/media/si141_lego.mp4)
+
+```
+Danish carpenter Ole Kirk Christiansen began making wooden toys in Billund in the 1930s. In 1934 he named his company Lego, from Danish 'leg godt' (play well). Plastic bricks came in 1949.
+
+#shorts #didyouknow #history #facts #toys
+```
+
+## 140. Caesar Salad Was Invented in Mexico #shorts
+[Download video](https://raw.githubusercontent.com/ignacypisarski3-commits/twistory-shorts/main/insomnia/media/si142_caesar_salad.mp4)
+
+```
+The Caesar salad is credited to Italian immigrant Caesar Cardini at his restaurant in Tijuana, Mexico, where Americans flocked during Prohibition. On a busy July 4th in 1924, the story goes, he improvised it with what was left.
+
+#shorts #didyouknow #history #facts #food
+```
+
+## 141. A Chemist's Dirty Hands Found Saccharin #shorts
+[Download video](https://raw.githubusercontent.com/ignacypisarski3-commits/twistory-shorts/main/insomnia/media/si143_saccharin.mp4)
+
+```
+In 1879, chemist Constantin Fahlberg, working in Ira Remsen's lab at Johns Hopkins, noticed a sweet taste on his unwashed hands at dinner. He traced it to a coal tar compound: saccharin.
+
+#shorts #didyouknow #history #facts #science
+```
+
+## 142. Kevlar Came From a Mixture Others Would Toss #shorts
+[Download video](https://raw.githubusercontent.com/ignacypisarski3-commits/twistory-shorts/main/insomnia/media/si144_kevlar.mp4)
+
+```
+In 1965, DuPont chemist Stephanie Kwolek, seeking a light fibre for tyres, made a thin, cloudy polymer solution that colleagues would normally discard. She persuaded a technician to spin it, creating Kevlar, five times stronger than steel by weight.
+
+#shorts #didyouknow #history #facts #science
+```
+
+## 143. The First Flight Passengers Were a Sheep, a Duck and a Rooster #shorts
+[Download video](https://raw.githubusercontent.com/ignacypisarski3-commits/twistory-shorts/main/insomnia/media/si145_balloon_animals.mp4)
+
+```
+On 19 September 1783 at Versailles, the Montgolfier brothers sent a sheep, a duck and a rooster up in a hot air balloon before King Louis XVI. They landed safely about eight minutes later, and humans flew two months after.
+
+#shorts #didyouknow #history #facts #history
+```
+
+## 144. 25 Million Hula Hoops in Four Months #shorts
+[Download video](https://raw.githubusercontent.com/ignacypisarski3-commits/twistory-shorts/main/insomnia/media/si146_hula_hoop.mp4)
+
+```
+Hoops are ancient, but in 1958 Wham-O's founders made a plastic version inspired by Australian exercise rings and named it after the hula. They sold about 25 million in four months before the fad crashed.
+
+#shorts #didyouknow #history #facts #toys
+```
+
+## 145. The First Christmas Card Caused a Scandal #shorts
+[Download video](https://raw.githubusercontent.com/ignacypisarski3-commits/twistory-shorts/main/insomnia/media/si147_christmas_card.mp4)
+
+```
+In 1843, London's Henry Cole, too busy to write Christmas letters, had artist John Callcott Horsley design a printed card. About a thousand were printed, and some critics objected because it showed a child drinking wine.
+
+#shorts #didyouknow #history #facts #christmas
+```
+
+## 146. Christmas Lights Began in 1882 #shorts
+[Download video](https://raw.githubusercontent.com/ignacypisarski3-commits/twistory-shorts/main/insomnia/media/si148_christmas_lights.mp4)
+
+```
+Christmas trees were once lit with candles, which caused fires. In 1882, Edison associate Edward Johnson hand-wired 80 red, white and blue bulbs on a tree in his New York home, and a reporter wrote about it.
+
+#shorts #didyouknow #history #facts #christmas
+```
+
+## 147. Rudolph Was Created to Sell a Store #shorts
+[Download video](https://raw.githubusercontent.com/ignacypisarski3-commits/twistory-shorts/main/insomnia/media/si149_rudolph.mp4)
+
+```
+In 1939, Montgomery Ward copywriter Robert L. May wrote Rudolph the Red-Nosed Reindeer for a free Christmas booklet. The store gave away millions of copies; the song by May's brother-in-law Johnny Marks followed in 1949.
+
+#shorts #didyouknow #history #facts #christmas
 ```

@@ -1,0 +1,85 @@
+{
+ "slug": "si127_nachos",
+ "title": "Nachos Were a Late-Night Kitchen Fix",
+ "desc": "In 1943 in Piedras Negras, Mexico, maître d' Ignacio 'Nacho' Anaya served wives of US soldiers after the kitchen had closed, topping tortilla pieces with cheese and jalapeños. The dish took his name.",
+ "tags": [
+  "#shorts",
+  "#didyouknow",
+  "#history",
+  "#facts",
+  "#food"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "Nachos are named after a real man called Nacho.",
+   "label": null,
+   "fx": "boom"
+  },
+  {
+   "text": "In nineteen forty-three, a group of American women crossed the border into Piedras Negras, Mexico.",
+   "label": "1943",
+   "fx": null
+  },
+  {
+   "text": "They were the wives of soldiers from a nearby base, and they were hungry.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "But the cook had gone home.",
+   "label": null,
+   "fx": "shake"
+  },
+  {
+   "text": "The man in charge, Ignacio Anaya, known as Nacho, went into the kitchen himself.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "You see, he cut tortillas into triangles, added cheese and jalapeños, and baked them.",
+   "label": null,
+   "fx": "flash"
+  },
+  {
+   "text": "He called them Nacho's specials.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Now nachos are eaten all over the world.",
+   "label": null,
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "plate of tortilla chips with melted cheese and jalapeños, no text"
+  ],
+  [
+   "1940s american women stepping out of a car at a small mexican restaurant, no text"
+  ],
+  [
+   "1940s women sitting at a restaurant table, empty plates, no text"
+  ],
+  [
+   "1940s empty restaurant kitchen at night, no text"
+  ],
+  [
+   "one single 1940s mexican waiter in a white jacket in a kitchen, no text"
+  ],
+  [
+   "1940s hands placing cheese and peppers on tortilla triangles, no text"
+  ],
+  [
+   "1940s women laughing and eating the snack, no text"
+  ],
+  [
+   "stadium crowd with trays of nachos, no text"
+  ]
+ ],
+ "status": "draft",
+ "queue_pos": 127,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "Sounds of Insomnia new topic; YouTube search 2026-12-24: top similar video 478K views (under 1M)"
+}

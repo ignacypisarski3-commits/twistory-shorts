@@ -1,0 +1,85 @@
+{
+ "slug": "si148_christmas_lights",
+ "title": "Christmas Lights Began in 1882",
+ "desc": "Christmas trees were once lit with candles, which caused fires. In 1882, Edison associate Edward Johnson hand-wired 80 red, white and blue bulbs on a tree in his New York home, and a reporter wrote about it.",
+ "tags": [
+  "#shorts",
+  "#didyouknow",
+  "#history",
+  "#facts",
+  "#christmas"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "Christmas trees used to be lit with real candles.",
+   "label": null,
+   "fx": "boom"
+  },
+  {
+   "text": "It was beautiful, and it started a lot of fires.",
+   "label": null,
+   "fx": "shake"
+  },
+  {
+   "text": "In eighteen eighty-two, Edward Johnson worked with Thomas Edison.",
+   "label": "1882",
+   "fx": null
+  },
+  {
+   "text": "You see, he hand-wired eighty little electric bulbs.",
+   "label": null,
+   "fx": "flash"
+  },
+  {
+   "text": "Red, white and blue, on a tree in his New York home.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "A reporter came to see it and wrote about it.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "For years, only the rich could afford electric lights.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Now whole streets light up every December.",
+   "label": null,
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "1800s christmas tree glowing with real candles in a dark parlour, no text"
+  ],
+  [
+   "1800s christmas tree catching fire, family rushing, no text"
+  ],
+  [
+   "one single 1880s gentleman in a lab with early light bulbs, no text"
+  ],
+  [
+   "1880s gentleman stringing small glass light bulbs on a wire, no text"
+  ],
+  [
+   "1880s tree glowing with red, white and blue bulbs, rotating stand, no text"
+  ],
+  [
+   "1880s reporter taking notes in front of the glowing tree, no text"
+  ],
+  [
+   "1900s wealthy family admiring an electric lit tree, no text"
+  ],
+  [
+   "street of houses covered in christmas lights at night, no text"
+  ]
+ ],
+ "status": "draft",
+ "queue_pos": 148,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "Sounds of Insomnia new topic; YouTube search 2026-12-24: top similar video 28K views (under 1M)"
+}

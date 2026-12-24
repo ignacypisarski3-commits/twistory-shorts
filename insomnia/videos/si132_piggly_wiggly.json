@@ -1,0 +1,86 @@
+{
+ "slug": "si132_piggly_wiggly",
+ "title": "Shopping for Yourself Was Once Revolutionary",
+ "desc": "Before 1916, grocery clerks fetched every item. In Memphis, Clarence Saunders opened Piggly Wiggly, the first self-service grocery, with open aisles, price tags and a checkout, and patented the concept.",
+ "tags": [
+  "#shorts",
+  "#didyouknow",
+  "#history",
+  "#facts",
+  "#business"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "Picking your own groceries was once a crazy idea.",
+   "label": null,
+   "fx": "boom"
+  },
+  {
+   "text": "Before nineteen sixteen, you gave a clerk your list, and waited.",
+   "label": "1916",
+   "fx": null
+  },
+  {
+   "text": "He fetched every item from behind the counter.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "It was slow and expensive.",
+   "label": null,
+   "fx": "shake"
+  },
+  {
+   "text": "In Memphis, Clarence Saunders had an idea. Let shoppers do it themselves.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "You see, he built aisles, put prices on everything, and added a checkout.",
+   "label": null,
+   "fx": "flash"
+  },
+  {
+   "text": "He even patented the idea.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Now almost every supermarket works that way.",
+   "label": null,
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "1910s grocery aisle with shoppers reaching for cans, no text"
+  ],
+  [
+   "1910s customer handing a list to a clerk behind a counter, no text"
+  ],
+  [
+   "1910s clerk climbing a ladder to reach shelves, no text"
+  ],
+  [
+   "1910s long queue of waiting customers, no text"
+  ],
+  [
+   "one single 1910s businessman in a bow tie in an empty shop, no text",
+   "one single 1910s businessman in a bow tie in an empty shop, different angle, close up, no text"
+  ],
+  [
+   "1910s store with aisles and price tags, no text"
+  ],
+  [
+   "1910s patent drawing of a store layout, no text"
+  ],
+  [
+   "modern supermarket with shoppers and carts, no text"
+  ]
+ ],
+ "status": "draft",
+ "queue_pos": 132,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "Sounds of Insomnia new topic; YouTube search 2026-12-24: top similar video 94K views (under 1M)"
+}

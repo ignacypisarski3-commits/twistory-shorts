@@ -1,0 +1,85 @@
+{
+ "slug": "si137_barbed_wire",
+ "title": "Barbed Wire Was Made With a Coffee Grinder",
+ "desc": "Illinois farmer Joseph Glidden patented barbed wire in 1874, reportedly using a coffee mill to twist the barbs. Cheap fencing ended the open range of the American West.",
+ "tags": [
+  "#shorts",
+  "#didyouknow",
+  "#history",
+  "#facts",
+  "#history"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "Barbed wire, which changed the Wild West, was made with a coffee grinder.",
+   "label": null,
+   "fx": "boom"
+  },
+  {
+   "text": "In the eighteen seventies, cattle roamed the open plains of America.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Farmers had no cheap way to keep them off their crops.",
+   "label": null,
+   "fx": "shake"
+  },
+  {
+   "text": "In Illinois, farmer Joseph Glidden had an idea.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "You see, he used an old coffee mill to twist sharp barbs onto wire.",
+   "label": null,
+   "fx": "flash"
+  },
+  {
+   "text": "He patented it in eighteen seventy-four.",
+   "label": "1874",
+   "fx": null
+  },
+  {
+   "text": "Fences spread across the West, and the open range was over.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Cowboys called it the devil's rope.",
+   "label": null,
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "coil of barbed wire on a fence post at sunset, no text"
+  ],
+  [
+   "1870s herd of cattle crossing a vast prairie, no text"
+  ],
+  [
+   "1870s cattle trampling a wheat field, angry farmer, no text"
+  ],
+  [
+   "one single 1870s farmer with a beard in a barn, no text"
+  ],
+  [
+   "1870s hand cranking a coffee grinder with wire coming out, no text"
+  ],
+  [
+   "1870s patent drawing of twisted wire, no text"
+  ],
+  [
+   "1880s barbed wire fence stretching across the plains, no text"
+  ],
+  [
+   "1880s cowboy on a horse stopped at a wire fence, no text"
+  ]
+ ],
+ "status": "draft",
+ "queue_pos": 137,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "Sounds of Insomnia new topic; YouTube search 2026-12-24: top similar video 32K views (under 1M)"
+}

@@ -1,0 +1,87 @@
+{
+ "slug": "si126_pacemaker",
+ "title": "The Wrong Part Created the Pacemaker",
+ "desc": "In 1956, engineer Wilson Greatbatch grabbed the wrong resistor while building a heart rhythm recorder. The circuit pulsed like a heartbeat, and he developed it into the implantable pacemaker, first implanted in 1960.",
+ "tags": [
+  "#shorts",
+  "#didyouknow",
+  "#history",
+  "#facts",
+  "#medicine"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "The pacemaker exists because an engineer grabbed the wrong part.",
+   "label": null,
+   "fx": "boom"
+  },
+  {
+   "text": "In nineteen fifty-six, Wilson Greatbatch was building a machine to record heartbeats.",
+   "label": "1956",
+   "fx": null
+  },
+  {
+   "text": "He reached into a box for a resistor, and picked the wrong one.",
+   "label": null,
+   "fx": "shake"
+  },
+  {
+   "text": "You see, the circuit started to pulse. On, off, on, off. Just like a heartbeat.",
+   "label": null,
+   "fx": "flash"
+  },
+  {
+   "text": "He realized it could keep a failing heart beating.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "He spent years shrinking it to fit inside the body.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "In nineteen sixty, it was implanted in a patient.",
+   "label": "1960",
+   "fx": null
+  },
+  {
+   "text": "Millions of people now live longer thanks to a mistake.",
+   "label": null,
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "small round pacemaker device glowing on a table, no text"
+  ],
+  [
+   "one single 1950s engineer at a cluttered electronics bench, no text"
+  ],
+  [
+   "1950s hand picking a small striped resistor from a box, no text"
+  ],
+  [
+   "oscilloscope showing steady pulses like a heartbeat, no text",
+   "oscilloscope showing steady pulses like a heartbeat, different angle, close up, no text",
+   "oscilloscope showing steady pulses like a heartbeat, different angle, close up, no text"
+  ],
+  [
+   "1950s engineer staring at the circuit in amazement, no text"
+  ],
+  [
+   "1950s tiny electronics being sealed in a small case, no text"
+  ],
+  [
+   "1960s surgeons in an operating room, no text"
+  ],
+  [
+   "elderly couple walking happily in a park, no text"
+  ]
+ ],
+ "status": "draft",
+ "queue_pos": 126,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "Sounds of Insomnia new topic; YouTube search 2026-12-24: top similar video 246K views (under 1M)"
+}

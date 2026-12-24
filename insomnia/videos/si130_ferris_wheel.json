@@ -1,0 +1,85 @@
+{
+ "slug": "si130_ferris_wheel",
+ "title": "The Ferris Wheel Was Built to Beat the Eiffel Tower",
+ "desc": "For the 1893 Chicago World's Fair, organizers wanted something to outdo Paris's 1889 Eiffel Tower. Engineer George Ferris built a 264-foot wheel with 36 cars, each holding about 60 people.",
+ "tags": [
+  "#shorts",
+  "#didyouknow",
+  "#history",
+  "#facts",
+  "#engineering"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "The Ferris wheel was built to beat the Eiffel Tower.",
+   "label": null,
+   "fx": "boom"
+  },
+  {
+   "text": "In eighteen eighty-nine, Paris amazed the world with the Eiffel Tower.",
+   "label": "1889",
+   "fx": null
+  },
+  {
+   "text": "Chicago was hosting the next big World's Fair, and wanted something even bigger.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "A young engineer, George Ferris, sketched a giant spinning wheel.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "You see, people said it would collapse.",
+   "label": null,
+   "fx": "shake"
+  },
+  {
+   "text": "In eighteen ninety-three, it opened, two hundred and sixty-four feet tall.",
+   "label": "1893",
+   "fx": "flash"
+  },
+  {
+   "text": "Each of its thirty-six cars held about sixty people.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Now every fair wants one.",
+   "label": null,
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "giant 1890s steel wheel towering over a fairground, no text"
+  ],
+  [
+   "1889 eiffel tower with crowds below, no text"
+  ],
+  [
+   "1890s chicago officials looking at plans, no text"
+  ],
+  [
+   "one single 1890s engineer sketching a wheel at a dinner table, no text"
+  ],
+  [
+   "1890s skeptical men shaking their heads, no text"
+  ],
+  [
+   "1893 huge wheel with cars full of people, no text"
+  ],
+  [
+   "1890s large wooden car full of passengers looking out, no text"
+  ],
+  [
+   "modern ferris wheel glowing at night, no text"
+  ]
+ ],
+ "status": "draft",
+ "queue_pos": 130,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "Sounds of Insomnia new topic; YouTube search 2026-12-24: top similar video 4K views (under 1M)"
+}
