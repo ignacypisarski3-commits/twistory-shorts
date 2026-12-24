@@ -1,0 +1,87 @@
+{
+ "slug": "si021_traffic_cone",
+ "title": "A Fed-Up Street Painter Invented the Traffic Cone",
+ "desc": "Street line painter Charles Scanlon, tired of cars driving over fresh paint, invented a hollow rubber cone and patented it in 1943.",
+ "tags": [
+  "#shorts",
+  "#didyouknow",
+  "#history",
+  "#facts",
+  "#inventions"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "The traffic cone was invented by a man whose paint kept getting ruined.",
+   "label": null,
+   "fx": "boom"
+  },
+  {
+   "text": "Charles Scanlon painted lines on streets.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Drivers kept driving straight through his fresh paint.",
+   "label": null,
+   "fx": "shake"
+  },
+  {
+   "text": "Warning signs back then were heavy wooden barriers or concrete blocks that wrecked cars.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "So he made something bright, cheap and soft. A hollow rubber cone.",
+   "label": null,
+   "fx": "flash"
+  },
+  {
+   "text": "If a car hit it, it bent and bounced back.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "You see, he patented it in nineteen forty-three, in the middle of the war.",
+   "label": "1943",
+   "fx": null
+  },
+  {
+   "text": "Now there are millions of them. All because one painter was fed up.",
+   "label": null,
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "orange traffic cone on a freshly painted road line, no text"
+  ],
+  [
+   "one single 1940s worker painting a white line on a road, no text"
+  ],
+  [
+   "1940s car tyre smearing wet white paint across a road, no text"
+  ],
+  [
+   "1940s heavy wooden road barrier with a dented car beside it, no text"
+  ],
+  [
+   "1940s workshop with a bright rubber cone on a bench, no text",
+   "1940s workshop with a bright rubber cone on a bench, different angle, close up, no text"
+  ],
+  [
+   "rubber cone bending under a car bumper and springing back, no text"
+  ],
+  [
+   "1940s patent office clerk with drawings of a cone, no text"
+  ],
+  [
+   "long row of orange traffic cones on a highway at sunset, no text",
+   "long row of orange traffic cones on a highway at sunset, different angle, close up, no text"
+  ]
+ ],
+ "status": "draft",
+ "queue_pos": 21,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "Sounds of Insomnia; topic reused from Twistory (user allowed repeats); Twistory check 2026-12-22 under 1M views"
+}

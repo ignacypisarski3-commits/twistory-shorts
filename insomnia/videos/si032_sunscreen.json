@@ -1,0 +1,86 @@
+{
+ "slug": "si032_sunscreen",
+ "title": "A Sunburned Climber Invented Sunscreen",
+ "desc": "Swiss chemistry student Franz Greiter got badly sunburned climbing Piz Buin in 1938. In 1946 he sold Glacier Cream, later helped popularize SPF, and the brand took the mountain's name.",
+ "tags": [
+  "#shorts",
+  "#didyouknow",
+  "#history",
+  "#facts",
+  "#science"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "Modern sunscreen exists because one climber got horribly sunburned.",
+   "label": null,
+   "fx": "boom"
+  },
+  {
+   "text": "In nineteen thirty-eight, Swiss student Franz Greiter climbed a mountain called Piz Buin.",
+   "label": "1938",
+   "fx": null
+  },
+  {
+   "text": "The sun hit him from above and bounced back off the ice.",
+   "label": null,
+   "fx": "flash"
+  },
+  {
+   "text": "He came down burned bright red.",
+   "label": null,
+   "fx": "shake"
+  },
+  {
+   "text": "So he set out to make a cream that blocked the sun.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "You see, in nineteen forty-six, he sold it as Glacier Cream.",
+   "label": "1946",
+   "fx": null
+  },
+  {
+   "text": "Later he helped make the SPF number popular.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "His brand took the name of the mountain that burned him. Piz Buin.",
+   "label": "PIZ BUIN",
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "climber with a bright red sunburned face on a snowy summit, no text"
+  ],
+  [
+   "one single 1930s mountaineer with a rope climbing a snowy alpine peak, no text"
+  ],
+  [
+   "sunlight reflecting off glacier ice, glare, no text"
+  ],
+  [
+   "1930s climber wincing at a mountain hut, no text"
+  ],
+  [
+   "1940s chemist mixing white cream in a lab, no text"
+  ],
+  [
+   "1940s small jar of white cream on a rock in the snow, no text"
+  ],
+  [
+   "sunscreen bottles of different strengths on a beach towel, no text"
+  ],
+  [
+   "sunny alpine peak above a glacier, no text",
+   "sunny alpine peak above a glacier, different angle, close up, no text"
+  ]
+ ],
+ "status": "draft",
+ "queue_pos": 32,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "Sounds of Insomnia; topic reused from Twistory (user allowed repeats); Twistory check 2026-12-22 under 1M views"
+}

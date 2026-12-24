@@ -1,0 +1,85 @@
+{
+ "slug": "si028_scotch_tape",
+ "title": "Scotch Tape Was Named After an Insult",
+ "desc": "In the 1920s, 3M's Richard Drew made a gentle masking tape for painting two-tone cars, with adhesive only on the edges. A painter reportedly told him to take it back to his 'Scotch' (cheap) bosses. 3M kept the name.",
+ "tags": [
+  "#shorts",
+  "#didyouknow",
+  "#history",
+  "#facts",
+  "#inventions"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "Scotch tape was named after an insult.",
+   "label": null,
+   "fx": "boom"
+  },
+  {
+   "text": "In the nineteen twenties, two-tone cars were the craze.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "But the tape painters used tore the old paint off.",
+   "label": null,
+   "fx": "shake"
+  },
+  {
+   "text": "A young lab worker at 3M, Richard Drew, made a gentler tape, with glue only on the edges.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "You see, it fell right off the car.",
+   "label": null,
+   "fx": "flash"
+  },
+  {
+   "text": "The painter reportedly snapped, take it back to your Scotch bosses.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Back then, Scotch was slang for cheap.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "3M added more glue, and kept the name.",
+   "label": null,
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "roll of clear tape on a desk, dramatic light, no text"
+  ],
+  [
+   "1920s shiny car painted in two colours in a garage, no text"
+  ],
+  [
+   "1920s car painter peeling tape that rips off paint, no text"
+  ],
+  [
+   "one single 1920s young lab worker holding a roll of tape, no text"
+  ],
+  [
+   "1920s tape strip falling off a car door, no text"
+  ],
+  [
+   "1920s angry painter shouting in a garage, no text"
+  ],
+  [
+   "1920s penny pinching businessman clutching a coin purse, no text"
+  ],
+  [
+   "many rolls of tape on store shelves, no text"
+  ]
+ ],
+ "status": "draft",
+ "queue_pos": 28,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "Sounds of Insomnia; topic reused from Twistory (user allowed repeats); Twistory check 2026-12-22 under 1M views"
+}

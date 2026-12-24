@@ -1,0 +1,85 @@
+{
+ "slug": "si025_credit_card",
+ "title": "A Forgotten Wallet Created the Credit Card",
+ "desc": "In 1949, Frank McNamara found he had no money after dinner in a New York restaurant. In 1950 he returned and paid with a cardboard Diners Club card, which had about 20,000 members within a year.",
+ "tags": [
+  "#shorts",
+  "#didyouknow",
+  "#history",
+  "#facts",
+  "#money"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "The credit card exists because a man forgot his wallet at dinner.",
+   "label": null,
+   "fx": "boom"
+  },
+  {
+   "text": "In nineteen forty-nine, businessman Frank McNamara finished a meal in New York and had no money.",
+   "label": "1949",
+   "fx": null
+  },
+  {
+   "text": "He was so embarrassed, he had an idea.",
+   "label": null,
+   "fx": "shake"
+  },
+  {
+   "text": "One card that could pay at lots of restaurants, and you'd pay later.",
+   "label": null,
+   "fx": "flash"
+  },
+  {
+   "text": "You see, in nineteen fifty, he returned to the same restaurant and paid with a cardboard card.",
+   "label": "1950",
+   "fx": null
+  },
+  {
+   "text": "It was called the Diners Club card.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Within a year, it had about twenty thousand members.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Now billions of cards sit in wallets, ready for people who forget cash.",
+   "label": null,
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "1940s man in a suit patting his empty pockets at a restaurant table, no text"
+  ],
+  [
+   "1940s elegant new york restaurant, waiter holding a bill, no text"
+  ],
+  [
+   "1940s man blushing as other diners look, no text"
+  ],
+  [
+   "1940s small paper card glowing on a tablecloth, no text"
+  ],
+  [
+   "1950s man proudly handing a small card to a waiter, no text"
+  ],
+  [
+   "1950s cardboard membership card on a silver tray, no readable text, no text"
+  ],
+  [
+   "1950s crowded restaurant with diners holding small cards, no text"
+  ],
+  [
+   "modern wallet stuffed with plastic cards, no text"
+  ]
+ ],
+ "status": "draft",
+ "queue_pos": 25,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "Sounds of Insomnia; topic reused from Twistory (user allowed repeats); Twistory check 2026-12-22 under 1M views"
+}

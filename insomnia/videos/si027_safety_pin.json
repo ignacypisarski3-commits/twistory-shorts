@@ -1,0 +1,85 @@
+{
+ "slug": "si027_safety_pin",
+ "title": "The Safety Pin Paid Off a $15 Debt",
+ "desc": "Walter Hunt invented the safety pin in a few hours to pay a $15 debt, patented it in 1849, and sold all rights for $400.",
+ "tags": [
+  "#shorts",
+  "#didyouknow",
+  "#history",
+  "#facts",
+  "#inventions"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "The safety pin was invented to pay off a fifteen dollar debt.",
+   "label": "$15",
+   "fx": "boom"
+  },
+  {
+   "text": "Walter Hunt was a New York inventor with lots of ideas and very little money.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "He owed fifteen dollars to the man who drew his patent drawings.",
+   "label": null,
+   "fx": "shake"
+  },
+  {
+   "text": "So he sat down with a piece of brass wire and started twisting.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "In a few hours, he had a pin with a spring coil and a cap over the point.",
+   "label": null,
+   "fx": "flash"
+  },
+  {
+   "text": "He patented it in eighteen forty-nine.",
+   "label": "1849",
+   "fx": null
+  },
+  {
+   "text": "You see, then he sold all the rights for four hundred dollars.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Billions of safety pins later, Hunt never saw another cent.",
+   "label": null,
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "brass safety pin on a wooden table beside a few old coins, no text"
+  ],
+  [
+   "one single 1840s inventor in a cluttered workshop, empty purse, no text"
+  ],
+  [
+   "1840s man in a coat knocking impatiently at a workshop door, no text"
+  ],
+  [
+   "1840s hands twisting brass wire by candlelight, no text"
+  ],
+  [
+   "close up of a coiled safety pin with a clasp, no text"
+  ],
+  [
+   "1840s patent document with a pin drawing, no text"
+  ],
+  [
+   "1840s handshake over a desk with a stack of dollar notes, no text"
+  ],
+  [
+   "huge pile of shiny safety pins, no text"
+  ]
+ ],
+ "status": "draft",
+ "queue_pos": 27,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "Sounds of Insomnia; topic reused from Twistory (user allowed repeats); Twistory check 2026-12-22 under 1M views"
+}

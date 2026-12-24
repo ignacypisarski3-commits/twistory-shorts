@@ -1,0 +1,85 @@
+{
+ "slug": "si029_eraser",
+ "title": "People Erased Pencil With Bread",
+ "desc": "Before rubber erasers, people used balls of bread. In 1770 Joseph Priestley wrote about rubber removing pencil marks, and Edward Nairne began selling cubes of it in London, which is why it was called 'rubber'.",
+ "tags": [
+  "#shorts",
+  "#didyouknow",
+  "#history",
+  "#facts",
+  "#inventions"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "Before erasers, people rubbed out mistakes with bread.",
+   "label": null,
+   "fx": "boom"
+  },
+  {
+   "text": "Soft bread squashed into a ball picked up pencil.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "It was crumbly, messy, and went stale.",
+   "label": null,
+   "fx": "shake"
+  },
+  {
+   "text": "In seventeen seventy, scientist Joseph Priestley wrote about a strange material from South America.",
+   "label": "1770",
+   "fx": null
+  },
+  {
+   "text": "It rubbed pencil marks right off the page.",
+   "label": null,
+   "fx": "flash"
+  },
+  {
+   "text": "That year, a London instrument maker named Edward Nairne started selling little cubes of it.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "You see, because it rubbed things out, people called it rubber.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "And that name stuck to everything made of it.",
+   "label": null,
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "ball of soft bread rubbing pencil marks off old paper, no text"
+  ],
+  [
+   "1700s hand squeezing white bread into a ball at a desk, no text"
+  ],
+  [
+   "breadcrumbs scattered across a drawing, no text"
+  ],
+  [
+   "one single 1770s english scientist with a quill and a lump of rubber, no text"
+  ],
+  [
+   "lump of rubber erasing pencil, close up, no text"
+  ],
+  [
+   "1770s london instrument shop with small cubes on the counter, no text"
+  ],
+  [
+   "1770s customer rubbing out a drawing, smiling, no text"
+  ],
+  [
+   "rubber boots, ball and tyre arranged together, no text"
+  ]
+ ],
+ "status": "draft",
+ "queue_pos": 29,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "Sounds of Insomnia; topic reused from Twistory (user allowed repeats); Twistory check 2026-12-22 under 1M views"
+}

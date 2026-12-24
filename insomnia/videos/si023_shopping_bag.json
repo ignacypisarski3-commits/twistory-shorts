@@ -1,0 +1,85 @@
+{
+ "slug": "si023_shopping_bag",
+ "title": "Shopping Bags Had No Handles Until 1912",
+ "desc": "In 1912, St Paul grocer Walter Deubener threaded cord through paper bags to make handles. By 1915 he was selling over a million bags a year.",
+ "tags": [
+  "#shorts",
+  "#didyouknow",
+  "#history",
+  "#facts",
+  "#business"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "Shopping bags had no handles until nineteen twelve.",
+   "label": "1912",
+   "fx": "boom"
+  },
+  {
+   "text": "Walter Deubener ran a grocery store in Saint Paul, Minnesota.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "He noticed customers only bought what they could carry in their arms.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "If they could carry more, they would buy more.",
+   "label": null,
+   "fx": "flash"
+  },
+  {
+   "text": "So he threaded strong cord under a paper bag and up into two handles.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "You see, the bag itself became the product.",
+   "label": null,
+   "fx": "shake"
+  },
+  {
+   "text": "By nineteen fifteen, he was selling over a million bags a year.",
+   "label": "1915",
+   "fx": null
+  },
+  {
+   "text": "Now almost every shopping bag in the world has handles.",
+   "label": null,
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "1910s woman dropping groceries from a paper bag on a sidewalk, no text"
+  ],
+  [
+   "one single 1910s grocer behind a wooden counter, no text"
+  ],
+  [
+   "1910s customer juggling too many items at a counter, no text"
+  ],
+  [
+   "1910s grocer looking thoughtful at full shelves, no text"
+  ],
+  [
+   "1910s hands threading cord through a paper bag, no text"
+  ],
+  [
+   "1910s stacks of paper bags with cord handles in a warehouse, no text"
+  ],
+  [
+   "1910s delivery cart loaded with bundles of bags, no text"
+  ],
+  [
+   "shopper carrying several bags with handles on a city street, no text"
+  ]
+ ],
+ "status": "draft",
+ "queue_pos": 23,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "Sounds of Insomnia; topic reused from Twistory (user allowed repeats); Twistory check 2026-12-22 under 1M views"
+}

@@ -1,0 +1,86 @@
+{
+ "slug": "si026_penny_black",
+ "title": "You Used to Pay to Receive Letters",
+ "desc": "Before 1840 British letters were paid for by the recipient based on distance and sheets. Rowland Hill proposed cheap prepaid postage, and the Penny Black, the first stamp, went on sale in 1840.",
+ "tags": [
+  "#shorts",
+  "#didyouknow",
+  "#history",
+  "#facts",
+  "#history"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "Before stamps, you paid to receive a letter.",
+   "label": null,
+   "fx": "boom"
+  },
+  {
+   "text": "The price depended on how far it came and how many sheets it had.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Many people couldn't afford their own mail.",
+   "label": null,
+   "fx": "shake"
+  },
+  {
+   "text": "A teacher named Rowland Hill had a radical idea.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "One cheap price for anywhere, paid by the sender.",
+   "label": null,
+   "fx": "flash"
+  },
+  {
+   "text": "You see, to prove it was paid, you'd stick on a little printed label.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "In eighteen forty, the world's first stamp went on sale. The Penny Black.",
+   "label": "1840",
+   "fx": null
+  },
+  {
+   "text": "The idea went around the world.",
+   "label": null,
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "1830s postman holding out his hand to a surprised woman at her door, no text"
+  ],
+  [
+   "1830s postman weighing a folded letter on a small scale, no text"
+  ],
+  [
+   "1830s poor family refusing a letter at the door, no text"
+  ],
+  [
+   "one single 1830s english schoolteacher writing at a desk, no text"
+  ],
+  [
+   "1830s letters flying across a map of britain, no text"
+  ],
+  [
+   "close up of a tiny black printed label with a queen's profile on an envelope, no text"
+  ],
+  [
+   "1840s post office counter with sheets of small black stamps, no text",
+   "1840s post office counter with sheets of small black stamps, different angle, close up, no text"
+  ],
+  [
+   "old letters with stamps from many countries spread on a table, no text"
+  ]
+ ],
+ "status": "draft",
+ "queue_pos": 26,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "Sounds of Insomnia; topic reused from Twistory (user allowed repeats); Twistory check 2026-12-22 under 1M views"
+}

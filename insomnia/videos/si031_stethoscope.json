@@ -1,0 +1,86 @@
+{
+ "slug": "si031_stethoscope",
+ "title": "An Awkward Doctor Invented the Stethoscope",
+ "desc": "In 1816, Paris doctor René Laennec, too embarrassed to press his ear to a young woman's chest, rolled paper into a tube and heard her heart clearly. He later made a wooden version and named it the stethoscope.",
+ "tags": [
+  "#shorts",
+  "#didyouknow",
+  "#history",
+  "#facts",
+  "#medicine"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "The stethoscope was invented because a doctor felt too awkward.",
+   "label": null,
+   "fx": "boom"
+  },
+  {
+   "text": "In eighteen sixteen, doctors listened to your heart by pressing an ear to your chest.",
+   "label": "1816",
+   "fx": null
+  },
+  {
+   "text": "Young Paris doctor René Laennec had a young woman as his patient.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Putting his ear on her chest felt improper.",
+   "label": null,
+   "fx": "shake"
+  },
+  {
+   "text": "He remembered kids tapping one end of a long plank and listening at the other.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "You see, he rolled a sheet of paper into a tube.",
+   "label": null,
+   "fx": "flash"
+  },
+  {
+   "text": "Through it, her heartbeat sounded louder than ever.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "He made a wooden one and called it the stethoscope. Two hundred years later, doctors still carry one.",
+   "label": null,
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "stethoscope lying on an old wooden desk, warm light, no text"
+  ],
+  [
+   "1810s doctor in a tailcoat leaning his ear toward an old man's chest, no text"
+  ],
+  [
+   "one single 1810s young french doctor in a tailcoat, nervous, in a clinic room, no text"
+  ],
+  [
+   "1810s doctor hesitating with his hand raised, blushing, no text"
+  ],
+  [
+   "1810s two children playing with a long wooden plank in a courtyard, no text"
+  ],
+  [
+   "1810s hands rolling paper into a tube, no text"
+  ],
+  [
+   "1810s doctor listening through a paper tube, amazed, no text"
+  ],
+  [
+   "modern doctor with a stethoscope around the neck, no text",
+   "modern doctor with a stethoscope around the neck, different angle, close up, no text"
+  ]
+ ],
+ "status": "draft",
+ "queue_pos": 31,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "Sounds of Insomnia; topic reused from Twistory (user allowed repeats); Twistory check 2026-12-22 under 1M views"
+}

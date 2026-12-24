@@ -1,0 +1,89 @@
+{
+ "slug": "si024_parking_meter",
+ "title": "The First Parking Meter Ticketed a Preacher",
+ "desc": "The first parking meters went in on July 16, 1935, in Oklahoma City, devised by newspaperman Carl Magee. A nickel bought an hour; one of the first tickets went to a local reverend.",
+ "tags": [
+  "#shorts",
+  "#didyouknow",
+  "#history",
+  "#facts",
+  "#cars"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "One of the first parking tickets ever went to a preacher.",
+   "label": null,
+   "fx": "boom"
+  },
+  {
+   "text": "Oklahoma City, nineteen thirty-five. Downtown was jammed.",
+   "label": "1935",
+   "fx": null
+  },
+  {
+   "text": "Office workers parked all day, and shoppers had nowhere to stop.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Newspaper man Carl Magee had an idea. Make people pay for time.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "On July sixteenth, the first meters went in. A nickel for an hour.",
+   "label": null,
+   "fx": "flash"
+  },
+  {
+   "text": "Drivers were furious.",
+   "label": null,
+   "fx": "shake"
+  },
+  {
+   "text": "You see, a reverend got a ticket. He said he'd only gone to get change for the meter.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "But traffic moved, and soon every city had meters.",
+   "label": null,
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "1930s reverend in a dark suit holding a parking ticket beside his car, no text"
+  ],
+  [
+   "1930s downtown street packed with parked cars, no text",
+   "1930s downtown street packed with parked cars, different angle, close up, no text"
+  ],
+  [
+   "1930s shopkeeper looking at empty sidewalk and full parking, no text"
+  ],
+  [
+   "one single 1930s newspaper man with a pocket watch, no text",
+   "one single 1930s newspaper man with a pocket watch, different angle, close up, no text"
+  ],
+  [
+   "1930s row of new silver parking meters on a curb, no text",
+   "1930s row of new silver parking meters on a curb, different angle, close up, no text"
+  ],
+  [
+   "1930s angry drivers waving fists at a meter, no text"
+  ],
+  [
+   "1930s reverend walking out of a shop holding coins, no text",
+   "1930s reverend walking out of a shop holding coins, different angle, close up, no text"
+  ],
+  [
+   "modern city street lined with parking meters, no text"
+  ]
+ ],
+ "status": "draft",
+ "queue_pos": 24,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "Sounds of Insomnia; topic reused from Twistory (user allowed repeats); Twistory check 2026-12-22 under 1M views"
+}
