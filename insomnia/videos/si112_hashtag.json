@@ -1,0 +1,86 @@
+{
+ "slug": "si112_hashtag",
+ "title": "Twitter Said No to the Hashtag",
+ "desc": "In August 2007, designer Chris Messina proposed using the pound sign to group topics on Twitter. He said Twitter told him it was too nerdy. Users adopted it, and Twitter made hashtags clickable in 2009.",
+ "tags": [
+  "#shorts",
+  "#didyouknow",
+  "#history",
+  "#facts",
+  "#internet"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "Twitter didn't want the hashtag.",
+   "label": null,
+   "fx": "boom"
+  },
+  {
+   "text": "In August two thousand seven, Twitter was small and messy.",
+   "label": "2007",
+   "fx": null
+  },
+  {
+   "text": "There was no way to follow a topic.",
+   "label": null,
+   "fx": "shake"
+  },
+  {
+   "text": "Designer Chris Messina suggested putting a pound sign before a word.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "You see, he said Twitter told him it was too nerdy.",
+   "label": null,
+   "fx": "flash"
+  },
+  {
+   "text": "So he just started using it, and others copied.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "In two thousand nine, Twitter made hashtags clickable.",
+   "label": "2009",
+   "fx": null
+  },
+  {
+   "text": "Now they're everywhere. Even on this video.",
+   "label": null,
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "glowing pound sign symbol floating over a phone, no text"
+  ],
+  [
+   "2000s laptop screen with a simple social feed, no readable text, no text"
+  ],
+  [
+   "confused person scrolling a messy feed, no text"
+  ],
+  [
+   "one single 2000s designer sketching a pound sign on a whiteboard, no text"
+  ],
+  [
+   "office meeting, people shaking heads, no text"
+  ],
+  [
+   "many phone screens lighting up with the same symbol, no text"
+  ],
+  [
+   "finger tapping a highlighted symbol on a phone, no text"
+  ],
+  [
+   "giant pound sign on a city billboard at night, no text",
+   "giant pound sign on a city billboard at night, different angle, close up, no text"
+  ]
+ ],
+ "status": "draft",
+ "queue_pos": 112,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "Sounds of Insomnia; topic reused from Twistory (user allowed repeats); Twistory check 2026-12-22 under 1M views"
+}

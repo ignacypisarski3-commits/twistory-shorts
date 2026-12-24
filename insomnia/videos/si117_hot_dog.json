@@ -1,0 +1,86 @@
+{
+ "slug": "si117_hot_dog",
+ "title": "Nobody Knows Why It's Called a Hot Dog",
+ "desc": "A popular legend says a 1901 cartoonist who couldn't spell dachshund wrote 'hot dog'. No such cartoon has been found, and the term appeared years earlier in a Yale student magazine, possibly as a joke.",
+ "tags": [
+  "#shorts",
+  "#didyouknow",
+  "#history",
+  "#facts",
+  "#food"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "The famous story of how the hot dog got its name is a myth.",
+   "label": null,
+   "fx": "boom"
+  },
+  {
+   "text": "German immigrants brought sausages to America in the eighteen hundreds.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Some called them dachshund sausages, long and thin like the dog.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "The legend says a nineteen oh one cartoonist couldn't spell dachshund, so wrote hot dog.",
+   "label": "1901",
+   "fx": null
+  },
+  {
+   "text": "You see, historians searched for that cartoon. Nobody has found it.",
+   "label": null,
+   "fx": "flash"
+  },
+  {
+   "text": "And hot dog was already in print years earlier, in a Yale student magazine.",
+   "label": null,
+   "fx": "shake"
+  },
+  {
+   "text": "Students joked the sausages might be made of dog.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "So the real origin might just be a college joke.",
+   "label": null,
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "hot dog in a bun with mustard, no text"
+  ],
+  [
+   "1800s german butcher selling sausages in new york, no text"
+  ],
+  [
+   "dachshund dog beside a long sausage, no text"
+  ],
+  [
+   "1900s cartoonist scratching his head at a drawing board, no text"
+  ],
+  [
+   "archivist searching stacks of old newspapers, no text",
+   "archivist searching stacks of old newspapers, different angle, close up, no text"
+  ],
+  [
+   "1890s college students laughing over a magazine, no text"
+  ],
+  [
+   "1890s students eating sausages, joking, no text"
+  ],
+  [
+   "hot dog stand at a ballpark, no text"
+  ]
+ ],
+ "status": "draft",
+ "queue_pos": 117,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "Sounds of Insomnia; topic reused from Twistory (user allowed repeats); Twistory check 2026-12-22 under 1M views"
+}

@@ -1,0 +1,86 @@
+{
+ "slug": "si102_sticky_notes",
+ "title": "Sticky Notes Came From a Failed Glue",
+ "desc": "In 1968, 3M scientist Spencer Silver made a weak, reusable adhesive. Coworker Art Fry used it for choir hymnal bookmarks. After free samples, the notes went on sale across America by 1980.",
+ "tags": [
+  "#shorts",
+  "#didyouknow",
+  "#history",
+  "#facts",
+  "#inventions"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "Sticky notes came from a glue that failed.",
+   "label": null,
+   "fx": "boom"
+  },
+  {
+   "text": "In nineteen sixty-eight, scientist Spencer Silver tried to make a super strong glue.",
+   "label": "1968",
+   "fx": null
+  },
+  {
+   "text": "Instead, he made a weak one. It stuck, but peeled right off.",
+   "label": null,
+   "fx": "shake"
+  },
+  {
+   "text": "For years, no one knew what to do with it.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "His coworker Art Fry sang in a church choir, and his bookmarks kept falling out.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "You see, he put the weak glue on his bookmarks.",
+   "label": null,
+   "fx": "flash"
+  },
+  {
+   "text": "They stayed put, and peeled off without tearing.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Free samples got people hooked, and by nineteen eighty they were everywhere.",
+   "label": "1980",
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "yellow sticky notes on a computer monitor, no text"
+  ],
+  [
+   "one single 1960s scientist in a lab coat with glue bottles, no text"
+  ],
+  [
+   "1960s paper peeling easily off a lab table, no text",
+   "1960s paper peeling easily off a lab table, different angle, close up, no text"
+  ],
+  [
+   "1960s shelf of forgotten glue jars, no text"
+  ],
+  [
+   "1970s man in a choir loft with paper slips falling from a hymn book, no text"
+  ],
+  [
+   "1970s bookmark sticking neatly to a page, no text"
+  ],
+  [
+   "1970s hand peeling a note from a page, no text"
+  ],
+  [
+   "office wall covered in colourful sticky notes, no text"
+  ]
+ ],
+ "status": "draft",
+ "queue_pos": 102,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "Sounds of Insomnia; topic reused from Twistory (user allowed repeats); Twistory check 2026-12-22 under 1M views"
+}

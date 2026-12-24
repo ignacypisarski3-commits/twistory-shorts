@@ -1,0 +1,85 @@
+{
+ "slug": "si118_cash_register",
+ "title": "The Cash Register Was Built to Catch Thieves",
+ "desc": "Dayton saloon owner James Ritty, whose bartenders were stealing, saw a propeller counter on a steamship and built a machine to record sales. He patented Ritty's Incorruptible Cashier in 1879.",
+ "tags": [
+  "#shorts",
+  "#didyouknow",
+  "#history",
+  "#facts",
+  "#inventions"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "The cash register was invented to catch bartenders stealing.",
+   "label": null,
+   "fx": "boom"
+  },
+  {
+   "text": "In the eighteen seventies, James Ritty owned a saloon in Ohio.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Business was good, but money kept disappearing.",
+   "label": null,
+   "fx": "shake"
+  },
+  {
+   "text": "Stressed, he took a steamship trip to Europe.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "You see, on board he saw a machine counting the propeller's turns.",
+   "label": null,
+   "fx": "flash"
+  },
+  {
+   "text": "What if a machine counted every sale, out in the open?",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Every sale rang a bell and showed the amount.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "In eighteen seventy-nine, he patented it.",
+   "label": "1879",
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "ornate brass cash register on a saloon bar, no text"
+  ],
+  [
+   "one single 1870s saloon owner behind a wooden bar, no text"
+  ],
+  [
+   "1870s bartender slipping coins into his pocket, no text"
+  ],
+  [
+   "1870s steamship crossing the ocean, no text"
+  ],
+  [
+   "1870s brass counter dial in a ship engine room, no text"
+  ],
+  [
+   "1870s man sketching a machine on the ship deck, no text"
+  ],
+  [
+   "1870s cash register with a bell ringing, customers watching, no text"
+  ],
+  [
+   "1870s patent document beside a brass register, no text"
+  ]
+ ],
+ "status": "draft",
+ "queue_pos": 118,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "Sounds of Insomnia; topic reused from Twistory (user allowed repeats); Twistory check 2026-12-22 under 1M views"
+}

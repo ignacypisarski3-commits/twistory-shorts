@@ -1,0 +1,85 @@
+{
+ "slug": "si119_roller_skates",
+ "title": "The Roller Skate Debut Ended in Broken Glass",
+ "desc": "Belgian inventor John Joseph Merlin, living in London in the 1700s, built inline wheeled boots. He rolled into a masked ball playing a violin, couldn't stop or turn, and smashed a large mirror.",
+ "tags": [
+  "#shorts",
+  "#didyouknow",
+  "#history",
+  "#facts",
+  "#history"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "The man credited with roller skates crashed into a mirror at a party.",
+   "label": null,
+   "fx": "boom"
+  },
+  {
+   "text": "John Joseph Merlin was a Belgian inventor living in London.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "He made clocks, instruments and strange machines.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "He also built boots with small metal wheels in a line.",
+   "label": null,
+   "fx": "flash"
+  },
+  {
+   "text": "You see, he showed them off at a fancy masked ball, playing a violin.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "But he had never learned to stop or turn.",
+   "label": null,
+   "fx": "shake"
+  },
+  {
+   "text": "He smashed into a huge, expensive mirror.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "It took nearly a century before steerable skates took off.",
+   "label": null,
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "1700s ballroom mirror shattering, man on wheeled boots, no text"
+  ],
+  [
+   "one single 1700s inventor in a powdered wig in a workshop full of gadgets, no text"
+  ],
+  [
+   "1700s workshop with clocks and musical instruments, no text"
+  ],
+  [
+   "1700s leather boots with inline metal wheels, no text"
+  ],
+  [
+   "1700s masked ball, man rolling in playing a violin, no text"
+  ],
+  [
+   "1700s guests gasping as he rolls faster, no text"
+  ],
+  [
+   "1700s shattered mirror and a broken violin on the floor, no text"
+  ],
+  [
+   "roller skates on a modern rink, no text"
+  ]
+ ],
+ "status": "draft",
+ "queue_pos": 119,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "Sounds of Insomnia; topic reused from Twistory (user allowed repeats); Twistory check 2026-12-22 under 1M views"
+}

@@ -1,0 +1,86 @@
+{
+ "slug": "si101_safety_match",
+ "title": "Old Matches Rotted Workers' Jaws",
+ "desc": "19th-century white phosphorus matches lit on almost anything and poisoned factory workers with 'phossy jaw'. Swedish chemist Gustaf Pasch moved the phosphorus to the box's striking strip, and the Lundström brothers of Jönköping mass-produced safety matches.",
+ "tags": [
+  "#shorts",
+  "#didyouknow",
+  "#history",
+  "#facts",
+  "#science"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "Early matches were so toxic, they rotted the jaws of the people who made them.",
+   "label": null,
+   "fx": "boom"
+  },
+  {
+   "text": "They were made with white phosphorus.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "They could light on almost anything, even in your pocket.",
+   "label": null,
+   "fx": "shake"
+  },
+  {
+   "text": "The fumes gave workers a terrible bone disease called phossy jaw.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "In Sweden, chemist Gustaf Pasch had an idea.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "You see, he moved the dangerous part off the match and onto the box.",
+   "label": null,
+   "fx": "flash"
+  },
+  {
+   "text": "Now a match only lit when struck on the box. A safety match.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Swedish brothers made them cheap, and toxic matches were eventually banned.",
+   "label": null,
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "1800s match factory, flame flaring in dim light, no text"
+  ],
+  [
+   "1800s glass jar of glowing white substance, no text"
+  ],
+  [
+   "1800s man's coat pocket bursting into flame, no text"
+  ],
+  [
+   "1800s tired factory workers dipping matches in fumes, no text"
+  ],
+  [
+   "one single 1840s swedish chemist in a laboratory, no text"
+  ],
+  [
+   "close up of a striking strip on the side of a matchbox, no text"
+  ],
+  [
+   "hand striking a match on a box, flame igniting, no text",
+   "hand striking a match on a box, flame igniting, different angle, close up, no text"
+  ],
+  [
+   "1800s swedish factory loading crates of matchboxes, no text"
+  ]
+ ],
+ "status": "draft",
+ "queue_pos": 101,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "Sounds of Insomnia; topic reused from Twistory (user allowed repeats); Twistory check 2026-12-22 under 1M views"
+}

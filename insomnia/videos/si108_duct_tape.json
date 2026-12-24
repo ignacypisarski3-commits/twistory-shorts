@@ -1,0 +1,87 @@
+{
+ "slug": "si108_duct_tape",
+ "title": "A Mother's Letter Created Duct Tape",
+ "desc": "Vesta Stoudt, an Illinois ammunition packer with two sons in the Navy, proposed a strong waterproof cloth tape with a tear tab. Ignored at work, she wrote to President Roosevelt in 1943, and it was quickly approved.",
+ "tags": [
+  "#shorts",
+  "#didyouknow",
+  "#history",
+  "#facts",
+  "#ww2"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "Duct tape exists because a mother wrote to the President.",
+   "label": null,
+   "fx": "boom"
+  },
+  {
+   "text": "In World War Two, Vesta Stoudt packed ammunition in Illinois. Her two sons were in the Navy.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "The boxes were sealed with thin paper tape and wax.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "In battle, soldiers struggled to tear them open.",
+   "label": null,
+   "fx": "shake"
+  },
+  {
+   "text": "She imagined a strong waterproof cloth tape with a tab to rip it fast.",
+   "label": null,
+   "fx": "flash"
+  },
+  {
+   "text": "Her bosses ignored her, so in nineteen forty-three she wrote to President Roosevelt.",
+   "label": "1943",
+   "fx": null
+  },
+  {
+   "text": "You see, he liked it, and within weeks it was approved.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Soldiers called it duck tape. Now it fixes almost everything.",
+   "label": null,
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "roll of grey cloth tape on a workbench, no text"
+  ],
+  [
+   "one single 1940s woman factory worker packing ammunition boxes, no text",
+   "one single 1940s woman factory worker packing ammunition boxes, different angle, close up, no text"
+  ],
+  [
+   "1940s box sealed with flimsy paper tape, no text"
+  ],
+  [
+   "1940s soldier struggling with a box under fire, no text"
+  ],
+  [
+   "1940s hand pulling a cloth tape tab, no text"
+  ],
+  [
+   "1940s woman writing a letter at a kitchen table, no text"
+  ],
+  [
+   "1940s president's office with a letter on the desk, no text"
+  ],
+  [
+   "things fixed with grey tape, cheerful garage, no text",
+   "things fixed with grey tape, cheerful garage, different angle, close up, no text"
+  ]
+ ],
+ "status": "draft",
+ "queue_pos": 108,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "Sounds of Insomnia; topic reused from Twistory (user allowed repeats); Twistory check 2026-12-22 under 1M views"
+}

@@ -1,0 +1,85 @@
+{
+ "slug": "si122_tuxedo",
+ "title": "The Tuxedo Caused a Scandal",
+ "desc": "Tuxedo Park, a private club town in New York, held its first Autumn Ball in October 1886, where some young men wore tailless dinner jackets in the English style. The jacket became known as the tuxedo.",
+ "tags": [
+  "#shorts",
+  "#didyouknow",
+  "#history",
+  "#facts",
+  "#fashion"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "The tuxedo is named after a town, and it started as a scandal.",
+   "label": null,
+   "fx": "boom"
+  },
+  {
+   "text": "In the eighteen eighties, rich men wore long tailcoats to formal dinners.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "In England, the Prince of Wales liked a shorter jacket for evenings.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Rich Americans brought the style to a private club town called Tuxedo Park.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "In October eighteen eighty-six, the club held its first Autumn Ball.",
+   "label": "1886",
+   "fx": "flash"
+  },
+  {
+   "text": "You see, some young men turned up without tails.",
+   "label": null,
+   "fx": "shake"
+  },
+  {
+   "text": "The papers wrote about the scandal, and the jacket took the town's name.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Now it's worn at weddings and award shows worldwide.",
+   "label": null,
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "black tuxedo jacket on a mannequin, no text"
+  ],
+  [
+   "1880s gentlemen in long tailcoats at a grand dinner, no text"
+  ],
+  [
+   "1880s english prince in a short dinner jacket, no text"
+  ],
+  [
+   "1880s autumn mansions in a private estate, no text"
+  ],
+  [
+   "1880s ballroom with chandeliers, no text"
+  ],
+  [
+   "1880s guests staring at young men in short jackets, no text"
+  ],
+  [
+   "1880s society ladies gossiping behind fans, no text"
+  ],
+  [
+   "groom in a tuxedo at a wedding, no text"
+  ]
+ ],
+ "status": "draft",
+ "queue_pos": 122,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "Sounds of Insomnia; topic reused from Twistory (user allowed repeats); Twistory check 2026-12-22 under 1M views"
+}

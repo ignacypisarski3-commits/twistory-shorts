@@ -1,0 +1,85 @@
+{
+ "slug": "si107_vaseline",
+ "title": "Vaseline Came From Oil Rig Gunk",
+ "desc": "In the 1860s, chemist Robert Chesebrough saw Pennsylvania oil workers use 'rod wax' from pumps on cuts. He purified it and patented Vaseline in 1872, demonstrating it on his own wounds.",
+ "tags": [
+  "#shorts",
+  "#didyouknow",
+  "#history",
+  "#facts",
+  "#inventions"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "Vaseline was made from gunk that clogged oil pumps.",
+   "label": null,
+   "fx": "boom"
+  },
+  {
+   "text": "In the eighteen sixties, young chemist Robert Chesebrough visited Pennsylvania's oil fields.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Workers hated a waxy goo that built up on the pump rods.",
+   "label": null,
+   "fx": "shake"
+  },
+  {
+   "text": "But they rubbed it on cuts and burns.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "You see, Chesebrough spent years purifying it into a clear jelly.",
+   "label": null,
+   "fx": "flash"
+  },
+  {
+   "text": "In eighteen seventy-two, he patented it as Vaseline.",
+   "label": "1872",
+   "fx": null
+  },
+  {
+   "text": "He tested it on his own cuts in front of crowds.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "He claimed he ate a spoonful a day, and lived to ninety-six.",
+   "label": null,
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "small jar of clear jelly beside an oil derrick, no text"
+  ],
+  [
+   "one single 1860s young chemist in a bowler hat at wooden oil derricks, no text"
+  ],
+  [
+   "1860s worker scraping black goo off a pump rod, no text"
+  ],
+  [
+   "1860s oil worker rubbing goo on his hand, no text"
+  ],
+  [
+   "1860s lab with jars of clear jelly, no text"
+  ],
+  [
+   "1870s pharmacy counter with jars, no text"
+  ],
+  [
+   "1870s man showing his bandaged arm to a crowd, no text"
+  ],
+  [
+   "old man smiling holding a spoon, no text"
+  ]
+ ],
+ "status": "draft",
+ "queue_pos": 107,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "Sounds of Insomnia; topic reused from Twistory (user allowed repeats); Twistory check 2026-12-22 under 1M views"
+}

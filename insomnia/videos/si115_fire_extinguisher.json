@@ -1,0 +1,86 @@
+{
+ "slug": "si115_fire_extinguisher",
+ "title": "He Watched Firefighters Fail, Then Fixed It",
+ "desc": "In the early 1800s, English inventor George Manby watched firefighters in Edinburgh fail to reach upper floors. He built a portable pressurised copper extinguisher and patented it in 1818.",
+ "tags": [
+  "#shorts",
+  "#didyouknow",
+  "#history",
+  "#facts",
+  "#inventions"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "The fire extinguisher was invented by a man who watched firefighters fail.",
+   "label": null,
+   "fx": "boom"
+  },
+  {
+   "text": "In the early eighteen hundreds, George Manby was in Edinburgh.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "He watched a building burn while firefighters couldn't reach the upper floors.",
+   "label": null,
+   "fx": "shake"
+  },
+  {
+   "text": "Fires were fought with buckets and big hand pumps on wheels.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "He wanted something one person could carry to the flames.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "You see, he filled a copper tank with liquid and pumped in air under pressure.",
+   "label": null,
+   "fx": "flash"
+  },
+  {
+   "text": "Open the valve, and a jet sprayed out. He patented it in eighteen eighteen.",
+   "label": "1818",
+   "fx": null
+  },
+  {
+   "text": "Now they hang in almost every building.",
+   "label": null,
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "red fire extinguisher spraying at flames, no text"
+  ],
+  [
+   "one single 1810s english gentleman in a top hat on a stone street, no text"
+  ],
+  [
+   "1810s building in flames, firemen with buckets below, no text"
+  ],
+  [
+   "1810s hand pump fire engine with men pumping, no text"
+  ],
+  [
+   "1810s inventor sketching at a desk, no text"
+  ],
+  [
+   "1810s copper cylinder with a valve and nozzle, no text"
+  ],
+  [
+   "1810s man spraying a jet from a copper tank at a fire, no text",
+   "1810s man spraying a jet from a copper tank at a fire, different angle, close up, no text"
+  ],
+  [
+   "fire extinguisher mounted on an office wall, no text"
+  ]
+ ],
+ "status": "draft",
+ "queue_pos": 115,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "Sounds of Insomnia; topic reused from Twistory (user allowed repeats); Twistory check 2026-12-22 under 1M views"
+}

@@ -1,0 +1,87 @@
+{
+ "slug": "si103_bendy_straw",
+ "title": "A Little Girl Inspired the Bendy Straw",
+ "desc": "Early straws were dried rye grass. Marvin Stone patented the paper straw in 1888. Joseph Friedman, seeing his daughter struggle with a straight straw, made a bendable one with a screw and dental floss, patented in 1937.",
+ "tags": [
+  "#shorts",
+  "#didyouknow",
+  "#history",
+  "#facts",
+  "#inventions"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "The bendy straw was invented because a little girl couldn't reach her milkshake.",
+   "label": null,
+   "fx": "boom"
+  },
+  {
+   "text": "In the eighteen hundreds, straws were real straw. Dried rye grass.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "They went soggy and tasted like grass.",
+   "label": null,
+   "fx": "shake"
+  },
+  {
+   "text": "In eighteen eighty-eight, Marvin Stone patented the paper straw.",
+   "label": "1888",
+   "fx": null
+  },
+  {
+   "text": "Decades later, Joseph Friedman watched his daughter struggle at an ice cream shop.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "You see, he pushed a screw into a straw and wrapped floss around it to make ridges.",
+   "label": null,
+   "fx": "flash"
+  },
+  {
+   "text": "Now it could bend. He patented it in nineteen thirty-seven.",
+   "label": "1937",
+   "fx": null
+  },
+  {
+   "text": "Hospitals loved it first, then everyone did.",
+   "label": null,
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "little girl at a soda fountain straining to reach a straw, no text"
+  ],
+  [
+   "1800s glass with a dried grass straw, no text",
+   "1800s glass with a dried grass straw, different angle, close up, no text"
+  ],
+  [
+   "soggy grass straw collapsing in a drink, no text"
+  ],
+  [
+   "one single 1880s man rolling paper into thin tubes, no text"
+  ],
+  [
+   "1930s father and daughter at an ice cream counter, no text"
+  ],
+  [
+   "1930s hands wrapping thread around a paper straw on a screw, no text"
+  ],
+  [
+   "1930s bent paper straw in a milkshake, no text",
+   "1930s bent paper straw in a milkshake, different angle, close up, no text"
+  ],
+  [
+   "colourful bendy straws in a glass, no text"
+  ]
+ ],
+ "status": "draft",
+ "queue_pos": 103,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "Sounds of Insomnia; topic reused from Twistory (user allowed repeats); Twistory check 2026-12-22 under 1M views"
+}

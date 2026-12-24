@@ -1,0 +1,86 @@
+{
+ "slug": "si110_qr_code",
+ "title": "A Board Game Inspired the QR Code",
+ "desc": "In the early 1990s, Masahiro Hara at a Japanese car parts company wanted a code holding more than barcodes. Inspired by the game Go, he designed the QR code with three corner squares, and the company made it free to use.",
+ "tags": [
+  "#shorts",
+  "#didyouknow",
+  "#history",
+  "#facts",
+  "#tech"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "The QR code was inspired by a board game.",
+   "label": null,
+   "fx": "boom"
+  },
+  {
+   "text": "In the early nineteen nineties, Masahiro Hara worked at a Japanese car parts company.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Workers scanned endless barcodes, and each held only a few numbers.",
+   "label": null,
+   "fx": "shake"
+  },
+  {
+   "text": "You see, he played Go at lunch. Black and white stones on a grid.",
+   "label": null,
+   "fx": "flash"
+  },
+  {
+   "text": "That gave him the idea: a square grid of black and white dots.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Three big corner squares let scanners read it from any angle.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "His company decided not to charge anyone to use it.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Now QR codes are everywhere.",
+   "label": null,
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "black and white stones on a go board, close up, no text"
+  ],
+  [
+   "one single 1990s japanese engineer in a factory office, no text"
+  ],
+  [
+   "1990s factory worker scanning many boxes, no text"
+  ],
+  [
+   "1990s office workers playing go at lunch, no text",
+   "1990s office workers playing go at lunch, different angle, close up, no text"
+  ],
+  [
+   "glowing square grid pattern forming, illustration, no text"
+  ],
+  [
+   "square code pattern with three corner squares highlighted, no letters"
+  ],
+  [
+   "1990s executives nodding around a table, no text"
+  ],
+  [
+   "phone scanning a square code on a cafe table, no text"
+  ]
+ ],
+ "status": "draft",
+ "queue_pos": 110,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "Sounds of Insomnia; topic reused from Twistory (user allowed repeats); Twistory check 2026-12-22 under 1M views"
+}

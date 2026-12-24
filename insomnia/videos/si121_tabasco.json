@@ -1,0 +1,85 @@
+{
+ "slug": "si121_tabasco",
+ "title": "Tabasco Was First Sold in Cologne Bottles",
+ "desc": "After the Civil War, Edmund McIlhenny of Avery Island, Louisiana mashed peppers with island salt, aged the mash and added vinegar. Reportedly bottled in used cologne bottles, it first sold in 1869 and is still made there by his family.",
+ "tags": [
+  "#shorts",
+  "#didyouknow",
+  "#history",
+  "#facts",
+  "#food"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "The first Tabasco sauce was sold in cologne bottles.",
+   "label": null,
+   "fx": "boom"
+  },
+  {
+   "text": "After the Civil War, Edmund McIlhenny lived on an island in Louisiana.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Food was bland, and he wanted a kick.",
+   "label": null,
+   "fx": "shake"
+  },
+  {
+   "text": "He grew hot red peppers and mashed them with salt from the island.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Then he aged the mash and mixed it with vinegar.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "You see, he had no proper bottles, so the story goes he used cologne bottles.",
+   "label": null,
+   "fx": "flash"
+  },
+  {
+   "text": "In eighteen sixty-nine, he sold his first batch.",
+   "label": "1869",
+   "fx": null
+  },
+  {
+   "text": "It's still made on that island by the same family.",
+   "label": null,
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "small glass bottle of red hot sauce, no text"
+  ],
+  [
+   "one single 1860s southern gentleman on a lush bayou island, no text"
+  ],
+  [
+   "1860s man frowning at a plain plate, no text"
+  ],
+  [
+   "1860s hands mashing red peppers in a barrel, no text"
+  ],
+  [
+   "1860s wooden barrels ageing in a shed, no text"
+  ],
+  [
+   "1860s small perfume bottles filled with red sauce, no text"
+  ],
+  [
+   "1860s general store selling small red bottles, no text"
+  ],
+  [
+   "red pepper fields on a sunny louisiana island, no text"
+  ]
+ ],
+ "status": "draft",
+ "queue_pos": 121,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "Sounds of Insomnia; topic reused from Twistory (user allowed repeats); Twistory check 2026-12-22 under 1M views"
+}

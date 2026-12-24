@@ -1,0 +1,85 @@
+{
+ "slug": "si111_emoji",
+ "title": "The First Emoji Were Drawn in Weeks",
+ "desc": "In 1999, designer Shigetaka Kurita created 176 emoji for Japanese phones in a few weeks, each on a 12 by 12 pixel grid. The original set is now in New York's Museum of Modern Art.",
+ "tags": [
+  "#shorts",
+  "#didyouknow",
+  "#history",
+  "#facts",
+  "#tech"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "The first emoji were just one hundred and seventy-six tiny pictures.",
+   "label": "176",
+   "fx": "boom"
+  },
+  {
+   "text": "In nineteen ninety-nine, Japanese phones could only send text.",
+   "label": "1999",
+   "fx": null
+  },
+  {
+   "text": "Short messages often sounded cold or rude.",
+   "label": null,
+   "fx": "shake"
+  },
+  {
+   "text": "Young designer Shigetaka Kurita was asked to fix that.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "You see, he had a few weeks, and each picture had to fit in twelve by twelve pixels.",
+   "label": null,
+   "fx": "flash"
+  },
+  {
+   "text": "He drew hearts, weather, food and faces.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "They became a hit in Japan almost overnight.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "His original set now sits in New York's Museum of Modern Art.",
+   "label": null,
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "grid of tiny pixel art icons glowing on an old phone screen, no text"
+  ],
+  [
+   "1999 flip phone with a short text message, no readable text, no text"
+  ],
+  [
+   "1990s person frowning at a phone message, no text"
+  ],
+  [
+   "one single 1990s young japanese designer at a computer, no text"
+  ],
+  [
+   "pixel grid with a tiny heart being drawn, no text"
+  ],
+  [
+   "tiny pixel icons of a heart, sun, umbrella and smiling face, no text"
+  ],
+  [
+   "1990s tokyo street, teenagers laughing at phones, no text"
+  ],
+  [
+   "museum wall displaying tiny pixel icons, no text"
+  ]
+ ],
+ "status": "draft",
+ "queue_pos": 111,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "Sounds of Insomnia; topic reused from Twistory (user allowed repeats); Twistory check 2026-12-22 under 1M views"
+}

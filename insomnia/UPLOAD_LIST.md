@@ -1,6 +1,6 @@
 # Sounds of Insomnia: Shorts ready to upload
 
-99 videos. For each one: download it, upload it in YouTube Studio, paste the title and description, set **No, it's not made for kids**, and schedule it. Two a day (for example 5 PM and 11 PM) matches Twistory.
+122 videos. For each one: download it, upload it in YouTube Studio, paste the title and description, set **No, it's not made for kids**, and schedule it. Two a day (for example 5 PM and 11 PM) matches Twistory.
 
 ## 1. The Window Shape That Saved Air Travel #shorts
 [Download video](https://raw.githubusercontent.com/ignacypisarski3-commits/twistory-shorts/main/insomnia/media/si001_round_windows.mp4)
@@ -891,4 +891,211 @@ General Mills launched CheeriOats in 1941, made by a puffing machine built by a 
 New Orleans dentist Levi Spear Parmly recommended waxed silk thread in the early 1800s. Silk floss was sold from 1882; in World War Two silk went to parachutes, and floss switched to nylon.
 
 #shorts #didyouknow #history #facts #health
+```
+
+## 100. Old Matches Rotted Workers' Jaws #shorts
+[Download video](https://raw.githubusercontent.com/ignacypisarski3-commits/twistory-shorts/main/insomnia/media/si101_safety_match.mp4)
+
+```
+19th-century white phosphorus matches lit on almost anything and poisoned factory workers with 'phossy jaw'. Swedish chemist Gustaf Pasch moved the phosphorus to the box's striking strip, and the Lundström brothers of Jönköping mass-produced safety matches.
+
+#shorts #didyouknow #history #facts #science
+```
+
+## 101. Sticky Notes Came From a Failed Glue #shorts
+[Download video](https://raw.githubusercontent.com/ignacypisarski3-commits/twistory-shorts/main/insomnia/media/si102_sticky_notes.mp4)
+
+```
+In 1968, 3M scientist Spencer Silver made a weak, reusable adhesive. Coworker Art Fry used it for choir hymnal bookmarks. After free samples, the notes went on sale across America by 1980.
+
+#shorts #didyouknow #history #facts #inventions
+```
+
+## 102. A Little Girl Inspired the Bendy Straw #shorts
+[Download video](https://raw.githubusercontent.com/ignacypisarski3-commits/twistory-shorts/main/insomnia/media/si103_bendy_straw.mp4)
+
+```
+Early straws were dried rye grass. Marvin Stone patented the paper straw in 1888. Joseph Friedman, seeing his daughter struggle with a straight straw, made a bendable one with a screw and dental floss, patented in 1937.
+
+#shorts #didyouknow #history #facts #inventions
+```
+
+## 103. George Washington Carver Didn't Invent Peanut Butter #shorts
+[Download video](https://raw.githubusercontent.com/ignacypisarski3-commits/twistory-shorts/main/insomnia/media/si104_peanut_butter.mp4)
+
+```
+Marcellus Edson patented peanut paste in 1884 and Dr John Harvey Kellogg patented a nut butter process in 1895 for patients who struggled to chew. It drew crowds at the 1904 World's Fair; 1920s processing made it smooth and long-lasting.
+
+#shorts #didyouknow #history #facts #food
+```
+
+## 104. Sneakers Are Named for Sneaking #shorts
+[Download video](https://raw.githubusercontent.com/ignacypisarski3-commits/twistory-shorts/main/insomnia/media/si105_sneakers.mp4)
+
+```
+Rubber-soled shoes were nearly silent, and by the 1880s boys called them sneakers. Some prison guards wore them. Keds launched in 1916 and its ads popularized the word.
+
+#shorts #didyouknow #history #facts #fashion
+```
+
+## 105. The Necktie Came From Croatian Soldiers #shorts
+[Download video](https://raw.githubusercontent.com/ignacypisarski3-commits/twistory-shorts/main/insomnia/media/si106_necktie.mp4)
+
+```
+In the 1600s, Croatian soldiers hired by France wore knotted scarves. Parisians called the style 'à la Croate', which became 'cravat'. King Louis XIV adopted it and the cravat evolved into the necktie.
+
+#shorts #didyouknow #history #facts #fashion
+```
+
+## 106. Vaseline Came From Oil Rig Gunk #shorts
+[Download video](https://raw.githubusercontent.com/ignacypisarski3-commits/twistory-shorts/main/insomnia/media/si107_vaseline.mp4)
+
+```
+In the 1860s, chemist Robert Chesebrough saw Pennsylvania oil workers use 'rod wax' from pumps on cuts. He purified it and patented Vaseline in 1872, demonstrating it on his own wounds.
+
+#shorts #didyouknow #history #facts #inventions
+```
+
+## 107. A Mother's Letter Created Duct Tape #shorts
+[Download video](https://raw.githubusercontent.com/ignacypisarski3-commits/twistory-shorts/main/insomnia/media/si108_duct_tape.mp4)
+
+```
+Vesta Stoudt, an Illinois ammunition packer with two sons in the Navy, proposed a strong waterproof cloth tape with a tear tab. Ignored at work, she wrote to President Roosevelt in 1943, and it was quickly approved.
+
+#shorts #didyouknow #history #facts #ww2
+```
+
+## 108. Families Once Shared a Toothpaste Jar #shorts
+[Download video](https://raw.githubusercontent.com/ignacypisarski3-commits/twistory-shorts/main/insomnia/media/si109_toothpaste_tube.mp4)
+
+```
+In the 1800s, tooth paste came in jars families dipped brushes into. Connecticut dentist Washington Sheffield put his toothpaste in collapsible metal tubes like artists' paint, and his family firm still makes toothpaste.
+
+#shorts #didyouknow #history #facts #health
+```
+
+## 109. A Board Game Inspired the QR Code #shorts
+[Download video](https://raw.githubusercontent.com/ignacypisarski3-commits/twistory-shorts/main/insomnia/media/si110_qr_code.mp4)
+
+```
+In the early 1990s, Masahiro Hara at a Japanese car parts company wanted a code holding more than barcodes. Inspired by the game Go, he designed the QR code with three corner squares, and the company made it free to use.
+
+#shorts #didyouknow #history #facts #tech
+```
+
+## 110. The First Emoji Were Drawn in Weeks #shorts
+[Download video](https://raw.githubusercontent.com/ignacypisarski3-commits/twistory-shorts/main/insomnia/media/si111_emoji.mp4)
+
+```
+In 1999, designer Shigetaka Kurita created 176 emoji for Japanese phones in a few weeks, each on a 12 by 12 pixel grid. The original set is now in New York's Museum of Modern Art.
+
+#shorts #didyouknow #history #facts #tech
+```
+
+## 111. Twitter Said No to the Hashtag #shorts
+[Download video](https://raw.githubusercontent.com/ignacypisarski3-commits/twistory-shorts/main/insomnia/media/si112_hashtag.mp4)
+
+```
+In August 2007, designer Chris Messina proposed using the pound sign to group topics on Twitter. He said Twitter told him it was too nerdy. Users adopted it, and Twitter made hashtags clickable in 2009.
+
+#shorts #didyouknow #history #facts #internet
+```
+
+## 112. The Egg Carton Ended an Argument #shorts
+[Download video](https://raw.githubusercontent.com/ignacypisarski3-commits/twistory-shorts/main/insomnia/media/si113_egg_carton.mp4)
+
+```
+In 1911, newspaper editor Joseph Coyle in British Columbia overheard a farmer and hotel owner arguing about broken eggs. He designed a paper carton with a slot for each egg and patented it.
+
+#shorts #didyouknow #history #facts #inventions
+```
+
+## 113. The Bread Clip Was Invented on a Plane #shorts
+[Download video](https://raw.githubusercontent.com/ignacypisarski3-commits/twistory-shorts/main/insomnia/media/si114_bread_clip.mp4)
+
+```
+In the early 1950s, Floyd Paxton reportedly cut a clip from a plastic card on a flight to close a bag of nuts. Back in Washington State, apple packers needed bag closers, and his company Kwik Lok now makes billions.
+
+#shorts #didyouknow #history #facts #inventions
+```
+
+## 114. He Watched Firefighters Fail, Then Fixed It #shorts
+[Download video](https://raw.githubusercontent.com/ignacypisarski3-commits/twistory-shorts/main/insomnia/media/si115_fire_extinguisher.mp4)
+
+```
+In the early 1800s, English inventor George Manby watched firefighters in Edinburgh fail to reach upper floors. He built a portable pressurised copper extinguisher and patented it in 1818.
+
+#shorts #didyouknow #history #facts #inventions
+```
+
+## 115. A Toy Maker Invented the Milk Carton #shorts
+[Download video](https://raw.githubusercontent.com/ignacypisarski3-commits/twistory-shorts/main/insomnia/media/si116_milk_carton.mp4)
+
+```
+Milk once came in heavy glass bottles. Toledo toy factory owner John Van Wormer designed a flat-folding paper milk carton, patented in 1915. By the 1950s cartons were taking over.
+
+#shorts #didyouknow #history #facts #inventions
+```
+
+## 116. Nobody Knows Why It's Called a Hot Dog #shorts
+[Download video](https://raw.githubusercontent.com/ignacypisarski3-commits/twistory-shorts/main/insomnia/media/si117_hot_dog.mp4)
+
+```
+A popular legend says a 1901 cartoonist who couldn't spell dachshund wrote 'hot dog'. No such cartoon has been found, and the term appeared years earlier in a Yale student magazine, possibly as a joke.
+
+#shorts #didyouknow #history #facts #food
+```
+
+## 117. The Cash Register Was Built to Catch Thieves #shorts
+[Download video](https://raw.githubusercontent.com/ignacypisarski3-commits/twistory-shorts/main/insomnia/media/si118_cash_register.mp4)
+
+```
+Dayton saloon owner James Ritty, whose bartenders were stealing, saw a propeller counter on a steamship and built a machine to record sales. He patented Ritty's Incorruptible Cashier in 1879.
+
+#shorts #didyouknow #history #facts #inventions
+```
+
+## 118. The Roller Skate Debut Ended in Broken Glass #shorts
+[Download video](https://raw.githubusercontent.com/ignacypisarski3-commits/twistory-shorts/main/insomnia/media/si119_roller_skates.mp4)
+
+```
+Belgian inventor John Joseph Merlin, living in London in the 1700s, built inline wheeled boots. He rolled into a masked ball playing a violin, couldn't stop or turn, and smashed a large mirror.
+
+#shorts #didyouknow #history #facts #history
+```
+
+## 119. Ten-Pin Bowling May Come From a Loophole #shorts
+[Download video](https://raw.githubusercontent.com/ignacypisarski3-commits/twistory-shorts/main/insomnia/media/si120_bowling.mp4)
+
+```
+Americans played ninepins in taverns in the early 1800s. Connecticut banned ninepin alleys in 1841 over gambling. A popular story says owners added a tenth pin to dodge the law; historians are unsure.
+
+#shorts #didyouknow #history #facts #sports
+```
+
+## 120. Tabasco Was First Sold in Cologne Bottles #shorts
+[Download video](https://raw.githubusercontent.com/ignacypisarski3-commits/twistory-shorts/main/insomnia/media/si121_tabasco.mp4)
+
+```
+After the Civil War, Edmund McIlhenny of Avery Island, Louisiana mashed peppers with island salt, aged the mash and added vinegar. Reportedly bottled in used cologne bottles, it first sold in 1869 and is still made there by his family.
+
+#shorts #didyouknow #history #facts #food
+```
+
+## 121. The Tuxedo Caused a Scandal #shorts
+[Download video](https://raw.githubusercontent.com/ignacypisarski3-commits/twistory-shorts/main/insomnia/media/si122_tuxedo.mp4)
+
+```
+Tuxedo Park, a private club town in New York, held its first Autumn Ball in October 1886, where some young men wore tailless dinner jackets in the English style. The jacket became known as the tuxedo.
+
+#shorts #didyouknow #history #facts #fashion
+```
+
+## 122. A Dog's Walk Invented Velcro #shorts
+[Download video](https://raw.githubusercontent.com/ignacypisarski3-commits/twistory-shorts/main/insomnia/media/si124_velcro.mp4)
+
+```
+In 1941, Swiss engineer George de Mestral found burdock burrs stuck to his dog after a walk. Under a microscope he saw tiny hooks catching loops, which led to Velcro, patented in the 1950s. The name blends velours and crochet.
+
+#shorts #didyouknow #history #facts #inventions
 ```

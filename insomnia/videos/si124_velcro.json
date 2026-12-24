@@ -1,0 +1,85 @@
+{
+ "slug": "si124_velcro",
+ "title": "A Dog's Walk Invented Velcro",
+ "desc": "In 1941, Swiss engineer George de Mestral found burdock burrs stuck to his dog after a walk. Under a microscope he saw tiny hooks catching loops, which led to Velcro, patented in the 1950s. The name blends velours and crochet.",
+ "tags": [
+  "#shorts",
+  "#didyouknow",
+  "#history",
+  "#facts",
+  "#inventions"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "Velcro was invented because of a dog's walk.",
+   "label": null,
+   "fx": "boom"
+  },
+  {
+   "text": "In nineteen forty-one, Swiss engineer George de Mestral went hiking with his dog.",
+   "label": "1941",
+   "fx": null
+  },
+  {
+   "text": "Back home, both were covered in prickly burrs.",
+   "label": null,
+   "fx": "shake"
+  },
+  {
+   "text": "He put one under a microscope.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "You see, it was covered in tiny hooks that caught on loops of fabric and fur.",
+   "label": null,
+   "fx": "flash"
+  },
+  {
+   "text": "He spent years copying it in fabric.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "He named it Velcro, from velours and crochet.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Now it's on shoes, jackets and even spacesuits.",
+   "label": null,
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "hairy dog covered in prickly burrs on a mountain trail, no text"
+  ],
+  [
+   "one single 1940s swiss man hiking in the alps with a dog, no text"
+  ],
+  [
+   "1940s man picking burrs off his trousers and the dog, no text"
+  ],
+  [
+   "1940s man looking into a brass microscope, no text"
+  ],
+  [
+   "magnified plastic hooks and fabric loops, scientific illustration, no text"
+  ],
+  [
+   "1950s workshop with strips of fabric and looms, no text"
+  ],
+  [
+   "strip of hook and loop fastener being pulled apart, no text"
+  ],
+  [
+   "astronaut glove with a hook and loop patch, no text"
+  ]
+ ],
+ "status": "draft",
+ "queue_pos": 124,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "Sounds of Insomnia new topic; YouTube search 2026-12-24: top similar video 28K views (under 1M)"
+}

@@ -1,0 +1,86 @@
+{
+ "slug": "si120_bowling",
+ "title": "Ten-Pin Bowling May Come From a Loophole",
+ "desc": "Americans played ninepins in taverns in the early 1800s. Connecticut banned ninepin alleys in 1841 over gambling. A popular story says owners added a tenth pin to dodge the law; historians are unsure.",
+ "tags": [
+  "#shorts",
+  "#didyouknow",
+  "#history",
+  "#facts",
+  "#sports"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "Bowling might have ten pins because of a ban.",
+   "label": null,
+   "fx": "boom"
+  },
+  {
+   "text": "In the early eighteen hundreds, Americans played ninepins in taverns.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "And they bet on it.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Lawmakers said it led to gambling and drinking.",
+   "label": null,
+   "fx": "shake"
+  },
+  {
+   "text": "In eighteen forty-one, Connecticut banned ninepin alleys.",
+   "label": "1841",
+   "fx": null
+  },
+  {
+   "text": "You see, the story goes owners found a loophole. The law said nine pins.",
+   "label": null,
+   "fx": "flash"
+  },
+  {
+   "text": "So they added a tenth.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Historians aren't sure, but ten pins became the standard.",
+   "label": null,
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "bowling ball crashing into ten pins, no text"
+  ],
+  [
+   "1800s tavern with men bowling at nine pins, no text"
+  ],
+  [
+   "1800s men handing over coins at a bowling lane, no text"
+  ],
+  [
+   "1800s stern lawmakers in a meeting hall, no text"
+  ],
+  [
+   "1840s sheriff closing a tavern bowling alley, no text"
+  ],
+  [
+   "1840s tavern owner grinning, holding a tenth pin, no text",
+   "1840s tavern owner grinning, holding a tenth pin, different angle, close up, no text"
+  ],
+  [
+   "ten wooden pins arranged in a triangle, no text"
+  ],
+  [
+   "modern bowling alley with glowing lanes, no text"
+  ]
+ ],
+ "status": "draft",
+ "queue_pos": 120,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "Sounds of Insomnia; topic reused from Twistory (user allowed repeats); Twistory check 2026-12-22 under 1M views"
+}

@@ -1,0 +1,85 @@
+{
+ "slug": "si114_bread_clip",
+ "title": "The Bread Clip Was Invented on a Plane",
+ "desc": "In the early 1950s, Floyd Paxton reportedly cut a clip from a plastic card on a flight to close a bag of nuts. Back in Washington State, apple packers needed bag closers, and his company Kwik Lok now makes billions.",
+ "tags": [
+  "#shorts",
+  "#didyouknow",
+  "#history",
+  "#facts",
+  "#inventions"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "The little clip on your bread bag was invented on an airplane.",
+   "label": null,
+   "fx": "boom"
+  },
+  {
+   "text": "In the early nineteen fifties, Floyd Paxton was eating nuts on a flight.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "He wanted to save some, but couldn't close the bag.",
+   "label": null,
+   "fx": "shake"
+  },
+  {
+   "text": "The story goes he cut a clip from a plastic card with his pocketknife.",
+   "label": null,
+   "fx": "flash"
+  },
+  {
+   "text": "It snapped on and held the bag shut.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "You see, back home, apple packers needed a fast way to close bags.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "His clip was perfect, and bakeries soon used it too.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Now his family's company makes billions every year.",
+   "label": null,
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "plastic clip closing a bread bag, close up, no text"
+  ],
+  [
+   "one single 1950s man eating nuts in an airplane seat, no text"
+  ],
+  [
+   "1950s open bag of nuts spilling on a tray, no text"
+  ],
+  [
+   "1950s hands cutting a small shape from a plastic card, no text"
+  ],
+  [
+   "clip snapping onto a bag, no text"
+  ],
+  [
+   "1950s orchard packing shed with bags of apples, no text"
+  ],
+  [
+   "1950s bakery workers clipping bread bags, no text"
+  ],
+  [
+   "pile of colourful bread clips, no text"
+  ]
+ ],
+ "status": "draft",
+ "queue_pos": 114,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "Sounds of Insomnia; topic reused from Twistory (user allowed repeats); Twistory check 2026-12-22 under 1M views"
+}

@@ -1,0 +1,86 @@
+{
+ "slug": "si106_necktie",
+ "title": "The Necktie Came From Croatian Soldiers",
+ "desc": "In the 1600s, Croatian soldiers hired by France wore knotted scarves. Parisians called the style 'à la Croate', which became 'cravat'. King Louis XIV adopted it and the cravat evolved into the necktie.",
+ "tags": [
+  "#shorts",
+  "#didyouknow",
+  "#history",
+  "#facts",
+  "#fashion"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "The necktie exists because of Croatian soldiers.",
+   "label": null,
+   "fx": "boom"
+  },
+  {
+   "text": "In the sixteen hundreds, France hired soldiers from Croatia.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "They wore colourful scarves knotted around their necks.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Parisians loved the look.",
+   "label": null,
+   "fx": "flash"
+  },
+  {
+   "text": "You see, they called it à la Croate. In the Croatian style.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Croate turned into the word cravat.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Young King Louis the Fourteenth wore one, and Europe copied him.",
+   "label": null,
+   "fx": "shake"
+  },
+  {
+   "text": "Over centuries, the cravat became the necktie.",
+   "label": null,
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "silk necktie being knotted, close up, no text"
+  ],
+  [
+   "1600s soldiers marching into paris, no text"
+  ],
+  [
+   "1600s croatian soldier with a red neck scarf, no text"
+  ],
+  [
+   "1600s french nobles admiring soldiers' scarves, no text"
+  ],
+  [
+   "1600s tailor tying a scarf on a nobleman, no text",
+   "1600s tailor tying a scarf on a nobleman, different angle, close up, no text"
+  ],
+  [
+   "1600s fabric shop with silk scarves, no text"
+  ],
+  [
+   "1600s young french king in a lace cravat at a palace, no text"
+  ],
+  [
+   "row of modern neckties on a rack, no text"
+  ]
+ ],
+ "status": "draft",
+ "queue_pos": 106,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "Sounds of Insomnia; topic reused from Twistory (user allowed repeats); Twistory check 2026-12-22 under 1M views"
+}

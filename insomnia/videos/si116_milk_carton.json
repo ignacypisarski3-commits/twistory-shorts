@@ -1,0 +1,85 @@
+{
+ "slug": "si116_milk_carton",
+ "title": "A Toy Maker Invented the Milk Carton",
+ "desc": "Milk once came in heavy glass bottles. Toledo toy factory owner John Van Wormer designed a flat-folding paper milk carton, patented in 1915. By the 1950s cartons were taking over.",
+ "tags": [
+  "#shorts",
+  "#didyouknow",
+  "#history",
+  "#facts",
+  "#inventions"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "The milk carton was invented by a toy maker.",
+   "label": null,
+   "fx": "boom"
+  },
+  {
+   "text": "A hundred years ago, milk came in heavy glass bottles.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "They broke, and had to be collected, washed and refilled.",
+   "label": null,
+   "fx": "shake"
+  },
+  {
+   "text": "John Van Wormer owned a toy factory in Ohio.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "You see, he designed a paper box that came flat and folded into a carton.",
+   "label": null,
+   "fx": "flash"
+  },
+  {
+   "text": "He got his patent in nineteen fifteen.",
+   "label": "1915",
+   "fx": null
+  },
+  {
+   "text": "Dairies were slow to switch, but by the fifties cartons took over.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Thank a toy maker next time you pour milk.",
+   "label": null,
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "paper milk carton on a kitchen table, no text"
+  ],
+  [
+   "1910s milkman carrying glass bottles, no text"
+  ],
+  [
+   "1910s broken milk bottle on a doorstep, no text"
+  ],
+  [
+   "one single 1910s toy factory owner among wooden toys, no text"
+  ],
+  [
+   "1910s hands folding a flat paper carton, no text"
+  ],
+  [
+   "1910s patent drawing of a carton, no text"
+  ],
+  [
+   "1950s supermarket fridge full of milk cartons, no text"
+  ],
+  [
+   "milk pouring from a carton into a glass, no text"
+  ]
+ ],
+ "status": "draft",
+ "queue_pos": 116,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "Sounds of Insomnia; topic reused from Twistory (user allowed repeats); Twistory check 2026-12-22 under 1M views"
+}

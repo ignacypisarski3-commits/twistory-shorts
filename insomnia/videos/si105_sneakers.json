@@ -1,0 +1,86 @@
+{
+ "slug": "si105_sneakers",
+ "title": "Sneakers Are Named for Sneaking",
+ "desc": "Rubber-soled shoes were nearly silent, and by the 1880s boys called them sneakers. Some prison guards wore them. Keds launched in 1916 and its ads popularized the word.",
+ "tags": [
+  "#shorts",
+  "#didyouknow",
+  "#history",
+  "#facts",
+  "#fashion"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "Sneakers got their name because you could sneak up on people.",
+   "label": null,
+   "fx": "boom"
+  },
+  {
+   "text": "In the eighteen hundreds, shoes had hard soles that clacked on floors.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Then came rubber soles. Soft, bouncy, almost silent.",
+   "label": null,
+   "fx": "flash"
+  },
+  {
+   "text": "By the eighteen eighties, boys called them sneakers.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "You see, some prison guards even wore them, so inmates couldn't hear them coming.",
+   "label": null,
+   "fx": "shake"
+  },
+  {
+   "text": "In nineteen sixteen, a rubber company launched canvas shoes called Keds.",
+   "label": "1916",
+   "fx": null
+  },
+  {
+   "text": "Their ads made the word famous.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Today some sneakers sell for thousands of dollars.",
+   "label": null,
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "canvas sneakers tiptoeing down a dark hallway, no text"
+  ],
+  [
+   "1800s leather shoes clacking on a wooden floor, no text"
+  ],
+  [
+   "close up of a rubber shoe sole, no text",
+   "close up of a rubber shoe sole, different angle, close up, no text"
+  ],
+  [
+   "1880s boys sneaking up behind a teacher, no text"
+  ],
+  [
+   "1900s prison guard creeping along a corridor, no text"
+  ],
+  [
+   "1910s shoe store with canvas shoes, no text"
+  ],
+  [
+   "1910s children running in canvas shoes, no text"
+  ],
+  [
+   "rare sneakers displayed in a glass case, no text"
+  ]
+ ],
+ "status": "draft",
+ "queue_pos": 105,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "Sounds of Insomnia; topic reused from Twistory (user allowed repeats); Twistory check 2026-12-22 under 1M views"
+}

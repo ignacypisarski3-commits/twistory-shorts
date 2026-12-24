@@ -1,0 +1,85 @@
+{
+ "slug": "si109_toothpaste_tube",
+ "title": "Families Once Shared a Toothpaste Jar",
+ "desc": "In the 1800s, tooth paste came in jars families dipped brushes into. Connecticut dentist Washington Sheffield put his toothpaste in collapsible metal tubes like artists' paint, and his family firm still makes toothpaste.",
+ "tags": [
+  "#shorts",
+  "#didyouknow",
+  "#history",
+  "#facts",
+  "#health"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "Toothpaste used to come in a jar, and the whole family dipped in.",
+   "label": null,
+   "fx": "boom"
+  },
+  {
+   "text": "For centuries people cleaned teeth with powders of chalk or salt.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "By the eighteen hundreds, you could buy paste in little jars.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Dipping wet brushes in a shared pot wasn't very clean.",
+   "label": null,
+   "fx": "shake"
+  },
+  {
+   "text": "Washington Sheffield was a Connecticut dentist who made his own toothpaste.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "You see, artists had metal paint tubes you could squeeze.",
+   "label": null,
+   "fx": "flash"
+  },
+  {
+   "text": "Sheffield put his toothpaste in tubes like that.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "The jar disappeared, and his family company still makes toothpaste.",
+   "label": null,
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "1800s ceramic jar of paste with several toothbrushes dipping in, no text"
+  ],
+  [
+   "1700s man rubbing powder on his teeth, no text"
+  ],
+  [
+   "1800s pharmacy with small ceramic jars, no text"
+  ],
+  [
+   "family of four dipping brushes in one jar, no text"
+  ],
+  [
+   "one single 1880s dentist mixing paste, no text"
+  ],
+  [
+   "1880s artist squeezing paint from a metal tube, no text"
+  ],
+  [
+   "1880s metal toothpaste tube being squeezed, no text"
+  ],
+  [
+   "modern toothbrush with paste on a bathroom sink, no text"
+  ]
+ ],
+ "status": "draft",
+ "queue_pos": 109,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "Sounds of Insomnia; topic reused from Twistory (user allowed repeats); Twistory check 2026-12-22 under 1M views"
+}
