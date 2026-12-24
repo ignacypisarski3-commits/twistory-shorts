@@ -1,0 +1,86 @@
+{
+ "slug": "si050_paperclip",
+ "title": "A Paperclip Could Get You Arrested",
+ "desc": "During the German occupation of Norway in World War Two, Norwegians wore paperclips on their jackets as a quiet symbol of unity after national symbols were banned. Later, wearing one could bring trouble.",
+ "tags": [
+  "#shorts",
+  "#didyouknow",
+  "#history",
+  "#facts",
+  "#ww2"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "During World War Two, wearing a paperclip could get you in trouble.",
+   "label": null,
+   "fx": "boom"
+  },
+  {
+   "text": "In nineteen forty, Germany occupied Norway.",
+   "label": "1940",
+   "fx": null
+  },
+  {
+   "text": "Norwegians were banned from wearing pins with their king's initials or national symbols.",
+   "label": null,
+   "fx": "shake"
+  },
+  {
+   "text": "So they picked something nobody would notice. A paperclip.",
+   "label": null,
+   "fx": "flash"
+  },
+  {
+   "text": "It meant, we stick together.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "You see, the occupiers eventually caught on.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "And a simple paperclip became dangerous to wear.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Norway later even built a giant paperclip statue.",
+   "label": null,
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "silver paperclip pinned to a coat lapel, close up, no text"
+  ],
+  [
+   "1940s snowy norwegian town with soldiers marching, no text"
+  ],
+  [
+   "1940s soldier pointing at a man's coat badge, no text"
+  ],
+  [
+   "1940s hand clipping a paperclip onto a jacket, no text",
+   "1940s hand clipping a paperclip onto a jacket, different angle, close up, no text"
+  ],
+  [
+   "1940s norwegian townspeople with paperclips on their coats, quietly smiling, no text"
+  ],
+  [
+   "1940s soldiers questioning a man on a street, no text"
+  ],
+  [
+   "1940s worried woman hiding a paperclip in her hand, no text"
+  ],
+  [
+   "giant metal paperclip sculpture in a snowy park, no text"
+  ]
+ ],
+ "status": "draft",
+ "queue_pos": 50,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "Sounds of Insomnia; topic reused from Twistory (user allowed repeats); Twistory check 2026-12-22 under 1M views"
+}

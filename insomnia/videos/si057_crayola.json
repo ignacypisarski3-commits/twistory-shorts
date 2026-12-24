@@ -1,0 +1,85 @@
+{
+ "slug": "si057_crayola",
+ "title": "Crayola Means Oily Chalk",
+ "desc": "Binney & Smith began selling wax crayons in 1903 in an eight-color box for a nickel. Alice Binney, a former schoolteacher, coined Crayola from French 'craie' (chalk) and 'oleaginous' (oily).",
+ "tags": [
+  "#shorts",
+  "#didyouknow",
+  "#history",
+  "#facts",
+  "#art"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "Crayola is a made-up word, invented by a schoolteacher.",
+   "label": null,
+   "fx": "boom"
+  },
+  {
+   "text": "Binney and Smith made black pigment and chalk.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "In nineteen oh three, they started selling wax crayons for kids.",
+   "label": "1903",
+   "fx": null
+  },
+  {
+   "text": "The first box had eight colours and cost a nickel.",
+   "label": null,
+   "fx": "flash"
+  },
+  {
+   "text": "Edwin Binney's wife Alice, a former teacher, named them.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "She mixed craie, French for chalk, with oleaginous, meaning oily.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "You see, Crayola literally means oily chalk.",
+   "label": null,
+   "fx": "shake"
+  },
+  {
+   "text": "Those first eight colours are still in the box today.",
+   "label": null,
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "box of eight colorful wax crayons on a desk, no text"
+  ],
+  [
+   "1900s factory with sacks of black powder and chalk sticks, no text"
+  ],
+  [
+   "1900s children drawing with crayons at school desks, no text"
+  ],
+  [
+   "1900s small box of eight crayons next to a nickel coin, no text"
+  ],
+  [
+   "one single 1900s woman schoolteacher smiling at a desk, no text"
+  ],
+  [
+   "chalk stick and oil drop side by side, illustration, no text"
+  ],
+  [
+   "close up of a wax crayon drawing a bright line, no text"
+  ],
+  [
+   "child holding up a colorful drawing, no text"
+  ]
+ ],
+ "status": "draft",
+ "queue_pos": 57,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "Sounds of Insomnia; topic reused from Twistory (user allowed repeats); Twistory check 2026-12-22 under 1M views"
+}

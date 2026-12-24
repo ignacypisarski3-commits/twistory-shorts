@@ -1,0 +1,88 @@
+{
+ "slug": "si046_semmelweis",
+ "title": "The Doctor Mocked for Saying Wash Your Hands",
+ "desc": "In 1847 Ignaz Semmelweis in Vienna found that doctors coming from autopsies spread deadly infection to mothers. Chlorine handwashing cut deaths sharply, but colleagues rejected him and he died in an asylum.",
+ "tags": [
+  "#shorts",
+  "#didyouknow",
+  "#history",
+  "#facts",
+  "#medicine"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "In eighteen forty-seven, a doctor found a way to save thousands of lives, and was mocked for it.",
+   "label": "1847",
+   "fx": "boom"
+  },
+  {
+   "text": "Ignaz Semmelweis worked at a Vienna hospital with two maternity wards.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "In the midwives' ward, few mothers died. In the doctors' ward, more than twice as many.",
+   "label": null,
+   "fx": "shake"
+  },
+  {
+   "text": "Then a friend died after being cut during an autopsy, with the same symptoms as the mothers.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "You see, doctors went straight from autopsies to delivering babies, without washing.",
+   "label": null,
+   "fx": "flash"
+  },
+  {
+   "text": "He made everyone scrub with chlorine, and deaths fell to around one or two percent.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Other doctors were offended. A gentleman's hands are clean, one said.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "He lost his job and died in an asylum. Only later did the world admit he was right.",
+   "label": null,
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "1840s doctor washing his hands in a basin, others laughing behind him, no text"
+  ],
+  [
+   "one single 1840s hungarian doctor in a long coat in a hospital ward, no text"
+  ],
+  [
+   "1840s two hospital wards side by side, one bright one gloomy, no text",
+   "1840s two hospital wards side by side, one bright one gloomy, different angle, close up, no text"
+  ],
+  [
+   "1840s doctors around a covered body in a dim autopsy room, no text"
+  ],
+  [
+   "1840s doctor walking from a morgue into a maternity ward with dirty hands, no text"
+  ],
+  [
+   "1840s doctors scrubbing hands at basins, no text"
+  ],
+  [
+   "1840s proud doctors in top hats sneering, no text",
+   "1840s proud doctors in top hats sneering, different angle, close up, no text"
+  ],
+  [
+   "statue of a doctor in a park, warm sunlight, no text",
+   "statue of a doctor in a park, warm sunlight, different angle, close up, no text"
+  ]
+ ],
+ "status": "draft",
+ "queue_pos": 46,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "Sounds of Insomnia; topic reused from Twistory (user allowed repeats); Twistory check 2026-12-22 under 1M views"
+}

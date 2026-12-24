@@ -1,0 +1,86 @@
+{
+ "slug": "si049_dancing_plague",
+ "title": "The City That Couldn't Stop Dancing",
+ "desc": "In July 1518, Frau Troffea began dancing in the streets of Strasbourg, and dozens joined. Doctors prescribed more dancing, so the city built a stage and hired musicians. It backfired, and dancing was eventually banned.",
+ "tags": [
+  "#shorts",
+  "#didyouknow",
+  "#history",
+  "#facts",
+  "#history"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "In fifteen eighteen, a city tried to cure an epidemic by throwing a party.",
+   "label": "1518",
+   "fx": "boom"
+  },
+  {
+   "text": "One July day, a woman stepped into the street and began to dance. No music.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "She couldn't stop for days.",
+   "label": null,
+   "fx": "shake"
+  },
+  {
+   "text": "Then neighbours joined, until dozens were dancing day and night.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "You see, the doctors said the cure was to dance even more.",
+   "label": null,
+   "fx": "flash"
+  },
+  {
+   "text": "So the city built a stage and hired musicians.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Even more people joined, and some collapsed from exhaustion.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Finally, the city banned dancing, and the strangest epidemic in history faded away.",
+   "label": null,
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "1500s medieval square full of people dancing wildly, no text"
+  ],
+  [
+   "one single 1500s woman dancing alone in a medieval street, people staring, no text",
+   "one single 1500s woman dancing alone in a medieval street, people staring, different angle, close up, no text"
+  ],
+  [
+   "exhausted medieval woman still dancing at night by torchlight, no text"
+  ],
+  [
+   "1500s crowd dancing in a cobbled square, no text"
+  ],
+  [
+   "1500s doctors in robes and hats pointing at dancers, no text"
+  ],
+  [
+   "1500s musicians playing on a wooden stage, crowd dancing, no text"
+  ],
+  [
+   "1500s dancers collapsing on the ground, no text"
+  ],
+  [
+   "quiet empty medieval square at dawn, no text"
+  ]
+ ],
+ "status": "draft",
+ "queue_pos": 49,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "Sounds of Insomnia; topic reused from Twistory (user allowed repeats); Twistory check 2026-12-22 under 1M views"
+}

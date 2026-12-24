@@ -1,0 +1,86 @@
+{
+ "slug": "si047_sandy_island",
+ "title": "The Island That Was Never There",
+ "desc": "Sandy Island appeared on maps and Google Earth between Australia and New Caledonia, probably from an 1876 whaling report. In 2012, Australian scientists sailed there and found only deep ocean.",
+ "tags": [
+  "#shorts",
+  "#didyouknow",
+  "#history",
+  "#facts",
+  "#maps"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "For over a hundred years, maps showed an island that didn't exist.",
+   "label": null,
+   "fx": "boom"
+  },
+  {
+   "text": "It was called Sandy Island, in the Pacific between Australia and New Caledonia.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "It appeared in atlases, and even on satellite maps.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "In twenty twelve, Australian scientists sailing nearby noticed their charts showed deep water.",
+   "label": "2012",
+   "fx": null
+  },
+  {
+   "text": "You see, they sailed to the spot to check.",
+   "label": null,
+   "fx": "flash"
+  },
+  {
+   "text": "There was nothing. Just ocean, over a kilometre deep.",
+   "label": null,
+   "fx": "shake"
+  },
+  {
+   "text": "It was probably first reported by a whaling ship in eighteen seventy-six, and mapmakers kept copying it.",
+   "label": "1876",
+   "fx": null
+  },
+  {
+   "text": "So scientists had to officially un-discover an island.",
+   "label": null,
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "old sea chart with a small island drawn in the middle of the ocean, no text"
+  ],
+  [
+   "globe turned to the south pacific, small island marked, no text"
+  ],
+  [
+   "computer screen showing a dark island shape on a satellite map, no text"
+  ],
+  [
+   "modern research ship on a calm ocean, scientists checking a screen, no text"
+  ],
+  [
+   "research ship's crew looking out at empty ocean through binoculars, no text"
+  ],
+  [
+   "endless empty blue ocean under a clear sky, no text",
+   "endless empty blue ocean under a clear sky, different angle, close up, no text"
+  ],
+  [
+   "1870s whaling ship crew pointing at the horizon, no text"
+  ],
+  [
+   "hand erasing an island from an old map, no text"
+  ]
+ ],
+ "status": "draft",
+ "queue_pos": 47,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "Sounds of Insomnia; topic reused from Twistory (user allowed repeats); Twistory check 2026-12-22 under 1M views"
+}

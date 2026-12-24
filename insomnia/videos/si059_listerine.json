@@ -1,0 +1,87 @@
+{
+ "slug": "si059_listerine",
+ "title": "Listerine Made Bad Breath Sound Like a Disease",
+ "desc": "Listerine was created in 1879 as a surgical antiseptic named after Joseph Lister. In the 1920s, ads popularized the medical term halitosis, including the 'always a bridesmaid, never a bride' ad, and sales soared.",
+ "tags": [
+  "#shorts",
+  "#didyouknow",
+  "#history",
+  "#facts",
+  "#marketing"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "Listerine wasn't made for bad breath. It was a surgical antiseptic.",
+   "label": null,
+   "fx": "boom"
+  },
+  {
+   "text": "In eighteen seventy-nine, a Saint Louis doctor made a germ killer for operations.",
+   "label": "1879",
+   "fx": null
+  },
+  {
+   "text": "He named it after Joseph Lister, the pioneer of clean surgery.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "For years it was sold for floors, feet and more.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "You see, in the nineteen twenties, they made people afraid of one word. Halitosis.",
+   "label": null,
+   "fx": "flash"
+  },
+  {
+   "text": "Ads made bad breath sound like a disease that ruined lives.",
+   "label": null,
+   "fx": "shake"
+  },
+  {
+   "text": "One showed a woman who was always a bridesmaid, never a bride.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Sales exploded, and the world started worrying about breath.",
+   "label": null,
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "old glass bottle of amber liquid on a surgeon's tray, no text",
+   "old glass bottle of amber liquid on a surgeon's tray, no text, different angle, close up"
+  ],
+  [
+   "one single 1870s doctor mixing liquid in a lab, no text"
+  ],
+  [
+   "1870s victorian surgeon with mutton chops in an operating room, no text"
+  ],
+  [
+   "1900s woman mopping a floor with a bottle beside her, no text"
+  ],
+  [
+   "1920s magazine advert with a worried woman, no readable text, no text",
+   "1920s magazine advert with a worried woman, no readable text, different angle, close up, no text"
+  ],
+  [
+   "1920s couple turning away from each other at a party, no text"
+  ],
+  [
+   "1920s sad bridesmaid holding flowers at a wedding, no text"
+  ],
+  [
+   "modern bathroom shelf with mouthwash bottles, no text"
+  ]
+ ],
+ "status": "draft",
+ "queue_pos": 59,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "Sounds of Insomnia; topic reused from Twistory (user allowed repeats); Twistory check 2026-12-22 under 1M views"
+}

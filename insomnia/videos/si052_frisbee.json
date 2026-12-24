@@ -1,0 +1,85 @@
+{
+ "slug": "si052_frisbee",
+ "title": "The Frisbee Is Named After a Bakery",
+ "desc": "William Frisbie opened the Frisbie Pie Company in Connecticut in 1871. Students threw its empty pie tins. Wham-O sold Fred Morrison's plastic disc as the Pluto Platter, then renamed it Frisbee.",
+ "tags": [
+  "#shorts",
+  "#didyouknow",
+  "#history",
+  "#facts",
+  "#sports"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "The Frisbee is named after a pie company.",
+   "label": null,
+   "fx": "boom"
+  },
+  {
+   "text": "In eighteen seventy-one, William Frisbie opened a bakery in Connecticut.",
+   "label": "1871",
+   "fx": null
+  },
+  {
+   "text": "His pies came in light metal tins.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "College students found the empty tins could fly.",
+   "label": null,
+   "fx": "flash"
+  },
+  {
+   "text": "They shouted the company's name as a warning.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Decades later, a toy company sold a plastic flying disc called the Pluto Platter.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "You see, they heard what students called it, and renamed it Frisbee.",
+   "label": null,
+   "fx": "shake"
+  },
+  {
+   "text": "The bakery is long gone, but every throw still shouts its name.",
+   "label": null,
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "metal pie tin flying through the air over a college lawn, no text"
+  ],
+  [
+   "one single 1870s baker in front of a small bakery with pies in the window, no text"
+  ],
+  [
+   "1870s stack of pies in thin metal tins, no text"
+  ],
+  [
+   "1900s college students throwing a pie tin on a lawn, no text"
+  ],
+  [
+   "1900s student ducking a flying tin, laughing, no text"
+  ],
+  [
+   "1950s plastic flying disc in a toy shop, no text"
+  ],
+  [
+   "1950s executives laughing in a meeting, no text"
+  ],
+  [
+   "dog leaping to catch a flying disc at sunset, no text"
+  ]
+ ],
+ "status": "draft",
+ "queue_pos": 52,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "Sounds of Insomnia; topic reused from Twistory (user allowed repeats); Twistory check 2026-12-22 under 1M views"
+}

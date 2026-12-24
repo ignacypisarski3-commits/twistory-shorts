@@ -1,0 +1,86 @@
+{
+ "slug": "si058_jacuzzi",
+ "title": "The Jacuzzi Was Made for a Boy in Pain",
+ "desc": "Candido Jacuzzi, whose son Kenneth had rheumatoid arthritis, adapted a pump to turn the family bathtub into a whirlpool for home hydrotherapy. It went on sale in 1956.",
+ "tags": [
+  "#shorts",
+  "#didyouknow",
+  "#history",
+  "#facts",
+  "#inventions"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "The Jacuzzi wasn't invented for parties. It was for a little boy in pain.",
+   "label": null,
+   "fx": "boom"
+  },
+  {
+   "text": "The Jacuzzi brothers were Italian immigrants in California who built farm pumps.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Candido Jacuzzi's young son Kenneth had rheumatoid arthritis.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "His treatment was hydrotherapy, at a hospital far from home.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "You see, Candido realized the machine was basically a water pump.",
+   "label": null,
+   "fx": "flash"
+  },
+  {
+   "text": "So he built a small pump to turn the family bathtub into a whirlpool.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "In nineteen fifty-six, it went on sale to the public.",
+   "label": "1956",
+   "fx": "shake"
+  },
+  {
+   "text": "Later it became the hot tub, and Kenneth went on to run the company.",
+   "label": null,
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "bubbling whirlpool bath, warm light, no text",
+   "bubbling whirlpool bath, warm light, different angle, close up, no text"
+  ],
+  [
+   "1940s brothers in overalls beside farm water pumps, no text"
+  ],
+  [
+   "1940s young boy with a blanket looking sad by a window, no text"
+  ],
+  [
+   "1940s hospital whirlpool tank with a nurse, no text"
+  ],
+  [
+   "1940s father studying a hospital pump, no text"
+  ],
+  [
+   "1940s family bathroom, bathtub bubbling with jets, no text"
+  ],
+  [
+   "1950s store display of a bathtub pump, no text"
+  ],
+  [
+   "modern hot tub on a deck at sunset, no text"
+  ]
+ ],
+ "status": "draft",
+ "queue_pos": 58,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "Sounds of Insomnia; topic reused from Twistory (user allowed repeats); Twistory check 2026-12-22 under 1M views"
+}

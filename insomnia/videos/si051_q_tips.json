@@ -1,0 +1,89 @@
+{
+ "slug": "si051_q_tips",
+ "title": "Q-Tips Had a Very Different First Name",
+ "desc": "In 1923, Leo Gerstenzang saw his wife clean their baby with cotton on a toothpick and created ready-made swabs called Baby Gays, later renamed Q-tips ('Q' for quality).",
+ "tags": [
+  "#shorts",
+  "#didyouknow",
+  "#history",
+  "#facts",
+  "#inventions"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "Q-tips weren't always called Q-tips. They started as Baby Gays.",
+   "label": null,
+   "fx": "boom"
+  },
+  {
+   "text": "In nineteen twenty-three, inventor Leo Gerstenzang watched his wife clean their baby.",
+   "label": "1923",
+   "fx": null
+  },
+  {
+   "text": "She stuck cotton on a toothpick. Fiddly, and a little dangerous.",
+   "label": null,
+   "fx": "shake"
+  },
+  {
+   "text": "So he built a machine to make ready-made swabs.",
+   "label": null,
+   "fx": "flash"
+  },
+  {
+   "text": "He called them Baby Gays. Back then, gay just meant happy.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "You see, a few years later, the name changed to Q-tips. Q for quality.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "They were made for babies.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Now the box tells you not to put them in your ears.",
+   "label": null,
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "box of cotton swabs on a bathroom shelf, no text",
+   "box of cotton swabs on a bathroom shelf, no text, different angle, close up"
+  ],
+  [
+   "1920s mother gently cleaning a baby, husband watching, no text"
+  ],
+  [
+   "1920s close up of cotton wrapped on a toothpick, no text",
+   "1920s close up of cotton wrapped on a toothpick, different angle, close up, no text"
+  ],
+  [
+   "1920s machine producing small cotton tipped sticks, no text"
+  ],
+  [
+   "1920s cheerful baby smiling in a crib, no text",
+   "1920s cheerful baby smiling in a crib, different angle, close up, no text"
+  ],
+  [
+   "1920s factory worker packing boxes of swabs, no text",
+   "1920s factory worker packing boxes of swabs, different angle, close up, no text"
+  ],
+  [
+   "1920s nursery with a box of swabs on a changing table, no text"
+  ],
+  [
+   "person holding a cotton swab near their ear, puzzled, no text"
+  ]
+ ],
+ "status": "draft",
+ "queue_pos": 51,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "Sounds of Insomnia; topic reused from Twistory (user allowed repeats); Twistory check 2026-12-22 under 1M views"
+}

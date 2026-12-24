@@ -1,0 +1,86 @@
+{
+ "slug": "si054_plastic_wrap",
+ "title": "Plastic Wrap Was Sprayed on Fighter Planes",
+ "desc": "In 1933, Dow lab worker Ralph Wiley found a film he couldn't scrub from a vial. As a dark green, smelly film it protected fighter planes from sea spray; later made clear and odourless, it became Saran Wrap.",
+ "tags": [
+  "#shorts",
+  "#didyouknow",
+  "#history",
+  "#facts",
+  "#inventions"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "Plastic wrap wasn't made for leftovers. It was sprayed on fighter planes.",
+   "label": null,
+   "fx": "boom"
+  },
+  {
+   "text": "In nineteen thirty-three, lab worker Ralph Wiley was washing glassware.",
+   "label": "1933",
+   "fx": null
+  },
+  {
+   "text": "One vial had a film he just couldn't scrub off.",
+   "label": null,
+   "fx": "shake"
+  },
+  {
+   "text": "It became a greasy, dark green film that smelled awful.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "The military used it to protect planes from salty sea spray.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "You see, after the war, the green colour and the smell were removed.",
+   "label": null,
+   "fx": "flash"
+  },
+  {
+   "text": "Suddenly, the clingy film was perfect for food.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "The stuff no one could scrub off now seals your leftovers.",
+   "label": null,
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "1940s fighter plane being sprayed with a green coating, no text",
+   "1940s fighter plane being sprayed with a green coating, different angle, close up, no text"
+  ],
+  [
+   "one single 1930s young lab worker scrubbing glass vials at a sink, no text"
+  ],
+  [
+   "close up of a stubborn film inside a glass vial, no text"
+  ],
+  [
+   "1930s chemist holding his nose near a green sheet, no text"
+  ],
+  [
+   "1940s planes on an aircraft carrier deck in sea spray, no text"
+  ],
+  [
+   "clear plastic film glistening in light, no text"
+  ],
+  [
+   "1950s kitchen, woman wrapping a bowl with clear film, no text"
+  ],
+  [
+   "bowls of leftovers covered in cling film in a fridge, no text"
+  ]
+ ],
+ "status": "draft",
+ "queue_pos": 54,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "Sounds of Insomnia; topic reused from Twistory (user allowed repeats); Twistory check 2026-12-22 under 1M views"
+}

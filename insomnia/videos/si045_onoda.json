@@ -1,0 +1,90 @@
+{
+ "slug": "si045_onoda",
+ "title": "He Kept Fighting 29 Years After the War",
+ "desc": "Japanese officer Hiroo Onoda was sent to Lubang Island in the Philippines in 1944 and refused to believe the war had ended. In 1974 Norio Suzuki found him, and Onoda surrendered only when his former commander came to relieve him.",
+ "tags": [
+  "#shorts",
+  "#didyouknow",
+  "#history",
+  "#facts",
+  "#ww2"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "This soldier kept fighting World War Two for twenty-nine years after it ended.",
+   "label": null,
+   "fx": "boom"
+  },
+  {
+   "text": "In nineteen forty-four, officer Hiroo Onoda was sent to an island in the Philippines.",
+   "label": "1944",
+   "fx": null
+  },
+  {
+   "text": "His orders were simple. Never surrender.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "A year later, the war ended, and leaflets fell from the sky. He thought they were fake.",
+   "label": null,
+   "fx": "flash"
+  },
+  {
+   "text": "Years passed. Search parties came. His family dropped letters. He saw tricks everywhere.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "You see, in nineteen seventy-four, a young adventurer found him.",
+   "label": "1974",
+   "fx": "shake"
+  },
+  {
+   "text": "Onoda would only leave if his old commander ordered it.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "The commander read him new orders, and after twenty-nine years, he laid down his rifle.",
+   "label": "29 YEARS",
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "one single japanese soldier in a ragged uniform hiding in thick jungle, no text"
+  ],
+  [
+   "1940s young japanese officer landing on a tropical island beach, no text"
+  ],
+  [
+   "1940s commander handing orders to a saluting officer, no text",
+   "1940s commander handing orders to a saluting officer, different angle, close up, no text"
+  ],
+  [
+   "paper leaflets falling over a jungle canopy, no text",
+   "paper leaflets falling over a jungle canopy, different angle, close up, no text"
+  ],
+  [
+   "older soldier reading a letter suspiciously in the jungle, no text",
+   "older soldier reading a letter suspiciously in the jungle, different angle, close up, no text",
+   "older soldier reading a letter suspiciously in the jungle, different angle, close up, no text",
+   "older soldier reading a letter suspiciously in the jungle, different angle, close up, no text"
+  ],
+  [
+   "1970s young japanese backpacker meeting a ragged soldier in the jungle, no text"
+  ],
+  [
+   "1970s elderly man in a suit stepping off a small plane on an island, no text"
+  ],
+  [
+   "old soldier handing over a rifle, emotional moment, jungle, no text"
+  ]
+ ],
+ "status": "draft",
+ "queue_pos": 45,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "Sounds of Insomnia; topic reused from Twistory (user allowed repeats); Twistory check 2026-12-22 under 1M views"
+}

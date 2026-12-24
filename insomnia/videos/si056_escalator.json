@@ -1,0 +1,86 @@
+{
+ "slug": "si056_escalator",
+ "title": "The Word Escalator Was Once a Brand",
+ "desc": "Charles Seeberger coined 'escalator' around 1900. Otis bought the name but used it generically, and in 1950 the US Patent Office ruled it had become an ordinary word, ending the trademark.",
+ "tags": [
+  "#shorts",
+  "#didyouknow",
+  "#history",
+  "#facts",
+  "#words"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "Escalator used to be a brand name, and its owner lost it.",
+   "label": null,
+   "fx": "boom"
+  },
+  {
+   "text": "Around nineteen hundred, inventor Charles Seeberger built a moving staircase.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "He made up a name. Escalator.",
+   "label": null,
+   "fx": "flash"
+  },
+  {
+   "text": "One was shown at the Paris World's Fair.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Then he sold the name to the Otis Elevator Company.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "You see, Otis used it everywhere, as if it were a normal word.",
+   "label": null,
+   "fx": "shake"
+  },
+  {
+   "text": "In nineteen fifty, the patent office agreed it had become an ordinary word.",
+   "label": "1950",
+   "fx": null
+  },
+  {
+   "text": "Now anyone can call a moving staircase an escalator.",
+   "label": null,
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "shiny escalator in a grand department store, no text"
+  ],
+  [
+   "one single 1900s inventor beside a wooden moving staircase, no text"
+  ],
+  [
+   "1900s inventor writing on a notepad, lightbulb moment, no text",
+   "1900s inventor writing on a notepad, lightbulb moment, different angle, close up, no text"
+  ],
+  [
+   "1900 paris world's fair crowd riding a moving staircase, no text"
+  ],
+  [
+   "1900s handshake in an office with elevator drawings, no text"
+  ],
+  [
+   "1940s advertisements and documents spread on a desk, no readable text, no text"
+  ],
+  [
+   "1950s judge's gavel coming down, no text"
+  ],
+  [
+   "busy subway station escalators full of commuters, no text"
+  ]
+ ],
+ "status": "draft",
+ "queue_pos": 56,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "Sounds of Insomnia; topic reused from Twistory (user allowed repeats); Twistory check 2026-12-22 under 1M views"
+}

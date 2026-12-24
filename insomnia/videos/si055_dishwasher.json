@@ -1,0 +1,85 @@
+{
+ "slug": "si055_dishwasher",
+ "title": "She Invented the Dishwasher to Save Her China",
+ "desc": "Josephine Cochrane of Illinois designed a dishwasher with wire racks and spraying hot water, patented in 1886. It won an award at the 1893 Chicago World's Fair, and her company eventually became part of KitchenAid's maker.",
+ "tags": [
+  "#shorts",
+  "#didyouknow",
+  "#history",
+  "#facts",
+  "#inventions"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "The dishwasher was invented by a woman tired of washing her fancy china.",
+   "label": null,
+   "fx": "boom"
+  },
+  {
+   "text": "Josephine Cochrane loved hosting dinner parties in Illinois.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "But afterwards came hours of washing fine china by hand.",
+   "label": null,
+   "fx": "shake"
+  },
+  {
+   "text": "She measured every plate, cup and saucer.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Her machine held dishes in wire racks while hot soapy water sprayed from below.",
+   "label": null,
+   "fx": "flash"
+  },
+  {
+   "text": "She got a patent in eighteen eighty-six.",
+   "label": "1886",
+   "fx": null
+  },
+  {
+   "text": "You see, at the eighteen ninety-three World's Fair, it won an award.",
+   "label": "1893",
+   "fx": null
+  },
+  {
+   "text": "Her company eventually became part of the company behind KitchenAid.",
+   "label": null,
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "stack of fine china plates beside a sink full of suds, no text"
+  ],
+  [
+   "one single 1880s elegant woman hosting a dinner party, no text"
+  ],
+  [
+   "1880s servants washing piles of china late at night, no text"
+  ],
+  [
+   "1880s woman measuring a plate with a ruler, no text"
+  ],
+  [
+   "1880s copper machine with wire racks and spraying water, no text"
+  ],
+  [
+   "1880s woman holding a patent document proudly, no text"
+  ],
+  [
+   "1890s world's fair hall with a dishwashing machine on display, no text"
+  ],
+  [
+   "modern kitchen with an open dishwasher full of plates, no text"
+  ]
+ ],
+ "status": "draft",
+ "queue_pos": 55,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "Sounds of Insomnia; topic reused from Twistory (user allowed repeats); Twistory check 2026-12-22 under 1M views"
+}

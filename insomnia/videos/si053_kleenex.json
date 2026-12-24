@@ -1,0 +1,86 @@
+{
+ "slug": "si053_kleenex",
+ "title": "Tissues Began as War Bandages",
+ "desc": "Kimberly-Clark made Cellucotton in World War One for bandages and gas mask filters. Afterwards it sold sheets as Kleenex in 1924 for removing makeup, until customers used them for their noses.",
+ "tags": [
+  "#shorts",
+  "#didyouknow",
+  "#history",
+  "#facts",
+  "#ww1"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "Tissues weren't invented for your nose. They came from a war.",
+   "label": null,
+   "fx": "boom"
+  },
+  {
+   "text": "In World War One, there wasn't enough cotton for bandages.",
+   "label": null,
+   "fx": "shake"
+  },
+  {
+   "text": "So an American paper company made a cotton substitute from wood.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "It became bandages, and filters inside gas masks.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Then the war ended, and warehouses were full of it.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "In nineteen twenty-four, they sold it for wiping off makeup, as Kleenex.",
+   "label": "1924",
+   "fx": "flash"
+  },
+  {
+   "text": "You see, people kept blowing their noses in it instead.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "So the ads changed, and now any tissue gets called a Kleenex.",
+   "label": null,
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "box of white paper tissues on a bedside table, morning light, no text",
+   "tissue being pulled from a box, soft light, different angle, close up, no text"
+  ],
+  [
+   "1910s field hospital with nurses short of bandages, no text"
+  ],
+  [
+   "1910s paper mill producing soft white sheets, no text"
+  ],
+  [
+   "1910s soldiers in gas masks in a trench, no text"
+  ],
+  [
+   "1919 warehouse stacked with bales of white material, no text"
+  ],
+  [
+   "1920s glamorous woman removing makeup with a tissue, no text"
+  ],
+  [
+   "1920s man blowing his nose into a tissue, no text"
+  ],
+  [
+   "box of tissues on a bedside table, no text"
+  ]
+ ],
+ "status": "draft",
+ "queue_pos": 53,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "Sounds of Insomnia; topic reused from Twistory (user allowed repeats); Twistory check 2026-12-22 under 1M views"
+}

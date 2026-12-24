@@ -1,0 +1,85 @@
+{
+ "slug": "si060_toilet_paper",
+ "title": "The First Toilet Paper Had His Name on Every Sheet",
+ "desc": "In 1857, New Yorker Joseph Gayetty sold flat packs of medicated toilet paper with aloe, his name printed on every sheet. Rolled paper later replaced it.",
+ "tags": [
+  "#shorts",
+  "#didyouknow",
+  "#history",
+  "#facts",
+  "#inventions"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "The first store-bought toilet paper had the inventor's name on every sheet.",
+   "label": null,
+   "fx": "boom"
+  },
+  {
+   "text": "Before it, people used newspapers, catalog pages, even corn cobs.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "In eighteen fifty-seven, Joseph Gayetty began selling flat sheets for the bathroom.",
+   "label": "1857",
+   "fx": null
+  },
+  {
+   "text": "He sold it as medicine, with aloe in every sheet.",
+   "label": null,
+   "fx": "flash"
+  },
+  {
+   "text": "You see, so nobody could copy it, his name was in every sheet.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Then rolls arrived.",
+   "label": null,
+   "fx": "shake"
+  },
+  {
+   "text": "Easier, and right beside the toilet.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "His sheets vanished, but paper made just for the bathroom stayed.",
+   "label": null,
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "stack of flat paper sheets with a faint watermark, no readable text, no text"
+  ],
+  [
+   "1800s outhouse with old newspapers and corn cobs, no text"
+  ],
+  [
+   "one single 1850s new york merchant holding a package of paper, no text"
+  ],
+  [
+   "1850s chemist's counter with packets of paper and aloe plants, no text"
+  ],
+  [
+   "close up of a paper sheet with a faint printed signature, no text"
+  ],
+  [
+   "1880s roll of paper on a wooden holder, no text"
+  ],
+  [
+   "1890s bathroom with a paper roll by the toilet, no text"
+  ],
+  [
+   "modern bathroom with a fresh toilet roll, no text"
+  ]
+ ],
+ "status": "draft",
+ "queue_pos": 60,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "Sounds of Insomnia; topic reused from Twistory (user allowed repeats); Twistory check 2026-12-22 under 1M views"
+}

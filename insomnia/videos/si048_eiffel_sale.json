@@ -1,0 +1,87 @@
+{
+ "slug": "si048_eiffel_sale",
+ "title": "The Con Man Who Sold the Eiffel Tower Twice",
+ "desc": "In 1925, Victor Lustig posed as a French official and sold the Eiffel Tower for scrap to dealer André Poisson, who was too embarrassed to report it. Lustig returned and tried again, but fled when the next buyer went to police.",
+ "tags": [
+  "#shorts",
+  "#didyouknow",
+  "#history",
+  "#facts",
+  "#paris"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "In nineteen twenty-five, a man sold the Eiffel Tower. Then he tried to sell it again.",
+   "label": "1925",
+   "fx": "boom"
+  },
+  {
+   "text": "Victor Lustig read that the tower was rusting and costly to repair.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "He posed as a government official and invited scrap dealers to a fancy hotel.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "He told them, in secret, the tower would be sold for scrap.",
+   "label": null,
+   "fx": "flash"
+  },
+  {
+   "text": "One dealer, André Poisson, wanted it so badly he paid a bribe too.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Lustig fled to Austria with the money and waited for the police.",
+   "label": null,
+   "fx": "shake"
+  },
+  {
+   "text": "You see, they never came. Poisson was too embarrassed to report it.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "So Lustig came back and tried it again.",
+   "label": null,
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "1920s eiffel tower with a man in a fine suit smiling in front of it, no text",
+   "1920s eiffel tower with a man in a fine suit smiling in front of it, different angle, close up, no text"
+  ],
+  [
+   "one single 1920s dapper con man reading a newspaper in a cafe, no text"
+  ],
+  [
+   "1920s grand hotel room, men in suits around a table, no text"
+  ],
+  [
+   "1920s con man whispering to businessmen, no text"
+  ],
+  [
+   "1920s eager businessman handing over an envelope of cash, no text"
+  ],
+  [
+   "1920s train speeding through mountains, no text"
+  ],
+  [
+   "1920s embarrassed businessman hiding his face, no text",
+   "1920s embarrassed businessman hiding his face, different angle, close up, no text"
+  ],
+  [
+   "1920s eiffel tower at dusk, a shadowy figure walking toward it, no text"
+  ]
+ ],
+ "status": "draft",
+ "queue_pos": 48,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "Sounds of Insomnia; topic reused from Twistory (user allowed repeats); Twistory check 2026-12-22 under 1M views"
+}

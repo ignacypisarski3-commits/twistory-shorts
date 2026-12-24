@@ -1,6 +1,6 @@
 # Sounds of Insomnia: Shorts ready to upload
 
-43 videos. For each one: download it, upload it in YouTube Studio, paste the title and description, set **No, it's not made for kids**, and schedule it. Two a day (for example 5 PM and 11 PM) matches Twistory.
+59 videos. For each one: download it, upload it in YouTube Studio, paste the title and description, set **No, it's not made for kids**, and schedule it. Two a day (for example 5 PM and 11 PM) matches Twistory.
 
 ## 1. The Window Shape That Saved Air Travel #shorts
 [Download video](https://raw.githubusercontent.com/ignacypisarski3-commits/twistory-shorts/main/insomnia/media/si001_round_windows.mp4)
@@ -387,4 +387,148 @@ In 1902, French authorities in Hanoi paid a bounty for rat tails. People cut off
 Second Officer David Blair was removed from Titanic's crew before the voyage and accidentally kept the key to a locker thought to hold the lookouts' binoculars. Lookout Fred Fleet later said binoculars might have helped. The key sold in 2007 for about £90,000.
 
 #shorts #didyouknow #history #facts #titanic
+```
+
+## 44. He Kept Fighting 29 Years After the War #shorts
+[Download video](https://raw.githubusercontent.com/ignacypisarski3-commits/twistory-shorts/main/insomnia/media/si045_onoda.mp4)
+
+```
+Japanese officer Hiroo Onoda was sent to Lubang Island in the Philippines in 1944 and refused to believe the war had ended. In 1974 Norio Suzuki found him, and Onoda surrendered only when his former commander came to relieve him.
+
+#shorts #didyouknow #history #facts #ww2
+```
+
+## 45. The Doctor Mocked for Saying Wash Your Hands #shorts
+[Download video](https://raw.githubusercontent.com/ignacypisarski3-commits/twistory-shorts/main/insomnia/media/si046_semmelweis.mp4)
+
+```
+In 1847 Ignaz Semmelweis in Vienna found that doctors coming from autopsies spread deadly infection to mothers. Chlorine handwashing cut deaths sharply, but colleagues rejected him and he died in an asylum.
+
+#shorts #didyouknow #history #facts #medicine
+```
+
+## 46. The Island That Was Never There #shorts
+[Download video](https://raw.githubusercontent.com/ignacypisarski3-commits/twistory-shorts/main/insomnia/media/si047_sandy_island.mp4)
+
+```
+Sandy Island appeared on maps and Google Earth between Australia and New Caledonia, probably from an 1876 whaling report. In 2012, Australian scientists sailed there and found only deep ocean.
+
+#shorts #didyouknow #history #facts #maps
+```
+
+## 47. The Con Man Who Sold the Eiffel Tower Twice #shorts
+[Download video](https://raw.githubusercontent.com/ignacypisarski3-commits/twistory-shorts/main/insomnia/media/si048_eiffel_sale.mp4)
+
+```
+In 1925, Victor Lustig posed as a French official and sold the Eiffel Tower for scrap to dealer André Poisson, who was too embarrassed to report it. Lustig returned and tried again, but fled when the next buyer went to police.
+
+#shorts #didyouknow #history #facts #paris
+```
+
+## 48. The City That Couldn't Stop Dancing #shorts
+[Download video](https://raw.githubusercontent.com/ignacypisarski3-commits/twistory-shorts/main/insomnia/media/si049_dancing_plague.mp4)
+
+```
+In July 1518, Frau Troffea began dancing in the streets of Strasbourg, and dozens joined. Doctors prescribed more dancing, so the city built a stage and hired musicians. It backfired, and dancing was eventually banned.
+
+#shorts #didyouknow #history #facts #history
+```
+
+## 49. A Paperclip Could Get You Arrested #shorts
+[Download video](https://raw.githubusercontent.com/ignacypisarski3-commits/twistory-shorts/main/insomnia/media/si050_paperclip.mp4)
+
+```
+During the German occupation of Norway in World War Two, Norwegians wore paperclips on their jackets as a quiet symbol of unity after national symbols were banned. Later, wearing one could bring trouble.
+
+#shorts #didyouknow #history #facts #ww2
+```
+
+## 50. Q-Tips Had a Very Different First Name #shorts
+[Download video](https://raw.githubusercontent.com/ignacypisarski3-commits/twistory-shorts/main/insomnia/media/si051_q_tips.mp4)
+
+```
+In 1923, Leo Gerstenzang saw his wife clean their baby with cotton on a toothpick and created ready-made swabs called Baby Gays, later renamed Q-tips ('Q' for quality).
+
+#shorts #didyouknow #history #facts #inventions
+```
+
+## 51. The Frisbee Is Named After a Bakery #shorts
+[Download video](https://raw.githubusercontent.com/ignacypisarski3-commits/twistory-shorts/main/insomnia/media/si052_frisbee.mp4)
+
+```
+William Frisbie opened the Frisbie Pie Company in Connecticut in 1871. Students threw its empty pie tins. Wham-O sold Fred Morrison's plastic disc as the Pluto Platter, then renamed it Frisbee.
+
+#shorts #didyouknow #history #facts #sports
+```
+
+## 52. Tissues Began as War Bandages #shorts
+[Download video](https://raw.githubusercontent.com/ignacypisarski3-commits/twistory-shorts/main/insomnia/media/si053_kleenex.mp4)
+
+```
+Kimberly-Clark made Cellucotton in World War One for bandages and gas mask filters. Afterwards it sold sheets as Kleenex in 1924 for removing makeup, until customers used them for their noses.
+
+#shorts #didyouknow #history #facts #ww1
+```
+
+## 53. Plastic Wrap Was Sprayed on Fighter Planes #shorts
+[Download video](https://raw.githubusercontent.com/ignacypisarski3-commits/twistory-shorts/main/insomnia/media/si054_plastic_wrap.mp4)
+
+```
+In 1933, Dow lab worker Ralph Wiley found a film he couldn't scrub from a vial. As a dark green, smelly film it protected fighter planes from sea spray; later made clear and odourless, it became Saran Wrap.
+
+#shorts #didyouknow #history #facts #inventions
+```
+
+## 54. She Invented the Dishwasher to Save Her China #shorts
+[Download video](https://raw.githubusercontent.com/ignacypisarski3-commits/twistory-shorts/main/insomnia/media/si055_dishwasher.mp4)
+
+```
+Josephine Cochrane of Illinois designed a dishwasher with wire racks and spraying hot water, patented in 1886. It won an award at the 1893 Chicago World's Fair, and her company eventually became part of KitchenAid's maker.
+
+#shorts #didyouknow #history #facts #inventions
+```
+
+## 55. The Word Escalator Was Once a Brand #shorts
+[Download video](https://raw.githubusercontent.com/ignacypisarski3-commits/twistory-shorts/main/insomnia/media/si056_escalator.mp4)
+
+```
+Charles Seeberger coined 'escalator' around 1900. Otis bought the name but used it generically, and in 1950 the US Patent Office ruled it had become an ordinary word, ending the trademark.
+
+#shorts #didyouknow #history #facts #words
+```
+
+## 56. Crayola Means Oily Chalk #shorts
+[Download video](https://raw.githubusercontent.com/ignacypisarski3-commits/twistory-shorts/main/insomnia/media/si057_crayola.mp4)
+
+```
+Binney & Smith began selling wax crayons in 1903 in an eight-color box for a nickel. Alice Binney, a former schoolteacher, coined Crayola from French 'craie' (chalk) and 'oleaginous' (oily).
+
+#shorts #didyouknow #history #facts #art
+```
+
+## 57. The Jacuzzi Was Made for a Boy in Pain #shorts
+[Download video](https://raw.githubusercontent.com/ignacypisarski3-commits/twistory-shorts/main/insomnia/media/si058_jacuzzi.mp4)
+
+```
+Candido Jacuzzi, whose son Kenneth had rheumatoid arthritis, adapted a pump to turn the family bathtub into a whirlpool for home hydrotherapy. It went on sale in 1956.
+
+#shorts #didyouknow #history #facts #inventions
+```
+
+## 58. Listerine Made Bad Breath Sound Like a Disease #shorts
+[Download video](https://raw.githubusercontent.com/ignacypisarski3-commits/twistory-shorts/main/insomnia/media/si059_listerine.mp4)
+
+```
+Listerine was created in 1879 as a surgical antiseptic named after Joseph Lister. In the 1920s, ads popularized the medical term halitosis, including the 'always a bridesmaid, never a bride' ad, and sales soared.
+
+#shorts #didyouknow #history #facts #marketing
+```
+
+## 59. The First Toilet Paper Had His Name on Every Sheet #shorts
+[Download video](https://raw.githubusercontent.com/ignacypisarski3-commits/twistory-shorts/main/insomnia/media/si060_toilet_paper.mp4)
+
+```
+In 1857, New Yorker Joseph Gayetty sold flat packs of medicated toilet paper with aloe, his name printed on every sheet. Rolled paper later replaced it.
+
+#shorts #didyouknow #history #facts #inventions
 ```
