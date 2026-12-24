@@ -1,0 +1,86 @@
+{
+ "slug": "si043_rat_tails",
+ "title": "Paying for Rat Tails Created More Rats",
+ "desc": "In 1902, French authorities in Hanoi paid a bounty for rat tails. People cut off tails and released the rats, and even bred rats, so the scheme was cancelled. It's a classic example of perverse incentives.",
+ "tags": [
+  "#shorts",
+  "#didyouknow",
+  "#history",
+  "#facts",
+  "#economics"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "A city paid people for rat tails, and ended up with more rats.",
+   "label": null,
+   "fx": "boom"
+  },
+  {
+   "text": "Hanoi, nineteen oh two. French officials had built new sewers, and rats loved them.",
+   "label": "1902",
+   "fx": null
+  },
+  {
+   "text": "So they offered a reward for every rat tail.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "At first, thousands of tails came in every day.",
+   "label": null,
+   "fx": "flash"
+  },
+  {
+   "text": "You see, people started seeing rats running around with no tails.",
+   "label": null,
+   "fx": "shake"
+  },
+  {
+   "text": "Hunters cut off the tails and let the rats go to breed more.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Inspectors even found farms breeding rats on purpose.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Pay for a result, and people find the easiest way to fake it.",
+   "label": null,
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "1900s pile of rat tails on a wooden counter, coins beside it, no text"
+  ],
+  [
+   "1900s colonial sewer tunnel full of rats, no text",
+   "1900s colonial sewer tunnel full of rats, different angle, close up, no text"
+  ],
+  [
+   "1900s colonial official at a desk handing coins to a hunter, no text"
+  ],
+  [
+   "1900s long queue of people holding small baskets, no text"
+  ],
+  [
+   "tailless rat running across a cobbled street, no text"
+  ],
+  [
+   "1900s man releasing a rat into a drain, no text"
+  ],
+  [
+   "1900s rural shed full of rat cages, no text"
+  ],
+  [
+   "rat sitting on a pile of coins, dramatic light, no text"
+  ]
+ ],
+ "status": "draft",
+ "queue_pos": 43,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "Sounds of Insomnia; topic reused from Twistory (user allowed repeats); Twistory check 2026-12-22 under 1M views"
+}

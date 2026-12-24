@@ -1,0 +1,85 @@
+{
+ "slug": "si038_jello",
+ "title": "Jell-O's Inventor Sold It for $450",
+ "desc": "Carpenter Pearle Wait of Le Roy, New York created Jell-O in 1897; his wife May named it. Unable to sell it, he sold the name in 1899 for $450. The new owner advertised heavily and made a fortune.",
+ "tags": [
+  "#shorts",
+  "#didyouknow",
+  "#history",
+  "#facts",
+  "#food"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "The man who invented Jell-O sold it for four hundred and fifty dollars.",
+   "label": "$450",
+   "fx": "boom"
+  },
+  {
+   "text": "In eighteen ninety-seven, Pearle Wait was a carpenter in New York who made cough medicine on the side.",
+   "label": "1897",
+   "fx": null
+  },
+  {
+   "text": "He mixed gelatin, sugar and fruit flavours.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "His wife May named it Jell-O.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "You see, he had no money to advertise, and nobody bought it.",
+   "label": null,
+   "fx": "shake"
+  },
+  {
+   "text": "In eighteen ninety-nine, he sold the name for four hundred and fifty dollars.",
+   "label": "1899",
+   "fx": null
+  },
+  {
+   "text": "The new owner advertised everywhere, with recipe books and salesmen.",
+   "label": null,
+   "fx": "flash"
+  },
+  {
+   "text": "Jell-O made a fortune, and Pearle Wait missed out on millions.",
+   "label": null,
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "wobbly red gelatin dessert on a plate, no text"
+  ],
+  [
+   "one single 1890s carpenter mixing liquids in a kitchen, no text"
+  ],
+  [
+   "1890s kitchen table with bowls of colourful jelly, no text"
+  ],
+  [
+   "1890s woman smiling at a bowl of jelly, no text"
+  ],
+  [
+   "1890s shop shelf with unsold boxes, no text"
+  ],
+  [
+   "1890s handshake over a counter with dollar notes, no text"
+  ],
+  [
+   "1900s salesmen handing out recipe booklets, no text"
+  ],
+  [
+   "1900s factory producing boxes of gelatin, no text"
+  ]
+ ],
+ "status": "draft",
+ "queue_pos": 38,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "Sounds of Insomnia; topic reused from Twistory (user allowed repeats); Twistory check 2026-12-22 under 1M views"
+}

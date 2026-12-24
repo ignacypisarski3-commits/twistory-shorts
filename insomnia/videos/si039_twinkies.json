@@ -1,0 +1,85 @@
+{
+ "slug": "si039_twinkies",
+ "title": "Twinkies Used to Have Banana Filling",
+ "desc": "Illinois baker James Dewar created Twinkies in 1930 using idle strawberry shortcake pans, filling them with banana cream. A World War Two banana shortage led to vanilla cream.",
+ "tags": [
+  "#shorts",
+  "#didyouknow",
+  "#history",
+  "#facts",
+  "#food"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "Twinkies were first filled with banana cream.",
+   "label": null,
+   "fx": "boom"
+  },
+  {
+   "text": "In nineteen thirty, James Dewar was a baker in Illinois.",
+   "label": "1930",
+   "fx": null
+  },
+  {
+   "text": "His bakery had special pans for strawberry shortcakes.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "But strawberries were only in season for a few weeks.",
+   "label": null,
+   "fx": "shake"
+  },
+  {
+   "text": "So he baked little sponge cakes in them and filled them with banana cream.",
+   "label": null,
+   "fx": "flash"
+  },
+  {
+   "text": "You see, he named them after a billboard for Twinkle Toe Shoes.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Then war came, and bananas got hard to find.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "They switched to vanilla, and people liked it even more.",
+   "label": null,
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "golden sponge cake cut open showing banana cream filling, no text"
+  ],
+  [
+   "one single 1930s baker in a white hat in a bakery, no text"
+  ],
+  [
+   "1930s rows of small cake pans in a bakery, no text"
+  ],
+  [
+   "1930s empty baking pans gathering dust, no text"
+  ],
+  [
+   "1930s baker piping cream into small sponge cakes, no text"
+  ],
+  [
+   "1930s roadside billboard with a shoe painting, no text"
+  ],
+  [
+   "1940s grocery with an empty banana crate, no text"
+  ],
+  [
+   "stack of golden snack cakes with vanilla cream, no text"
+  ]
+ ],
+ "status": "draft",
+ "queue_pos": 39,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "Sounds of Insomnia; topic reused from Twistory (user allowed repeats); Twistory check 2026-12-22 under 1M views"
+}

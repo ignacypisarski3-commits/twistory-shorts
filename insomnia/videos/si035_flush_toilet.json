@@ -1,0 +1,86 @@
+{
+ "slug": "si035_flush_toilet",
+ "title": "The Queen's Godson Built a Flush Toilet in the 1590s",
+ "desc": "Sir John Harington, godson of Elizabeth I, designed a flushing toilet with a cistern and built one for the queen. He described it in a 1596 book, but flush toilets didn't catch on for nearly two centuries.",
+ "tags": [
+  "#shorts",
+  "#didyouknow",
+  "#history",
+  "#facts",
+  "#history"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "The flush toilet was invented over four hundred years ago by the queen's godson.",
+   "label": null,
+   "fx": "boom"
+  },
+  {
+   "text": "In Tudor England, most people used chamber pots. Even palaces stank.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Sir John Harington was a poet and the godson of Queen Elizabeth the First.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "He designed a seat with a water tank above it and a valve to flush it.",
+   "label": null,
+   "fx": "flash"
+  },
+  {
+   "text": "You see, he built one for the queen at her palace.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "In fifteen ninety-six, he wrote a whole book about it, full of toilet jokes.",
+   "label": "1596",
+   "fx": null
+  },
+  {
+   "text": "But it didn't catch on for almost two hundred years.",
+   "label": null,
+   "fx": "shake"
+  },
+  {
+   "text": "Some say that's why a toilet is called the john.",
+   "label": "THE JOHN",
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "tudor palace room with a wooden toilet seat and water tank above it, no text"
+  ],
+  [
+   "1500s grand palace hallway, courtiers holding noses, no text",
+   "1500s grand palace hallway, courtiers holding noses, different angle, close up, no text"
+  ],
+  [
+   "one single tudor nobleman poet in a ruff collar writing with a quill, no text"
+  ],
+  [
+   "tudor wooden contraption with a cistern and valve, no text"
+  ],
+  [
+   "tudor queen in a jewelled gown inspecting a strange wooden seat, no text"
+  ],
+  [
+   "1590s courtiers laughing while reading a book, no text"
+  ],
+  [
+   "dusty abandoned tudor toilet in a dark corner, no text"
+  ],
+  [
+   "modern bathroom with a white toilet, soft light, no text"
+  ]
+ ],
+ "status": "draft",
+ "queue_pos": 35,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "Sounds of Insomnia; topic reused from Twistory (user allowed repeats); Twistory check 2026-12-22 under 1M views"
+}

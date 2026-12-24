@@ -1,0 +1,86 @@
+{
+ "slug": "si036_fork",
+ "title": "The Fork Was Once Called a Sin",
+ "desc": "A Byzantine princess who married into a Venetian noble family refused to eat with her fingers and used a golden fork. Cardinal Peter Damian condemned it as vanity, and forks were mocked in Europe for centuries.",
+ "tags": [
+  "#shorts",
+  "#didyouknow",
+  "#history",
+  "#facts",
+  "#history"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "Eating with a fork was once called a sin.",
+   "label": null,
+   "fx": "boom"
+  },
+  {
+   "text": "A thousand years ago, most Europeans ate with their hands and a knife.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "But rich Byzantines used little forks.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "A Byzantine princess married into a Venice noble family and brought her golden fork.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "She refused to touch food with her fingers.",
+   "label": null,
+   "fx": "flash"
+  },
+  {
+   "text": "You see, the church was horrified. A cardinal called it vanity, an insult to God.",
+   "label": null,
+   "fx": "shake"
+  },
+  {
+   "text": "For centuries, Europeans thought forks were fussy and ridiculous.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Today billions of people use one every day.",
+   "label": null,
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "golden fork glowing on a medieval table, dramatic, no text"
+  ],
+  [
+   "medieval feast, people eating meat with their hands, no text"
+  ],
+  [
+   "byzantine nobles dining with tiny golden forks, no text"
+  ],
+  [
+   "one single byzantine princess in jewels arriving in medieval venice by boat, no text"
+  ],
+  [
+   "princess eating delicately with a golden fork, nobles staring, no text"
+  ],
+  [
+   "medieval cardinal in red robes pointing angrily, no text",
+   "medieval cardinal in red robes pointing angrily, different angle, close up, no text"
+  ],
+  [
+   "medieval peasants laughing at a nobleman with a fork, no text"
+  ],
+  [
+   "modern family dinner, everyone holding forks, no text"
+  ]
+ ],
+ "status": "draft",
+ "queue_pos": 36,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "Sounds of Insomnia; topic reused from Twistory (user allowed repeats); Twistory check 2026-12-22 under 1M views"
+}

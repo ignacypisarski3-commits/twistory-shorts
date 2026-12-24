@@ -1,0 +1,85 @@
+{
+ "slug": "si042_great_stink",
+ "title": "London's Smell Built Its Sewers",
+ "desc": "In the hot summer of 1858, the sewage-filled Thames caused the 'Great Stink'. Parliament approved a new sewer system within eighteen days, and Joseph Bazalgette doubled the planned pipe sizes. His sewers still work today.",
+ "tags": [
+  "#shorts",
+  "#didyouknow",
+  "#history",
+  "#facts",
+  "#london"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "In eighteen fifty-eight, London smelled so bad that Parliament nearly moved out.",
+   "label": "1858",
+   "fx": "boom"
+  },
+  {
+   "text": "For centuries, Londoners dumped everything into the River Thames.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Then came one of the hottest summers anyone remembered.",
+   "label": null,
+   "fx": "shake"
+  },
+  {
+   "text": "Newspapers called it the Great Stink.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Inside Parliament, they soaked the curtains in chemicals just to keep working.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "In just eighteen days, they approved a giant new sewer system.",
+   "label": "18 DAYS",
+   "fx": "flash"
+  },
+  {
+   "text": "You see, engineer Joseph Bazalgette worked out the pipe size, then doubled it.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "London grew from under three million to nearly nine million, and his sewers still work today.",
+   "label": null,
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "1850s london parliament by a dirty brown river, men covering noses, no text"
+  ],
+  [
+   "1850s pipes pouring filth into a murky river, no text"
+  ],
+  [
+   "1850s blazing sun over a steaming river, no text"
+  ],
+  [
+   "1850s newspaper sellers shouting on a smoggy street, no readable text, no text"
+  ],
+  [
+   "1850s gothic chamber with dripping curtains, politicians gagging, no text"
+  ],
+  [
+   "1850s politicians voting in a crowded chamber, no text"
+  ],
+  [
+   "one single 1850s victorian engineer with mutton chops studying plans, no text"
+  ],
+  [
+   "vast brick victorian sewer tunnel lit by lanterns, no text"
+  ]
+ ],
+ "status": "draft",
+ "queue_pos": 42,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "Sounds of Insomnia; topic reused from Twistory (user allowed repeats); Twistory check 2026-12-22 under 1M views"
+}

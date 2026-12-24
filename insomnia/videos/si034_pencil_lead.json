@@ -1,0 +1,87 @@
+{
+ "slug": "si034_pencil_lead",
+ "title": "There Was Never Lead in Pencils",
+ "desc": "In the 1500s, graphite was found at Borrowdale, England and mistaken for lead. It became so valuable that stealing it was made a crime in 1752. Pencils have never contained lead.",
+ "tags": [
+  "#shorts",
+  "#didyouknow",
+  "#history",
+  "#facts",
+  "#science"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "There has never been lead in a pencil.",
+   "label": null,
+   "fx": "boom"
+  },
+  {
+   "text": "In the fifteen hundreds, people in Borrowdale, England found a shiny black rock.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "It was soft and left dark marks on everything.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "They thought it was lead, so they called it black lead.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "You see, it was really graphite, a form of carbon.",
+   "label": null,
+   "fx": "flash"
+  },
+  {
+   "text": "It became so valuable that thieves raided the mine, and in seventeen fifty-two stealing it became a crime.",
+   "label": "1752",
+   "fx": "shake"
+  },
+  {
+   "text": "People wrapped it in wood to keep their hands clean. That was the pencil.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "We still call it pencil lead. It's just graphite.",
+   "label": null,
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "sharpened pencil tip under a magnifying glass, dramatic, no text"
+  ],
+  [
+   "1500s shepherd finding a black shiny rock on an english hillside, no text"
+  ],
+  [
+   "1500s shepherd marking sheep with a black rock, no text"
+  ],
+  [
+   "lump of shiny black mineral on a wooden table, no text"
+  ],
+  [
+   "graphite crystal glowing under light, close up, no text"
+  ],
+  [
+   "1750s guards with lanterns at a mine entrance at night, no text"
+  ],
+  [
+   "1700s craftsman wrapping a graphite stick in wood, no text",
+   "1700s craftsman wrapping a graphite stick in wood, different angle, close up, no text"
+  ],
+  [
+   "box of new pencils on a school desk, no text",
+   "box of new pencils on a school desk, different angle, close up, no text"
+  ]
+ ],
+ "status": "draft",
+ "queue_pos": 34,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "Sounds of Insomnia; topic reused from Twistory (user allowed repeats); Twistory check 2026-12-22 under 1M views"
+}

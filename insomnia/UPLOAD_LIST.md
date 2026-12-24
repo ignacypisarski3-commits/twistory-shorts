@@ -1,6 +1,6 @@
 # Sounds of Insomnia: Shorts ready to upload
 
-31 videos. For each one: download it, upload it in YouTube Studio, paste the title and description, set **No, it's not made for kids**, and schedule it. Two a day (for example 5 PM and 11 PM) matches Twistory.
+43 videos. For each one: download it, upload it in YouTube Studio, paste the title and description, set **No, it's not made for kids**, and schedule it. Two a day (for example 5 PM and 11 PM) matches Twistory.
 
 ## 1. The Window Shape That Saved Air Travel #shorts
 [Download video](https://raw.githubusercontent.com/ignacypisarski3-commits/twistory-shorts/main/insomnia/media/si001_round_windows.mp4)
@@ -279,4 +279,112 @@ In 1816, Paris doctor René Laennec, too embarrassed to press his ear to a young
 Swiss chemistry student Franz Greiter got badly sunburned climbing Piz Buin in 1938. In 1946 he sold Glacier Cream, later helped popularize SPF, and the brand took the mountain's name.
 
 #shorts #didyouknow #history #facts #science
+```
+
+## 32. Moon Landing First, Wheels on Suitcases Second #shorts
+[Download video](https://raw.githubusercontent.com/ignacypisarski3-commits/twistory-shorts/main/insomnia/media/si033_rolling_suitcase.mp4)
+
+```
+In 1970, Bernard Sadow put four wheels on a suitcase after seeing an airport worker roll heavy machinery. Stores resisted until a department store took it, and an upright wheeled design came in the late 1980s.
+
+#shorts #didyouknow #history #facts #travel
+```
+
+## 33. There Was Never Lead in Pencils #shorts
+[Download video](https://raw.githubusercontent.com/ignacypisarski3-commits/twistory-shorts/main/insomnia/media/si034_pencil_lead.mp4)
+
+```
+In the 1500s, graphite was found at Borrowdale, England and mistaken for lead. It became so valuable that stealing it was made a crime in 1752. Pencils have never contained lead.
+
+#shorts #didyouknow #history #facts #science
+```
+
+## 34. The Queen's Godson Built a Flush Toilet in the 1590s #shorts
+[Download video](https://raw.githubusercontent.com/ignacypisarski3-commits/twistory-shorts/main/insomnia/media/si035_flush_toilet.mp4)
+
+```
+Sir John Harington, godson of Elizabeth I, designed a flushing toilet with a cistern and built one for the queen. He described it in a 1596 book, but flush toilets didn't catch on for nearly two centuries.
+
+#shorts #didyouknow #history #facts #history
+```
+
+## 35. The Fork Was Once Called a Sin #shorts
+[Download video](https://raw.githubusercontent.com/ignacypisarski3-commits/twistory-shorts/main/insomnia/media/si036_fork.mp4)
+
+```
+A Byzantine princess who married into a Venetian noble family refused to eat with her fingers and used a golden fork. Cardinal Peter Damian condemned it as vanity, and forks were mocked in Europe for centuries.
+
+#shorts #didyouknow #history #facts #history
+```
+
+## 36. A Professor Gave Away Chicken Nuggets #shorts
+[Download video](https://raw.githubusercontent.com/ignacypisarski3-commits/twistory-shorts/main/insomnia/media/si037_chicken_nuggets.mp4)
+
+```
+Cornell food scientist Robert Baker developed a way to bind ground chicken and keep batter on through freezing in the 1960s, published it without a patent, and never profited from nuggets.
+
+#shorts #didyouknow #history #facts #food
+```
+
+## 37. Jell-O's Inventor Sold It for $450 #shorts
+[Download video](https://raw.githubusercontent.com/ignacypisarski3-commits/twistory-shorts/main/insomnia/media/si038_jello.mp4)
+
+```
+Carpenter Pearle Wait of Le Roy, New York created Jell-O in 1897; his wife May named it. Unable to sell it, he sold the name in 1899 for $450. The new owner advertised heavily and made a fortune.
+
+#shorts #didyouknow #history #facts #food
+```
+
+## 38. Twinkies Used to Have Banana Filling #shorts
+[Download video](https://raw.githubusercontent.com/ignacypisarski3-commits/twistory-shorts/main/insomnia/media/si039_twinkies.mp4)
+
+```
+Illinois baker James Dewar created Twinkies in 1930 using idle strawberry shortcake pans, filling them with banana cream. A World War Two banana shortage led to vanilla cream.
+
+#shorts #didyouknow #history #facts #food
+```
+
+## 39. Silly Putty Was a Failed War Invention #shorts
+[Download video](https://raw.githubusercontent.com/ignacypisarski3-commits/twistory-shorts/main/insomnia/media/si040_silly_putty.mp4)
+
+```
+During World War Two, GE's James Wright mixed silicone oil and boric acid seeking a rubber substitute. It bounced and stretched but failed as rubber. Peter Hodgson sold it in plastic eggs as Silly Putty in 1950, and it went to the Moon.
+
+#shorts #didyouknow #history #facts #inventions
+```
+
+## 40. Boston Was Hit by a Wave of Syrup #shorts
+[Download video](https://raw.githubusercontent.com/ignacypisarski3-commits/twistory-shorts/main/insomnia/media/si041_molasses.mp4)
+
+```
+In January 1919, a giant molasses tank burst in Boston's North End, sending a wave about 25 feet high through the streets. Twenty-one people were killed.
+
+#shorts #didyouknow #history #facts #boston
+```
+
+## 41. London's Smell Built Its Sewers #shorts
+[Download video](https://raw.githubusercontent.com/ignacypisarski3-commits/twistory-shorts/main/insomnia/media/si042_great_stink.mp4)
+
+```
+In the hot summer of 1858, the sewage-filled Thames caused the 'Great Stink'. Parliament approved a new sewer system within eighteen days, and Joseph Bazalgette doubled the planned pipe sizes. His sewers still work today.
+
+#shorts #didyouknow #history #facts #london
+```
+
+## 42. Paying for Rat Tails Created More Rats #shorts
+[Download video](https://raw.githubusercontent.com/ignacypisarski3-commits/twistory-shorts/main/insomnia/media/si043_rat_tails.mp4)
+
+```
+In 1902, French authorities in Hanoi paid a bounty for rat tails. People cut off tails and released the rats, and even bred rats, so the scheme was cancelled. It's a classic example of perverse incentives.
+
+#shorts #didyouknow #history #facts #economics
+```
+
+## 43. A Missing Key Locked Away Titanic's Binoculars #shorts
+[Download video](https://raw.githubusercontent.com/ignacypisarski3-commits/twistory-shorts/main/insomnia/media/si044_titanic_key.mp4)
+
+```
+Second Officer David Blair was removed from Titanic's crew before the voyage and accidentally kept the key to a locker thought to hold the lookouts' binoculars. Lookout Fred Fleet later said binoculars might have helped. The key sold in 2007 for about £90,000.
+
+#shorts #didyouknow #history #facts #titanic
 ```

@@ -1,0 +1,86 @@
+{
+ "slug": "si044_titanic_key",
+ "title": "A Missing Key Locked Away Titanic's Binoculars",
+ "desc": "Second Officer David Blair was removed from Titanic's crew before the voyage and accidentally kept the key to a locker thought to hold the lookouts' binoculars. Lookout Fred Fleet later said binoculars might have helped. The key sold in 2007 for about £90,000.",
+ "tags": [
+  "#shorts",
+  "#didyouknow",
+  "#history",
+  "#facts",
+  "#titanic"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "The night Titanic sank, its lookouts had no binoculars, because of one key.",
+   "label": null,
+   "fx": "boom"
+  },
+  {
+   "text": "Right before the voyage, officer David Blair was told to stay behind.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "He left the ship, and accidentally took a locker key with him.",
+   "label": null,
+   "fx": "flash"
+  },
+  {
+   "text": "That locker held the lookouts' binoculars.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "So the lookouts searched the dark sea with just their eyes.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "On April fourteenth, Fred Fleet spotted the iceberg, but far too late.",
+   "label": null,
+   "fx": "shake"
+  },
+  {
+   "text": "You see, he later said binoculars might have helped. Nobody knows.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "In two thousand seven, that little key sold for about ninety thousand pounds.",
+   "label": "£90,000",
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "old brass key on a dark wooden surface, dramatic, no text"
+  ],
+  [
+   "one single 1912 ship officer carrying a bag down a gangway, no text"
+  ],
+  [
+   "1912 officer's hand with a small key in his coat pocket, no text"
+  ],
+  [
+   "1912 locked wooden locker in a ship crow's nest, no text"
+  ],
+  [
+   "1912 two sailors in a crow's nest at night peering into darkness, no text"
+  ],
+  [
+   "huge iceberg looming out of the night ahead of a giant ship, no text"
+  ],
+  [
+   "1912 sailor giving testimony in a hearing room, no text",
+   "1912 sailor giving testimony in a hearing room, different angle, close up, no text"
+  ],
+  [
+   "auction hall with a small key in a glass case, no text"
+  ]
+ ],
+ "status": "draft",
+ "queue_pos": 44,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "Sounds of Insomnia; topic reused from Twistory (user allowed repeats); Twistory check 2026-12-22 under 1M views"
+}

@@ -1,0 +1,86 @@
+{
+ "slug": "si033_rolling_suitcase",
+ "title": "Moon Landing First, Wheels on Suitcases Second",
+ "desc": "In 1970, Bernard Sadow put four wheels on a suitcase after seeing an airport worker roll heavy machinery. Stores resisted until a department store took it, and an upright wheeled design came in the late 1980s.",
+ "tags": [
+  "#shorts",
+  "#didyouknow",
+  "#history",
+  "#facts",
+  "#travel"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "We walked on the Moon before suitcases had wheels.",
+   "label": null,
+   "fx": "boom"
+  },
+  {
+   "text": "For decades, travellers carried heavy bags by hand.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "In nineteen seventy, Bernard Sadow was hauling his luggage home through an airport.",
+   "label": "1970",
+   "fx": null
+  },
+  {
+   "text": "Then he saw a worker rolling a heavy machine on a little wheeled platform.",
+   "label": null,
+   "fx": "flash"
+  },
+  {
+   "text": "At home, he screwed four wheels onto a suitcase and pulled it with a strap.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "You see, stores turned him down. Men would never pull their bags, they said.",
+   "label": null,
+   "fx": "shake"
+  },
+  {
+   "text": "One big department store finally said yes, and it took off.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Now almost every suitcase on Earth rolls.",
+   "label": null,
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "astronaut on the moon beside a heavy suitcase with no wheels, no text"
+  ],
+  [
+   "1960s airport, sweating traveller lugging two heavy suitcases, no text"
+  ],
+  [
+   "one single 1970s man in a suit straining with two suitcases, no text"
+  ],
+  [
+   "1970s airport worker pushing a machine on a wheeled dolly, no text"
+  ],
+  [
+   "1970s suitcase with four small wheels being pulled by a strap, no text"
+  ],
+  [
+   "1970s store manager shaking his head at a wheeled suitcase, no text",
+   "1970s store manager shaking his head at a wheeled suitcase, different angle, close up, no text"
+  ],
+  [
+   "1970s department store display of wheeled suitcases, no text"
+  ],
+  [
+   "busy modern airport full of rolling suitcases, no text"
+  ]
+ ],
+ "status": "draft",
+ "queue_pos": 33,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "Sounds of Insomnia; topic reused from Twistory (user allowed repeats); Twistory check 2026-12-22 under 1M views"
+}

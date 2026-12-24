@@ -1,0 +1,85 @@
+{
+ "slug": "si040_silly_putty",
+ "title": "Silly Putty Was a Failed War Invention",
+ "desc": "During World War Two, GE's James Wright mixed silicone oil and boric acid seeking a rubber substitute. It bounced and stretched but failed as rubber. Peter Hodgson sold it in plastic eggs as Silly Putty in 1950, and it went to the Moon.",
+ "tags": [
+  "#shorts",
+  "#didyouknow",
+  "#history",
+  "#facts",
+  "#inventions"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "Silly Putty was a failed attempt to help win World War Two.",
+   "label": null,
+   "fx": "boom"
+  },
+  {
+   "text": "During the war, rubber was running out.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Chemists were asked to invent a substitute.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "At General Electric, James Wright mixed silicone oil with boric acid.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "You see, it bounced, stretched, and snapped if pulled fast.",
+   "label": null,
+   "fx": "flash"
+  },
+  {
+   "text": "But it was useless as rubber.",
+   "label": null,
+   "fx": "shake"
+  },
+  {
+   "text": "In nineteen fifty, a marketing man sold it inside plastic eggs as Silly Putty.",
+   "label": "1950",
+   "fx": null
+  },
+  {
+   "text": "It even went to the Moon with astronauts.",
+   "label": null,
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "pink putty stretching between two hands, close up, no text"
+  ],
+  [
+   "1940s factory with empty rubber tyre racks, no text"
+  ],
+  [
+   "1940s chemists in white coats in a busy lab, no text"
+  ],
+  [
+   "one single 1940s chemist pouring liquid into a beaker, no text"
+  ],
+  [
+   "ball of putty bouncing high off a lab table, no text"
+  ],
+  [
+   "1940s disappointed chemists around a lump of putty, no text"
+  ],
+  [
+   "1950s toy store with putty in plastic eggs, no text"
+  ],
+  [
+   "astronaut in a capsule holding a plastic egg, earth in the window, no text"
+  ]
+ ],
+ "status": "draft",
+ "queue_pos": 40,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "Sounds of Insomnia; topic reused from Twistory (user allowed repeats); Twistory check 2026-12-22 under 1M views"
+}

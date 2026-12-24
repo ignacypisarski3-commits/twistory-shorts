@@ -1,0 +1,86 @@
+{
+ "slug": "si037_chicken_nuggets",
+ "title": "A Professor Gave Away Chicken Nuggets",
+ "desc": "Cornell food scientist Robert Baker developed a way to bind ground chicken and keep batter on through freezing in the 1960s, published it without a patent, and never profited from nuggets.",
+ "tags": [
+  "#shorts",
+  "#didyouknow",
+  "#history",
+  "#facts",
+  "#food"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "The chicken nugget was invented by a professor who gave it away for free.",
+   "label": null,
+   "fx": "boom"
+  },
+  {
+   "text": "Robert Baker taught food science at Cornell University.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "In the nineteen sixties, farmers wanted new ways to sell chicken.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Ground chicken fell apart when fried.",
+   "label": null,
+   "fx": "shake"
+  },
+  {
+   "text": "Baker found a way to bind it, and batter that stayed on even after freezing.",
+   "label": null,
+   "fx": "flash"
+  },
+  {
+   "text": "You see, he didn't patent it. He published it for anyone to use.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Years later, a giant fast food chain sold its own nuggets.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "They became one of the world's favourite foods, and Baker never got a cent.",
+   "label": null,
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "golden chicken nuggets on a plate, steam rising, no text"
+  ],
+  [
+   "one single 1960s professor in a lab coat in a university food lab, no text"
+  ],
+  [
+   "1960s farmer with chickens worried at a market stall, no text"
+  ],
+  [
+   "chicken pieces crumbling in a frying pan, no text"
+  ],
+  [
+   "1960s lab bench with battered chicken pieces on a tray, no text"
+  ],
+  [
+   "1960s professor handing out papers to food company men, no text",
+   "1960s professor handing out papers to food company men, different angle, close up, no text"
+  ],
+  [
+   "busy fast food counter with boxes of nuggets, no logos, no text"
+  ],
+  [
+   "child dipping a chicken nugget in sauce, no text"
+  ]
+ ],
+ "status": "draft",
+ "queue_pos": 37,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "Sounds of Insomnia; topic reused from Twistory (user allowed repeats); Twistory check 2026-12-22 under 1M views"
+}

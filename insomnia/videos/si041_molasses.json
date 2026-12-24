@@ -1,0 +1,87 @@
+{
+ "slug": "si041_molasses",
+ "title": "Boston Was Hit by a Wave of Syrup",
+ "desc": "In January 1919, a giant molasses tank burst in Boston's North End, sending a wave about 25 feet high through the streets. Twenty-one people were killed.",
+ "tags": [
+  "#shorts",
+  "#didyouknow",
+  "#history",
+  "#facts",
+  "#boston"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "In nineteen nineteen, a wave as tall as a house rolled through Boston. It was syrup.",
+   "label": "1919",
+   "fx": "boom"
+  },
+  {
+   "text": "A company had built a giant tank by the harbour, holding over two million gallons of molasses.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "From day one, it leaked.",
+   "label": null,
+   "fx": "shake"
+  },
+  {
+   "text": "Neighbours scooped up the drips to take home.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "You see, the company's fix was to paint the tank brown, so the leaks wouldn't show.",
+   "label": null,
+   "fx": "flash"
+  },
+  {
+   "text": "Then one unusually warm January day, the rivets popped like gunfire.",
+   "label": null,
+   "fx": "shake"
+  },
+  {
+   "text": "A brown wave swept through the streets, crushing buildings and bending a railway.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Twenty-one people died. And locals say the neighbourhood smelled sweet for decades.",
+   "label": null,
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "1919 giant brown wave of molasses crashing down a city street, people running, no text",
+   "1919 giant brown wave of molasses crashing down a city street, people running, different angle, close up, no text"
+  ],
+  [
+   "1910s huge steel storage tank beside a harbour and brick buildings, no text"
+  ],
+  [
+   "1910s brown syrup dripping down the side of a steel tank, no text"
+  ],
+  [
+   "1910s children collecting dripping syrup in tin cups, no text"
+  ],
+  [
+   "1910s workers painting a giant tank brown, no text"
+  ],
+  [
+   "1919 steel rivets bursting from a tank wall, no text"
+  ],
+  [
+   "1919 elevated railway bent and twisted, buildings smashed, sticky streets, no text"
+  ],
+  [
+   "1920s quiet boston street on a hot summer day, no text",
+   "1920s quiet boston street on a hot summer day, different angle, close up, no text"
+  ]
+ ],
+ "status": "draft",
+ "queue_pos": 41,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "Sounds of Insomnia; topic reused from Twistory (user allowed repeats); Twistory check 2026-12-22 under 1M views"
+}
