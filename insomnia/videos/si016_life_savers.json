@@ -1,0 +1,85 @@
+{
+ "slug": "si016_life_savers",
+ "title": "Life Savers Exist Because Chocolate Melts",
+ "desc": "Cleveland chocolate maker Clarence Crane created hard peppermints in 1912 because chocolate sales dropped in summer. He sold the Life Savers brand to Edward Noble in 1913, reportedly for $2,900.",
+ "tags": [
+  "#shorts",
+  "#didyouknow",
+  "#history",
+  "#facts",
+  "#candy"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "Life Savers were invented because chocolate melts.",
+   "label": null,
+   "fx": "boom"
+  },
+  {
+   "text": "In nineteen twelve, Clarence Crane made chocolate in Cleveland, Ohio.",
+   "label": "1912",
+   "fx": null
+  },
+  {
+   "text": "Every summer, his sales melted away.",
+   "label": null,
+   "fx": "shake"
+  },
+  {
+   "text": "So he made a hard mint that couldn't melt.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "You see, he gave each one a hole, and it looked like a tiny life preserver.",
+   "label": null,
+   "fx": "flash"
+  },
+  {
+   "text": "He called them Life Savers.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Then in nineteen thirteen, he sold the whole brand for about two thousand nine hundred dollars.",
+   "label": "1913",
+   "fx": null
+  },
+  {
+   "text": "The buyer turned it into one of America's most famous candies.",
+   "label": null,
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "chocolate bar melting in summer sun next to round white mints, no text"
+  ],
+  [
+   "one single 1910s candy maker in a white apron in a chocolate shop, no text"
+  ],
+  [
+   "1910s shop window with melted chocolate in the heat, no text"
+  ],
+  [
+   "1910s candy machine pressing small white mints, no text"
+  ],
+  [
+   "round white mint with a hole beside a ring shaped life preserver, no text"
+  ],
+  [
+   "1910s small paper rolls of round mints on a counter, no text"
+  ],
+  [
+   "1910s two men shaking hands over a desk, no text"
+  ],
+  [
+   "colorful ring shaped candies spilling across a table, no text"
+  ]
+ ],
+ "status": "draft",
+ "queue_pos": 16,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "Sounds of Insomnia; topic reused from Twistory (user allowed repeats); Twistory check 2026-12-22 under 1M views"
+}

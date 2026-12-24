@@ -1,0 +1,87 @@
+{
+ "slug": "si015_toaster",
+ "title": "Burnt Cafeteria Toast Invented the Pop-Up Toaster",
+ "desc": "Charles Strite, tired of burnt toast in his Minnesota factory cafeteria, built a toaster with a timer and springs, patented in 1921. A home version, the Toastmaster, went on sale in 1926.",
+ "tags": [
+  "#shorts",
+  "#didyouknow",
+  "#history",
+  "#facts",
+  "#inventions"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "The pop-up toaster exists because of one burnt breakfast too many.",
+   "label": null,
+   "fx": "boom"
+  },
+  {
+   "text": "In the late nineteen tens, Charles Strite worked at a factory in Minnesota.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Every day, the cafeteria toast came out burnt.",
+   "label": null,
+   "fx": "shake"
+  },
+  {
+   "text": "Back then, you had to watch the toaster and flip the bread by hand.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "So Strite added a timer and springs. When it was done, it popped up.",
+   "label": null,
+   "fx": "flash"
+  },
+  {
+   "text": "He patented it in nineteen twenty-one.",
+   "label": "1921",
+   "fx": null
+  },
+  {
+   "text": "You see, in nineteen twenty-six, a home version went on sale, the Toastmaster.",
+   "label": "1926",
+   "fx": null
+  },
+  {
+   "text": "Breakfast was never burnt again. At least, not by accident.",
+   "label": null,
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "slice of burnt toast smoking on a plate, no text"
+  ],
+  [
+   "one single 1910s factory worker in overalls in a cafeteria, no text"
+  ],
+  [
+   "1910s cafeteria cook with a tray of black toast, no text"
+  ],
+  [
+   "1910s cook flipping bread on an open wire toaster, no text"
+  ],
+  [
+   "1920s chrome toaster with toast popping up, no text",
+   "1920s chrome toaster with toast popping up, different angle, close up, no text"
+  ],
+  [
+   "1920s inventor holding a patent next to his toaster, no text"
+  ],
+  [
+   "1920s family kitchen with a chrome pop up toaster on the counter, no text"
+  ],
+  [
+   "golden toast popping out of a toaster, warm morning light, no text",
+   "golden toast popping out of a toaster, warm morning light, different angle, close up, no text"
+  ]
+ ],
+ "status": "draft",
+ "queue_pos": 15,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "Sounds of Insomnia; topic reused from Twistory (user allowed repeats); Twistory check 2026-12-22 under 1M views"
+}

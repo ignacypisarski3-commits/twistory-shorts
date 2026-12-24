@@ -1,6 +1,6 @@
 # Sounds of Insomnia: Shorts ready to upload
 
-11 videos. For each one: download it, upload it in YouTube Studio, paste the title and description, set **No, it's not made for kids**, and schedule it. Two a day (for example 5 PM and 11 PM) matches Twistory.
+20 videos. For each one: download it, upload it in YouTube Studio, paste the title and description, set **No, it's not made for kids**, and schedule it. Two a day (for example 5 PM and 11 PM) matches Twistory.
 
 ## 1. The Window Shape That Saved Air Travel #shorts
 [Download video](https://raw.githubusercontent.com/ignacypisarski3-commits/twistory-shorts/main/insomnia/media/si001_round_windows.mp4)
@@ -38,7 +38,16 @@ In 1923, American highway engineers proposed that more sides meant more danger: 
 #shorts #didyouknow #history #facts #roads
 ```
 
-## 5. The Barcode Began on a Beach #shorts
+## 5. The Shopping Cart Needed Fake Shoppers #shorts
+[Download video](https://raw.githubusercontent.com/ignacypisarski3-commits/twistory-shorts/main/insomnia/media/si005_shopping_cart.mp4)
+
+```
+Sylvan Goldman built the first shopping cart in Oklahoma City in 1937. Shoppers avoided it, so he hired people to push carts around his store until real shoppers copied them.
+
+#shorts #didyouknow #history #facts #business
+```
+
+## 6. The Barcode Began on a Beach #shorts
 [Download video](https://raw.githubusercontent.com/ignacypisarski3-commits/twistory-shorts/main/insomnia/media/si006_barcode.mp4)
 
 ```
@@ -47,7 +56,7 @@ Joe Woodland came up with the barcode idea on Miami Beach in the late 1940s by d
 #shorts #didyouknow #history #facts #inventions
 ```
 
-## 6. The 49 Days Sliced Bread Was Banned #shorts
+## 7. The 49 Days Sliced Bread Was Banned #shorts
 [Download video](https://raw.githubusercontent.com/ignacypisarski3-commits/twistory-shorts/main/insomnia/media/si007_sliced_bread.mp4)
 
 ```
@@ -56,7 +65,7 @@ On January 18, 1943, the US Secretary of Agriculture banned sliced bread to save
 #shorts #didyouknow #history #facts #ww2
 ```
 
-## 7. A Clumsy Cook Invented the Band-Aid #shorts
+## 8. A Clumsy Cook Invented the Band-Aid #shorts
 [Download video](https://raw.githubusercontent.com/ignacypisarski3-commits/twistory-shorts/main/insomnia/media/si008_band_aid.mp4)
 
 ```
@@ -65,7 +74,7 @@ Around 1920, Earle Dickson, a cotton buyer at Johnson & Johnson, made ready-to-u
 #shorts #didyouknow #history #facts #inventions
 ```
 
-## 8. The First Traffic Light Blew Up #shorts
+## 9. The First Traffic Light Blew Up #shorts
 [Download video](https://raw.githubusercontent.com/ignacypisarski3-commits/twistory-shorts/main/insomnia/media/si009_traffic_light.mp4)
 
 ```
@@ -74,7 +83,16 @@ The first traffic signal was installed outside the Houses of Parliament in Londo
 #shorts #didyouknow #history #facts #london
 ```
 
-## 9. Pilots Made the Ballpoint Pen Famous #shorts
+## 10. Volvo Gave Away Its Best Invention #shorts
+[Download video](https://raw.githubusercontent.com/ignacypisarski3-commits/twistory-shorts/main/insomnia/media/si010_seat_belt.mp4)
+
+```
+Volvo engineer Nils Bohlin designed the three-point seat belt, introduced in 1959. Volvo made the patent free for other car makers, and says the belt has saved more than a million lives.
+
+#shorts #didyouknow #history #facts #cars
+```
+
+## 11. Pilots Made the Ballpoint Pen Famous #shorts
 [Download video](https://raw.githubusercontent.com/ignacypisarski3-commits/twistory-shorts/main/insomnia/media/si011_ballpoint.mp4)
 
 ```
@@ -83,7 +101,7 @@ Hungarian editor László Bíró designed a ballpoint pen using quick-drying new
 #shorts #didyouknow #history #facts #inventions
 ```
 
-## 10. London Mocked the First Man With an Umbrella #shorts
+## 12. London Mocked the First Man With an Umbrella #shorts
 [Download video](https://raw.githubusercontent.com/ignacypisarski3-commits/twistory-shorts/main/insomnia/media/si012_umbrella.mp4)
 
 ```
@@ -92,11 +110,74 @@ In the 1750s, Jonas Hanway carried an umbrella around London. Umbrellas were see
 #shorts #didyouknow #history #facts #london
 ```
 
-## 11. The First Vacuum Cleaner Needed Horses #shorts
+## 13. The First Vacuum Cleaner Needed Horses #shorts
 [Download video](https://raw.githubusercontent.com/ignacypisarski3-commits/twistory-shorts/main/insomnia/media/si013_vacuum.mp4)
 
 ```
 In 1901, Hubert Cecil Booth tested suction by breathing through a handkerchief on a chair. His first vacuum, nicknamed Puffing Billy, was a horse-drawn engine that cleaned through hoses fed into windows.
+
+#shorts #didyouknow #history #facts #inventions
+```
+
+## 14. Cans Came 48 Years Before Can Openers #shorts
+[Download video](https://raw.githubusercontent.com/ignacypisarski3-commits/twistory-shorts/main/insomnia/media/si014_can_opener.mp4)
+
+```
+Peter Durand patented tin cans in 1810, but early cans were opened with hammers, chisels or bayonets. Ezra Warner patented a can opener in 1858.
+
+#shorts #didyouknow #history #facts #food
+```
+
+## 15. Burnt Cafeteria Toast Invented the Pop-Up Toaster #shorts
+[Download video](https://raw.githubusercontent.com/ignacypisarski3-commits/twistory-shorts/main/insomnia/media/si015_toaster.mp4)
+
+```
+Charles Strite, tired of burnt toast in his Minnesota factory cafeteria, built a toaster with a timer and springs, patented in 1921. A home version, the Toastmaster, went on sale in 1926.
+
+#shorts #didyouknow #history #facts #inventions
+```
+
+## 16. Life Savers Exist Because Chocolate Melts #shorts
+[Download video](https://raw.githubusercontent.com/ignacypisarski3-commits/twistory-shorts/main/insomnia/media/si016_life_savers.mp4)
+
+```
+Cleveland chocolate maker Clarence Crane created hard peppermints in 1912 because chocolate sales dropped in summer. He sold the Life Savers brand to Edward Noble in 1913, reportedly for $2,900.
+
+#shorts #didyouknow #history #facts #candy
+```
+
+## 17. The Smiley Face Made Its Artist $45 #shorts
+[Download video](https://raw.githubusercontent.com/ignacypisarski3-commits/twistory-shorts/main/insomnia/media/si017_smiley.mp4)
+
+```
+In 1963, a Massachusetts insurance company paid graphic artist Harvey Ball $45 for a yellow smiley face to boost morale. Neither trademarked it, and others made millions.
+
+#shorts #didyouknow #history #facts #design
+```
+
+## 18. Hawaiian Pizza Was Born in Canada #shorts
+[Download video](https://raw.githubusercontent.com/ignacypisarski3-commits/twistory-shorts/main/insomnia/media/si018_hawaiian_pizza.mp4)
+
+```
+Greek immigrant Sam Panopoulos put canned pineapple and ham on a pizza at his Satellite restaurant in Chatham, Ontario, in 1962. The name came from the pineapple brand.
+
+#shorts #didyouknow #history #facts #food
+```
+
+## 19. A School Notebook Became the Coffee Filter #shorts
+[Download video](https://raw.githubusercontent.com/ignacypisarski3-commits/twistory-shorts/main/insomnia/media/si019_coffee_filter.mp4)
+
+```
+In Dresden, Melitta Bentz punched holes in a brass pot and lined it with blotting paper from her son's school notebook. She registered the invention in 1908 and founded the company Melitta.
+
+#shorts #didyouknow #history #facts #coffee
+```
+
+## 20. He Had His Own Elevator Rope Cut #shorts
+[Download video](https://raw.githubusercontent.com/ignacypisarski3-commits/twistory-shorts/main/insomnia/media/si020_elevator_brake.mp4)
+
+```
+Elisha Otis demonstrated his elevator safety brake at the Crystal Palace in New York in the 1850s by having the hoisting rope cut while he stood on the platform.
 
 #shorts #didyouknow #history #facts #inventions
 ```

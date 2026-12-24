@@ -1,0 +1,86 @@
+{
+ "slug": "si020_elevator_brake",
+ "title": "He Had His Own Elevator Rope Cut",
+ "desc": "Elisha Otis demonstrated his elevator safety brake at the Crystal Palace in New York in the 1850s by having the hoisting rope cut while he stood on the platform.",
+ "tags": [
+  "#shorts",
+  "#didyouknow",
+  "#history",
+  "#facts",
+  "#inventions"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "To prove elevators were safe, a man had his own rope cut.",
+   "label": null,
+   "fx": "boom"
+  },
+  {
+   "text": "In the eighteen fifties, people were terrified of elevators.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "If the rope snapped, the platform crashed to the ground.",
+   "label": null,
+   "fx": "shake"
+  },
+  {
+   "text": "Inventor Elisha Otis built a safety brake with metal teeth.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Nobody believed it would work.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "So at the Crystal Palace in New York, he rose high above a crowd and ordered the rope cut.",
+   "label": null,
+   "fx": "flash"
+  },
+  {
+   "text": "You see, the platform dropped a few inches, and stopped.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Safe elevators meant buildings could keep climbing. Skyscrapers were next.",
+   "label": null,
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "1850s man standing on a raised platform as an axe swings at the rope, no text"
+  ],
+  [
+   "1850s workers looking nervously at a rope lift platform, no text"
+  ],
+  [
+   "1850s lift platform falling down a shaft, no text"
+  ],
+  [
+   "one single 1850s inventor beside a lift with toothed metal rails, no text"
+  ],
+  [
+   "1850s crowd of skeptical men in top hats, no text"
+  ],
+  [
+   "1850s glass exhibition hall, man on a high platform, crowd gasping, no text"
+  ],
+  [
+   "close up of metal teeth catching on a rail, no text"
+  ],
+  [
+   "skyscrapers rising into the clouds, no text",
+   "skyscrapers rising into the clouds, different angle, close up, no text"
+  ]
+ ],
+ "status": "draft",
+ "queue_pos": 20,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "Sounds of Insomnia; topic reused from Twistory (user allowed repeats); Twistory check 2026-12-22 under 1M views"
+}

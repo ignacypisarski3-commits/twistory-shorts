@@ -1,0 +1,85 @@
+{
+ "slug": "si017_smiley",
+ "title": "The Smiley Face Made Its Artist $45",
+ "desc": "In 1963, a Massachusetts insurance company paid graphic artist Harvey Ball $45 for a yellow smiley face to boost morale. Neither trademarked it, and others made millions.",
+ "tags": [
+  "#shorts",
+  "#didyouknow",
+  "#history",
+  "#facts",
+  "#design"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "The man who drew the smiley face got paid forty-five dollars.",
+   "label": "$45",
+   "fx": "boom"
+  },
+  {
+   "text": "In nineteen sixty-three, an insurance company in Massachusetts had miserable workers.",
+   "label": "1963",
+   "fx": null
+  },
+  {
+   "text": "So they hired a local artist named Harvey Ball to cheer everyone up.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "He drew a yellow circle, two eyes and a smile in about ten minutes.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "The workers loved it.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "You see, nobody trademarked it.",
+   "label": null,
+   "fx": "flash"
+  },
+  {
+   "text": "So the smile spread everywhere, and others made millions.",
+   "label": null,
+   "fx": "shake"
+  },
+  {
+   "text": "Harvey Ball kept his forty-five dollars, and reportedly never regretted it.",
+   "label": null,
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "yellow smiley face button on a desk, close up, no text"
+  ],
+  [
+   "1960s office full of gloomy workers at typewriters, no text"
+  ],
+  [
+   "one single 1960s graphic artist at a drawing table, no text"
+  ],
+  [
+   "hand drawing a yellow smiley face on paper, no text"
+  ],
+  [
+   "1960s office workers smiling, wearing yellow smiley buttons, no text"
+  ],
+  [
+   "empty trademark form on a desk, no readable text, no text"
+  ],
+  [
+   "1970s shop shelves full of smiley mugs, shirts and stickers, no text"
+  ],
+  [
+   "one single older man smiling warmly in a studio, no text"
+  ]
+ ],
+ "status": "draft",
+ "queue_pos": 17,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "Sounds of Insomnia; topic reused from Twistory (user allowed repeats); Twistory check 2026-12-22 under 1M views"
+}

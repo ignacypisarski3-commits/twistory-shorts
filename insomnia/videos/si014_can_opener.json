@@ -1,0 +1,86 @@
+{
+ "slug": "si014_can_opener",
+ "title": "Cans Came 48 Years Before Can Openers",
+ "desc": "Peter Durand patented tin cans in 1810, but early cans were opened with hammers, chisels or bayonets. Ezra Warner patented a can opener in 1858.",
+ "tags": [
+  "#shorts",
+  "#didyouknow",
+  "#history",
+  "#facts",
+  "#food"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "For almost fifty years, you opened a can with a hammer.",
+   "label": null,
+   "fx": "boom"
+  },
+  {
+   "text": "In eighteen ten, Peter Durand patented storing food in tin cans.",
+   "label": "1810",
+   "fx": null
+  },
+  {
+   "text": "It was perfect for armies and sailors.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "There was one problem. Nobody could open them.",
+   "label": null,
+   "fx": "shake"
+  },
+  {
+   "text": "Soldiers stabbed them with bayonets, or even shot them.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "You see, only when cans got thinner did a tool make sense.",
+   "label": null,
+   "fx": "flash"
+  },
+  {
+   "text": "In eighteen fifty-eight, Ezra Warner patented a can opener with a curved blade.",
+   "label": "1858",
+   "fx": null
+  },
+  {
+   "text": "That's forty-eight years of dinner and a hammer.",
+   "label": null,
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "1800s soldier hitting a tin can with a hammer and chisel, no text"
+  ],
+  [
+   "one single 1810s english merchant holding a heavy tin can, no text"
+  ],
+  [
+   "1810s sailors loading crates of tin cans onto a ship, no text"
+  ],
+  [
+   "1810s confused sailors staring at a sealed can, no text",
+   "1810s confused sailors staring at a sealed can, different angle, close up, no text"
+  ],
+  [
+   "1810s soldier stabbing a can with a bayonet at a campfire, no text"
+  ],
+  [
+   "thin tin can next to a very thick old can on a table, no text"
+  ],
+  [
+   "1850s american man using a curved blade opener on a can, no text"
+  ],
+  [
+   "old hammer resting on a dented tin can, no text"
+  ]
+ ],
+ "status": "draft",
+ "queue_pos": 14,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "Sounds of Insomnia; topic reused from Twistory (user allowed repeats); Twistory check 2026-12-22 under 1M views"
+}

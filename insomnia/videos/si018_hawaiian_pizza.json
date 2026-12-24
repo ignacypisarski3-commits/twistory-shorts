@@ -1,0 +1,87 @@
+{
+ "slug": "si018_hawaiian_pizza",
+ "title": "Hawaiian Pizza Was Born in Canada",
+ "desc": "Greek immigrant Sam Panopoulos put canned pineapple and ham on a pizza at his Satellite restaurant in Chatham, Ontario, in 1962. The name came from the pineapple brand.",
+ "tags": [
+  "#shorts",
+  "#didyouknow",
+  "#history",
+  "#facts",
+  "#food"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "Hawaiian pizza was invented in Canada by a Greek.",
+   "label": null,
+   "fx": "boom"
+  },
+  {
+   "text": "Sam Panopoulos moved from Greece to Canada in the nineteen fifties.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "He ran a restaurant with his brothers in a small Ontario town.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "In nineteen sixty-two, he opened a can of pineapple and put it on a pizza with ham.",
+   "label": "1962",
+   "fx": null
+  },
+  {
+   "text": "You see, the name came from the can. The brand was called Hawaiian.",
+   "label": null,
+   "fx": "flash"
+  },
+  {
+   "text": "Customers weren't sure at first. Then they kept ordering it.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "It spread around the world, and people still argue about it.",
+   "label": null,
+   "fx": "shake"
+  },
+  {
+   "text": "All from a small town in Canada and one can of pineapple.",
+   "label": null,
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "pineapple and ham pizza on a table, snowy window behind, no text"
+  ],
+  [
+   "one single 1950s young greek immigrant arriving at a snowy canadian town, no text"
+  ],
+  [
+   "1950s small town diner in winter, no text"
+  ],
+  [
+   "1960s cook placing pineapple pieces on a pizza, no text"
+  ],
+  [
+   "1960s tin can of pineapple slices, no text",
+   "1960s tin can of pineapple slices, no text, different angle, close up"
+  ],
+  [
+   "1960s diners tasting pizza with surprised faces, no text",
+   "1960s diners tasting pizza with surprised faces, different angle, close up, no text"
+  ],
+  [
+   "friends arguing over a pineapple pizza, no text"
+  ],
+  [
+   "slice of pineapple pizza being lifted, cheese stretching, no text"
+  ]
+ ],
+ "status": "draft",
+ "queue_pos": 18,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "Sounds of Insomnia; topic reused from Twistory (user allowed repeats); Twistory check 2026-12-22 under 1M views"
+}

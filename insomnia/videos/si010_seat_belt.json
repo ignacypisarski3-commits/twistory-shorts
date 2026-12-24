@@ -1,0 +1,85 @@
+{
+ "slug": "si010_seat_belt",
+ "title": "Volvo Gave Away Its Best Invention",
+ "desc": "Volvo engineer Nils Bohlin designed the three-point seat belt, introduced in 1959. Volvo made the patent free for other car makers, and says the belt has saved more than a million lives.",
+ "tags": [
+  "#shorts",
+  "#didyouknow",
+  "#history",
+  "#facts",
+  "#cars"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "One invention has saved over a million lives, and its owner gave it away for free.",
+   "label": null,
+   "fx": "boom"
+  },
+  {
+   "text": "In the nineteen fifties, car belts were just a strap across your lap.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Volvo hired Nils Bohlin, who used to design ejection seats for fighter jets.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "He made a strap across the chest and the hips, clicked in at your side.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "In nineteen fifty-nine, Volvo put it in its cars.",
+   "label": "1959",
+   "fx": null
+  },
+  {
+   "text": "You see, Volvo could have kept the patent and made a fortune.",
+   "label": null,
+   "fx": "flash"
+  },
+  {
+   "text": "Instead, it let every car maker use it for free.",
+   "label": null,
+   "fx": "shake"
+  },
+  {
+   "text": "Today it's in almost every car on Earth.",
+   "label": null,
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "modern car seat belt buckle clicking shut, close up, dramatic light, no text"
+  ],
+  [
+   "1950s car interior with a simple lap belt, no text"
+  ],
+  [
+   "one single 1950s swedish engineer beside a fighter jet ejection seat, no text"
+  ],
+  [
+   "1950s engineer testing a three point belt on a car seat, no text"
+  ],
+  [
+   "1950s rounded swedish car on a country road, no text"
+  ],
+  [
+   "1950s executives around a table with a patent document, no text"
+  ],
+  [
+   "many different cars on a busy highway, no text"
+  ],
+  [
+   "driver buckling a seat belt in a modern car, no text"
+  ]
+ ],
+ "status": "draft",
+ "queue_pos": 10,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "Sounds of Insomnia; topic reused from Twistory (user allowed repeats); Twistory check 2026-12-22 under 1M views"
+}

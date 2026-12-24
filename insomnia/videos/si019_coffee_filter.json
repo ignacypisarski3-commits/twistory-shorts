@@ -1,0 +1,86 @@
+{
+ "slug": "si019_coffee_filter",
+ "title": "A School Notebook Became the Coffee Filter",
+ "desc": "In Dresden, Melitta Bentz punched holes in a brass pot and lined it with blotting paper from her son's school notebook. She registered the invention in 1908 and founded the company Melitta.",
+ "tags": [
+  "#shorts",
+  "#didyouknow",
+  "#history",
+  "#facts",
+  "#coffee"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "The coffee filter was made from a page of a kid's homework.",
+   "label": null,
+   "fx": "boom"
+  },
+  {
+   "text": "In early nineteen hundreds Germany, Melitta Bentz was sick of bitter coffee full of grounds.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "So she punched holes in a brass pot with a nail.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Then she took blotting paper from her son's school notebook and laid it inside.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "The coffee dripped through clean.",
+   "label": null,
+   "fx": "flash"
+  },
+  {
+   "text": "In nineteen oh eight, she registered it and started a company from her apartment.",
+   "label": "1908",
+   "fx": null
+  },
+  {
+   "text": "You see, that company still exists today.",
+   "label": null,
+   "fx": "shake"
+  },
+  {
+   "text": "It's called Melitta. All thanks to some borrowed homework.",
+   "label": "MELITTA",
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "blotting paper page torn from a school notebook beside a coffee pot, no text"
+  ],
+  [
+   "one single 1900s german woman frowning at a cup of gritty coffee, no text"
+  ],
+  [
+   "1900s hands hammering a nail through a brass pot, no text"
+  ],
+  [
+   "1900s woman lining a brass pot with paper, boy watching, no text"
+  ],
+  [
+   "coffee dripping through a paper filter into a cup, no text"
+  ],
+  [
+   "1900s small apartment kitchen turned into a workshop, no text"
+  ],
+  [
+   "modern kitchen with a paper coffee filter cone, no text"
+  ],
+  [
+   "fresh cup of coffee and a used paper filter, morning light, no text",
+   "fresh cup of coffee and a used paper filter, morning light, different angle, close up, no text"
+  ]
+ ],
+ "status": "draft",
+ "queue_pos": 19,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "Sounds of Insomnia; topic reused from Twistory (user allowed repeats); Twistory check 2026-12-22 under 1M views"
+}

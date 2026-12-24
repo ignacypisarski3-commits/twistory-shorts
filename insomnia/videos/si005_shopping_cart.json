@@ -1,0 +1,89 @@
+{
+ "slug": "si005_shopping_cart",
+ "title": "The Shopping Cart Needed Fake Shoppers",
+ "desc": "Sylvan Goldman built the first shopping cart in Oklahoma City in 1937. Shoppers avoided it, so he hired people to push carts around his store until real shoppers copied them.",
+ "tags": [
+  "#shorts",
+  "#didyouknow",
+  "#history",
+  "#facts",
+  "#business"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "The first shopping cart was so unpopular, its inventor hired fake shoppers.",
+   "label": null,
+   "fx": "boom"
+  },
+  {
+   "text": "Oklahoma City, nineteen thirty-seven. Grocer Sylvan Goldman noticed people stopped shopping when their basket got heavy.",
+   "label": "1937",
+   "fx": null
+  },
+  {
+   "text": "So he put wheels on a folding chair and added two baskets.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Customers wouldn't touch it.",
+   "label": null,
+   "fx": "shake"
+  },
+  {
+   "text": "Men said it made them look weak. Women said it looked like a baby stroller.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "You see, Goldman didn't fix the cart. He hired people to push it around the store.",
+   "label": null,
+   "fx": "flash"
+  },
+  {
+   "text": "Real shoppers saw them and copied.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Goldman became a multimillionaire. All thanks to a few pretend shoppers.",
+   "label": null,
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "1930s grocery store with a lone metal shopping cart and puzzled customers, no text"
+  ],
+  [
+   "one single 1930s grocer in an apron watching a woman struggle with a heavy basket, no text",
+   "one single 1930s grocer in an apron watching a woman struggle with a heavy basket, different angle, close up, no text"
+  ],
+  [
+   "1930s workshop, folding chair with wheels and two wire baskets, no text"
+  ],
+  [
+   "1930s shoppers walking past a row of carts at a store door, no text"
+  ],
+  [
+   "1930s man and woman frowning at a wire cart, no text",
+   "1930s man and woman frowning at a wire cart, different angle, close up, no text"
+  ],
+  [
+   "1930s smiling actors pushing full carts down grocery aisles, no text",
+   "1930s smiling actors pushing full carts down grocery aisles, different angle, close up, no text"
+  ],
+  [
+   "1930s crowd of shoppers happily pushing carts, no text"
+  ],
+  [
+   "modern supermarket aisle with long lines of shopping carts, no text",
+   "modern supermarket aisle with long lines of shopping carts, different angle, close up, no text"
+  ]
+ ],
+ "status": "draft",
+ "queue_pos": 5,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "Sounds of Insomnia; topic reused from Twistory (user allowed repeats); Twistory check 2026-12-22 under 1M views"
+}
