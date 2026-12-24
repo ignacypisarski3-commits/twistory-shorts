@@ -1,0 +1,85 @@
+{
+ "slug": "si157_candy_land",
+ "title": "Candy Land Was Made in a Polio Ward",
+ "desc": "In 1948, San Diego schoolteacher Eleanor Abbott, recovering from polio, designed Candy Land for children in polio wards. It required no reading, and Milton Bradley bought it in 1949.",
+ "tags": [
+  "#shorts",
+  "#didyouknow",
+  "#history",
+  "#facts",
+  "#games"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "Candy Land was invented in a polio ward.",
+   "label": null,
+   "fx": "boom"
+  },
+  {
+   "text": "In nineteen forty-eight, polio was terrifying parents across America.",
+   "label": "1948",
+   "fx": null
+  },
+  {
+   "text": "Children spent months in hospital, often alone and bored.",
+   "label": null,
+   "fx": "shake"
+  },
+  {
+   "text": "Teacher Eleanor Abbott was recovering from polio herself.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "You see, she designed a game kids could play without reading.",
+   "label": null,
+   "fx": "flash"
+  },
+  {
+   "text": "Just follow the colours down a sweet, winding path.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "In nineteen forty-nine, a game company bought it.",
+   "label": "1949",
+   "fx": null
+  },
+  {
+   "text": "It's been a first board game for generations.",
+   "label": null,
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "colourful candy themed board game on a table, no text"
+  ],
+  [
+   "1940s hospital ward with children in beds, no text"
+  ],
+  [
+   "1940s child in a hospital bed looking out a window, no text"
+  ],
+  [
+   "one single 1940s woman in a hospital bed sketching, no text"
+  ],
+  [
+   "1940s hand drawing a winding path of colourful squares, no text"
+  ],
+  [
+   "1940s children in a ward playing a colourful board game, no text"
+  ],
+  [
+   "1940s toy company office, no text"
+  ],
+  [
+   "family playing a board game on the floor, no text"
+  ]
+ ],
+ "status": "draft",
+ "queue_pos": 157,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "Sounds of Insomnia new topic; YouTube search 2026-12-24: top similar video 761K views (unrelated parody) (under 1M)"
+}

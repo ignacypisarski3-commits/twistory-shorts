@@ -1,0 +1,85 @@
+{
+ "slug": "si171_chalkboard",
+ "title": "The Chalkboard Was Invented for Geography",
+ "desc": "Scottish headmaster James Pillans is credited with joining slates into a large board around 1801 to teach geography to a whole class at once. He's also credited with coloured chalk.",
+ "tags": [
+  "#shorts",
+  "#didyouknow",
+  "#history",
+  "#facts",
+  "#school"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "The classroom chalkboard was invented to teach geography.",
+   "label": null,
+   "fx": "boom"
+  },
+  {
+   "text": "Around eighteen hundred, pupils each had a small slate to write on.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Teachers had to go from desk to desk.",
+   "label": null,
+   "fx": "shake"
+  },
+  {
+   "text": "Scottish headmaster James Pillans wanted the whole class to see a map at once.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "You see, he joined slates together into one big board on the wall.",
+   "label": null,
+   "fx": "flash"
+  },
+  {
+   "text": "He's also credited with coloured chalk.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Soon, classrooms everywhere had one.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Some still do today.",
+   "label": null,
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "old chalkboard with a chalk map drawing, no text"
+  ],
+  [
+   "1800s pupils writing on small slates, no text"
+  ],
+  [
+   "1800s teacher walking between desks, no text"
+  ],
+  [
+   "one single 1800s scottish headmaster in a classroom, no text"
+  ],
+  [
+   "1800s large slate board being hung on a wall, no text"
+  ],
+  [
+   "sticks of coloured chalk on a ledge, no text"
+  ],
+  [
+   "1800s classroom with a big blackboard, no text"
+  ],
+  [
+   "modern classroom chalkboard with drawings, no text"
+  ]
+ ],
+ "status": "draft",
+ "queue_pos": 171,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "Sounds of Insomnia new topic; YouTube search 2026-12-24: top similar video 2K views (origin) (under 1M)"
+}

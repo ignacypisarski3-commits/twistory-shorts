@@ -1,0 +1,85 @@
+{
+ "slug": "si155_toothbrush",
+ "title": "The Toothbrush Was Invented in Prison",
+ "desc": "In 1770, William Addis was jailed in England for causing a riot. Bored with cleaning his teeth with a rag and soot, he drilled holes in a leftover bone and tied in bristles. After release he started a toothbrush company.",
+ "tags": [
+  "#shorts",
+  "#didyouknow",
+  "#history",
+  "#facts",
+  "#inventions"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "The modern toothbrush was invented in a prison cell.",
+   "label": null,
+   "fx": "boom"
+  },
+  {
+   "text": "In seventeen seventy, William Addis was jailed in England for causing a riot.",
+   "label": "1770",
+   "fx": null
+  },
+  {
+   "text": "People cleaned their teeth with a rag dipped in soot or salt.",
+   "label": null,
+   "fx": "shake"
+  },
+  {
+   "text": "Addis thought there had to be a better way.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "You see, he saved a small bone from his dinner and drilled tiny holes in it.",
+   "label": null,
+   "fx": "flash"
+  },
+  {
+   "text": "Then he got bristles from a guard and tied them in.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "When he got out, he started making toothbrushes.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "His family company kept going for centuries.",
+   "label": null,
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "old bone toothbrush with bristles on a stone ledge, no text"
+  ],
+  [
+   "one single 1770s english man in a prison cell, no text"
+  ],
+  [
+   "1770s man rubbing his teeth with a rag, no text"
+  ],
+  [
+   "1770s prisoner thinking by a barred window, no text"
+  ],
+  [
+   "1770s hands drilling holes in a bone, no text"
+  ],
+  [
+   "1770s guard handing bristles through prison bars, no text"
+  ],
+  [
+   "1780s workshop making bone toothbrushes, no text"
+  ],
+  [
+   "modern toothbrushes in a cup by a sink, no text"
+  ]
+ ],
+ "status": "draft",
+ "queue_pos": 155,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "Sounds of Insomnia new topic; YouTube search 2026-12-24: top similar video 71K views (under 1M)"
+}

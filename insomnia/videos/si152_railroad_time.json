@@ -1,0 +1,87 @@
+{
+ "slug": "si152_railroad_time",
+ "title": "Every Town Once Had Its Own Time",
+ "desc": "Before 1883, American towns set clocks by local solar noon, giving railroads dozens of times. On 18 November 1883, railroads adopted standard time zones, 'the day of two noons'. Congress made it law in 1918.",
+ "tags": [
+  "#shorts",
+  "#didyouknow",
+  "#history",
+  "#facts",
+  "#history"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "Every town in America used to have its own time.",
+   "label": null,
+   "fx": "boom"
+  },
+  {
+   "text": "Clocks were set by the sun. Noon was when the sun was highest.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "So noon in one town came a few minutes before the next.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "For railroads, it was chaos. Dozens of different times.",
+   "label": null,
+   "fx": "shake"
+  },
+  {
+   "text": "You see, on November eighteenth, eighteen eighty-three, the railroads made their own rule.",
+   "label": "1883",
+   "fx": "flash"
+  },
+  {
+   "text": "Four time zones across the country.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "People called it the day of two noons, as towns reset their clocks.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Congress only made it law in nineteen eighteen.",
+   "label": "1918",
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "1880s town clocks in neighbouring towns showing different times, no text"
+  ],
+  [
+   "1880s man setting a town clock by looking at the sun, no text",
+   "1880s man setting a town clock by looking at the sun, different angle, close up, no text"
+  ],
+  [
+   "1880s two towns side by side, clocks slightly different, no text"
+  ],
+  [
+   "1880s train station with many clocks all different, no text",
+   "1880s train station with many clocks all different, different angle, close up, no text"
+  ],
+  [
+   "1880s railroad officials around a map of america with zones, no text"
+  ],
+  [
+   "1880s map divided into four bands, no text"
+  ],
+  [
+   "1880s townspeople watching a clock being reset, no text"
+  ],
+  [
+   "modern world clock display with time zones, no text"
+  ]
+ ],
+ "status": "draft",
+ "queue_pos": 152,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "Sounds of Insomnia new topic; YouTube search 2026-12-24: top similar video 267K views (under 1M)"
+}

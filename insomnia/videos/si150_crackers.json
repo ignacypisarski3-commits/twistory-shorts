@@ -1,0 +1,85 @@
+{
+ "slug": "si150_crackers",
+ "title": "Christmas Crackers Started as Sweet Wrappers",
+ "desc": "London confectioner Tom Smith saw French bonbons wrapped in paper and in the 1840s began selling sweets with love mottos. Inspired by a crackling log, he later added the bang, and his sons added paper hats.",
+ "tags": [
+  "#shorts",
+  "#didyouknow",
+  "#history",
+  "#facts",
+  "#christmas"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "Christmas crackers began as a way to sell sweets.",
+   "label": null,
+   "fx": "boom"
+  },
+  {
+   "text": "In the eighteen forties, Tom Smith was a sweet maker in London.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "In Paris, he saw sweets wrapped in twists of paper.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "He sold his own, with little love notes inside.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Then he heard a log crackle in his fire.",
+   "label": null,
+   "fx": "flash"
+  },
+  {
+   "text": "You see, he added a small bang when you pulled the wrapper.",
+   "label": null,
+   "fx": "shake"
+  },
+  {
+   "text": "Later, his sons added paper hats.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Now millions are pulled every Christmas.",
+   "label": null,
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "colourful christmas crackers on a dinner table, no text"
+  ],
+  [
+   "one single 1840s london confectioner in an apron, no text"
+  ],
+  [
+   "1840s paris shop with wrapped bonbons, no text"
+  ],
+  [
+   "1840s couple reading a tiny note from a sweet wrapper, no text"
+  ],
+  [
+   "1840s fireplace with a crackling log, sparks, no text"
+  ],
+  [
+   "family pulling a christmas cracker at a dinner table, sparkles, no text"
+  ],
+  [
+   "1900s family wearing paper crowns at christmas dinner, no text"
+  ],
+  [
+   "modern family laughing in paper crowns, no text"
+  ]
+ ],
+ "status": "draft",
+ "queue_pos": 150,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "Sounds of Insomnia new topic; YouTube search 2026-12-24: top similar video 831K views (general cracker video) (under 1M)"
+}

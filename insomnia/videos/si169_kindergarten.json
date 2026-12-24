@@ -1,0 +1,86 @@
+{
+ "slug": "si169_kindergarten",
+ "title": "Kindergarten Was Once Banned",
+ "desc": "German educator Friedrich Fröbel opened a school for young children in 1837 and named it kindergarten, children's garden. In 1851 Prussia banned kindergartens as too radical.",
+ "tags": [
+  "#shorts",
+  "#didyouknow",
+  "#history",
+  "#facts",
+  "#history"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "Kindergarten was once banned.",
+   "label": null,
+   "fx": "boom"
+  },
+  {
+   "text": "In eighteen thirty-seven, German teacher Friedrich Fröbel opened a school for very young children.",
+   "label": "1837",
+   "fx": null
+  },
+  {
+   "text": "Most people thought small kids didn't need school.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "He believed children grew like plants, with care, play and nature.",
+   "label": null,
+   "fx": "flash"
+  },
+  {
+   "text": "You see, he called it kindergarten. A children's garden.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "In eighteen fifty-one, Prussia banned kindergartens as too radical.",
+   "label": "1851",
+   "fx": "shake"
+  },
+  {
+   "text": "His followers spread the idea abroad instead.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Now kindergarten is everywhere.",
+   "label": null,
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "1800s small children playing in a garden schoolyard, no text"
+  ],
+  [
+   "one single 1830s german teacher with small children, no text"
+  ],
+  [
+   "1830s stern parents shaking heads, no text"
+  ],
+  [
+   "1830s children planting seeds in a garden, no text"
+  ],
+  [
+   "1830s children singing in a circle outdoors, no text",
+   "1830s children singing in a circle outdoors, different angle, close up, no text"
+  ],
+  [
+   "1850s officials locking a school gate, no text"
+  ],
+  [
+   "1850s teachers boarding a ship, no text"
+  ],
+  [
+   "modern bright kindergarten classroom, no text"
+  ]
+ ],
+ "status": "draft",
+ "queue_pos": 169,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "Sounds of Insomnia new topic; YouTube search 2026-12-24: top similar video 266K views (under 1M)"
+}

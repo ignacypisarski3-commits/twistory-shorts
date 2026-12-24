@@ -1,0 +1,85 @@
+{
+ "slug": "si166_drive_through",
+ "title": "A Route 66 Diner Opened an Early Drive-Through",
+ "desc": "In 1947, Sheldon 'Red' Chaney's Red's Giant Hamburg in Springfield, Missouri, on Route 66, added a drive-up window and is often called the first drive-through. The sign was meant to say Hamburger but ran out of room.",
+ "tags": [
+  "#shorts",
+  "#didyouknow",
+  "#history",
+  "#facts",
+  "#food"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "One of the first drive-throughs had a typo on its sign.",
+   "label": null,
+   "fx": "boom"
+  },
+  {
+   "text": "In nineteen forty-seven, Red Chaney ran a gas station diner on Route sixty-six.",
+   "label": "1947",
+   "fx": null
+  },
+  {
+   "text": "Drivers didn't want to get out of their cars.",
+   "label": null,
+   "fx": "shake"
+  },
+  {
+   "text": "So he cut a window in the wall and served food straight to cars.",
+   "label": null,
+   "fx": "flash"
+  },
+  {
+   "text": "It's often called the first drive-through.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "You see, his sign was meant to say Giant Hamburger.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "But he ran out of room, so it said Giant Hamburg.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Now drive-throughs are everywhere.",
+   "label": null,
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "1940s roadside diner sign with neon at dusk, no readable text, no text"
+  ],
+  [
+   "one single 1940s diner owner beside gas pumps on a highway, no text"
+  ],
+  [
+   "1940s cars lined up on a highway, no text"
+  ],
+  [
+   "1940s hand passing a burger through a window to a car, no text"
+  ],
+  [
+   "1940s cars queuing at a small window, no text"
+  ],
+  [
+   "1940s man painting a tall sign, no text"
+  ],
+  [
+   "1940s sign with letters squeezed, no readable text, no text"
+  ],
+  [
+   "modern drive through lane at night, no text"
+  ]
+ ],
+ "status": "draft",
+ "queue_pos": 166,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "Sounds of Insomnia new topic; YouTube search 2026-12-24: top similar video 7K views (under 1M)"
+}

@@ -1,0 +1,85 @@
+{
+ "slug": "si151_ball_drop",
+ "title": "The Times Square Ball Replaced Banned Fireworks",
+ "desc": "New York's Times Square New Year celebrations began with fireworks in 1904. When the city banned fireworks, Times owner Adolph Ochs had a lit ball lowered from the tower's flagpole at midnight on New Year's Eve 1907.",
+ "tags": [
+  "#shorts",
+  "#didyouknow",
+  "#history",
+  "#facts",
+  "#newyear"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "The Times Square ball drop exists because fireworks were banned.",
+   "label": null,
+   "fx": "boom"
+  },
+  {
+   "text": "In nineteen oh four, the New York Times celebrated its new tower with fireworks.",
+   "label": "1904",
+   "fx": null
+  },
+  {
+   "text": "Crowds loved it, and it became a tradition.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Then the city banned fireworks.",
+   "label": null,
+   "fx": "shake"
+  },
+  {
+   "text": "So the paper's owner came up with something else.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "You see, ships used to set their clocks by dropping balls on towers.",
+   "label": null,
+   "fx": "flash"
+  },
+  {
+   "text": "At midnight in nineteen oh seven, a glowing ball dropped from the flagpole.",
+   "label": "1907",
+   "fx": null
+  },
+  {
+   "text": "It's dropped almost every New Year's Eve since.",
+   "label": null,
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "glowing ball descending over a crowded city square at midnight, no text"
+  ],
+  [
+   "1900s new york tower with fireworks above crowds, no text"
+  ],
+  [
+   "1900s crowd in coats cheering in a city street, no text"
+  ],
+  [
+   "1900s policeman stopping a man with fireworks, no text"
+  ],
+  [
+   "one single 1900s newspaper owner in a top hat thinking, no text"
+  ],
+  [
+   "1800s harbour tower with a time ball, ships in port, no text"
+  ],
+  [
+   "1907 iron ball covered in light bulbs lowering down a pole, no text"
+  ],
+  [
+   "modern sparkling crystal ball over times square with confetti, no text"
+  ]
+ ],
+ "status": "draft",
+ "queue_pos": 151,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "Sounds of Insomnia new topic; YouTube search 2026-12-24: top similar video 473K views (unrelated remake) (under 1M)"
+}

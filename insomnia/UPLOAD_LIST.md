@@ -1,6 +1,6 @@
 # Sounds of Insomnia: Shorts ready to upload
 
-147 videos. For each one: download it, upload it in YouTube Studio, paste the title and description, set **No, it's not made for kids**, and schedule it. Two a day (for example 5 PM and 11 PM) matches Twistory.
+174 videos. For each one: download it, upload it in YouTube Studio, paste the title and description, set **No, it's not made for kids**, and schedule it. Two a day (for example 5 PM and 11 PM) matches Twistory.
 
 ## 1. The Window Shape That Saved Air Travel #shorts
 [Download video](https://raw.githubusercontent.com/ignacypisarski3-commits/twistory-shorts/main/insomnia/media/si001_round_windows.mp4)
@@ -1323,4 +1323,247 @@ Christmas trees were once lit with candles, which caused fires. In 1882, Edison 
 In 1939, Montgomery Ward copywriter Robert L. May wrote Rudolph the Red-Nosed Reindeer for a free Christmas booklet. The store gave away millions of copies; the song by May's brother-in-law Johnny Marks followed in 1949.
 
 #shorts #didyouknow #history #facts #christmas
+```
+
+## 148. Christmas Crackers Started as Sweet Wrappers #shorts
+[Download video](https://raw.githubusercontent.com/ignacypisarski3-commits/twistory-shorts/main/insomnia/media/si150_crackers.mp4)
+
+```
+London confectioner Tom Smith saw French bonbons wrapped in paper and in the 1840s began selling sweets with love mottos. Inspired by a crackling log, he later added the bang, and his sons added paper hats.
+
+#shorts #didyouknow #history #facts #christmas
+```
+
+## 149. The Times Square Ball Replaced Banned Fireworks #shorts
+[Download video](https://raw.githubusercontent.com/ignacypisarski3-commits/twistory-shorts/main/insomnia/media/si151_ball_drop.mp4)
+
+```
+New York's Times Square New Year celebrations began with fireworks in 1904. When the city banned fireworks, Times owner Adolph Ochs had a lit ball lowered from the tower's flagpole at midnight on New Year's Eve 1907.
+
+#shorts #didyouknow #history #facts #newyear
+```
+
+## 150. Every Town Once Had Its Own Time #shorts
+[Download video](https://raw.githubusercontent.com/ignacypisarski3-commits/twistory-shorts/main/insomnia/media/si152_railroad_time.mp4)
+
+```
+Before 1883, American towns set clocks by local solar noon, giving railroads dozens of times. On 18 November 1883, railroads adopted standard time zones, 'the day of two noons'. Congress made it law in 1918.
+
+#shorts #didyouknow #history #facts #history
+```
+
+## 151. Mayonnaise May Be Named After a Battle #shorts
+[Download video](https://raw.githubusercontent.com/ignacypisarski3-commits/twistory-shorts/main/insomnia/media/si153_mayonnaise.mp4)
+
+```
+A popular story says mayonnaise was created after France captured Port Mahón on Minorca from Britain in 1756, by the Duke of Richelieu's chef, and named 'mahonnaise'. Historians debate it.
+
+#shorts #didyouknow #history #facts #food
+```
+
+## 152. Pretzels Were a Reward for Praying #shorts
+[Download video](https://raw.githubusercontent.com/ignacypisarski3-commits/twistory-shorts/main/insomnia/media/si154_pretzel.mp4)
+
+```
+A popular legend says an early medieval monk shaped leftover dough into folded arms, like a child praying, and gave them as rewards to children who learned their prayers, calling them 'pretiola', little rewards.
+
+#shorts #didyouknow #history #facts #food
+```
+
+## 153. The Toothbrush Was Invented in Prison #shorts
+[Download video](https://raw.githubusercontent.com/ignacypisarski3-commits/twistory-shorts/main/insomnia/media/si155_toothbrush.mp4)
+
+```
+In 1770, William Addis was jailed in England for causing a riot. Bored with cleaning his teeth with a rag and soot, he drilled holes in a leftover bone and tied in bristles. After release he started a toothbrush company.
+
+#shorts #didyouknow #history #facts #inventions
+```
+
+## 154. Maybelline Is Named After a Sister and Vaseline #shorts
+[Download video](https://raw.githubusercontent.com/ignacypisarski3-commits/twistory-shorts/main/insomnia/media/si156_maybelline.mp4)
+
+```
+In 1915, Mabel Williams mixed Vaseline with coal dust to darken her lashes. Her brother Tom Lyle Williams turned it into a mascara business, naming it Maybelline after Mabel and Vaseline.
+
+#shorts #didyouknow #history #facts #beauty
+```
+
+## 155. Candy Land Was Made in a Polio Ward #shorts
+[Download video](https://raw.githubusercontent.com/ignacypisarski3-commits/twistory-shorts/main/insomnia/media/si157_candy_land.mp4)
+
+```
+In 1948, San Diego schoolteacher Eleanor Abbott, recovering from polio, designed Candy Land for children in polio wards. It required no reading, and Milton Bradley bought it in 1949.
+
+#shorts #didyouknow #history #facts #games
+```
+
+## 156. The First Computer Mouse Was Made of Wood #shorts
+[Download video](https://raw.githubusercontent.com/ignacypisarski3-commits/twistory-shorts/main/insomnia/media/si158_computer_mouse.mp4)
+
+```
+In 1964, Douglas Engelbart and Bill English at the Stanford Research Institute built the first computer mouse, a wooden box with two metal wheels. Its cord looked like a tail, so it was called a mouse. It was shown publicly in 1968.
+
+#shorts #didyouknow #history #facts #tech
+```
+
+## 157. The First Spam Email Was Sent in 1978 #shorts
+[Download video](https://raw.githubusercontent.com/ignacypisarski3-commits/twistory-shorts/main/insomnia/media/si159_first_spam.mp4)
+
+```
+On 3 May 1978, DEC marketer Gary Thuerk sent an unsolicited message to about 400 ARPANET users advertising new computers. People complained, but he said it sold some computers.
+
+#shorts #didyouknow #history #facts #internet
+```
+
+## 158. Why Email Addresses Use the @ Sign #shorts
+[Download video](https://raw.githubusercontent.com/ignacypisarski3-commits/twistory-shorts/main/insomnia/media/si160_at_symbol.mp4)
+
+```
+In 1971, Ray Tomlinson sent the first networked email between two computers side by side. He chose the @ sign to separate user and computer names because it never appeared in names. He couldn't remember what the first message said.
+
+#shorts #didyouknow #history #facts #internet
+```
+
+## 159. Wi-Fi Came From Hunting Black Holes #shorts
+[Download video](https://raw.githubusercontent.com/ignacypisarski3-commits/twistory-shorts/main/insomnia/media/si161_wifi.mp4)
+
+```
+Australian radio astronomer John O'Sullivan at CSIRO searched for signals from exploding mini black holes. The math for cleaning blurry signals later solved indoor radio echoes, becoming key Wi-Fi technology. The black holes were never found.
+
+#shorts #didyouknow #history #facts #science
+```
+
+## 160. A Minister Nearly Hit by a Car Gave Us Crossings #shorts
+[Download video](https://raw.githubusercontent.com/ignacypisarski3-commits/twistory-shorts/main/insomnia/media/si162_zebra_crossing.mp4)
+
+```
+British transport minister Leslie Hore-Belisha introduced pedestrian crossings with flashing 'Belisha beacons' in 1934, reportedly after a near miss himself. Black and white zebra stripes followed in 1951.
+
+#shorts #didyouknow #history #facts #roads
+```
+
+## 161. A Nobel Prize Winner Invented the Speed Bump #shorts
+[Download video](https://raw.githubusercontent.com/ignacypisarski3-commits/twistory-shorts/main/insomnia/media/si163_speed_bump.mp4)
+
+```
+Physicist Arthur Holly Compton, winner of the 1927 Nobel Prize, designed 'traffic control bumps' in 1953 at Washington University in St Louis to slow cars speeding past campus.
+
+#shorts #didyouknow #history #facts #science
+```
+
+## 162. The Rear-View Mirror Won the First Indy 500 #shorts
+[Download video](https://raw.githubusercontent.com/ignacypisarski3-commits/twistory-shorts/main/insomnia/media/si164_rearview_mirror.mp4)
+
+```
+At the first Indianapolis 500 in 1911, drivers carried riding mechanics to watch traffic. Ray Harroun drove alone with a mirror mounted on his car and won.
+
+#shorts #didyouknow #history #facts #cars
+```
+
+## 163. A Movie Star Invented the Turn Signal #shorts
+[Download video](https://raw.githubusercontent.com/ignacypisarski3-commits/twistory-shorts/main/insomnia/media/si165_turn_signal.mp4)
+
+```
+Florence Lawrence, an early film star known as the Biograph Girl, designed an 'auto signaling arm' in 1914, a mechanical arm on the bumper raised by a button. She never patented it.
+
+#shorts #didyouknow #history #facts #cars
+```
+
+## 164. A Route 66 Diner Opened an Early Drive-Through #shorts
+[Download video](https://raw.githubusercontent.com/ignacypisarski3-commits/twistory-shorts/main/insomnia/media/si166_drive_through.mp4)
+
+```
+In 1947, Sheldon 'Red' Chaney's Red's Giant Hamburg in Springfield, Missouri, on Route 66, added a drive-up window and is often called the first drive-through. The sign was meant to say Hamburger but ran out of room.
+
+#shorts #didyouknow #history #facts #food
+```
+
+## 165. Napoleon's Surgeon Invented the Ambulance #shorts
+[Download video](https://raw.githubusercontent.com/ignacypisarski3-commits/twistory-shorts/main/insomnia/media/si167_ambulance.mp4)
+
+```
+In the 1790s, French military surgeon Dominique Jean Larrey created 'flying ambulances', light horse-drawn carriages that collected wounded soldiers during battle rather than after. He treated the worst injured first, regardless of rank.
+
+#shorts #didyouknow #history #facts #medicine
+```
+
+## 166. Soft Contact Lenses Were Made With a Toy Set #shorts
+[Download video](https://raw.githubusercontent.com/ignacypisarski3-commits/twistory-shorts/main/insomnia/media/si168_contact_lenses.mp4)
+
+```
+Czech chemist Otto Wichterle developed hydrogel for soft lenses. On Christmas 1961, he built a spinning machine at home from a children's construction set and a bicycle dynamo and made the first soft lenses.
+
+#shorts #didyouknow #history #facts #science
+```
+
+## 167. Kindergarten Was Once Banned #shorts
+[Download video](https://raw.githubusercontent.com/ignacypisarski3-commits/twistory-shorts/main/insomnia/media/si169_kindergarten.mp4)
+
+```
+German educator Friedrich Fröbel opened a school for young children in 1837 and named it kindergarten, children's garden. In 1851 Prussia banned kindergartens as too radical.
+
+#shorts #didyouknow #history #facts #history
+```
+
+## 168. Why School Buses Are Yellow #shorts
+[Download video](https://raw.githubusercontent.com/ignacypisarski3-commits/twistory-shorts/main/insomnia/media/si170_school_bus.mp4)
+
+```
+In 1939, Columbia professor Frank Cyr organized a conference that set national school bus standards, including a single yellow colour, chosen because black lettering shows up clearly on it in early morning light.
+
+#shorts #didyouknow #history #facts #history
+```
+
+## 169. The Chalkboard Was Invented for Geography #shorts
+[Download video](https://raw.githubusercontent.com/ignacypisarski3-commits/twistory-shorts/main/insomnia/media/si171_chalkboard.mp4)
+
+```
+Scottish headmaster James Pillans is credited with joining slates into a large board around 1801 to teach geography to a whole class at once. He's also credited with coloured chalk.
+
+#shorts #didyouknow #history #facts #school
+```
+
+## 170. High Heels Were Made for Men #shorts
+[Download video](https://raw.githubusercontent.com/ignacypisarski3-commits/twistory-shorts/main/insomnia/media/si172_high_heels.mp4)
+
+```
+Heeled shoes were worn by Persian cavalry to keep feet in stirrups. After Persian envoys reached Europe around 1599, aristocratic men adopted heels, including Louis XIV with red heels. By the 1700s they had become women's fashion.
+
+#shorts #didyouknow #history #facts #fashion
+```
+
+## 171. OK Started as a Bad Joke #shorts
+[Download video](https://raw.githubusercontent.com/ignacypisarski3-commits/twistory-shorts/main/insomnia/media/si173_ok.mp4)
+
+```
+In 1839, Boston newspapers had a fad for joke abbreviations of misspellings. 'O.K.' stood for 'oll korrect'. In 1840, Martin Van Buren's supporters, calling him Old Kinderhook, formed O.K. Clubs, spreading the word.
+
+#shorts #didyouknow #history #facts #words
+```
+
+## 172. The First Photo Took Hours to Take #shorts
+[Download video](https://raw.githubusercontent.com/ignacypisarski3-commits/twistory-shorts/main/insomnia/media/si174_first_photo.mp4)
+
+```
+Around 1826–1827, Nicéphore Niépce captured 'View from the Window at Le Gras' on a bitumen-coated pewter plate. The exposure took at least eight hours, so sunlight appears on both sides of the buildings.
+
+#shorts #didyouknow #history #facts #photography
+```
+
+## 173. The First Selfie Was Taken in 1839 #shorts
+[Download video](https://raw.githubusercontent.com/ignacypisarski3-commits/twistory-shorts/main/insomnia/media/si175_first_selfie.mp4)
+
+```
+In 1839, Philadelphia chemist and lamp maker Robert Cornelius set up a camera outside his family's store, removed the lens cap, and sat still for several minutes, creating one of the earliest photographic portraits: a selfie.
+
+#shorts #didyouknow #history #facts #photography
+```
+
+## 174. Coffee Was Discovered by Dancing Goats #shorts
+[Download video](https://raw.githubusercontent.com/ignacypisarski3-commits/twistory-shorts/main/insomnia/media/si176_coffee_goats.mp4)
+
+```
+A legend says Ethiopian goat herder Kaldi saw his goats dancing after eating red berries. Monks threw the berries into a fire, and the aroma led to the first coffee. The story was written down centuries later.
+
+#shorts #didyouknow #history #facts #coffee
 ```

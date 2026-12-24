@@ -1,0 +1,85 @@
+{
+ "slug": "si163_speed_bump",
+ "title": "A Nobel Prize Winner Invented the Speed Bump",
+ "desc": "Physicist Arthur Holly Compton, winner of the 1927 Nobel Prize, designed 'traffic control bumps' in 1953 at Washington University in St Louis to slow cars speeding past campus.",
+ "tags": [
+  "#shorts",
+  "#didyouknow",
+  "#history",
+  "#facts",
+  "#science"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "The speed bump was invented by a Nobel Prize winning physicist.",
+   "label": null,
+   "fx": "boom"
+  },
+  {
+   "text": "Arthur Holly Compton won the Nobel Prize in physics in nineteen twenty-seven.",
+   "label": "1927",
+   "fx": null
+  },
+  {
+   "text": "Later, he led a university in Saint Louis.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Cars kept speeding past the campus.",
+   "label": null,
+   "fx": "shake"
+  },
+  {
+   "text": "You see, he designed a raised bump across the road.",
+   "label": null,
+   "fx": "flash"
+  },
+  {
+   "text": "Drivers had to slow down or get a jolt.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "He called them traffic control bumps.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Now they're on streets all over the world.",
+   "label": null,
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "yellow speed bump on a road, close up, no text"
+  ],
+  [
+   "one single 1920s physicist receiving a medal, no text"
+  ],
+  [
+   "1950s university campus with brick buildings, no text"
+  ],
+  [
+   "1950s car speeding past students, no text"
+  ],
+  [
+   "1950s workers building a hump across a campus road, no text"
+  ],
+  [
+   "1950s car bouncing over a bump, driver jolted, no text"
+  ],
+  [
+   "1950s campus sign beside a bump, no text"
+  ],
+  [
+   "school zone road with speed bumps, no text"
+  ]
+ ],
+ "status": "draft",
+ "queue_pos": 163,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "Sounds of Insomnia new topic; YouTube search 2026-12-24: top similar video 1K views (under 1M)"
+}

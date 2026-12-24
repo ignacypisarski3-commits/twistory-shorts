@@ -1,0 +1,85 @@
+{
+ "slug": "si167_ambulance",
+ "title": "Napoleon's Surgeon Invented the Ambulance",
+ "desc": "In the 1790s, French military surgeon Dominique Jean Larrey created 'flying ambulances', light horse-drawn carriages that collected wounded soldiers during battle rather than after. He treated the worst injured first, regardless of rank.",
+ "tags": [
+  "#shorts",
+  "#didyouknow",
+  "#history",
+  "#facts",
+  "#medicine"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "The ambulance was invented on Napoleon's battlefields.",
+   "label": null,
+   "fx": "boom"
+  },
+  {
+   "text": "Back then, wounded soldiers lay on the field until the battle was over.",
+   "label": null,
+   "fx": "shake"
+  },
+  {
+   "text": "Many died waiting.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Surgeon Dominique Jean Larrey wanted to reach them faster.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "You see, he built light, fast carriages that rode into battle to collect the wounded.",
+   "label": null,
+   "fx": "flash"
+  },
+  {
+   "text": "He called them flying ambulances.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "And he treated the worst injured first, no matter their rank.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Every ambulance today follows his idea.",
+   "label": null,
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "1790s horse drawn carriage racing across a smoky battlefield, no text"
+  ],
+  [
+   "1790s wounded soldiers lying on a battlefield, no text"
+  ],
+  [
+   "1790s battlefield at dusk, no text"
+  ],
+  [
+   "one single 1790s french surgeon in uniform, no text"
+  ],
+  [
+   "1790s light carriage with medics lifting a soldier, no text"
+  ],
+  [
+   "1790s carriages speeding with wounded aboard, no text"
+  ],
+  [
+   "1790s field hospital, surgeon treating a private before an officer, no text"
+  ],
+  [
+   "modern ambulance with lights flashing at night, no text"
+  ]
+ ],
+ "status": "draft",
+ "queue_pos": 167,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "Sounds of Insomnia new topic; YouTube search 2026-12-24: top similar video 3K views (under 1M)"
+}

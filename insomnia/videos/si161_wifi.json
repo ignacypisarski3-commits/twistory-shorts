@@ -1,0 +1,86 @@
+{
+ "slug": "si161_wifi",
+ "title": "Wi-Fi Came From Hunting Black Holes",
+ "desc": "Australian radio astronomer John O'Sullivan at CSIRO searched for signals from exploding mini black holes. The math for cleaning blurry signals later solved indoor radio echoes, becoming key Wi-Fi technology. The black holes were never found.",
+ "tags": [
+  "#shorts",
+  "#didyouknow",
+  "#history",
+  "#facts",
+  "#science"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "Wi-Fi exists because scientists were hunting for exploding black holes.",
+   "label": null,
+   "fx": "boom"
+  },
+  {
+   "text": "In Australia, radio astronomer John O'Sullivan searched space for tiny exploding black holes.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Their signals would be faint and blurry.",
+   "label": null,
+   "fx": "shake"
+  },
+  {
+   "text": "So he worked on math to make blurry signals sharp.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "They never found the black holes.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "You see, years later, his team faced a new problem. Radio signals echoing around rooms.",
+   "label": null,
+   "fx": "flash"
+  },
+  {
+   "text": "The black hole math fixed it.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "That's part of why Wi-Fi works in your home.",
+   "label": null,
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "radio telescope dish under a starry sky, no text"
+  ],
+  [
+   "one single 1970s australian scientist beside a radio telescope, no text"
+  ],
+  [
+   "blurry wavy radio signal on a screen, no text"
+  ],
+  [
+   "chalkboard full of equations, no text"
+  ],
+  [
+   "empty dark space with distant stars, no text"
+  ],
+  [
+   "1990s office with radio waves bouncing off walls, illustration, no text",
+   "1990s office with radio waves bouncing off walls, illustration, different angle, close up, no text"
+  ],
+  [
+   "1990s laptop connecting wirelessly, glowing waves, no text"
+  ],
+  [
+   "wifi router glowing in a cosy living room, no text"
+  ]
+ ],
+ "status": "draft",
+ "queue_pos": 161,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "Sounds of Insomnia new topic; YouTube search 2026-12-24: top similar video 28K views (under 1M)"
+}

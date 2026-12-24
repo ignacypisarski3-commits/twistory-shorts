@@ -1,0 +1,86 @@
+{
+ "slug": "si173_ok",
+ "title": "OK Started as a Bad Joke",
+ "desc": "In 1839, Boston newspapers had a fad for joke abbreviations of misspellings. 'O.K.' stood for 'oll korrect'. In 1840, Martin Van Buren's supporters, calling him Old Kinderhook, formed O.K. Clubs, spreading the word.",
+ "tags": [
+  "#shorts",
+  "#didyouknow",
+  "#history",
+  "#facts",
+  "#words"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "The word OK started as a bad joke.",
+   "label": null,
+   "fx": "boom"
+  },
+  {
+   "text": "In eighteen thirty-nine, Boston newspapers had a strange fad.",
+   "label": "1839",
+   "fx": null
+  },
+  {
+   "text": "Writers abbreviated misspelled phrases, just for laughs.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "You see, OK stood for oll korrect. A misspelling of all correct.",
+   "label": null,
+   "fx": "flash"
+  },
+  {
+   "text": "Most of those jokes died out.",
+   "label": null,
+   "fx": "shake"
+  },
+  {
+   "text": "Then in eighteen forty, President Martin Van Buren ran for re-election.",
+   "label": "1840",
+   "fx": null
+  },
+  {
+   "text": "His nickname was Old Kinderhook, and his fans formed OK Clubs.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Now it's one of the most used words on Earth.",
+   "label": null,
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "1830s newspaper office with editors laughing, no readable text, no text"
+  ],
+  [
+   "1830s boston street with newspaper sellers, no text"
+  ],
+  [
+   "one single 1830s newspaper writer chuckling at his desk, no text"
+  ],
+  [
+   "1830s ink letters on a printing block, close up, no text",
+   "1830s ink letters on a printing block, close up, different angle, close up, no text"
+  ],
+  [
+   "1830s crumpled newspapers in a bin, no text"
+  ],
+  [
+   "1840s political rally with banners, no text"
+  ],
+  [
+   "1840s crowd cheering at a campaign event, no text"
+  ],
+  [
+   "people around the world giving a thumbs up, no text"
+  ]
+ ],
+ "status": "draft",
+ "queue_pos": 173,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "Sounds of Insomnia new topic; YouTube search 2026-12-24: top similar video 13K views (under 1M)"
+}

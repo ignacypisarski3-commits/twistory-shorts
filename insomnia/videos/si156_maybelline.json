@@ -1,0 +1,86 @@
+{
+ "slug": "si156_maybelline",
+ "title": "Maybelline Is Named After a Sister and Vaseline",
+ "desc": "In 1915, Mabel Williams mixed Vaseline with coal dust to darken her lashes. Her brother Tom Lyle Williams turned it into a mascara business, naming it Maybelline after Mabel and Vaseline.",
+ "tags": [
+  "#shorts",
+  "#didyouknow",
+  "#history",
+  "#facts",
+  "#beauty"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "Maybelline is named after a girl called Mabel, and Vaseline.",
+   "label": null,
+   "fx": "boom"
+  },
+  {
+   "text": "In nineteen fifteen, Mabel Williams wanted darker eyelashes.",
+   "label": "1915",
+   "fx": null
+  },
+  {
+   "text": "So she mixed petroleum jelly with coal dust.",
+   "label": null,
+   "fx": "flash"
+  },
+  {
+   "text": "And brushed it on her lashes.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "You see, her brother Tom saw it and smelled a business.",
+   "label": null,
+   "fx": "shake"
+  },
+  {
+   "text": "He started selling it by mail.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "He named it after Mabel and Vaseline. Maybelline.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "It became one of the biggest makeup brands in the world.",
+   "label": null,
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "vintage mascara cake and brush on a dressing table, no text"
+  ],
+  [
+   "one single 1910s young woman looking into a mirror, no text"
+  ],
+  [
+   "1910s jar of jelly and a dish of black dust, no text"
+  ],
+  [
+   "1910s woman applying dark paste to her lashes, no text"
+  ],
+  [
+   "1910s young man watching his sister, lightbulb moment, no text"
+  ],
+  [
+   "1910s small office packing mail orders, no text"
+  ],
+  [
+   "1920s small product box on a counter, no text",
+   "1920s small product box on a counter, no text, different angle, close up"
+  ],
+  [
+   "modern makeup counter with mascara displays, no text"
+  ]
+ ],
+ "status": "draft",
+ "queue_pos": 156,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "Sounds of Insomnia new topic; YouTube search 2026-12-24: top similar video 24K views (under 1M)"
+}

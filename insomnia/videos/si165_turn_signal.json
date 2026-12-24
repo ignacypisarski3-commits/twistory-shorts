@@ -1,0 +1,85 @@
+{
+ "slug": "si165_turn_signal",
+ "title": "A Movie Star Invented the Turn Signal",
+ "desc": "Florence Lawrence, an early film star known as the Biograph Girl, designed an 'auto signaling arm' in 1914, a mechanical arm on the bumper raised by a button. She never patented it.",
+ "tags": [
+  "#shorts",
+  "#didyouknow",
+  "#history",
+  "#facts",
+  "#cars"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "The turn signal was invented by one of the first movie stars.",
+   "label": null,
+   "fx": "boom"
+  },
+  {
+   "text": "Florence Lawrence was a silent film star, famous as the Biograph Girl.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "She loved cars, and hated how drivers turned without warning.",
+   "label": null,
+   "fx": "shake"
+  },
+  {
+   "text": "Drivers had to stick out an arm.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "You see, in nineteen fourteen, she designed a mechanical arm on the bumper.",
+   "label": "1914",
+   "fx": "flash"
+  },
+  {
+   "text": "Press a button, and it pointed the way you were turning.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "She never patented it, and never made money from it.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Now every car blinks before it turns.",
+   "label": null,
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "blinking amber turn signal on a car at night, no text"
+  ],
+  [
+   "one single 1910s silent film actress on a movie set, no text"
+  ],
+  [
+   "1910s cars nearly colliding at a corner, no text"
+  ],
+  [
+   "1910s driver sticking his arm out of a car window, no text"
+  ],
+  [
+   "1910s small mechanical arm rising from a car bumper, no text"
+  ],
+  [
+   "1910s woman pressing a button on a car dashboard, no text"
+  ],
+  [
+   "1910s actress looking out a window, wistful, no text"
+  ],
+  [
+   "modern car turning with its indicator on, no text"
+  ]
+ ],
+ "status": "draft",
+ "queue_pos": 165,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "Sounds of Insomnia new topic; YouTube search 2026-12-24: top similar video 148K views (under 1M)"
+}

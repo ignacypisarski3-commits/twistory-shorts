@@ -1,0 +1,85 @@
+{
+ "slug": "si158_computer_mouse",
+ "title": "The First Computer Mouse Was Made of Wood",
+ "desc": "In 1964, Douglas Engelbart and Bill English at the Stanford Research Institute built the first computer mouse, a wooden box with two metal wheels. Its cord looked like a tail, so it was called a mouse. It was shown publicly in 1968.",
+ "tags": [
+  "#shorts",
+  "#didyouknow",
+  "#history",
+  "#facts",
+  "#tech"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "The first computer mouse was a wooden box.",
+   "label": null,
+   "fx": "boom"
+  },
+  {
+   "text": "In nineteen sixty-four, computers were controlled by typing commands.",
+   "label": "1964",
+   "fx": null
+  },
+  {
+   "text": "Douglas Engelbart wanted a faster way to point at things on a screen.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "With engineer Bill English, he built a wooden box with two metal wheels underneath.",
+   "label": null,
+   "fx": "flash"
+  },
+  {
+   "text": "You see, the cord came out the back, like a tail.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "So they called it a mouse.",
+   "label": null,
+   "fx": "shake"
+  },
+  {
+   "text": "In nineteen sixty-eight, he showed it to a stunned audience.",
+   "label": "1968",
+   "fx": null
+  },
+  {
+   "text": "Now almost every computer has one.",
+   "label": null,
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "1960s wooden box with a red button and a cord on a desk, no text"
+  ],
+  [
+   "1960s huge computer room with people typing on terminals, no text"
+  ],
+  [
+   "one single 1960s engineer pointing at a glowing screen, no text"
+  ],
+  [
+   "underside of a wooden box with two metal wheels, no text"
+  ],
+  [
+   "wooden device with a long cord trailing like a tail, no text"
+  ],
+  [
+   "1960s engineers laughing in a lab, no text"
+  ],
+  [
+   "1960s auditorium with a giant screen and amazed audience, no text"
+  ],
+  [
+   "modern computer mouse on a desk with a glowing screen, no text"
+  ]
+ ],
+ "status": "draft",
+ "queue_pos": 158,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "Sounds of Insomnia new topic; YouTube search 2026-12-24: top similar video under 1K views (under 1M)"
+}

@@ -1,0 +1,85 @@
+{
+ "slug": "si168_contact_lenses",
+ "title": "Soft Contact Lenses Were Made With a Toy Set",
+ "desc": "Czech chemist Otto Wichterle developed hydrogel for soft lenses. On Christmas 1961, he built a spinning machine at home from a children's construction set and a bicycle dynamo and made the first soft lenses.",
+ "tags": [
+  "#shorts",
+  "#didyouknow",
+  "#history",
+  "#facts",
+  "#science"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "Soft contact lenses were first made with a children's toy set.",
+   "label": null,
+   "fx": "boom"
+  },
+  {
+   "text": "Czech chemist Otto Wichterle invented a soft, water-loving plastic.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "He wanted to make lenses you could wear on your eyes.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "But his lab couldn't build the machine he needed.",
+   "label": null,
+   "fx": "shake"
+  },
+  {
+   "text": "You see, at Christmas nineteen sixty-one, he built one at home.",
+   "label": "1961",
+   "fx": "flash"
+  },
+  {
+   "text": "From his kids' metal construction set and a bicycle dynamo.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "On his kitchen table, he made the first soft lenses.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Now millions of people wear them every day.",
+   "label": null,
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "soft contact lens on a fingertip, close up, no text"
+  ],
+  [
+   "one single 1950s czech chemist in a lab, no text"
+  ],
+  [
+   "1950s chemist holding a small gel disc, no text"
+  ],
+  [
+   "1950s empty lab bench, no text"
+  ],
+  [
+   "1960s kitchen table with a homemade spinning machine, christmas tree behind, no text"
+  ],
+  [
+   "toy metal construction pieces and a bicycle dynamo, no text"
+  ],
+  [
+   "1960s tiny lenses drying on a plate, no text"
+  ],
+  [
+   "person putting in a contact lens in front of a mirror, no text"
+  ]
+ ],
+ "status": "draft",
+ "queue_pos": 168,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "Sounds of Insomnia new topic; YouTube search 2026-12-24: top similar video 11K views (under 1M)"
+}

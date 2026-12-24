@@ -1,0 +1,86 @@
+{
+ "slug": "si153_mayonnaise",
+ "title": "Mayonnaise May Be Named After a Battle",
+ "desc": "A popular story says mayonnaise was created after France captured Port Mahón on Minorca from Britain in 1756, by the Duke of Richelieu's chef, and named 'mahonnaise'. Historians debate it.",
+ "tags": [
+  "#shorts",
+  "#didyouknow",
+  "#history",
+  "#facts",
+  "#food"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "Mayonnaise might be named after a battle.",
+   "label": null,
+   "fx": "boom"
+  },
+  {
+   "text": "In seventeen fifty-six, France and Britain were at war.",
+   "label": "1756",
+   "fx": null
+  },
+  {
+   "text": "The French captured a port on the island of Minorca, called Mahón.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "To celebrate, the Duke of Richelieu wanted a feast.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "You see, the story goes his chef had no cream, so he whipped eggs and oil instead.",
+   "label": null,
+   "fx": "flash"
+  },
+  {
+   "text": "It was named after the port. Mahonnaise.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Historians still argue whether it's true.",
+   "label": null,
+   "fx": "shake"
+  },
+  {
+   "text": "Either way, it's now on sandwiches everywhere.",
+   "label": null,
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "bowl of creamy mayonnaise with a whisk, no text"
+  ],
+  [
+   "1750s sailing warships firing cannons at sea, no text"
+  ],
+  [
+   "1750s mediterranean harbour fortress with french flags, no text"
+  ],
+  [
+   "one single 1750s french duke in a powdered wig at a banquet, no text"
+  ],
+  [
+   "1750s chef whisking eggs and oil in a bowl, no text"
+  ],
+  [
+   "1750s banquet table with a bowl of sauce, no text",
+   "1750s banquet table with a bowl of sauce, different angle, close up, no text"
+  ],
+  [
+   "historians arguing over old books, no text"
+  ],
+  [
+   "sandwich with mayonnaise, close up, no text"
+  ]
+ ],
+ "status": "draft",
+ "queue_pos": 153,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "Sounds of Insomnia new topic; YouTube search 2026-12-24: top similar video 808K views (recipe history video) (under 1M)"
+}

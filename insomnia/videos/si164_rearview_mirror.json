@@ -1,0 +1,85 @@
+{
+ "slug": "si164_rearview_mirror",
+ "title": "The Rear-View Mirror Won the First Indy 500",
+ "desc": "At the first Indianapolis 500 in 1911, drivers carried riding mechanics to watch traffic. Ray Harroun drove alone with a mirror mounted on his car and won.",
+ "tags": [
+  "#shorts",
+  "#didyouknow",
+  "#history",
+  "#facts",
+  "#cars"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "The rear-view mirror helped win the very first Indy five hundred.",
+   "label": null,
+   "fx": "boom"
+  },
+  {
+   "text": "In nineteen eleven, the first Indianapolis five hundred race was held.",
+   "label": "1911",
+   "fx": null
+  },
+  {
+   "text": "Drivers carried a mechanic who sat beside them and watched behind.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Ray Harroun decided to drive alone.",
+   "label": null,
+   "fx": "shake"
+  },
+  {
+   "text": "Other drivers said it was dangerous.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "You see, he mounted a mirror on his car to see behind him.",
+   "label": null,
+   "fx": "flash"
+  },
+  {
+   "text": "Lighter, with a clear view behind, he won.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Now every car has one.",
+   "label": null,
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "1910s race car with a small mirror on a frame, no text"
+  ],
+  [
+   "1911 race track with early race cars and crowds, no text"
+  ],
+  [
+   "1911 race car with a driver and a passenger looking backwards, no text"
+  ],
+  [
+   "one single 1911 racing driver in goggles in a single seat car, no text"
+  ],
+  [
+   "1911 drivers arguing in the pits, no text"
+  ],
+  [
+   "close up of a small mirror on a 1911 race car, no text"
+  ],
+  [
+   "1911 race car crossing the finish line, crowd cheering, no text"
+  ],
+  [
+   "modern rear view mirror reflecting a road at sunset, no text"
+  ]
+ ],
+ "status": "draft",
+ "queue_pos": 164,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "Sounds of Insomnia new topic; YouTube search 2026-12-24: top similar video 5K views (under 1M)"
+}

@@ -1,0 +1,85 @@
+{
+ "slug": "si175_first_selfie",
+ "title": "The First Selfie Was Taken in 1839",
+ "desc": "In 1839, Philadelphia chemist and lamp maker Robert Cornelius set up a camera outside his family's store, removed the lens cap, and sat still for several minutes, creating one of the earliest photographic portraits: a selfie.",
+ "tags": [
+  "#shorts",
+  "#didyouknow",
+  "#history",
+  "#facts",
+  "#photography"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "The first selfie was taken in eighteen thirty-nine.",
+   "label": "1839",
+   "fx": "boom"
+  },
+  {
+   "text": "Photography had just been invented.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Robert Cornelius was a young chemist who made lamps in Philadelphia.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "He set up a camera outside his family's store.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "You see, he took off the lens cap and ran into the frame.",
+   "label": null,
+   "fx": "flash"
+  },
+  {
+   "text": "Then he sat perfectly still for several minutes.",
+   "label": null,
+   "fx": "shake"
+  },
+  {
+   "text": "On the back he wrote: the first light picture ever taken.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Now billions of selfies are taken every day.",
+   "label": null,
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "sepia portrait of a young man with messy hair, arms crossed, no text"
+  ],
+  [
+   "1830s wooden camera on a tripod, no text"
+  ],
+  [
+   "one single 1830s young man in a lamp shop, no text"
+  ],
+  [
+   "1830s camera on a street outside a shop, no text"
+  ],
+  [
+   "1830s young man rushing in front of a camera, no text"
+  ],
+  [
+   "1830s man frozen still, arms crossed, staring, no text"
+  ],
+  [
+   "back of an old photo with faded handwriting, no readable text, no text"
+  ],
+  [
+   "friends taking a selfie at sunset, no text"
+  ]
+ ],
+ "status": "draft",
+ "queue_pos": 175,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "Sounds of Insomnia new topic; YouTube search 2026-12-24: top similar video 9K views (under 1M)"
+}
