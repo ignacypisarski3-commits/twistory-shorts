@@ -1,0 +1,87 @@
+{
+ "slug": "si004_stop_sign",
+ "title": "The Secret Code in Road Sign Shapes",
+ "desc": "In 1923, American highway engineers proposed that more sides meant more danger: circles for railroad crossings, octagons for stop signs. Stop signs were yellow until 1954.",
+ "tags": [
+  "#shorts",
+  "#didyouknow",
+  "#history",
+  "#facts",
+  "#roads"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "The number of sides on a road sign tells you how scared to be.",
+   "label": null,
+   "fx": "boom"
+  },
+  {
+   "text": "In the early nineteen twenties, cars were new and signs were a mess.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "So in nineteen twenty-three, highway engineers made a rule.",
+   "label": "1923",
+   "fx": null
+  },
+  {
+   "text": "More sides meant more danger.",
+   "label": null,
+   "fx": "flash"
+  },
+  {
+   "text": "A circle, with endless sides, warned of the deadliest place. Railroad crossings.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "You see, the octagon was saved for places you must always stop.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "A driver could read it by shape alone, at night or under snow.",
+   "label": null,
+   "fx": "shake"
+  },
+  {
+   "text": "And the first stop signs weren't even red. They were yellow until nineteen fifty-four.",
+   "label": "1954",
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "octagon stop sign at a quiet crossroads at dusk, no text"
+  ],
+  [
+   "1920s dirt road crossing with old cars and mismatched wooden signs, no text"
+  ],
+  [
+   "1920s engineers in suits around a table with sign shapes cut from paper, no text"
+  ],
+  [
+   "row of blank road sign shapes, triangle, square, octagon, circle, no text"
+  ],
+  [
+   "1920s round warning sign beside a railroad crossing with a steam train, no text",
+   "1920s round warning sign beside a railroad crossing with a steam train, different angle, close up, no text"
+  ],
+  [
+   "1920s octagon sign at a crossroads, old car stopping, no text"
+  ],
+  [
+   "snow covered octagon sign glowing in car headlights at night, no text"
+  ],
+  [
+   "1940s yellow octagon road sign at a rural junction, no letters",
+   "1940s yellow octagon road sign at a rural junction, no letters, different angle, close up"
+  ]
+ ],
+ "status": "draft",
+ "queue_pos": 4,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "Sounds of Insomnia; topic reused from Twistory (user allowed repeats); Twistory check 2026-12-22 under 1M views"
+}

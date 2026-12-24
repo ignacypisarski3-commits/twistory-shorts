@@ -1,0 +1,86 @@
+{
+ "slug": "si008_band_aid",
+ "title": "A Clumsy Cook Invented the Band-Aid",
+ "desc": "Around 1920, Earle Dickson, a cotton buyer at Johnson & Johnson, made ready-to-use bandages for his wife Josephine, who often cut herself cooking. The company launched the Band-Aid in 1921.",
+ "tags": [
+  "#shorts",
+  "#didyouknow",
+  "#history",
+  "#facts",
+  "#inventions"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "The Band-Aid exists because one woman kept cutting herself while cooking.",
+   "label": null,
+   "fx": "boom"
+  },
+  {
+   "text": "Around nineteen twenty in New Jersey, Josephine Dickson was always getting small cuts and burns.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Her husband Earle bought cotton for Johnson and Johnson, so he wrapped her cuts with gauze and tape.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "But when he was at work, she couldn't wrap them with one hand.",
+   "label": null,
+   "fx": "shake"
+  },
+  {
+   "text": "You see, Earle stuck little squares of gauze along a long strip of tape.",
+   "label": null,
+   "fx": "flash"
+  },
+  {
+   "text": "Now she could just cut off a piece and stick it on.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "His boss loved it, and in nineteen twenty-one the company began selling Band-Aids.",
+   "label": "1921",
+   "fx": null
+  },
+  {
+   "text": "Earle became a vice president. All because his wife kept cutting herself.",
+   "label": null,
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "1920s kitchen, woman holding her finger beside a cutting board, no text"
+  ],
+  [
+   "one single 1920s woman cooking at an old stove, no text"
+  ],
+  [
+   "1920s husband carefully wrapping gauze around his wife's finger, no text"
+  ],
+  [
+   "1920s woman struggling to tape a bandage with one hand, no text"
+  ],
+  [
+   "1920s hands placing gauze squares along a sticky strip on a table, no text"
+  ],
+  [
+   "1920s scissors cutting a small bandage strip, no text"
+  ],
+  [
+   "1920s factory workers packing small tin boxes of bandages, no text"
+  ],
+  [
+   "1930s proud man in a suit at a company office, no text",
+   "1930s proud man in a suit at a company office, different angle, close up, no text"
+  ]
+ ],
+ "status": "draft",
+ "queue_pos": 8,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "Sounds of Insomnia; topic reused from Twistory (user allowed repeats); Twistory check 2026-12-22 under 1M views"
+}

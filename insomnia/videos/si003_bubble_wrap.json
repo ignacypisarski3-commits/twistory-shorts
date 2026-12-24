@@ -1,0 +1,95 @@
+{
+ "slug": "si003_bubble_wrap",
+ "title": "Bubble Wrap Was Supposed to Be Wallpaper",
+ "desc": "Bubble wrap was invented in 1957 by Alfred Fielding and Marc Chavannes as textured wallpaper. It flopped, then flopped as greenhouse insulation, until IBM used it to ship computers.",
+ "tags": [
+  "#shorts",
+  "#didyouknow",
+  "#history",
+  "#facts",
+  "#inventions"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "Bubble wrap was meant to go on your walls.",
+   "label": null,
+   "fx": "boom"
+  },
+  {
+   "text": "In nineteen fifty-seven, two engineers in New Jersey sealed two shower curtains together.",
+   "label": "1957",
+   "fx": null
+  },
+  {
+   "text": "Tiny pockets of air got trapped inside. They thought it would be the future of wallpaper.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Nobody bought it.",
+   "label": null,
+   "fx": "shake"
+  },
+  {
+   "text": "So they tried selling it as greenhouse insulation. That failed too.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "You see, the rescue came from IBM.",
+   "label": null,
+   "fx": "flash"
+  },
+  {
+   "text": "IBM needed to ship its big new computers without breaking them.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "It worked so well that every company wanted it.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "The wallpaper nobody wanted became the plastic everybody pops.",
+   "label": null,
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "living room wall covered in shiny bubble plastic wallpaper, retro 1950s furniture, no text"
+  ],
+  [
+   "two 1950s engineers in a workshop pressing two plastic sheets together, no text"
+  ],
+  [
+   "close up of clear plastic sheet full of air bubbles under a lamp, no text",
+   "close up of clear plastic sheet full of air bubbles under a lamp, different angle, close up, no text"
+  ],
+  [
+   "1950s empty shop with rolls of bubble plastic gathering dust, no text"
+  ],
+  [
+   "1950s greenhouse with bubble plastic sheets, plants inside, no text",
+   "1950s greenhouse with bubble plastic sheets, plants inside, different angle, close up, no text"
+  ],
+  [
+   "1960s giant room sized computer cabinets in a white office, no text"
+  ],
+  [
+   "1960s workers wrapping a large computer cabinet in bubble plastic, no text"
+  ],
+  [
+   "warehouse shelves full of boxes and rolls of bubble wrap, no text"
+  ],
+  [
+   "fingers popping bubble wrap, close up, no text"
+  ]
+ ],
+ "status": "draft",
+ "queue_pos": 3,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "Sounds of Insomnia; topic reused from Twistory (user allowed repeats); Twistory check 2026-12-22 under 1M views"
+}

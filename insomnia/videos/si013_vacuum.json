@@ -1,0 +1,85 @@
+{
+ "slug": "si013_vacuum",
+ "title": "The First Vacuum Cleaner Needed Horses",
+ "desc": "In 1901, Hubert Cecil Booth tested suction by breathing through a handkerchief on a chair. His first vacuum, nicknamed Puffing Billy, was a horse-drawn engine that cleaned through hoses fed into windows.",
+ "tags": [
+  "#shorts",
+  "#didyouknow",
+  "#history",
+  "#facts",
+  "#inventions"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "The first vacuum cleaner was pulled down the street by horses.",
+   "label": null,
+   "fx": "boom"
+  },
+  {
+   "text": "In nineteen oh one, engineer Hubert Cecil Booth watched a machine blow dust around.",
+   "label": "1901",
+   "fx": null
+  },
+  {
+   "text": "The dust just landed somewhere else.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "So in a restaurant, he put a handkerchief on a chair and sucked through it with his mouth.",
+   "label": null,
+   "fx": "shake"
+  },
+  {
+   "text": "The cloth turned black.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "You see, his first machine was a giant engine on a cart, nicknamed Puffing Billy.",
+   "label": null,
+   "fx": "flash"
+  },
+  {
+   "text": "Workers fed long hoses through windows to clean the carpets inside.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Decades later, it shrank into the one in your closet.",
+   "label": null,
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "1900s big red engine on a horse drawn cart in a london street, no text"
+  ],
+  [
+   "1900s railway carriage being cleaned by a machine blowing clouds of dust, no text"
+  ],
+  [
+   "1900s dust cloud settling on passengers' hats, no text"
+  ],
+  [
+   "one single 1900s edwardian man kneeling with his mouth on a handkerchief on a chair, diners staring, no text"
+  ],
+  [
+   "close up of a white handkerchief turned grey with dust, no text"
+  ],
+  [
+   "1900s huge engine on a cart with long hoses, workers beside it, no text"
+  ],
+  [
+   "1900s long hose going through a townhouse window into a fancy living room, no text"
+  ],
+  [
+   "modern vacuum cleaner standing in a closet, no text"
+  ]
+ ],
+ "status": "draft",
+ "queue_pos": 13,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "Sounds of Insomnia; topic reused from Twistory (user allowed repeats); Twistory check 2026-12-22 under 1M views"
+}

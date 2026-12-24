@@ -1,0 +1,86 @@
+{
+ "slug": "si012_umbrella",
+ "title": "London Mocked the First Man With an Umbrella",
+ "desc": "In the 1750s, Jonas Hanway carried an umbrella around London. Umbrellas were seen as feminine, and carriage drivers who lost rainy-day fares abused him, but men gradually copied him.",
+ "tags": [
+  "#shorts",
+  "#didyouknow",
+  "#history",
+  "#facts",
+  "#london"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "The first man to carry an umbrella in London got bullied in the street.",
+   "label": null,
+   "fx": "boom"
+  },
+  {
+   "text": "In the seventeen fifties, a traveller named Jonas Hanway came home with a strange habit.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "When it rained, he opened an umbrella.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "In London, umbrellas were for women. Real gentlemen took a carriage.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "You see, the people who hated him most were the carriage drivers.",
+   "label": null,
+   "fx": "flash"
+  },
+  {
+   "text": "Every rainy day was money for them, and he walked for free.",
+   "label": null,
+   "fx": "shake"
+  },
+  {
+   "text": "He kept carrying it for years, and slowly men copied him.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Now almost everyone in London owns one.",
+   "label": null,
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "1750s london street in the rain, one single gentleman with an umbrella, people pointing, no text"
+  ],
+  [
+   "one single 1750s gentleman in a tricorn hat stepping off a ship with a folded umbrella, no text"
+  ],
+  [
+   "1750s man opening an umbrella on a muddy cobbled street, no text"
+  ],
+  [
+   "1750s horse carriages waiting in the rain, no text",
+   "1750s horse carriages waiting in the rain, different angle, close up, no text"
+  ],
+  [
+   "1750s angry carriage drivers shaking fists from their seats, no text"
+  ],
+  [
+   "1750s carriage splashing a man with an umbrella, no text"
+  ],
+  [
+   "1760s london street with several gentlemen holding umbrellas, no text"
+  ],
+  [
+   "modern london street full of black umbrellas in the rain, no text"
+  ]
+ ],
+ "status": "draft",
+ "queue_pos": 12,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "Sounds of Insomnia; topic reused from Twistory (user allowed repeats); Twistory check 2026-12-22 under 1M views"
+}

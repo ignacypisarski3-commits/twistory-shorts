@@ -1,0 +1,87 @@
+{
+ "slug": "si009_traffic_light",
+ "title": "The First Traffic Light Blew Up",
+ "desc": "The first traffic signal was installed outside the Houses of Parliament in London in December 1868, designed by railway engineer John Peake Knight. Its gas lamp exploded in January 1869, injuring the policeman operating it.",
+ "tags": [
+  "#shorts",
+  "#didyouknow",
+  "#history",
+  "#facts",
+  "#london"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "The world's first traffic light blew up in a policeman's face.",
+   "label": null,
+   "fx": "boom"
+  },
+  {
+   "text": "London, eighteen sixty-eight. The road outside Parliament was chaos.",
+   "label": "1868",
+   "fx": null
+  },
+  {
+   "text": "A railway engineer named John Peake Knight asked a simple question. If trains stop for signals, why not carriages?",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "So in December, a tall signal went up, with red and green gas lamps for the night.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "A policeman stood beside it, turning it by hand.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "You see, the gas came through a pipe under the street.",
+   "label": null,
+   "fx": "flash"
+  },
+  {
+   "text": "In January, the pipe leaked, and the lamp exploded.",
+   "label": null,
+   "fx": "shake"
+  },
+  {
+   "text": "London went back to policemen waving their arms for more than fifty years.",
+   "label": null,
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "1860s gas lamp exploding at night on a london street, no text"
+  ],
+  [
+   "1860s london street jammed with horses, carriages and pedestrians, no text",
+   "1860s london street jammed with horses, carriages and pedestrians, different angle, close up, no text"
+  ],
+  [
+   "one single 1860s victorian engineer looking at a railway signal, no text",
+   "one single 1860s victorian engineer looking at a railway signal, different angle, close up, no text"
+  ],
+  [
+   "1860s tall iron signal post with red and green lamps outside a gothic parliament, no text"
+  ],
+  [
+   "one single 1860s london policeman turning a lever on a signal post, no text"
+  ],
+  [
+   "cutaway of a gas pipe under cobblestones, no text"
+  ],
+  [
+   "1860s flash of fire from a signal lamp, horses rearing, no text"
+  ],
+  [
+   "1900s london policeman directing traffic with his arms, no text"
+  ]
+ ],
+ "status": "draft",
+ "queue_pos": 9,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "Sounds of Insomnia; topic reused from Twistory (user allowed repeats); Twistory check 2026-12-22 under 1M views"
+}
