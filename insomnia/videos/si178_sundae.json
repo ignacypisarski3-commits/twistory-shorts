@@ -1,0 +1,86 @@
+{
+ "slug": "si178_sundae",
+ "title": "The Sundae May Have Dodged a Sunday Law",
+ "desc": "Several towns claim the ice cream sundae. One story says Evanston, Illinois laws banned ice cream sodas on Sundays, so shops served ice cream with syrup and no soda, calling it a 'Sunday', later spelled 'sundae'.",
+ "tags": [
+  "#shorts",
+  "#didyouknow",
+  "#history",
+  "#facts",
+  "#food"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "The ice cream sundae might exist because of a law against soda.",
+   "label": null,
+   "fx": "boom"
+  },
+  {
+   "text": "In the late eighteen hundreds, ice cream sodas were hugely popular.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "But some towns thought soda on a Sunday was sinful.",
+   "label": null,
+   "fx": "shake"
+  },
+  {
+   "text": "One story says Evanston, Illinois banned selling them on Sundays.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "You see, shops found a way around it. Ice cream and syrup, but no soda.",
+   "label": null,
+   "fx": "flash"
+  },
+  {
+   "text": "They called it a Sunday.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Later, the spelling changed to sundae, to avoid offending anyone.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Several towns still argue over who made it first.",
+   "label": null,
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "ice cream sundae with chocolate syrup and a cherry, no text"
+  ],
+  [
+   "1890s soda fountain with customers, no text"
+  ],
+  [
+   "1890s stern preacher pointing at a soda fountain, no text"
+  ],
+  [
+   "1890s closed soda fountain on a sunday, no text"
+  ],
+  [
+   "1890s soda jerk pouring syrup over ice cream, no text",
+   "1890s soda jerk pouring syrup over ice cream, different angle, close up, no text"
+  ],
+  [
+   "1890s happy customers eating from glass dishes, no text"
+  ],
+  [
+   "1890s menu board, no readable text, no text"
+  ],
+  [
+   "modern ice cream parlour with sundaes, no text"
+  ]
+ ],
+ "status": "draft",
+ "queue_pos": 178,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "Sounds of Insomnia new topic; YouTube search 2026-12-24: top similar video 26K views (under 1M)"
+}

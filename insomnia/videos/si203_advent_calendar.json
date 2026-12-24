@@ -1,0 +1,85 @@
+{
+ "slug": "si203_advent_calendar",
+ "title": "The Advent Calendar Came From a Mother's Cookies",
+ "desc": "As a boy in Germany, Gerhard Lang's mother made him a countdown with 24 treats on cardboard. As a printer, he produced one of the first printed Advent calendars in 1908; little doors came later.",
+ "tags": [
+  "#shorts",
+  "#didyouknow",
+  "#christmas",
+  "#history",
+  "#christmas"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "The Advent calendar started with a mother and some cookies.",
+   "label": null,
+   "fx": "boom"
+  },
+  {
+   "text": "In Germany, little Gerhard Lang couldn't wait for Christmas.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "So his mother sewed twenty-four little cookies onto a piece of cardboard.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "You see, he could eat one each day until Christmas.",
+   "label": null,
+   "fx": "flash"
+  },
+  {
+   "text": "Years later, Gerhard became a printer.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "In nineteen oh eight, he printed one of the first Advent calendars.",
+   "label": "1908",
+   "fx": null
+  },
+  {
+   "text": "Later versions added little doors to open.",
+   "label": null,
+   "fx": "shake"
+  },
+  {
+   "text": "Now millions count down to Christmas the same way.",
+   "label": null,
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "advent calendar with little doors open, chocolates inside, no text"
+  ],
+  [
+   "1880s german boy pressing his face to a frosty window, no text"
+  ],
+  [
+   "1880s mother sewing cookies onto cardboard by candlelight, no text"
+  ],
+  [
+   "1880s boy happily eating a cookie from the board, no text"
+  ],
+  [
+   "one single 1900s german printer at a press, no text"
+  ],
+  [
+   "1900s printed calendar with christmas pictures, no text"
+  ],
+  [
+   "1920s child opening a tiny paper door, no text"
+  ],
+  [
+   "modern family opening an advent calendar, no text"
+  ]
+ ],
+ "status": "draft",
+ "queue_pos": 203,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "Sounds of Insomnia new topic; YouTube search 2026-12-24: top similar video 126K views (under 1M)"
+}

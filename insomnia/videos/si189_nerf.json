@@ -1,0 +1,87 @@
+{
+ "slug": "si189_nerf",
+ "title": "The Nerf Ball Was Made for Indoors",
+ "desc": "In 1969, Parker Brothers released the Nerf ball, a foam ball marketed as safe to throw indoors without breaking lamps or windows. It sold about four million in its first year.",
+ "tags": [
+  "#shorts",
+  "#didyouknow",
+  "#history",
+  "#facts",
+  "#toys"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "The Nerf ball was invented so kids could throw things indoors.",
+   "label": null,
+   "fx": "boom"
+  },
+  {
+   "text": "Throwing a ball in the house usually meant broken lamps and windows.",
+   "label": null,
+   "fx": "shake"
+  },
+  {
+   "text": "In the late sixties, a game designer found a soft foam that couldn't hurt anything.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "You see, a toy company cut it into a simple ball.",
+   "label": null,
+   "fx": "flash"
+  },
+  {
+   "text": "In nineteen sixty-nine, it went on sale.",
+   "label": "1969",
+   "fx": null
+  },
+  {
+   "text": "The pitch was simple. Throw it indoors. You can't break anything.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "It sold about four million in its first year.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Then came the footballs and blasters.",
+   "label": null,
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "orange foam ball flying past a lamp in a living room, no text"
+  ],
+  [
+   "1960s broken window and a guilty child, no text"
+  ],
+  [
+   "one single 1960s toy designer squeezing a foam block, no text"
+  ],
+  [
+   "1960s factory cutting foam into balls, no text"
+  ],
+  [
+   "1960s toy store with boxes of foam balls, no text"
+  ],
+  [
+   "1960s kids throwing a foam ball in a living room, parents smiling, no text",
+   "1960s kids throwing a foam ball in a living room, parents smiling, different angle, close up, no text",
+   "1960s kids throwing a foam ball in a living room, parents smiling, different angle, close up, no text"
+  ],
+  [
+   "1960s mountain of foam balls in a warehouse, no text"
+  ],
+  [
+   "kids playing with foam dart blasters in a backyard, no text"
+  ]
+ ],
+ "status": "draft",
+ "queue_pos": 189,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "Sounds of Insomnia new topic; YouTube search 2026-12-24: top similar video 913K views (under 1M)"
+}

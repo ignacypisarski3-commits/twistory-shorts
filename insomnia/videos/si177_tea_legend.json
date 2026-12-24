@@ -1,0 +1,85 @@
+{
+ "slug": "si177_tea_legend",
+ "title": "Tea Was Discovered by Accident, Says Legend",
+ "desc": "Chinese legend says that in 2737 BC Emperor Shen Nong was boiling drinking water when leaves from a tea bush blew into his pot, creating the first cup of tea.",
+ "tags": [
+  "#shorts",
+  "#didyouknow",
+  "#history",
+  "#facts",
+  "#tea"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "Legend says tea was discovered by accident.",
+   "label": null,
+   "fx": "boom"
+  },
+  {
+   "text": "Nearly five thousand years ago, Chinese Emperor Shen Nong only drank boiled water.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "He believed it kept him healthy.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "One day, he was resting under a tree while his water boiled.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "You see, a breeze blew some leaves into the pot.",
+   "label": null,
+   "fx": "flash"
+  },
+  {
+   "text": "The water turned golden and smelled wonderful.",
+   "label": null,
+   "fx": "shake"
+  },
+  {
+   "text": "He tasted it, and loved it.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Today tea is the most drunk drink in the world after water.",
+   "label": null,
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "tea leaves floating in a cup of hot water, no text"
+  ],
+  [
+   "one single ancient chinese emperor in robes sitting under a tree, no text"
+  ],
+  [
+   "ancient chinese servant boiling water in a pot over a fire, no text"
+  ],
+  [
+   "ancient emperor resting in a garden, pot steaming, no text"
+  ],
+  [
+   "leaves drifting into a steaming pot, no text"
+  ],
+  [
+   "golden tea in an ancient bowl, no text"
+  ],
+  [
+   "ancient emperor sipping from a bowl, delighted, no text"
+  ],
+  [
+   "teapot pouring tea into cups, no text"
+  ]
+ ],
+ "status": "draft",
+ "queue_pos": 177,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "Sounds of Insomnia new topic; YouTube search 2026-12-24: top similar video 3K views (under 1M)"
+}

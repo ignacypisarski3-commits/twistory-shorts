@@ -1,0 +1,85 @@
+{
+ "slug": "si182_polaroid",
+ "title": "A Three-Year-Old Inspired the Polaroid",
+ "desc": "In 1943, Edwin Land's young daughter asked why she couldn't see a photo right away. Land worked out instant photography, and the Polaroid Land Camera went on sale in Boston in 1948, selling out on its first day.",
+ "tags": [
+  "#shorts",
+  "#didyouknow",
+  "#history",
+  "#facts",
+  "#photography"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "The instant camera was invented because a little girl asked a question.",
+   "label": null,
+   "fx": "boom"
+  },
+  {
+   "text": "In nineteen forty-three, Edwin Land was on vacation with his daughter.",
+   "label": "1943",
+   "fx": null
+  },
+  {
+   "text": "He took her photo.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "You see, she asked why she couldn't see it right away.",
+   "label": null,
+   "fx": "flash"
+  },
+  {
+   "text": "Back then, film took days to develop.",
+   "label": null,
+   "fx": "shake"
+  },
+  {
+   "text": "Land spent the walk working out how to do it.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "In nineteen forty-eight, his instant camera went on sale and sold out on the first day.",
+   "label": "1948",
+   "fx": null
+  },
+  {
+   "text": "All from one curious kid.",
+   "label": null,
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "instant photo developing in someone's hand, no text"
+  ],
+  [
+   "one single 1940s man with a camera and a small girl on holiday, no text"
+  ],
+  [
+   "1940s camera clicking, girl smiling, no text"
+  ],
+  [
+   "1940s little girl tugging her father's sleeve, no text"
+  ],
+  [
+   "1940s darkroom with drying photos, no text"
+  ],
+  [
+   "1940s man walking deep in thought, sketches in the air, no text"
+  ],
+  [
+   "1940s department store crowd buying cameras, no text"
+  ],
+  [
+   "child holding an instant photo, delighted, no text"
+  ]
+ ],
+ "status": "draft",
+ "queue_pos": 182,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "Sounds of Insomnia new topic; YouTube search 2026-12-24: top similar video 35K views (under 1M)"
+}

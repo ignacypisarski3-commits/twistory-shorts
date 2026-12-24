@@ -1,0 +1,86 @@
+{
+ "slug": "si198_emoticon",
+ "title": "The Smiley :-) Was Invented to Stop a Misunderstanding",
+ "desc": "In September 1982, after a joke about a mercury spill on a Carnegie Mellon message board was taken seriously, computer scientist Scott Fahlman proposed marking jokes with :-) and serious posts with :-(.",
+ "tags": [
+  "#shorts",
+  "#didyouknow",
+  "#history",
+  "#facts",
+  "#internet"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "The sideways smiley face was invented after a joke went wrong.",
+   "label": null,
+   "fx": "boom"
+  },
+  {
+   "text": "In nineteen eighty-two, scientists at a university chatted on an online message board.",
+   "label": "1982",
+   "fx": null
+  },
+  {
+   "text": "Someone posted a joke about a mercury spill in an elevator.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "You see, some people took it seriously.",
+   "label": null,
+   "fx": "shake"
+  },
+  {
+   "text": "Computer scientist Scott Fahlman had an idea.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Mark jokes with a colon, a dash and a bracket. A sideways smile.",
+   "label": null,
+   "fx": "flash"
+  },
+  {
+   "text": "And a frown for serious posts.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "It led to the emoji we use today.",
+   "label": null,
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "old computer screen showing a colon, dash and bracket, glowing green, no text"
+  ],
+  [
+   "1980s university computer lab with green screens, no text"
+  ],
+  [
+   "1980s elevator with a joke warning sign, no readable text, no text"
+  ],
+  [
+   "1980s worried people avoiding an elevator, no text"
+  ],
+  [
+   "one single 1980s computer scientist with a beard at a terminal, no text"
+  ],
+  [
+   "sideways smiley made of keyboard characters glowing, no text",
+   "sideways smiley made of keyboard characters glowing, different angle, close up, no text"
+  ],
+  [
+   "sideways frowning face made of characters, no text"
+  ],
+  [
+   "phone keyboard full of emoji, no text"
+  ]
+ ],
+ "status": "draft",
+ "queue_pos": 198,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "Sounds of Insomnia new topic; YouTube search 2026-12-24: top similar video 841K views (general emoticon history) (under 1M)"
+}

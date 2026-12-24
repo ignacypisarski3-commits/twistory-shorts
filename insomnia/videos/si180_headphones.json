@@ -1,0 +1,85 @@
+{
+ "slug": "si180_headphones",
+ "title": "Headphones Were Built in a Kitchen",
+ "desc": "In 1910, Nathaniel Baldwin built headphones at his kitchen table in Utah and sent them to the US Navy. The Navy, impressed, ordered more, and his headphones were used by radio operators.",
+ "tags": [
+  "#shorts",
+  "#didyouknow",
+  "#history",
+  "#facts",
+  "#tech"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "Modern headphones were first built at a kitchen table.",
+   "label": null,
+   "fx": "boom"
+  },
+  {
+   "text": "In nineteen ten, Nathaniel Baldwin lived in Utah.",
+   "label": "1910",
+   "fx": null
+  },
+  {
+   "text": "He built a pair of headphones at home, by hand.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "You see, he sent them to the US Navy.",
+   "label": null,
+   "fx": "flash"
+  },
+  {
+   "text": "Navy experts tested them, and they were impressive.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "They asked for more.",
+   "label": null,
+   "fx": "shake"
+  },
+  {
+   "text": "Radio operators on ships wore them.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Now billions of people wear them every day.",
+   "label": null,
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "old leather and metal headphones on a wooden kitchen table, no text"
+  ],
+  [
+   "one single 1910s man tinkering with wires at a kitchen table, no text"
+  ],
+  [
+   "1910s hands assembling earpieces with copper wire, no text"
+  ],
+  [
+   "1910s parcel being mailed at a post office, no text"
+  ],
+  [
+   "1910s navy officers testing headphones by a radio, no text"
+  ],
+  [
+   "1910s man reading a letter in surprise, no text"
+  ],
+  [
+   "1910s ship radio room, operator wearing headphones, no text"
+  ],
+  [
+   "person wearing modern headphones on a train, no text"
+  ]
+ ],
+ "status": "draft",
+ "queue_pos": 180,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "Sounds of Insomnia new topic; YouTube search 2026-12-24: top similar video 8K views (under 1M)"
+}

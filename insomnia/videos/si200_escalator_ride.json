@@ -1,0 +1,86 @@
+{
+ "slug": "si200_escalator_ride",
+ "title": "The First Escalator Was an Amusement Ride",
+ "desc": "In 1896, Jesse Reno built an 'inclined elevator' at Coney Island as an amusement ride. Tens of thousands of people rode it in its first weeks.",
+ "tags": [
+  "#shorts",
+  "#didyouknow",
+  "#history",
+  "#facts",
+  "#inventions"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "The first escalator was a fairground ride.",
+   "label": null,
+   "fx": "boom"
+  },
+  {
+   "text": "In eighteen ninety-six, Coney Island in New York was full of new attractions.",
+   "label": "1896",
+   "fx": null
+  },
+  {
+   "text": "Inventor Jesse Reno built a moving ramp that carried people upward.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "You see, it wasn't for getting anywhere. It was just for fun.",
+   "label": null,
+   "fx": "flash"
+  },
+  {
+   "text": "People queued to ride it.",
+   "label": null,
+   "fx": "shake"
+  },
+  {
+   "text": "Tens of thousands rode it in its first weeks.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Soon, department stores wanted moving stairs too.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "A thrill ride became part of everyday life.",
+   "label": null,
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "1890s wooden moving ramp at a seaside amusement park, no text"
+  ],
+  [
+   "1890s coney island boardwalk crowded with people, no text"
+  ],
+  [
+   "one single 1890s inventor beside a sloped moving belt, no text"
+  ],
+  [
+   "1890s people laughing as they ride an inclined belt, no text",
+   "1890s people laughing as they ride an inclined belt, different angle, close up, no text"
+  ],
+  [
+   "1890s long queue of visitors in hats, no text"
+  ],
+  [
+   "1890s crowds riding the moving ramp, no text"
+  ],
+  [
+   "1900s department store with a wooden escalator, no text"
+  ],
+  [
+   "modern mall with escalators crossing, no text"
+  ]
+ ],
+ "status": "draft",
+ "queue_pos": 200,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "Sounds of Insomnia new topic; YouTube search 2026-12-24: top similar video 8K views (under 1M)"
+}

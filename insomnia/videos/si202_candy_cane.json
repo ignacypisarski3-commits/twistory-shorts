@@ -1,0 +1,86 @@
+{
+ "slug": "si202_candy_cane",
+ "title": "The Candy Cane Legend Has No Proof",
+ "desc": "A popular legend says a Cologne Cathedral choirmaster in 1670 handed out sugar sticks bent like shepherds' crooks to keep children quiet. There's no evidence for it, and red stripes only appeared around 1900.",
+ "tags": [
+  "#shorts",
+  "#didyouknow",
+  "#christmas",
+  "#history",
+  "#candy"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "The famous candy cane story probably never happened.",
+   "label": null,
+   "fx": "boom"
+  },
+  {
+   "text": "The legend says in sixteen seventy, a choirmaster in Germany had noisy children at church.",
+   "label": "1670",
+   "fx": null
+  },
+  {
+   "text": "So he gave them sugar sticks to keep them quiet.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "You see, he bent them like a shepherd's crook, to remind them of the nativity.",
+   "label": null,
+   "fx": "flash"
+  },
+  {
+   "text": "It's a lovely story. But historians have found no proof.",
+   "label": null,
+   "fx": "shake"
+  },
+  {
+   "text": "And the first canes were plain white.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Red stripes only appeared around nineteen hundred.",
+   "label": "1900",
+   "fx": null
+  },
+  {
+   "text": "Now they hang on trees all over the world.",
+   "label": null,
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "red and white striped candy cane on a snowy windowsill, no text"
+  ],
+  [
+   "1600s gothic cathedral with restless children in pews, no text"
+  ],
+  [
+   "one single 1600s choirmaster handing white sugar sticks to children, no text"
+  ],
+  [
+   "1600s hands bending a white sugar stick into a hook, no text"
+  ],
+  [
+   "historian searching old church records, no text",
+   "historian searching old church records, different angle, close up, no text"
+  ],
+  [
+   "plain white candy canes on a plate, no text"
+  ],
+  [
+   "1900s candy maker twisting red and white candy, no text"
+  ],
+  [
+   "christmas tree decorated with candy canes, no text"
+  ]
+ ],
+ "status": "draft",
+ "queue_pos": 202,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "Sounds of Insomnia new topic; YouTube search 2026-12-24: top similar video 185K views (under 1M)"
+}

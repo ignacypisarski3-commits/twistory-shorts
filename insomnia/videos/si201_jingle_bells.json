@@ -1,0 +1,85 @@
+{
+ "slug": "si201_jingle_bells",
+ "title": "Jingle Bells Isn't a Christmas Song",
+ "desc": "James Lord Pierpont published 'One Horse Open Sleigh' in 1857; it never mentions Christmas. In December 1965, Gemini 6 astronauts played it on a harmonica and bells, making it the first song played in space.",
+ "tags": [
+  "#shorts",
+  "#didyouknow",
+  "#christmas",
+  "#history",
+  "#music"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "Jingle Bells never mentions Christmas.",
+   "label": null,
+   "fx": "boom"
+  },
+  {
+   "text": "In eighteen fifty-seven, songwriter James Lord Pierpont published a song about sleigh racing.",
+   "label": "1857",
+   "fx": null
+  },
+  {
+   "text": "It was called One Horse Open Sleigh.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "You see, it's about young people racing sleighs and having fun in the snow.",
+   "label": null,
+   "fx": "flash"
+  },
+  {
+   "text": "No Santa, no presents, no Christmas.",
+   "label": null,
+   "fx": "shake"
+  },
+  {
+   "text": "But people sang it every winter, and it became a Christmas classic.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "In nineteen sixty-five, two astronauts played it in orbit on a harmonica and bells.",
+   "label": "1965",
+   "fx": null
+  },
+  {
+   "text": "It became the first song ever played in space.",
+   "label": null,
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "1850s horse drawn sleigh racing through snow with jingling bells, no text"
+  ],
+  [
+   "one single 1850s songwriter at a piano by a frosty window, no text"
+  ],
+  [
+   "1850s sheet music on a piano, no readable text, no text"
+  ],
+  [
+   "1850s young couple laughing in a speeding sleigh, no text"
+  ],
+  [
+   "empty snowy road with no decorations, no text"
+  ],
+  [
+   "1900s carolers singing in the snow, no text"
+  ],
+  [
+   "1960s astronauts in a capsule playing a tiny harmonica, earth outside, no text"
+  ],
+  [
+   "spacecraft orbiting earth at christmas time, no text"
+  ]
+ ],
+ "status": "draft",
+ "queue_pos": 201,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "Sounds of Insomnia new topic; YouTube search 2026-12-24: top similar video 321K views (under 1M)"
+}

@@ -1,0 +1,86 @@
+{
+ "slug": "si199_first_website",
+ "title": "The First Website Is Still Online",
+ "desc": "In 1991, Tim Berners-Lee published the first website at CERN, explaining the World Wide Web itself. CERN restored it in 2013, and it can still be visited today.",
+ "tags": [
+  "#shorts",
+  "#didyouknow",
+  "#history",
+  "#facts",
+  "#internet"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "The first website ever made is still online.",
+   "label": null,
+   "fx": "boom"
+  },
+  {
+   "text": "In nineteen ninety-one, Tim Berners-Lee worked at CERN, a physics lab in Switzerland.",
+   "label": "1991",
+   "fx": null
+  },
+  {
+   "text": "Scientists struggled to share documents between computers.",
+   "label": null,
+   "fx": "shake"
+  },
+  {
+   "text": "He invented a way to link pages together. The World Wide Web.",
+   "label": null,
+   "fx": "flash"
+  },
+  {
+   "text": "You see, the first website explained what the web was and how to use it.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "It was just text and links.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "In twenty thirteen, CERN restored it.",
+   "label": "2013",
+   "fx": null
+  },
+  {
+   "text": "You can still visit it today.",
+   "label": null,
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "old computer screen with a plain white page of blue links, no readable text, no text"
+  ],
+  [
+   "one single 1990s british scientist at a black computer, no text"
+  ],
+  [
+   "1990s scientists with stacks of floppy disks, no text"
+  ],
+  [
+   "glowing web of linked pages, illustration, no text",
+   "glowing web of linked pages, illustration, different angle, close up, no text"
+  ],
+  [
+   "plain web page on an old monitor, no text"
+  ],
+  [
+   "close up of blue underlined links on a white screen, no text"
+  ],
+  [
+   "modern office restoring old computer files, no text"
+  ],
+  [
+   "person browsing on a laptop in a cafe, no text"
+  ]
+ ],
+ "status": "draft",
+ "queue_pos": 199,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "Sounds of Insomnia new topic; YouTube search 2026-12-24: top similar video under 1K views (origin) (under 1M)"
+}

@@ -1,0 +1,85 @@
+{
+ "slug": "si190_jenga",
+ "title": "Jenga Came From a Family Game in Ghana",
+ "desc": "Leslie Scott, raised in East Africa, developed Jenga from a wooden block game her family played in Ghana in the 1970s. Launched in 1983, its name comes from the Swahili word for build.",
+ "tags": [
+  "#shorts",
+  "#didyouknow",
+  "#history",
+  "#facts",
+  "#games"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "Jenga started as a family game in Ghana.",
+   "label": null,
+   "fx": "boom"
+  },
+  {
+   "text": "In the nineteen seventies, Leslie Scott's family lived in Ghana.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "They played with a set of wooden blocks made by a local carpenter.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "You see, they stacked them and pulled blocks out until it fell.",
+   "label": null,
+   "fx": "flash"
+  },
+  {
+   "text": "Years later, she turned it into a real game.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "She named it Jenga, from the Swahili word for build.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "In nineteen eighty-three, it launched at a London toy fair.",
+   "label": "1983",
+   "fx": "shake"
+  },
+  {
+   "text": "Now it's played around the world.",
+   "label": null,
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "tall wooden block tower wobbling on a table, no text"
+  ],
+  [
+   "one single 1970s british woman with her family in a west african town, no text"
+  ],
+  [
+   "1970s carpenter cutting small wooden blocks, no text"
+  ],
+  [
+   "1970s family laughing around a tower of blocks, no text"
+  ],
+  [
+   "1980s woman sketching a game design, no text"
+  ],
+  [
+   "wooden blocks stacked neatly in a box, no text"
+  ],
+  [
+   "1980s toy fair with a tower game demonstration, no text"
+  ],
+  [
+   "friends gasping as a block tower collapses, no text"
+  ]
+ ],
+ "status": "draft",
+ "queue_pos": 190,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "Sounds of Insomnia new topic; YouTube search 2026-12-24: top similar video 24K views (origin) (under 1M)"
+}

@@ -1,0 +1,85 @@
+{
+ "slug": "si195_yellow_taxi",
+ "title": "Why Taxis Are Yellow",
+ "desc": "In 1915, John Hertz founded the Yellow Cab Company in Chicago and painted his cabs yellow, reportedly after a study suggested yellow was the easiest colour to spot from a distance.",
+ "tags": [
+  "#shorts",
+  "#didyouknow",
+  "#history",
+  "#facts",
+  "#cars"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "Taxis are yellow because of one car salesman.",
+   "label": null,
+   "fx": "boom"
+  },
+  {
+   "text": "In nineteen fifteen, John Hertz was selling cars in Chicago.",
+   "label": "1915",
+   "fx": null
+  },
+  {
+   "text": "He had too many used cars, so he started a taxi company.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "He needed his cabs to stand out.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "You see, the story goes a study said yellow was easiest to spot from far away.",
+   "label": null,
+   "fx": "flash"
+  },
+  {
+   "text": "So he painted every cab yellow.",
+   "label": null,
+   "fx": "shake"
+  },
+  {
+   "text": "It worked, and cities everywhere copied it.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Hertz later started a famous car rental company too.",
+   "label": null,
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "yellow taxi cab on a rainy city street, no text"
+  ],
+  [
+   "one single 1910s car salesman in a suit beside old cars, no text"
+  ],
+  [
+   "1910s lot full of used cars, no text"
+  ],
+  [
+   "1910s busy street full of black cars, no text"
+  ],
+  [
+   "1910s scientist holding up colour cards, no text"
+  ],
+  [
+   "1910s workers painting cars yellow, no text"
+  ],
+  [
+   "1920s street full of yellow cabs, no text"
+  ],
+  [
+   "modern new york street full of yellow taxis, no text"
+  ]
+ ],
+ "status": "draft",
+ "queue_pos": 195,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "Sounds of Insomnia new topic; YouTube search 2026-12-24: top similar video 3K views (under 1M)"
+}

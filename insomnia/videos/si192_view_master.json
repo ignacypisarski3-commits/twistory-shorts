@@ -1,0 +1,86 @@
+{
+ "slug": "si192_view_master",
+ "title": "The View-Master Went to War",
+ "desc": "Organ maker William Gruber teamed up with Harold Graves to create the View-Master, introduced at the 1939 New York World's Fair. In World War Two, the US military ordered huge numbers of reels to train troops to recognise ships and aircraft.",
+ "tags": [
+  "#shorts",
+  "#didyouknow",
+  "#history",
+  "#facts",
+  "#toys"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "The View-Master toy helped train soldiers in World War Two.",
+   "label": null,
+   "fx": "boom"
+  },
+  {
+   "text": "In nineteen thirty-eight, William Gruber made organs in Oregon, and loved 3D photography.",
+   "label": "1938",
+   "fx": null
+  },
+  {
+   "text": "He met businessman Harold Graves.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Together they put tiny 3D photos on a paper disc.",
+   "label": null,
+   "fx": "flash"
+  },
+  {
+   "text": "It was shown at the nineteen thirty-nine World's Fair.",
+   "label": "1939",
+   "fx": null
+  },
+  {
+   "text": "You see, then war came, and the army had a problem.",
+   "label": null,
+   "fx": "shake"
+  },
+  {
+   "text": "Soldiers had to recognise enemy planes and ships fast. The military ordered millions of reels.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "After the war, it became a favourite toy.",
+   "label": null,
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "red plastic stereo viewer toy with a picture reel, no text"
+  ],
+  [
+   "one single 1930s man with a stereo camera in a forest, no text"
+  ],
+  [
+   "1930s two men shaking hands in a shop, no text"
+  ],
+  [
+   "round paper reel with tiny photos, close up, no text"
+  ],
+  [
+   "1939 world's fair crowd peering into viewers, no text"
+  ],
+  [
+   "1940s soldiers studying silhouettes of planes, no text"
+  ],
+  [
+   "1940s soldiers looking into viewers in a classroom, no text",
+   "1940s soldiers looking into viewers in a classroom, different angle, close up, no text"
+  ],
+  [
+   "1950s child looking through a viewer, amazed, no text"
+  ]
+ ],
+ "status": "draft",
+ "queue_pos": 192,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "Sounds of Insomnia new topic; YouTube search 2026-12-24: top similar video 157K views (under 1M)"
+}

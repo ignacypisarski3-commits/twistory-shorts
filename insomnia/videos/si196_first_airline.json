@@ -1,0 +1,86 @@
+{
+ "slug": "si196_first_airline",
+ "title": "The First Airline Flight Was 23 Minutes Long",
+ "desc": "On 1 January 1914, the St. Petersburg–Tampa Airboat Line made the first scheduled airline flight. Pilot Tony Jannus flew former mayor Abram Pheil, who paid $400 at auction for the seat, across Tampa Bay in 23 minutes.",
+ "tags": [
+  "#shorts",
+  "#didyouknow",
+  "#history",
+  "#facts",
+  "#aviation"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "The first airline flight lasted twenty-three minutes and carried one passenger.",
+   "label": null,
+   "fx": "boom"
+  },
+  {
+   "text": "On New Year's Day, nineteen fourteen, crowds gathered in Saint Petersburg, Florida.",
+   "label": "1914",
+   "fx": null
+  },
+  {
+   "text": "Crossing the bay to Tampa took hours by boat or train.",
+   "label": null,
+   "fx": "shake"
+  },
+  {
+   "text": "A new airline promised it in minutes.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "You see, the first seat was auctioned. A former mayor paid four hundred dollars.",
+   "label": null,
+   "fx": "flash"
+  },
+  {
+   "text": "Pilot Tony Jannus flew him across the bay.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Twenty-three minutes later, they landed in Tampa.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Today, millions of people fly every day.",
+   "label": null,
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "1914 wooden flying boat taking off from a bay, no text"
+  ],
+  [
+   "1914 crowd on a florida waterfront, no text"
+  ],
+  [
+   "1914 slow steamboat crossing a bay, no text"
+  ],
+  [
+   "1914 small flying boat on the water, no text"
+  ],
+  [
+   "1914 man in a suit waving a bid card, no text",
+   "1914 man in a suit waving a bid card, different angle, close up, no text"
+  ],
+  [
+   "one single 1914 pilot in goggles flying an open biplane boat, no text"
+  ],
+  [
+   "1914 flying boat landing, crowd cheering, no text"
+  ],
+  [
+   "modern airport with planes taking off at sunset, no text"
+  ]
+ ],
+ "status": "draft",
+ "queue_pos": 196,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "Sounds of Insomnia new topic; YouTube search 2026-12-24: top similar video 58K views (under 1M)"
+}

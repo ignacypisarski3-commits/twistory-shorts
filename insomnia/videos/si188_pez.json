@@ -1,0 +1,85 @@
+{
+ "slug": "si188_pez",
+ "title": "PEZ Was Invented to Help People Quit Smoking",
+ "desc": "In 1927, Austrian Eduard Haas III created PEZ peppermints as an alternative to smoking; the name comes from the German 'Pfefferminz'. The dispenser resembled a lighter. In the US, character heads turned it into a kids' candy.",
+ "tags": [
+  "#shorts",
+  "#didyouknow",
+  "#history",
+  "#facts",
+  "#candy"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "PEZ candy was invented to help adults quit smoking.",
+   "label": null,
+   "fx": "boom"
+  },
+  {
+   "text": "In nineteen twenty-seven, Austrian Eduard Haas made strong peppermint tablets.",
+   "label": "1927",
+   "fx": null
+  },
+  {
+   "text": "They were sold as something to have instead of a cigarette.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "You see, the name comes from the German word for peppermint.",
+   "label": null,
+   "fx": "flash"
+  },
+  {
+   "text": "The dispenser looked like a cigarette lighter.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "When it came to America, adults weren't interested.",
+   "label": null,
+   "fx": "shake"
+  },
+  {
+   "text": "So they added fruit flavours and cartoon heads for kids.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Now people collect them by the thousands.",
+   "label": null,
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "candy dispenser with a character head, close up, no text"
+  ],
+  [
+   "one single 1920s austrian businessman in a candy factory, no text"
+  ],
+  [
+   "1920s man choosing a mint instead of a cigarette, no text"
+  ],
+  [
+   "peppermint leaves beside small white tablets, no text"
+  ],
+  [
+   "1940s slim metal candy dispenser like a lighter, no text"
+  ],
+  [
+   "1950s american shop with unsold dispensers, no text"
+  ],
+  [
+   "1950s children with colourful character dispensers, no text"
+  ],
+  [
+   "shelves full of collectible candy dispensers, no text"
+  ]
+ ],
+ "status": "draft",
+ "queue_pos": 188,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "Sounds of Insomnia new topic; YouTube search 2026-12-24: top similar video 41K views (origin) (under 1M)"
+}

@@ -1,0 +1,85 @@
+{
+ "slug": "si197_parachute",
+ "title": "The First Parachute Jump Was From a Balloon",
+ "desc": "On 22 October 1797, André-Jacques Garnerin jumped from a hydrogen balloon about 3,000 feet above Paris with a silk parachute. It swung wildly, but he landed safely.",
+ "tags": [
+  "#shorts",
+  "#didyouknow",
+  "#history",
+  "#facts",
+  "#history"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "The first parachute jump was from a balloon, over two hundred years ago.",
+   "label": null,
+   "fx": "boom"
+  },
+  {
+   "text": "In seventeen ninety-seven, crowds gathered in a park in Paris.",
+   "label": "1797",
+   "fx": null
+  },
+  {
+   "text": "André-Jacques Garnerin rose in a hydrogen balloon.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Under it hung a basket and a folded silk canopy.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "You see, about three thousand feet up, he cut himself loose.",
+   "label": null,
+   "fx": "flash"
+  },
+  {
+   "text": "The parachute opened, and swung wildly from side to side.",
+   "label": null,
+   "fx": "shake"
+  },
+  {
+   "text": "He landed safely, to cheers.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Every skydiver follows his leap.",
+   "label": null,
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "1790s silk parachute descending over paris rooftops, no text"
+  ],
+  [
+   "1790s parisian crowd in a park looking up, no text"
+  ],
+  [
+   "one single 1790s french aeronaut in a basket under a balloon, no text"
+  ],
+  [
+   "1790s basket hanging beneath a folded silk canopy, no text"
+  ],
+  [
+   "1790s man cutting a rope high in the sky, no text"
+  ],
+  [
+   "1790s parachute swinging violently in the sky, no text"
+  ],
+  [
+   "1790s crowd cheering as a man lands in a field, no text"
+  ],
+  [
+   "skydivers with colourful parachutes over the countryside, no text"
+  ]
+ ],
+ "status": "draft",
+ "queue_pos": 197,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "Sounds of Insomnia new topic; YouTube search 2026-12-24: top similar video 50K views (under 1M)"
+}

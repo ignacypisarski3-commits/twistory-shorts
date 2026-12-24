@@ -1,0 +1,86 @@
+{
+ "slug": "si186_pink_blue",
+ "title": "Pink Was Once for Boys",
+ "desc": "Babies once wore white. In 1918, a US trade publication advised pink for boys as a stronger colour and blue for girls as dainty. The pink-for-girls convention settled only around the 1940s.",
+ "tags": [
+  "#shorts",
+  "#didyouknow",
+  "#history",
+  "#facts",
+  "#fashion"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "Pink used to be a boy's colour.",
+   "label": null,
+   "fx": "boom"
+  },
+  {
+   "text": "A hundred and fifty years ago, most babies wore white dresses, boys and girls alike.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "White was easy to bleach.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Then colours started to appear.",
+   "label": null,
+   "fx": "flash"
+  },
+  {
+   "text": "You see, in nineteen eighteen, a trade magazine said pink was for boys.",
+   "label": "1918",
+   "fx": "shake"
+  },
+  {
+   "text": "Pink was strong and decided. Blue was dainty, for girls.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "It took until around the nineteen forties for it to flip.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "So pink for girls is newer than you think.",
+   "label": null,
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "1910s baby boy in a pink outfit, sepia tones with pink, no text"
+  ],
+  [
+   "1800s babies in white gowns in a nursery, no text"
+  ],
+  [
+   "1800s washerwoman bleaching white baby clothes, no text"
+  ],
+  [
+   "1910s baby clothes in pink and blue on a shop shelf, no text"
+  ],
+  [
+   "1910s shop clerk reading a trade magazine, no readable text, no text"
+  ],
+  [
+   "1910s boy in pink and girl in blue, no text",
+   "1910s boy in pink and girl in blue, different angle, close up, no text"
+  ],
+  [
+   "1940s nursery with pink for a girl and blue for a boy, no text"
+  ],
+  [
+   "modern baby clothes rack in pink and blue, no text"
+  ]
+ ],
+ "status": "draft",
+ "queue_pos": 186,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "Sounds of Insomnia new topic; YouTube search 2026-12-24: top similar video 619K views (under 1M)"
+}

@@ -1,0 +1,86 @@
+{
+ "slug": "si179_chocolate_bar",
+ "title": "Chocolate Was a Drink for Centuries",
+ "desc": "For centuries chocolate was drunk, not eaten. In 1847, J.S. Fry & Sons of Bristol mixed cocoa powder, sugar and cocoa butter into a mouldable paste, creating the first solid chocolate bar.",
+ "tags": [
+  "#shorts",
+  "#didyouknow",
+  "#history",
+  "#facts",
+  "#food"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "For centuries, nobody ate chocolate. They drank it.",
+   "label": null,
+   "fx": "boom"
+  },
+  {
+   "text": "Chocolate came to Europe as a bitter drink.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "It was even sold as a kind of medicine.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "In Bristol, England, the Fry family sold cocoa.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "You see, in eighteen forty-seven, they mixed cocoa powder, sugar and melted cocoa butter.",
+   "label": "1847",
+   "fx": "flash"
+  },
+  {
+   "text": "It could be poured into a mould and set solid.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "The first chocolate bar.",
+   "label": null,
+   "fx": "shake"
+  },
+  {
+   "text": "Now we eat millions of tonnes every year.",
+   "label": null,
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "1700s porcelain cup of hot chocolate, no text",
+   "1700s porcelain cup of hot chocolate, different angle, close up, no text"
+  ],
+  [
+   "1600s nobles sipping chocolate from cups, no text"
+  ],
+  [
+   "1700s apothecary shop with jars of cocoa, no text"
+  ],
+  [
+   "one single 1840s english businessman in a cocoa shop, no text"
+  ],
+  [
+   "1840s hands mixing a thick chocolate paste, no text"
+  ],
+  [
+   "1840s chocolate paste poured into rectangular moulds, no text"
+  ],
+  [
+   "1840s solid chocolate bar on a wooden table, no text"
+  ],
+  [
+   "shelves full of chocolate bars, no text"
+  ]
+ ],
+ "status": "draft",
+ "queue_pos": 179,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "Sounds of Insomnia new topic; YouTube search 2026-12-24: top similar video 43K views (under 1M)"
+}

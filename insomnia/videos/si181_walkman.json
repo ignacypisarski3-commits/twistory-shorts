@@ -1,0 +1,86 @@
+{
+ "slug": "si181_walkman",
+ "title": "The Walkman Was Made for Long Flights",
+ "desc": "Sony co-founder Masaru Ibuka wanted to listen to music on long flights, so engineers built a small cassette player. Akio Morita launched the Walkman in 1979 despite staff doubts about a player that couldn't record.",
+ "tags": [
+  "#shorts",
+  "#didyouknow",
+  "#history",
+  "#facts",
+  "#tech"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "The Walkman was invented because a boss wanted music on long flights.",
+   "label": null,
+   "fx": "boom"
+  },
+  {
+   "text": "Masaru Ibuka, a co-founder of Sony, travelled a lot.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "He wanted to listen to music on flights without bothering anyone.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "You see, engineers built him a small cassette player with headphones.",
+   "label": null,
+   "fx": "flash"
+  },
+  {
+   "text": "Staff doubted it. It couldn't even record.",
+   "label": null,
+   "fx": "shake"
+  },
+  {
+   "text": "In nineteen seventy-nine, it went on sale anyway.",
+   "label": "1979",
+   "fx": null
+  },
+  {
+   "text": "It had two headphone jacks, so you could share.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Music went portable forever.",
+   "label": null,
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "1970s blue cassette player with orange foam headphones, no text"
+  ],
+  [
+   "one single 1970s japanese businessman on an airplane, no text"
+  ],
+  [
+   "1970s airplane cabin, man looking bored, no text"
+  ],
+  [
+   "1970s engineers assembling a small cassette player, no text"
+  ],
+  [
+   "1970s office meeting, skeptical faces, no text",
+   "1970s office meeting, skeptical faces, different angle, close up, no text"
+  ],
+  [
+   "1970s store display of portable cassette players, no text"
+  ],
+  [
+   "1970s couple sharing music, each with headphones, no text"
+  ],
+  [
+   "person jogging with headphones at sunrise, no text"
+  ]
+ ],
+ "status": "draft",
+ "queue_pos": 181,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "Sounds of Insomnia new topic; YouTube search 2026-12-24: top similar video 10K views (under 1M)"
+}

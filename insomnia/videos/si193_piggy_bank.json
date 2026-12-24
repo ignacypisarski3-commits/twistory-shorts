@@ -1,0 +1,85 @@
+{
+ "slug": "si193_piggy_bank",
+ "title": "Piggy Banks Might Come From a Type of Clay",
+ "desc": "One popular explanation says medieval people kept coins in jars made of an orange clay called pygg. Over time 'pygg jar' became 'piggy bank', and potters began shaping them like pigs.",
+ "tags": [
+  "#shorts",
+  "#didyouknow",
+  "#history",
+  "#facts",
+  "#words"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "Piggy banks might have nothing to do with pigs.",
+   "label": null,
+   "fx": "boom"
+  },
+  {
+   "text": "In the Middle Ages, people kept spare coins at home in clay jars.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "One popular story says the jars were made from an orange clay called pygg.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "You see, people called them pygg jars.",
+   "label": null,
+   "fx": "flash"
+  },
+  {
+   "text": "Over centuries, the word sounded more and more like pig.",
+   "label": null,
+   "fx": "shake"
+  },
+  {
+   "text": "So potters started making jars shaped like pigs.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "It's still debated by word historians.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "Either way, kids still save in pigs.",
+   "label": null,
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "pink ceramic piggy bank with coins, no text"
+  ],
+  [
+   "medieval kitchen shelf with clay jars, no text"
+  ],
+  [
+   "one single medieval potter shaping orange clay, no text"
+  ],
+  [
+   "medieval orange clay jar full of coins, no text"
+  ],
+  [
+   "medieval woman dropping a coin into a jar, no text"
+  ],
+  [
+   "potter painting a clay pig shaped jar, no text"
+  ],
+  [
+   "historians looking at old dictionaries, no text"
+  ],
+  [
+   "child dropping a coin into a piggy bank, no text"
+  ]
+ ],
+ "status": "draft",
+ "queue_pos": 193,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "Sounds of Insomnia new topic; YouTube search 2026-12-24: top similar video 270K views (unrelated craft) (under 1M)"
+}

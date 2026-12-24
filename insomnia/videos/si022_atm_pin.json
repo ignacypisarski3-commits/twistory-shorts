@@ -1,0 +1,86 @@
+{
+ "slug": "si022_atm_pin",
+ "title": "Your PIN Is Four Digits Because of His Wife",
+ "desc": "John Shepherd-Barron's first cash machine opened outside a Barclays bank in London in 1967. He wanted six-digit codes, but his wife Caroline said she could only remember four.",
+ "tags": [
+  "#shorts",
+  "#didyouknow",
+  "#history",
+  "#facts",
+  "#money"
+ ],
+ "hook_motion": "",
+ "beats": [
+  {
+   "text": "Your bank PIN has four digits because of one man's wife.",
+   "label": null,
+   "fx": "boom"
+  },
+  {
+   "text": "In the nineteen sixties, Scottish inventor John Shepherd-Barron couldn't get cash after the bank closed.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "In the bath, he had an idea. If machines sell chocolate, why not cash?",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "In nineteen sixty-seven, the world's first cash machine opened outside a bank in London.",
+   "label": "1967",
+   "fx": null
+  },
+  {
+   "text": "He wanted everyone to use a secret six digit code.",
+   "label": null,
+   "fx": null
+  },
+  {
+   "text": "You see, he tested it on his wife, Caroline.",
+   "label": null,
+   "fx": "flash"
+  },
+  {
+   "text": "She said she could only remember four numbers.",
+   "label": null,
+   "fx": "shake"
+  },
+  {
+   "text": "So four it was, and billions of people still use it.",
+   "label": "4 DIGITS",
+   "fx": "boom"
+  }
+ ],
+ "prompts": [
+  [
+   "finger pressing keys on a cash machine keypad, close up, no text"
+  ],
+  [
+   "one single 1960s man in a suit at a locked bank door in the evening, no text"
+  ],
+  [
+   "1960s man in a dressing gown thinking beside a chocolate vending machine, no text",
+   "1960s man thinking in a bathtub, chocolate vending machine imagined beside him, different angle, close up, no text"
+  ],
+  [
+   "1960s london street, people queuing at a wall cash machine, no text"
+  ],
+  [
+   "six glowing digits floating over a keypad, no text"
+  ],
+  [
+   "1960s couple at a kitchen table, husband holding a notepad, no text"
+  ],
+  [
+   "1960s woman counting on four fingers, smiling, no text"
+  ],
+  [
+   "modern cash machine screen glowing at night, no text"
+  ]
+ ],
+ "status": "draft",
+ "queue_pos": 22,
+ "image_model": "fal-ai/flux-2/klein/4b, 1 image per sentence, no hook clip",
+ "view_check": "Sounds of Insomnia; topic reused from Twistory (user allowed repeats); Twistory check 2026-12-22 under 1M views"
+}
