@@ -5,7 +5,10 @@
 
 When this kit was made, no YouTube channel had that name.
 
-## Profile picture (pick one, all 800×800)
+## Profile picture
+**Chosen: A** (`pfp_A.png`). Download: https://raw.githubusercontent.com/ignacypisarski3-commits/twistory-shorts/main/insomnia/channel/pfp_A.png
+
+All options (800×800):
 | A: bolt with speed lines | B: OB monogram | C: question-mark bolt (yellow) | D: question-mark bolt (white on orange) |
 |---|---|---|---|
 | ![A](pfp_A.png) | ![B](pfp_B.png) | ![C](pfp_C.png) | ![D](pfp_D.png) |
