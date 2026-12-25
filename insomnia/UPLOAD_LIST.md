@@ -1,4 +1,4 @@
-# Sounds of Insomnia: Shorts ready to upload
+# Origin Blitz (formerly Sounds of Insomnia): Shorts ready to upload
 
 232 videos. For each one: download it, upload it in YouTube Studio, paste the title and description, set **No, it's not made for kids**, and schedule it. Two a day (for example 5 PM and 11 PM) matches Twistory.
 
